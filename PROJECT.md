@@ -59,6 +59,17 @@ untested and studied.
   N. Awasthi (physical), M.S. Chouhan (organic); Physics — H.C. Verma;
   Maths — R.D. Sharma
 
+## Reference material (local only, NOT in this repo)
+Copyrighted and large, so kept outside git at `D:\AI-Projects\IAT-Reference\`:
+- `ncert\class11\<subject>\<book>\` and `ncert\class12\...` — NCERT chapter PDFs
+  (all 13 books collected and verified, 106 chapters).
+  File codes: `k`=Class 11, `l`=Class 12; `ph`/`ch`/`bo`/`mh` = subject;
+  then book part and chapter, e.g. `lebo105.pdf` = Class 12 Biology ch 5,
+  `keph203.pdf` = Class 11 Physics Part 2 ch 3. `..an.pdf` answers, `..a1.pdf` appendix.
+- `iat-papers\` — past IAT papers + answer keys (to be collected by the owner)
+- `download-ncert.ps1` — script used to download the textbooks
+  (the NCERT server drops connections; re-run to resume, and verify zips afterwards)
+
 ## Constraints and decisions
 - Firebase web config is a public identifier, not a secret; security comes from
   Firestore rules. Any real secret (tokens, service-account keys) goes in `.env`.
