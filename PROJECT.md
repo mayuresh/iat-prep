@@ -1,0 +1,74 @@
+# PROJECT.md — IAT Prep
+
+Project-specific context for Claude Code. Read together with CLAUDE.md.
+This repository is public (needed for free GitHub Pages hosting), so this file
+must never contain personal details about the student.
+
+## What this project is
+A practice system for the **IISER Aptitude Test (IAT) 2027** (expected June 2027).
+It supports a repeating study loop:
+
+1. Take an IAT-style test (full mock or topic-wise)
+2. Score it and log every answer
+3. Map mistakes back to NCERT chapters/sections to study
+4. Study, then return to step 1
+
+A readiness overview (subject × chapter heatmap) shows what is strong, weak,
+untested and studied.
+
+## Users
+- **Student** (Class 12, CBSE): takes tests, tags reasons for mistakes, marks chapters as studied.
+- **Parent**: project owner; sets up infrastructure; reviews progress.
+- **Claude**: writes the app and authors / verifies the question bank.
+
+## Exam format being simulated (verify against official IAT 2027 notice)
+- 60 MCQs, 15 each: Biology, Chemistry, Mathematics, Physics
+- 180 minutes, computer-based
+- Marking: +4 correct, −1 wrong, 0 unattempted (max 240)
+- Syllabus: NCERT Class 11 & 12 (current rationalised syllabus)
+- Custom/topic tests: 3 minutes per question (same pace as the real exam)
+
+## Technology stack
+- **Frontend:** static HTML + vanilla JavaScript (ES modules), no build step
+- **Hosting:** GitHub Pages (public repo)
+- **Results storage:** Firebase Firestore (Spark free plan) with Google sign-in;
+  security rules restrict each user to their own data
+- **Maths rendering:** KaTeX
+- **Chemical structures:** SMILES strings rendered in-browser (SmilesDrawer)
+- **Authored diagrams:** inline / file SVG; past-paper figures as cropped images
+- **Tests:** Node.js built-in test runner (`node --test`), no dependencies
+
+## Folder layout (planned)
+```
+/site            GitHub Pages root (HTML, JS, CSS)
+  /js            app logic (pure logic modules are unit-tested)
+  /bank          question bank JSON, one file per NCERT chapter
+  /img           figures
+/tests           unit tests mirroring /site/js
+/docs            living HTML documentation (see CLAUDE.md Section 6)
+```
+
+## Key commands
+- **Run tests:** `node --test tests/`
+- **Run locally:** `npx serve site` (or any static server) then open http://localhost:3000
+- **Deploy:** merge to `main` — GitHub Pages publishes automatically
+
+## Study material mapped to
+- Core: NCERT textbooks (https://ncert.nic.in/textbook.php) + NCERT Exemplar
+- References: Biology — MTG Objective NCERT at your Fingertips; Chemistry —
+  N. Awasthi (physical), M.S. Chouhan (organic); Physics — H.C. Verma;
+  Maths — R.D. Sharma
+
+## Constraints and decisions
+- Firebase web config is a public identifier, not a secret; security comes from
+  Firestore rules. Any real secret (tokens, service-account keys) goes in `.env`.
+- Answer keys ship in the static site; acceptable for self-practice.
+- Past IAT papers (IISER copyright) are not republished verbatim in this public
+  repo — handling to be decided when they are added.
+- Questions authored by Claude must carry a worked solution; the app must let
+  the student flag a disputed question/answer key.
+- Readiness colours: grey = untested; red < 40%; amber 40–70%;
+  green > 70% with at least 10 questions attempted.
+
+## Known quirks
+- Development machine is Windows (PowerShell / Git Bash).
