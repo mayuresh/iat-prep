@@ -66,7 +66,16 @@ Copyrighted and large, so kept outside git at `D:\AI-Projects\IAT-Reference\`:
   File codes: `k`=Class 11, `l`=Class 12; `ph`/`ch`/`bo`/`mh` = subject;
   then book part and chapter, e.g. `lebo105.pdf` = Class 12 Biology ch 5,
   `keph203.pdf` = Class 11 Physics Part 2 ch 3. `..an.pdf` answers, `..a1.pdf` appendix.
-- `iat-papers\` — past IAT papers + answer keys (to be collected by the owner)
+- `iat-papers\official\` — official IISER PDFs: papers 2017–2019 and 2021–2024,
+  answer keys 2023–2026 (these include the questions), 2026 brochure and syllabus.
+  The admissions site stopped serving these, so they came from the Internet Archive;
+  `sources.txt` lists each address. No official 2020 paper found. 2018 is a scan
+  with no readable text.
+- `iat-papers\iiser.in\` — all 420 questions for 2020–2026 from iiser.in, an unofficial
+  site (Mathiit): `html\` original pages, `img\` diagrams, `json\` one file per year with
+  question, options, answer, solution and answer caveats
+- `extract-iiser-in.py` — rebuilds that JSON from the saved pages
+- `compare-official.py` — compares the iiser.in answers with the 2023–2026 official keys
 - `download-ncert.ps1` — script used to download the textbooks
   (the NCERT server drops connections; re-run to resume, and verify zips afterwards)
 
@@ -76,6 +85,12 @@ Copyrighted and large, so kept outside git at `D:\AI-Projects\IAT-Reference\`:
 - Answer keys ship in the static site; acceptable for self-practice.
 - Past IAT papers (IISER copyright) are not republished verbatim in this public
   repo — handling to be decided when they are added.
+- Proposed (owner to confirm): the official key decides the correct answer; iiser.in supplies clean text, diagrams and
+  worked solutions. Where they differ (known: 2023 Chemistry Q14), score by the official
+  key and show a note.
+- Official keys list the correct answer as option (a), so the app must shuffle options.
+- Proposed (owner to confirm): leave out of scored tests the questions iiser.in marks as having no valid option:
+  2020 Maths Q5, 2021 Maths Q8, 2022 Physics Q3.
 - Questions authored by Claude must carry a worked solution; the app must let
   the student flag a disputed question/answer key.
 - Readiness colours: grey = untested; red < 40%; amber 40–70%;
