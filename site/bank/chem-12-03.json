@@ -1,0 +1,17 @@
+[
+ {
+  "id": "chem-12-03-q001",
+  "section": "chem-12-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A first-order reaction has a half-life of $10$ minutes. How long does it take for $87.5\\%$ of the reactant to be used up?",
+  "options": [
+   "30 minutes",
+   "20 minutes",
+   "35 minutes",
+   "40 minutes"
+  ],
+  "answer": 0,
+  "solution": "$12.5\\%=\\tfrac18=\\left(\\tfrac12\\right)^3$ remains, which takes three half-lives: $30$ minutes."
+ }
+]

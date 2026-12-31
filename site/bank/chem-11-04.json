@@ -1,0 +1,17 @@
+[
+ {
+  "id": "chem-11-04-q001",
+  "section": "chem-11-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the shape of the $\\ce{ClF3}$ molecule according to VSEPR theory?",
+  "options": [
+   "T-shaped",
+   "Trigonal planar",
+   "Trigonal pyramidal",
+   "Tetrahedral"
+  ],
+  "answer": 0,
+  "solution": "Cl has 7 valence electrons: 3 form bonds and 4 make two lone pairs. Five electron pairs are arranged as a trigonal bipyramid, with both lone pairs in equatorial positions, which leaves a T-shape."
+ }
+]

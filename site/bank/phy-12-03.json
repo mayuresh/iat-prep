@@ -1,0 +1,21 @@
+[
+ {
+  "id": "phy-12-03-q001",
+  "section": "phy-12-03.13",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the equivalent resistance between A and C in the network shown?",
+  "figure": {
+   "src": "img/bridge-2-4-3-6.svg",
+   "alt": "Bridge circuit: AB 2 ohm, BC 4 ohm, AD 3 ohm, DC 6 ohm, and 5 ohm between B and D"
+  },
+  "options": [
+   "$3.6\\ \\Omega$",
+   "$15\\ \\Omega$",
+   "$4.5\\ \\Omega$",
+   "$2.5\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{2}{4}=\\dfrac{3}{6}$, so the bridge is balanced and no current flows in the $5\\ \\Omega$ resistor. This leaves $(2+4)=6\\ \\Omega$ in parallel with $(3+6)=9\\ \\Omega$: $\\dfrac{6\\times9}{6+9}=3.6\\ \\Omega$."
+ }
+]

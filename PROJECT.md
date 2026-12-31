@@ -36,7 +36,7 @@ untested and studied.
 - **Maths rendering:** KaTeX
 - **Chemical structures:** SMILES strings rendered in-browser (SmilesDrawer)
 - **Authored diagrams:** inline / file SVG; past-paper figures as cropped images
-- **Tests:** Node.js built-in test runner (`npm test` runs `node --test`), no dependencies
+- **Tests:** Node.js built-in test runner (`npm test`), no dependencies
 
 ## Folder layout (planned)
 ```
@@ -54,7 +54,19 @@ untested and studied.
 - **Run tests:** `npm test`
 - **Rebuild the topic map:** `python tools/build_topic_map.py` (needs the local NCERT PDFs)
 - **Run locally:** `npx serve site` (or any static server) then open http://localhost:3000
-- **Deploy:** merge to `main` — GitHub Pages publishes automatically
+- **Deploy:** merge to `main` — `.github/workflows/pages.yml` runs the tests, then publishes `/site`
+  (needs Settings > Pages > Source set to "GitHub Actions", once)
+
+## Exam app (site/js)
+- Logic without any page code, unit-tested: `scoring`, `test-builder`, `exam-session`, `content`.
+  Screens: `view-builder`, `view-exam`, `view-result`, started from `app`.
+- Question files: `site/bank/<chapter id>.json`, an array of `{ id, section, difficulty (1-3),
+  source, stem, figure?, options[4], answer (0-3), solution, fixedOrder? }`. Update the count in
+  `site/bank/index.json` too; `npm test` checks both.
+- Text markup: `$maths$` (KaTeX, `\ce{}` for formulae), `[[smiles:CCO]]` for structures.
+- Options are shuffled for each test. Set `fixedOrder: true` when their order matters.
+- Answers marked for review are scored (assumed; the IAT brochure does not say).
+- KaTeX and SmilesDrawer are copied into `site/vendor` so tests do not depend on another site.
 
 ## Topic map (site/data/topic-map.json)
 - Ids: chapter `phy-11-07`, section `phy-11-07.8` = Class 11 Physics section 7.8.

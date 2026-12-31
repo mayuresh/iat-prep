@@ -1,0 +1,17 @@
+[
+ {
+  "id": "math-11-06-q001",
+  "section": "math-11-06.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In how many ways can a committee of 5 people with exactly 2 women be chosen from 6 men and 4 women?",
+  "options": [
+   "120",
+   "252",
+   "60",
+   "186"
+  ],
+  "answer": 0,
+  "solution": "$\\binom42\\times\\binom63=6\\times20=120$."
+ }
+]

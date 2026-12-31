@@ -1,0 +1,17 @@
+[
+ {
+  "id": "bio-12-05-q001",
+  "section": "bio-12-05.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A double-stranded DNA molecule contains $20\\%$ adenine. What percentage of its bases is cytosine?",
+  "options": [
+   "$30\\%$",
+   "$20\\%$",
+   "$40\\%$",
+   "$60\\%$"
+  ],
+  "answer": 0,
+  "solution": "By Chargaff's rule A = T, so A + T is $40\\%$. The remaining $60\\%$ is shared equally by G and C, giving $30\\%$ cytosine."
+ }
+]

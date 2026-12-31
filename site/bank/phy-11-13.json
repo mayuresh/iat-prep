@@ -1,0 +1,17 @@
+[
+ {
+  "id": "phy-11-13-q001",
+  "section": "phy-11-13.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A particle in simple harmonic motion has amplitude $A$ and maximum speed $v_m$. What is its speed when its displacement is $A/2$?",
+  "options": [
+   "$\\dfrac{\\sqrt3}{2}v_m$",
+   "$\\dfrac12 v_m$",
+   "$\\dfrac34 v_m$",
+   "$\\dfrac{1}{\\sqrt2}v_m$"
+  ],
+  "answer": 0,
+  "solution": "$v=\\omega\\sqrt{A^2-x^2}$ and $v_m=\\omega A$. At $x=A/2$, $v=\\omega A\\sqrt{1-\\tfrac14}=\\dfrac{\\sqrt3}{2}v_m$."
+ }
+]
