@@ -1,0 +1,64 @@
+[
+ {
+  "id": "math-11-07-q001",
+  "section": "math-11-07.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the coefficient of $x^3$ in the expansion of $(1+2x)^6$?",
+  "options": [
+   "160",
+   "20",
+   "120",
+   "240"
+  ],
+  "answer": 0,
+  "solution": "$\\binom63(2x)^3=20\\times8\\,x^3=160x^3$."
+ },
+ {
+  "id": "math-11-07-q002",
+  "section": "math-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the term independent of $x$ in the expansion of $\\left(x^2+\\dfrac1x\\right)^9$?",
+  "extraTopic": "General and middle term in binomial expansion",
+  "options": [
+   "84",
+   "126",
+   "36",
+   "9"
+  ],
+  "answer": 0,
+  "solution": "The general term is $\\binom9r x^{18-2r}x^{-r}=\\binom9r x^{18-3r}$. It is free of $x$ when $r=6$: $\\binom96=84$."
+ },
+ {
+  "id": "math-11-07-q003",
+  "section": "math-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the remainder when $7^{100}$ is divided by 25?",
+  "options": [
+   "1",
+   "7",
+   "24",
+   "18"
+  ],
+  "answer": 0,
+  "solution": "$7^{100}=49^{50}=(50-1)^{50}$. Every term of the expansion except the last, $(-1)^{50}=1$, is a multiple of 50. The remainder is 1."
+ },
+ {
+  "id": "math-11-07-q004",
+  "section": "math-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the middle term in the expansion of $\\left(x+\\dfrac1{2x}\\right)^8$?",
+  "extraTopic": "General and middle term in binomial expansion",
+  "options": [
+   "$\\dfrac{35}8$",
+   "$70$",
+   "$\\dfrac{35}{16}$",
+   "$\\dfrac74$"
+  ],
+  "answer": 0,
+  "solution": "There are 9 terms, so the middle one is the 5th: $\\binom84x^4\\left(\\dfrac1{2x}\\right)^4=\\dfrac{70}{16}=\\dfrac{35}8$."
+ }
+]

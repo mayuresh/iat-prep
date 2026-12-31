@@ -1,0 +1,62 @@
+[
+ {
+  "id": "math-12-01-q001",
+  "section": "math-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A relation $R$ on $\\mathbb{R}$ is defined by $a\\,R\\,b$ if $|a-b|\\le1$. Which statement is true?",
+  "options": [
+   "$R$ is reflexive and symmetric but not transitive",
+   "$R$ is an equivalence relation",
+   "$R$ is reflexive and transitive but not symmetric",
+   "$R$ is symmetric and transitive but not reflexive"
+  ],
+  "answer": 0,
+  "solution": "$|a-a|=0\\le1$, and $|a-b|=|b-a|$, so it is reflexive and symmetric. But $0\\,R\\,1$ and $1\\,R\\,2$ while $|0-2|=2>1$, so it is not transitive."
+ },
+ {
+  "id": "math-12-01-q002",
+  "section": "math-12-01.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "How many onto functions are there from $\\{1,2,3,4\\}$ to $\\{a,b,c\\}$?",
+  "options": [
+   "36",
+   "81",
+   "24",
+   "64"
+  ],
+  "answer": 0,
+  "solution": "Two elements must share an image. Choose that pair in $\\binom42=6$ ways, then assign the 3 groups to $a,b,c$ in $3!=6$ ways: 36."
+ },
+ {
+  "id": "math-12-01-q003",
+  "section": "math-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "If $f(x)=\\dfrac{3x+2}{5x-3}$, what is $f(f(7))$?",
+  "options": [
+   "$7$",
+   "$\\dfrac{23}{32}$",
+   "$\\dfrac17$",
+   "$-7$"
+  ],
+  "answer": 0,
+  "solution": "$f(f(x))=\\dfrac{3(3x+2)+2(5x-3)}{5(3x+2)-3(5x-3)}=\\dfrac{19x}{19}=x$, so $f(f(7))=7$."
+ },
+ {
+  "id": "math-12-01-q004",
+  "section": "math-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The function $f:[-2,\\infty)\\to[k,\\infty)$ given by $f(x)=x^2+4x+7$ is invertible. What is $k$?",
+  "options": [
+   "3",
+   "7",
+   "0",
+   "$-2$"
+  ],
+  "answer": 0,
+  "solution": "$f(x)=(x+2)^2+3$ increases from 3 on $[-2,\\infty)$, so its range is $[3,\\infty)$. It is onto only if $k=3$."
+ }
+]

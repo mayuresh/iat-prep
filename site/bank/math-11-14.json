@@ -1,0 +1,62 @@
+[
+ {
+  "id": "math-11-14-q001",
+  "section": "math-11-14.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two fair dice are thrown. What is the probability that the sum is a prime number?",
+  "options": [
+   "$\\dfrac5{12}$",
+   "$\\dfrac12$",
+   "$\\dfrac7{18}$",
+   "$\\dfrac49$"
+  ],
+  "answer": 0,
+  "solution": "The prime sums 2, 3, 5, 7, 11 occur in $1+2+4+6+2=15$ ways out of 36, so the probability is $\\dfrac{15}{36}=\\dfrac5{12}$."
+ },
+ {
+  "id": "math-11-14-q002",
+  "section": "math-11-14.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$P(A)=0.5$, $P(B)=0.4$ and $P(A\\cap B)=0.2$. What is the probability that neither $A$ nor $B$ occurs?",
+  "options": [
+   "0.3",
+   "0.7",
+   "0.1",
+   "0.2"
+  ],
+  "answer": 0,
+  "solution": "$P(A\\cup B)=0.5+0.4-0.2=0.7$, so the probability of neither is $0.3$."
+ },
+ {
+  "id": "math-11-14-q003",
+  "section": "math-11-14.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three balls are drawn together from a bag of 5 red and 4 blue balls. What is the probability that at least one is blue?",
+  "options": [
+   "$\\dfrac{37}{42}$",
+   "$\\dfrac5{42}$",
+   "$\\dfrac5{14}$",
+   "$\\dfrac{20}{21}$"
+  ],
+  "answer": 0,
+  "solution": "$P(\\text{all red})=\\dfrac{\\binom53}{\\binom93}=\\dfrac{10}{84}=\\dfrac5{42}$. So $1-\\dfrac5{42}=\\dfrac{37}{42}$."
+ },
+ {
+  "id": "math-11-14-q004",
+  "section": "math-11-14.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The digits 1, 2, 3, 4, 5 are arranged at random to form a 5-digit number. What is the probability that it is divisible by 4?",
+  "options": [
+   "$\\dfrac15$",
+   "$\\dfrac14$",
+   "$\\dfrac25$",
+   "$\\dfrac1{10}$"
+  ],
+  "answer": 0,
+  "solution": "The last two digits must be 12, 24, 32 or 52. That is 4 of the $5\\times4=20$ equally likely endings, so $\\dfrac15$."
+ }
+]

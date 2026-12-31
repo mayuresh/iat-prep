@@ -1,0 +1,63 @@
+[
+ {
+  "id": "math-11-08-q001",
+  "section": "math-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The 3rd term of a G.P. is 12 and the 6th term is 96. What is the sum of its first 8 terms?",
+  "options": [
+   "765",
+   "768",
+   "381",
+   "1533"
+  ],
+  "answer": 0,
+  "solution": "$r^3=\\dfrac{96}{12}=8$, so $r=2$ and $a=3$. $S_8=3(2^8-1)=765$."
+ },
+ {
+  "id": "math-11-08-q002",
+  "section": "math-11-08.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An infinite G.P. has first term 8 and sum 12. What is its common ratio?",
+  "options": [
+   "$\\dfrac13$",
+   "$\\dfrac23$",
+   "$\\dfrac12$",
+   "$\\dfrac14$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac8{1-r}=12$ gives $1-r=\\dfrac23$, so $r=\\dfrac13$."
+ },
+ {
+  "id": "math-11-08-q003",
+  "section": "math-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two positive numbers have arithmetic mean 10 and geometric mean 8. What is the larger number?",
+  "options": [
+   "16",
+   "12",
+   "18",
+   "14"
+  ],
+  "answer": 0,
+  "solution": "Their sum is 20 and product 64, so they are the roots of $t^2-20t+64=0$: 16 and 4."
+ },
+ {
+  "id": "math-11-08-q004",
+  "section": "math-11-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the value of $1\\cdot2+2\\cdot3+3\\cdot4+\\cdots+10\\cdot11$?",
+  "extraTopic": "Sums of special series (n, n², n³)",
+  "options": [
+   "440",
+   "385",
+   "495",
+   "550"
+  ],
+  "answer": 0,
+  "solution": "$\\sum n(n+1)=\\sum n^2+\\sum n=\\dfrac{10\\cdot11\\cdot21}6+\\dfrac{10\\cdot11}2=385+55=440$."
+ }
+]

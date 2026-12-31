@@ -1,0 +1,77 @@
+[
+ {
+  "id": "math-12-05-q001",
+  "section": "math-12-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$f(x)=\\dfrac{1-\\cos kx}{x^2}$ for $x\\ne0$ and $f(0)=8$. For which values of $k$ is $f$ continuous at 0?",
+  "options": [
+   "$\\pm4$",
+   "$\\pm2$",
+   "$\\pm8$",
+   "$\\pm16$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{1-\\cos kx}{x^2}\\to\\dfrac{k^2}2$. Setting $\\dfrac{k^2}2=8$ gives $k=\\pm4$."
+ },
+ {
+  "id": "math-12-05-q002",
+  "section": "math-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "If $y=x^x$ for $x>0$, what is $\\dfrac{dy}{dx}$ at $x=e$?",
+  "options": [
+   "$2e^e$",
+   "$e^e$",
+   "$e^{e+1}$",
+   "$0$"
+  ],
+  "answer": 0,
+  "solution": "$\\log y=x\\log x$, so $\\dfrac{dy}{dx}=x^x(1+\\log x)$. At $x=e$ this is $2e^e$."
+ },
+ {
+  "id": "math-12-05-q003",
+  "section": "math-12-05.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "If $x=a(\\theta-\\sin\\theta)$ and $y=a(1-\\cos\\theta)$, what is $\\dfrac{dy}{dx}$ at $\\theta=\\dfrac\\pi2$?",
+  "options": [
+   "$1$",
+   "$0$",
+   "$-1$",
+   "$\\sqrt2$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{dy}{dx}=\\dfrac{a\\sin\\theta}{a(1-\\cos\\theta)}=\\dfrac1{1-0}=1$."
+ },
+ {
+  "id": "math-12-05-q004",
+  "section": "math-12-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At how many points is $f(x)=|x-1|+|x^2-4|$ not differentiable?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "$|x-1|$ has a corner at $x=1$, and $|x^2-4|$ has corners at $x=\\pm2$, where $x^2-4$ changes sign with non-zero slope. These are 3 different points."
+ },
+ {
+  "id": "math-12-05-q005",
+  "section": "math-12-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "If $y=\\sin(\\log x)$, what is $x^2\\dfrac{d^2y}{dx^2}+x\\dfrac{dy}{dx}$?",
+  "options": [
+   "$-y$",
+   "$y$",
+   "$0$",
+   "$xy$"
+  ],
+  "answer": 0,
+  "solution": "$xy'=\\cos(\\log x)$. Differentiating again, $xy''+y'=-\\dfrac{\\sin(\\log x)}x$. Multiply by $x$: $x^2y''+xy'=-y$."
+ }
+]

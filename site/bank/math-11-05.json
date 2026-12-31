@@ -1,0 +1,62 @@
+[
+ {
+  "id": "math-11-05-q001",
+  "section": "math-11-05.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "How many integers $x$ satisfy $-3<\\dfrac{5-3x}{2}\\le4$?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "$-6<5-3x\\le8$ gives $-11<-3x\\le3$, so $-1\\le x<\\dfrac{11}3$. The integers are $-1,0,1,2,3$."
+ },
+ {
+  "id": "math-11-05-q002",
+  "section": "math-11-05.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is the solution set of $\\dfrac{x-1}{x+2}\\ge2$?",
+  "options": [
+   "$[-5,-2)$",
+   "$(-\\infty,-5]$",
+   "$(-2,5]$",
+   "$(-\\infty,-5]\\cup(-2,\\infty)$"
+  ],
+  "answer": 0,
+  "solution": "Do not multiply by $x+2$, because its sign is unknown. Subtract 2: $\\dfrac{-(x+5)}{x+2}\\ge0$, so $\\dfrac{x+5}{x+2}\\le0$. This gives $-5\\le x<-2$."
+ },
+ {
+  "id": "math-11-05-q003",
+  "section": "math-11-05.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A student scores 87, 92, 94 and 95 in four tests. What is the lowest score in a fifth test that makes the average at least 90?",
+  "options": [
+   "82",
+   "80",
+   "85",
+   "90"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{87+92+94+95+x}{5}\\ge90$ gives $368+x\\ge450$, so $x\\ge82$."
+ },
+ {
+  "id": "math-11-05-q004",
+  "section": "math-11-05.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the solution set of $|2x-3|<7$?",
+  "options": [
+   "$(-2,5)$",
+   "$(-5,2)$",
+   "$(-\\infty,-2)\\cup(5,\\infty)$",
+   "$[-2,5]$"
+  ],
+  "answer": 0,
+  "solution": "$-7<2x-3<7$ gives $-4<2x<10$, so $-2<x<5$."
+ }
+]

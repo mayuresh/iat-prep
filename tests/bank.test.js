@@ -29,6 +29,9 @@ test('every question is complete and valid', () => {
       assert.equal(new Set(q.options).size, 4, `${q.id} needs 4 different options`);
       assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4, `${q.id} answer`);
       assert.ok(q.stem.trim() && q.solution.trim(), `${q.id} needs a stem and a worked solution`);
+      if (q.extraTopic) {
+        assert.ok(map.getSection(q.section).chapter.syllabusExtras.includes(q.extraTopic), `${q.id} extraTopic`);
+      }
       if (q.figure) {
         assert.ok(existsSync(new URL(q.figure.src, site)), `${q.id} figure is missing`);
         assert.ok(q.figure.alt, `${q.id} figure needs alt text`);

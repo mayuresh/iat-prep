@@ -1,0 +1,63 @@
+[
+ {
+  "id": "math-12-06-q001",
+  "section": "math-12-06.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "On which interval is $f(x)=2x^3-9x^2+12x+4$ decreasing?",
+  "options": [
+   "$(1,2)$",
+   "$(-1,1)$",
+   "$(2,3)$",
+   "$(0,2)$"
+  ],
+  "answer": 0,
+  "solution": "$f'(x)=6(x-1)(x-2)$, which is negative only for $1<x<2$."
+ },
+ {
+  "id": "math-12-06-q002",
+  "section": "math-12-06.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The radius of a circle increases at $3\\ \\text{cm/s}$. How fast is its area increasing when the radius is $10\\ \\text{cm}$?",
+  "options": [
+   "$60\\pi\\ \\text{cm}^2/\\text{s}$",
+   "$30\\pi\\ \\text{cm}^2/\\text{s}$",
+   "$20\\pi\\ \\text{cm}^2/\\text{s}$",
+   "$6\\pi\\ \\text{cm}^2/\\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{dA}{dt}=2\\pi r\\dfrac{dr}{dt}=2\\pi\\times10\\times3=60\\pi$."
+ },
+ {
+  "id": "math-12-06-q003",
+  "section": "math-12-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Positive numbers $x$ and $y$ satisfy $x+y=15$. What is the maximum value of $x^2y$?",
+  "options": [
+   "500",
+   "250",
+   "432",
+   "1000"
+  ],
+  "answer": 0,
+  "solution": "$P=x^2(15-x)$ and $P'=30x-3x^2=0$ gives $x=10$, $y=5$. $P=100\\times5=500$, and $P''=30-6x<0$ there."
+ },
+ {
+  "id": "math-12-06-q004",
+  "section": "math-12-06.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the equation of the normal to the curve $y=x^2$ at $(1,1)$?",
+  "extraTopic": "Tangents and normals",
+  "options": [
+   "$x+2y=3$",
+   "$2x-y=1$",
+   "$x-2y=-1$",
+   "$2x+y=3$"
+  ],
+  "answer": 0,
+  "solution": "The tangent has slope $2x=2$, so the normal has slope $-\\dfrac12$: $y-1=-\\dfrac12(x-1)$, which is $x+2y=3$."
+ }
+]

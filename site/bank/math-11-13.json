@@ -1,0 +1,62 @@
+[
+ {
+  "id": "math-11-13-q001",
+  "section": "math-11-13.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the variance of 2, 4, 6, 8, 10?",
+  "options": [
+   "$8$",
+   "$10$",
+   "$2\\sqrt2$",
+   "$6$"
+  ],
+  "answer": 0,
+  "solution": "The mean is 6. The squared deviations are 16, 4, 0, 4, 16, and $\\dfrac{40}5=8$."
+ },
+ {
+  "id": "math-11-13-q002",
+  "section": "math-11-13.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The variance of $x_1,x_2,\\ldots,x_n$ is 5. What is the variance of $3x_1-2,\\,3x_2-2,\\ldots,3x_n-2$?",
+  "options": [
+   "45",
+   "15",
+   "43",
+   "13"
+  ],
+  "answer": 0,
+  "solution": "Subtracting a constant does not change the variance. Multiplying by 3 multiplies it by $3^2$: $9\\times5=45$."
+ },
+ {
+  "id": "math-11-13-q003",
+  "section": "math-11-13.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the mean deviation about the median of 4, 7, 1, 9, 14?",
+  "options": [
+   "3.6",
+   "7",
+   "4.5",
+   "3.2"
+  ],
+  "answer": 0,
+  "solution": "In order: 1, 4, 7, 9, 14, so the median is 7. The deviations are 6, 3, 0, 2, 7, and $\\dfrac{18}5=3.6$."
+ },
+ {
+  "id": "math-11-13-q004",
+  "section": "math-11-13.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The variance of the first $n$ natural numbers is 10. What is $n$?",
+  "options": [
+   "11",
+   "10",
+   "12",
+   "21"
+  ],
+  "answer": 0,
+  "solution": "The variance is $\\dfrac{n^2-1}{12}$. So $n^2=121$ and $n=11$."
+ }
+]

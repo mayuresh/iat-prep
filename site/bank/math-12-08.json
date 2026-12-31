@@ -1,0 +1,63 @@
+[
+ {
+  "id": "math-12-08-q001",
+  "section": "math-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the area bounded by the parabola $y^2=4x$ and the line $x=3$?",
+  "options": [
+   "$8\\sqrt3$",
+   "$4\\sqrt3$",
+   "$16\\sqrt3$",
+   "$6\\sqrt3$"
+  ],
+  "answer": 0,
+  "solution": "By symmetry, the area is $2\\displaystyle\\int_0^32\\sqrt x\\,dx=4\\cdot\\dfrac23\\cdot3\\sqrt3=8\\sqrt3$."
+ },
+ {
+  "id": "math-12-08-q002",
+  "section": "math-12-08.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the area enclosed by the ellipse $\\dfrac{x^2}{16}+\\dfrac{y^2}9=1$?",
+  "options": [
+   "$12\\pi$",
+   "$7\\pi$",
+   "$144\\pi$",
+   "$24\\pi$"
+  ],
+  "answer": 0,
+  "solution": "The area is $\\pi ab=\\pi\\times4\\times3=12\\pi$."
+ },
+ {
+  "id": "math-12-08-q003",
+  "section": "math-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the area of the region between the curves $y=x^2$ and $y=x$?",
+  "extraTopic": "Area of the region between two curves",
+  "options": [
+   "$\\dfrac16$",
+   "$\\dfrac13$",
+   "$\\dfrac12$",
+   "$\\dfrac14$"
+  ],
+  "answer": 0,
+  "solution": "They meet at $x=0$ and $x=1$, with $x\\ge x^2$ in between: $\\displaystyle\\int_0^1(x-x^2)\\,dx=\\dfrac12-\\dfrac13=\\dfrac16$."
+ },
+ {
+  "id": "math-12-08-q004",
+  "section": "math-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the total area between the curve $y=\\cos x$ and the x-axis from $x=0$ to $x=2\\pi$?",
+  "options": [
+   "4",
+   "0",
+   "2",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Area counts parts below the axis as positive: $\\displaystyle\\int_0^{2\\pi}|\\cos x|\\,dx=1+2+1=4$. The plain integral is 0 because the parts cancel."
+ }
+]

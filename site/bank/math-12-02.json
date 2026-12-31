@@ -1,0 +1,62 @@
+[
+ {
+  "id": "math-12-02-q001",
+  "section": "math-12-02.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the principal value of $\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}3\\right)$?",
+  "options": [
+   "$\\dfrac\\pi3$",
+   "$\\dfrac{2\\pi}3$",
+   "$-\\dfrac\\pi3$",
+   "$\\dfrac{4\\pi}3$"
+  ],
+  "answer": 0,
+  "solution": "The principal range is $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$, which does not contain $\\dfrac{2\\pi}3$. Since $\\sin\\dfrac{2\\pi}3=\\sin\\dfrac\\pi3$, the value is $\\dfrac\\pi3$."
+ },
+ {
+  "id": "math-12-02-q002",
+  "section": "math-12-02.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the value of $\\tan^{-1}\\dfrac12+\\tan^{-1}\\dfrac13$?",
+  "options": [
+   "$\\dfrac\\pi4$",
+   "$\\dfrac\\pi2$",
+   "$\\dfrac\\pi3$",
+   "$\\dfrac\\pi6$"
+  ],
+  "answer": 0,
+  "solution": "$\\tan$ of the sum is $\\dfrac{\\frac12+\\frac13}{1-\\frac16}=\\dfrac{5/6}{5/6}=1$. Both angles are acute with sum below $\\dfrac\\pi2$, so it is $\\dfrac\\pi4$."
+ },
+ {
+  "id": "math-12-02-q003",
+  "section": "math-12-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the value of $\\cos\\left(2\\sin^{-1}\\dfrac13\\right)$?",
+  "options": [
+   "$\\dfrac79$",
+   "$\\dfrac19$",
+   "$\\dfrac89$",
+   "$-\\dfrac79$"
+  ],
+  "answer": 0,
+  "solution": "With $\\sin\\theta=\\dfrac13$, $\\cos2\\theta=1-2\\sin^2\\theta=1-\\dfrac29=\\dfrac79$."
+ },
+ {
+  "id": "math-12-02-q004",
+  "section": "math-12-02.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the domain of $\\cos^{-1}(2x-3)$?",
+  "options": [
+   "$[1,2]$",
+   "$[-1,1]$",
+   "$[0,\\pi]$",
+   "$[-5,-1]$"
+  ],
+  "answer": 0,
+  "solution": "$-1\\le2x-3\\le1$ gives $2\\le2x\\le4$, so $1\\le x\\le2$."
+ }
+]

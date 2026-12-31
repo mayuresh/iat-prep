@@ -1,0 +1,63 @@
+[
+ {
+  "id": "math-12-11-q001",
+  "section": "math-12-11.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A line makes angles $60^\\circ$ and $45^\\circ$ with the positive x- and y-axes, and an acute angle with the positive z-axis. What is that angle?",
+  "options": [
+   "$60^\\circ$",
+   "$45^\\circ$",
+   "$30^\\circ$",
+   "$75^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "$\\cos^2\\gamma=1-\\dfrac14-\\dfrac12=\\dfrac14$, so $\\cos\\gamma=\\dfrac12$ and $\\gamma=60^\\circ$."
+ },
+ {
+  "id": "math-12-11-q002",
+  "section": "math-12-11.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the angle between two lines with direction ratios $1,1,0$ and $0,1,1$?",
+  "options": [
+   "$60^\\circ$",
+   "$45^\\circ$",
+   "$90^\\circ$",
+   "$30^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "$\\cos\\theta=\\dfrac{0+1+0}{\\sqrt2\\sqrt2}=\\dfrac12$, so $\\theta=60^\\circ$."
+ },
+ {
+  "id": "math-12-11-q003",
+  "section": "math-12-11.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the shortest distance between the x-axis and the line $\\vec r=(\\hat j+2\\hat k)+\\mu(\\hat j+\\hat k)$?",
+  "options": [
+   "$\\dfrac1{\\sqrt2}$",
+   "$1$",
+   "$\\sqrt5$",
+   "$\\sqrt2$"
+  ],
+  "answer": 0,
+  "solution": "$\\vec b_1\\times\\vec b_2=\\hat i\\times(\\hat j+\\hat k)=-\\hat j+\\hat k$. The distance is $\\dfrac{|(\\hat j+2\\hat k)\\cdot(-\\hat j+\\hat k)|}{\\sqrt2}=\\dfrac1{\\sqrt2}$."
+ },
+ {
+  "id": "math-12-11-q004",
+  "section": "math-12-11.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the distance of the point $(1,2,3)$ from the plane $2x-y+2z+3=0$?",
+  "extraTopic": "Distance of a point from a plane",
+  "options": [
+   "3",
+   "9",
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{|2-2+6+3|}{\\sqrt{4+1+4}}=\\dfrac93=3$."
+ }
+]

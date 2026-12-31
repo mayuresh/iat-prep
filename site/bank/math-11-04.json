@@ -1,0 +1,63 @@
+[
+ {
+  "id": "math-11-04-q001",
+  "section": "math-11-04.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the value of $\\left(\\dfrac{1+i}{1-i}\\right)^{2027}$?",
+  "options": [
+   "$-i$",
+   "$i$",
+   "$1$",
+   "$-1$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{1+i}{1-i}=\\dfrac{(1+i)^2}{2}=i$. As $2027=4\\times506+3$, $i^{2027}=i^3=-i$."
+ },
+ {
+  "id": "math-11-04-q002",
+  "section": "math-11-04.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is $|z|$ if $z=\\dfrac{(3+4i)(1-2i)}{2+i}$?",
+  "options": [
+   "$5$",
+   "$\\sqrt5$",
+   "$25$",
+   "$5\\sqrt5$"
+  ],
+  "answer": 0,
+  "solution": "$|z|=\\dfrac{|3+4i|\\,|1-2i|}{|2+i|}=\\dfrac{5\\sqrt5}{\\sqrt5}=5$."
+ },
+ {
+  "id": "math-11-04-q003",
+  "section": "math-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "If $\\alpha$ and $\\beta$ are the roots of $x^2-4x+1=0$, what is $\\alpha^3+\\beta^3$?",
+  "extraTopic": "Relation between roots and coefficients of quadratic equations",
+  "options": [
+   "52",
+   "64",
+   "76",
+   "40"
+  ],
+  "answer": 0,
+  "solution": "$\\alpha+\\beta=4$ and $\\alpha\\beta=1$. $\\alpha^3+\\beta^3=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)=64-12=52$."
+ },
+ {
+  "id": "math-11-04-q004",
+  "section": "math-11-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The points $z=x+iy$ satisfying $|z-1|=|z+i|$ lie on which curve?",
+  "options": [
+   "The line $y=-x$",
+   "The line $y=x$",
+   "The circle $x^2+y^2=1$",
+   "The line $x=1$"
+  ],
+  "answer": 0,
+  "solution": "$(x-1)^2+y^2=x^2+(y+1)^2$ simplifies to $-2x=2y$, so $y=-x$. It is the perpendicular bisector of the segment joining $1$ and $-i$."
+ }
+]

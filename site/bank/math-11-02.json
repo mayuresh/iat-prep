@@ -1,0 +1,62 @@
+[
+ {
+  "id": "math-11-02-q001",
+  "section": "math-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the domain of the real function $f(x)=\\dfrac{1}{\\sqrt{x^2-5x+6}}$?",
+  "options": [
+   "$(-\\infty,2)\\cup(3,\\infty)$",
+   "$(-\\infty,2]\\cup[3,\\infty)$",
+   "$(2,3)$",
+   "$\\mathbb{R}-\\{2,3\\}$"
+  ],
+  "answer": 0,
+  "solution": "We need $x^2-5x+6=(x-2)(x-3)>0$, strictly because it is in the denominator. This holds for $x<2$ or $x>3$."
+ },
+ {
+  "id": "math-11-02-q002",
+  "section": "math-11-02.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Set A has 2 elements and set B has 3 elements. How many relations are there from A to B?",
+  "options": [
+   "64",
+   "6",
+   "12",
+   "36"
+  ],
+  "answer": 0,
+  "solution": "A relation is any subset of $A\\times B$, which has 6 elements. There are $2^6=64$ subsets."
+ },
+ {
+  "id": "math-11-02-q003",
+  "section": "math-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the range of $f(x)=\\dfrac{x^2}{1+x^2}$, $x\\in\\mathbb{R}$?",
+  "options": [
+   "$[0,1)$",
+   "$(0,1)$",
+   "$[0,1]$",
+   "$[0,\\infty)$"
+  ],
+  "answer": 0,
+  "solution": "$f(x)=1-\\dfrac{1}{1+x^2}$. Its least value is 0, at $x=0$. It gets as close to 1 as we like for large $x$ but never reaches it."
+ },
+ {
+  "id": "math-11-02-q004",
+  "section": "math-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A function satisfies $f(x+1)=x^2-3x+2$ for all real $x$. What is $f(-1)$?",
+  "options": [
+   "12",
+   "6",
+   "2",
+   "20"
+  ],
+  "answer": 0,
+  "solution": "Put $x=-2$: $f(-1)=(-2)^2-3(-2)+2=4+6+2=12$."
+ }
+]

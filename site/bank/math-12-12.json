@@ -1,0 +1,62 @@
+[
+ {
+  "id": "math-12-12-q001",
+  "section": "math-12-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the maximum of $Z=3x+2y$ subject to $x+2y\\le8$, $3x+y\\le9$, $x\\ge0$, $y\\ge0$?",
+  "options": [
+   "12",
+   "9",
+   "8",
+   "15"
+  ],
+  "answer": 0,
+  "solution": "The corner points are $(0,0)$, $(3,0)$, $(2,3)$ and $(0,4)$, where $Z=0,9,12,8$. The maximum is 12."
+ },
+ {
+  "id": "math-12-12-q002",
+  "section": "math-12-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A feasible region has corner points $(0,3)$, $(1,1)$ and $(3,0)$. For $p,q>0$, the minimum of $Z=px+qy$ occurs at both $(3,0)$ and $(1,1)$. Which condition holds?",
+  "options": [
+   "$p=\\dfrac q2$",
+   "$p=2q$",
+   "$p=q$",
+   "$p=3q$"
+  ],
+  "answer": 0,
+  "solution": "$Z$ is equal at both points: $3p=p+q$, so $q=2p$. At $(0,3)$, $Z=3q=6p$, which is larger, so this is a minimum."
+ },
+ {
+  "id": "math-12-12-q003",
+  "section": "math-12-12.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What can be said about the maximum of $Z=x+y$ subject to $x+y\\le2$, $x+3y\\ge12$, $x\\ge0$, $y\\ge0$?",
+  "options": [
+   "There is no feasible region, so no maximum",
+   "The maximum is 2",
+   "The maximum is 4",
+   "The region is unbounded, so no maximum"
+  ],
+  "answer": 0,
+  "solution": "If $x+y\\le2$ with $x,y\\ge0$, then $x+3y\\le3(x+y)\\le6$, which contradicts $x+3y\\ge12$. No point satisfies all the constraints."
+ },
+ {
+  "id": "math-12-12-q004",
+  "section": "math-12-12.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "How many corner points does the region $x+y\\le6$, $x\\le4$, $y\\le4$, $x\\ge0$, $y\\ge0$ have?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "The corners are $(0,0)$, $(4,0)$, $(4,2)$, $(2,4)$ and $(0,4)$."
+ }
+]

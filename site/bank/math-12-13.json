@@ -13,5 +13,65 @@
   ],
   "answer": 0,
   "solution": "By Bayes' theorem, $\\dfrac{\\frac12\\cdot\\frac35}{\\frac12\\cdot\\frac35+\\frac12\\cdot\\frac15}=\\dfrac{3}{3+1}=\\dfrac34$."
+ },
+ {
+  "id": "math-12-13-q002",
+  "section": "math-12-13.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$A$ and $B$ are independent events with $P(A)=0.6$ and $P(B)=0.5$. What is $P(A\\cup B)$?",
+  "options": [
+   "0.8",
+   "0.3",
+   "0.9",
+   "0.7"
+  ],
+  "answer": 0,
+  "solution": "$P(A\\cap B)=0.6\\times0.5=0.3$, so $P(A\\cup B)=0.6+0.5-0.3=0.8$."
+ },
+ {
+  "id": "math-12-13-q003",
+  "section": "math-12-13.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two dice are thrown. Given that the first shows an even number, what is the probability that the sum is 8?",
+  "options": [
+   "$\\dfrac16$",
+   "$\\dfrac5{36}$",
+   "$\\dfrac1{12}$",
+   "$\\dfrac13$"
+  ],
+  "answer": 0,
+  "solution": "There are 18 outcomes with an even first number. Of these, $(2,6)$, $(4,4)$ and $(6,2)$ have sum 8: $\\dfrac3{18}=\\dfrac16$."
+ },
+ {
+  "id": "math-12-13-q004",
+  "section": "math-12-13.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two cards are drawn one after the other without replacement from a pack of 52. What is the probability that both are kings?",
+  "options": [
+   "$\\dfrac1{221}$",
+   "$\\dfrac1{169}$",
+   "$\\dfrac1{13}$",
+   "$\\dfrac4{663}$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac4{52}\\times\\dfrac3{51}=\\dfrac1{13}\\times\\dfrac1{17}=\\dfrac1{221}$."
+ },
+ {
+  "id": "math-12-13-q005",
+  "section": "math-12-13.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three students solve a problem independently with probabilities $\\dfrac12$, $\\dfrac13$ and $\\dfrac14$. What is the probability that the problem is solved?",
+  "options": [
+   "$\\dfrac34$",
+   "$\\dfrac14$",
+   "$\\dfrac1{24}$",
+   "$\\dfrac{23}{24}$"
+  ],
+  "answer": 0,
+  "solution": "$P(\\text{nobody solves it})=\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac34=\\dfrac14$, so the answer is $\\dfrac34$."
  }
 ]

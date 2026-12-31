@@ -1,0 +1,62 @@
+[
+ {
+  "id": "math-11-01-q001",
+  "section": "math-11-01.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a class of 60 students, 35 study Mathematics, 30 study Physics and 10 study neither. How many study both?",
+  "options": [
+   "15",
+   "5",
+   "25",
+   "20"
+  ],
+  "answer": 0,
+  "solution": "$60-10=50$ students study at least one. $n(M\\cap P)=35+30-50=15$."
+ },
+ {
+  "id": "math-11-01-q002",
+  "section": "math-11-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many subsets of $\\{1,2,3,\\ldots,8\\}$ contain 1 but do not contain 2?",
+  "options": [
+   "64",
+   "128",
+   "32",
+   "256"
+  ],
+  "answer": 0,
+  "solution": "The choices for 1 and 2 are fixed. Each of the other 6 elements can be in or out: $2^6=64$."
+ },
+ {
+  "id": "math-11-01-q003",
+  "section": "math-11-01.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Let $A=\\{x\\in\\mathbb{Z}:x^2<10\\}$ and $B=\\{x\\in\\mathbb{Z}:|x-1|\\le2\\}$. How many elements does $A\\cap B$ have?",
+  "options": [
+   "5",
+   "7",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "$A=\\{-3,\\ldots,3\\}$ and $B=\\{-1,0,1,2,3\\}$. Every element of $B$ is in $A$, so $A\\cap B$ has 5 elements."
+ },
+ {
+  "id": "math-11-01-q004",
+  "section": "math-11-01.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For all sets $A$, $B$ and $C$, which set is equal to $A-(B\\cup C)$?",
+  "options": [
+   "$(A-B)\\cap(A-C)$",
+   "$(A-B)\\cup(A-C)$",
+   "$(A-B)-(C-A)$",
+   "$(A-B)\\cup C$"
+  ],
+  "answer": 0,
+  "solution": "$x\\in A-(B\\cup C)$ means $x\\in A$, $x\\notin B$ and $x\\notin C$. That is $x\\in A-B$ and $x\\in A-C$ together."
+ }
+]

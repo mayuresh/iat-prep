@@ -63,6 +63,10 @@ untested and studied.
 - Question files: `site/bank/<chapter id>.json`, an array of `{ id, section, difficulty (1-3),
   source, stem, figure?, options[4], answer (0-3), solution, fixedOrder? }`. Update the count in
   `site/bank/index.json` too; `npm test` checks both.
+- Maths questions are written in `tools/questions_maths.py`, which checks every answer by an
+  independent calculation and generates the JSON. Do not edit `site/bank/math-*.json` by hand.
+- `extraTopic` marks a syllabus topic NCERT no longer teaches; the review points to R.D. Sharma.
+- Saved results refer to question ids: only add questions at the end, never reorder or delete.
 - Text markup: `$maths$` (KaTeX, `\ce{}` for formulae), `[[smiles:CCO]]` for structures.
 - Options are shuffled for each test. Set `fixedOrder: true` when their order matters.
 - Answers marked for review are scored (assumed; the IAT brochure does not say).
@@ -108,8 +112,8 @@ Copyrighted and large, so kept outside git at `D:\AI-Projects\IAT-Reference\`:
 - Firebase web config is a public identifier, not a secret; security comes from
   Firestore rules. Any real secret (tokens, service-account keys) goes in `.env`.
 - Answer keys ship in the static site; acceptable for self-practice.
-- Past IAT papers (IISER copyright) are not republished verbatim in this public
-  repo — handling to be decided when they are added.
+- Past IAT papers (IISER copyright) stay out of this public repo and site (owner's decision,
+  2026-12-31). The bank holds original variations on past questions plus new questions.
 - Proposed (owner to confirm): the official key decides the correct answer; iiser.in supplies clean text, diagrams and
   worked solutions. Where they differ (known: 2023 Chemistry Q14), score by the official
   key and show a note.

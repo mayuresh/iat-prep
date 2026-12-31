@@ -2,17 +2,30 @@ import { h, content, formatTime } from './dom.js';
 
 const VERDICTS = { correct: 'Correct', wrong: 'Wrong', unattempted: 'Left blank' };
 
+function studyNote(answer, question, map) {
+  const source = map.studySource(answer.section);
+  const ncert = [
+    h('p', {}, h('strong', {}, `${source.section}, page ${source.page}`)),
+    h('p', {}, source.chapter),
+    h('p', { class: 'muted' }, source.book),
+  ];
+  const heading = h('h3', {}, answer.outcome === 'correct' ? 'Source' : 'Study this again');
+  if (!question?.extraTopic) return h('div', { class: 'study' }, heading, ncert);
+  // Only Maths has syllabus topics that NCERT no longer teaches.
+  const { chapter } = map.getSection(answer.section);
+  return h('div', { class: 'study' }, heading,
+    h('p', {}, h('strong', {}, question.extraTopic)),
+    h('p', {}, 'In the IAT syllabus but not in the current NCERT book. ',
+      `Look it up in R.D. Sharma, Class ${chapter.class}.`),
+    h('p', { class: 'muted' }, `Goes with NCERT ${source.chapter}`));
+}
+
 function reviewCard(answer, number, question, map) {
   const heading = h('header', {},
     h('h2', {}, `Question ${number}`),
     h('span', { class: `verdict ${answer.outcome}` }, VERDICTS[answer.outcome]),
     h('span', { class: 'muted' }, `Time: ${formatTime(answer.seconds)}`));
-  const source = map.studySource(answer.section);
-  const study = h('div', { class: 'study' },
-    h('h3', {}, answer.outcome === 'correct' ? 'Source' : 'Study this again'),
-    h('p', {}, h('strong', {}, `${source.section}, page ${source.page}`)),
-    h('p', {}, source.chapter),
-    h('p', { class: 'muted' }, source.book));
+  const study = studyNote(answer, question, map);
   if (!question) {
     return h('article', { class: 'panel review' }, heading,
       h('p', { class: 'muted' }, 'This question is no longer in the question bank.'), study);

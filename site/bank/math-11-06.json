@@ -13,5 +13,50 @@
   ],
   "answer": 0,
   "solution": "$\\binom42\\times\\binom63=6\\times20=120$."
+ },
+ {
+  "id": "math-11-06-q002",
+  "section": "math-11-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many 4-digit even numbers with no repeated digit can be made from the digits 0, 1, 2, 3, 4, 5?",
+  "options": [
+   "156",
+   "180",
+   "144",
+   "120"
+  ],
+  "answer": 0,
+  "solution": "Ending in 0: $5\\times4\\times3=60$. Ending in 2 or 4: the first digit cannot be 0, so $2\\times4\\times4\\times3=96$. The total is 156."
+ },
+ {
+  "id": "math-11-06-q003",
+  "section": "math-11-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In how many arrangements of the letters of BANANA are the two N's not next to each other?",
+  "options": [
+   "40",
+   "60",
+   "20",
+   "30"
+  ],
+  "answer": 0,
+  "solution": "All arrangements: $\\dfrac{6!}{3!\\,2!}=60$. With NN as one block: $\\dfrac{5!}{3!}=20$. So $60-20=40$."
+ },
+ {
+  "id": "math-11-06-q004",
+  "section": "math-11-06.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A polygon has 54 diagonals. How many sides does it have?",
+  "options": [
+   "12",
+   "9",
+   "11",
+   "13"
+  ],
+  "answer": 0,
+  "solution": "$\\binom n2-n=\\dfrac{n(n-3)}2=54$ gives $n(n-3)=108=12\\times9$, so $n=12$."
  }
 ]
