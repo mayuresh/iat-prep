@@ -111,6 +111,7 @@ test('submit scores marked answers too, and a reloaded session gives the same re
   const attempt = submit(session, byId(questions), T0 + 4000);
   assert.deepEqual(attempt.answers.map((a) => a.outcome), ['correct', 'wrong', 'unattempted']);
   assert.equal(attempt.score.marks, 3);
+  assert.deepEqual(attempt.answers[1].order, session.items[1].order);
   assert.equal(attempt.autoSubmitted, false);
   assert.deepEqual(submit(reloaded, byId(questions), T0 + 4000), attempt);
 });

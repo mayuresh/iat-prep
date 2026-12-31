@@ -1,11 +1,63 @@
-import { h, formatTime } from './dom.js';
+import { h, content, formatTime } from './dom.js';
 
-export function showResult(show, { attempt, map, saved, home }) {
+const VERDICTS = { correct: 'Correct', wrong: 'Wrong', unattempted: 'Left blank' };
+
+function reviewCard(answer, number, question, map) {
+  const heading = h('header', {},
+    h('h2', {}, `Question ${number}`),
+    h('span', { class: `verdict ${answer.outcome}` }, VERDICTS[answer.outcome]),
+    h('span', { class: 'muted' }, `Time: ${formatTime(answer.seconds)}`));
+  const source = map.studySource(answer.section);
+  const study = h('div', { class: 'study' },
+    h('h3', {}, answer.outcome === 'correct' ? 'Source' : 'Study this again'),
+    h('p', {}, h('strong', {}, `${source.section}, page ${source.page}`)),
+    h('p', {}, source.chapter),
+    h('p', { class: 'muted' }, source.book));
+  if (!question) {
+    return h('article', { class: 'panel review' }, heading,
+      h('p', { class: 'muted' }, 'This question is no longer in the question bank.'), study);
+  }
+  // Attempts saved before the review existed have no option order.
+  const order = answer.order ?? [0, 1, 2, 3];
+  return h('article', { class: 'panel review' },
+    heading,
+    h('div', { class: 'stem' }, content(question.stem)),
+    question.figure && h('img', { src: question.figure.src, alt: question.figure.alt }),
+    h('ol', {}, order.map((optionIndex, i) => {
+      const right = optionIndex === question.answer;
+      const chosen = optionIndex === answer.chosen;
+      const note = right ? (chosen ? '✓ Your answer, correct' : '✓ Right answer') : chosen && '✗ Your answer';
+      return h('li', { class: right ? 'right' : chosen ? 'chosen-wrong' : null },
+        h('strong', {}, 'ABCD'[i]),
+        h('span', { class: 'text' }, content(question.options[optionIndex])),
+        note && h('span', { class: 'note' }, note));
+    })),
+    h('h3', {}, 'Solution'),
+    h('div', { class: 'solution' }, content(question.solution)),
+    study);
+}
+
+export function showResult(show, { attempt, map, byId, saved, home }) {
   const { score } = attempt;
   const row = (label, t) => h('tr', {},
     h('td', {}, label), h('td', {}, `${t.marks} / ${t.max}`), h('td', {}, t.correct),
     h('td', {}, t.wrong), h('td', {}, t.unattempted), h('td', {}, formatTime(t.seconds)));
   const subjects = map.subjects.filter((s) => score.bySubject[s.id]);
+
+  const list = h('div');
+  const filters = [
+    ['All', null, attempt.answers.length], ['Wrong', 'wrong', score.wrong],
+    ['Left blank', 'unattempted', score.unattempted], ['Correct', 'correct', score.correct],
+  ].map(([label, outcome, count]) => {
+    const button = h('button', { disabled: count === 0, onclick: () => filter(outcome, button) }, `${label} (${count})`);
+    return button;
+  });
+
+  function filter(outcome, button) {
+    for (const b of filters) b.setAttribute('aria-pressed', String(b === button));
+    list.replaceChildren(...attempt.answers.flatMap((answer, i) =>
+      (outcome && answer.outcome !== outcome ? [] : [reviewCard(answer, i + 1, byId.get(answer.questionId), map)])));
+  }
 
   show(h('div', { class: 'page' },
     h('h1', {}, attempt.title),
@@ -20,6 +72,10 @@ export function showResult(show, { attempt, map, saved, home }) {
           subjects.length > 1 && row('Total', score))))),
     h('p', { class: saved ? 'muted' : 'error' }, saved
       ? 'This result is saved in this browser on this device only.'
-      : 'This browser could not save the result. Note down your score before leaving this page.'),
-    h('button', { class: 'primary', onclick: home }, 'Back to tests')));
+      : 'This browser could not save the result. Review your answers before leaving this page.'),
+    h('button', { onclick: home }, 'Back to tests'),
+    h('div', { class: 'row filters', role: 'group', 'aria-label': 'Show questions' }, filters),
+    list,
+    h('p', {}, h('button', { onclick: home }, 'Back to tests'))));
+  filter(null, filters[0]);
 }
