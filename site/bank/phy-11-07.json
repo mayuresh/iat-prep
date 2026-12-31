@@ -1,0 +1,17 @@
+[
+ {
+  "id": "phy-11-07-q001",
+  "section": "phy-11-07.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A planet has the same mean density as Earth but twice its radius. The escape speed from Earth is $11.2\\ \\text{km s}^{-1}$. What is the escape speed from the planet?",
+  "options": [
+   "$22.4\\ \\text{km s}^{-1}$",
+   "$11.2\\ \\text{km s}^{-1}$",
+   "$15.8\\ \\text{km s}^{-1}$",
+   "$44.8\\ \\text{km s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$v_e=\\sqrt{2GM/R}$ and $M=\\tfrac43\\pi R^3\\rho$, so $v_e=R\\sqrt{8\\pi G\\rho/3}$. At equal density $v_e\\propto R$, so doubling the radius doubles the escape speed to $22.4\\ \\text{km s}^{-1}$."
+ }
+]

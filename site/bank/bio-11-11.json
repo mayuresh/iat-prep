@@ -1,0 +1,17 @@
+[
+ {
+  "id": "bio-11-11-q001",
+  "section": "bio-11-11.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In $\\ce{C4}$ plants, which molecule first accepts $\\ce{CO2}$, and in which cells?",
+  "options": [
+   "PEP, in mesophyll cells",
+   "RuBP, in mesophyll cells",
+   "PEP, in bundle sheath cells",
+   "RuBP, in bundle sheath cells"
+  ],
+  "answer": 0,
+  "solution": "PEP carboxylase in mesophyll cells joins $\\ce{CO2}$ to phosphoenolpyruvate (PEP), giving the 4-carbon oxaloacetic acid. RuBP accepts $\\ce{CO2}$ later, in the bundle sheath cells."
+ }
+]

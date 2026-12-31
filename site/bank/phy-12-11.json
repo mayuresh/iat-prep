@@ -1,0 +1,17 @@
+[
+ {
+  "id": "phy-12-11-q001",
+  "section": "phy-12-11.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Light of wavelength $400\\ \\text{nm}$ falls on a metal of work function $2.0\\ \\text{eV}$. What is the stopping potential? (Take $hc=1240\\ \\text{eV nm}$.)",
+  "options": [
+   "$1.1\\ \\text{V}$",
+   "$2.0\\ \\text{V}$",
+   "$3.1\\ \\text{V}$",
+   "$5.1\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "Photon energy $=1240/400=3.1\\ \\text{eV}$. $K_{max}=3.1-2.0=1.1\\ \\text{eV}$, so the stopping potential is $1.1\\ \\text{V}$."
+ }
+]

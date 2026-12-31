@@ -1,0 +1,17 @@
+[
+ {
+  "id": "bio-11-15-q001",
+  "section": "bio-11-15.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A person has a stroke volume of 70 mL and a heart rate of 72 beats per minute. What is their cardiac output, approximately?",
+  "options": [
+   "5 L per minute",
+   "1 L per minute",
+   "2.5 L per minute",
+   "50 L per minute"
+  ],
+  "answer": 0,
+  "solution": "Cardiac output = stroke volume × heart rate = $70\\times72=5040$ mL per minute, about 5 L per minute."
+ }
+]

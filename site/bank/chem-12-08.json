@@ -1,0 +1,17 @@
+[
+ {
+  "id": "chem-12-08-q001",
+  "section": "chem-12-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these compounds undergoes the Cannizzaro reaction when heated with concentrated NaOH?",
+  "options": [
+   "[[smiles:O=Cc1ccccc1]]",
+   "[[smiles:CC=O]]",
+   "[[smiles:CC(C)=O]]",
+   "[[smiles:CCC=O]]"
+  ],
+  "answer": 0,
+  "solution": "The Cannizzaro reaction needs an aldehyde with no $\\alpha$-hydrogen. Benzaldehyde has none. Ethanal and propanal have $\\alpha$-hydrogens and undergo aldol reactions instead, and propanone is a ketone with $\\alpha$-hydrogens."
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "bio-12-04-q001",
+  "section": "bio-12-04.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two genes assort independently. In the cross AaBb × aabb, what fraction of the offspring is expected to show both recessive traits?",
+  "options": [
+   "$\\dfrac14$",
+   "$\\dfrac{1}{16}$",
+   "$\\dfrac{9}{16}$",
+   "$\\dfrac12$"
+  ],
+  "answer": 0,
+  "solution": "The aabb parent makes only ab gametes. AaBb makes AB, Ab, aB and ab in equal numbers, so $\\tfrac14$ of the offspring are aabb."
+ }
+]

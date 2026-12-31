@@ -1,0 +1,17 @@
+[
+ {
+  "id": "math-12-13-q001",
+  "section": "math-12-13.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Bag I has 3 red and 2 black balls. Bag II has 1 red and 4 black balls. A bag is chosen at random and a ball drawn from it is red. What is the probability that it came from Bag I?",
+  "options": [
+   "$\\dfrac34$",
+   "$\\dfrac35$",
+   "$\\dfrac12$",
+   "$\\dfrac25$"
+  ],
+  "answer": 0,
+  "solution": "By Bayes' theorem, $\\dfrac{\\frac12\\cdot\\frac35}{\\frac12\\cdot\\frac35+\\frac12\\cdot\\frac15}=\\dfrac{3}{3+1}=\\dfrac34$."
+ }
+]

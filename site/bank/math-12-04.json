@@ -1,0 +1,17 @@
+[
+ {
+  "id": "math-12-04-q001",
+  "section": "math-12-04.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$A$ is a $3\\times3$ matrix with $|A|=4$. What is $|\\operatorname{adj}A|$?",
+  "options": [
+   "16",
+   "4",
+   "64",
+   "12"
+  ],
+  "answer": 0,
+  "solution": "For an $n\\times n$ matrix, $|\\operatorname{adj}A|=|A|^{n-1}$. Here that is $4^2=16$."
+ }
+]

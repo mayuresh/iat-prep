@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" font-family="sans-serif" font-size="14" fill="none" stroke="#222" stroke-width="1.6">
+  <path d="M20 110H60L170 30L280 110H320M60 110L170 190L280 110M170 30V190"/>
+  <g fill="#fff"><rect x="-22" y="-8" width="44" height="16" transform="translate(115 70) rotate(-36)"/><rect x="-22" y="-8" width="44" height="16" transform="translate(225 70) rotate(36)"/><rect x="-22" y="-8" width="44" height="16" transform="translate(115 150) rotate(36)"/><rect x="-22" y="-8" width="44" height="16" transform="translate(225 150) rotate(-36)"/><rect x="162" y="88" width="16" height="44"/></g>
+  <g fill="#222" stroke="none"><circle cx="60" cy="110" r="3"/><circle cx="170" cy="30" r="3"/><circle cx="280" cy="110" r="3"/><circle cx="170" cy="190" r="3"/><text x="50" y="98">A</text><text x="165" y="20">B</text><text x="280" y="98">C</text><text x="165" y="212">D</text><text x="84" y="56">2 Ω</text><text x="234" y="56">4 Ω</text><text x="84" y="176">3 Ω</text><text x="234" y="176">6 Ω</text><text x="184" y="115">5 Ω</text></g>
+</svg>

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "math-12-07-q001",
+  "section": "math-12-07.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the value of $\\displaystyle\\int_0^{\\pi/2}\\frac{\\sin^3x}{\\sin^3x+\\cos^3x}\\,dx$?",
+  "options": [
+   "$\\dfrac{\\pi}{4}$",
+   "$\\dfrac{\\pi}{2}$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": 0,
+  "solution": "Call the integral $I$. Replacing $x$ with $\\tfrac{\\pi}{2}-x$ gives $I=\\displaystyle\\int_0^{\\pi/2}\\frac{\\cos^3x}{\\sin^3x+\\cos^3x}\\,dx$. Adding the two, $2I=\\tfrac{\\pi}{2}$, so $I=\\tfrac{\\pi}{4}$."
+ }
+]

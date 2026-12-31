@@ -1,0 +1,17 @@
+[
+ {
+  "id": "chem-12-02-q001",
+  "section": "chem-12-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the cell potential at $298\\ \\text{K}$ of $\\ce{Zn}|\\ce{Zn^2+}(0.1\\ \\text{M})||\\ce{Cu^2+}(0.001\\ \\text{M})|\\ce{Cu}$? ($E^\\circ_{cell}=1.10\\ \\text{V}$)",
+  "options": [
+   "$1.04\\ \\text{V}$",
+   "$1.16\\ \\text{V}$",
+   "$1.10\\ \\text{V}$",
+   "$0.98\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "$E=E^\\circ-\\dfrac{0.059}{2}\\log\\dfrac{[\\ce{Zn^2+}]}{[\\ce{Cu^2+}]}=1.10-0.0295\\log 100=1.10-0.059\\approx1.04\\ \\text{V}$."
+ }
+]
