@@ -2,10 +2,23 @@
 // Editing this file alone changes nothing. Tested against the Firebase emulator.
 //
 // Everyone who signs in can read and add only their own results. Results cannot be deleted
-// from the app, so the record stays complete. Everything else is refused.
+// from the app, so the record stays complete. Anyone signed in can read the past papers; only the
+// owner, whose user id is in settings/owner (made by hand in the console), can change them.
+// Everything else is refused.
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    function isOwner() {
+      return request.auth != null
+             && get(/databases/$(database)/documents/settings/owner).data.uid == request.auth.uid;
+    }
+    match /settings/owner {
+      allow get: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+    match /pastPapers/{paper} {
+      allow read: if request.auth != null;
+      allow create, update: if isOwner();
+    }
     match /users/{userId}/attempts/{attemptId} {
       allow read: if request.auth != null && request.auth.uid == userId;
       allow create, update: if request.auth != null

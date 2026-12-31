@@ -7,7 +7,7 @@ import { paperYears, countByChapter } from './past-papers.js';
 const PAPER = 60;
 const sum = (numbers) => numbers.reduce((a, b) => a + b, 0);
 
-export function showBuilder(show, { user, synced, signOut, map, counts, attempts, past, addPast, begin, review }) {
+export function showBuilder(show, { user, synced, signOut, map, counts, attempts, past, owner, storePast, begin, review }) {
   const message = h('p', { class: 'error', role: 'alert' });
 
   /** Runs an action from a button, showing any failure at the top of the page. */
@@ -46,30 +46,41 @@ export function showBuilder(show, { user, synced, signOut, map, counts, attempts
   }
 
   function pastPapers() {
-    const file = h('input', {
-      type: 'file', accept: '.json,application/json', id: 'past-file',
-      onchange: () => file.files[0] && run(file, 'The file could not be added', () => addPast(file.files[0])),
-    });
-    const years = paperYears(past);
     const seen = new Set(attempts.flatMap((a) => a.answers.map((x) => x.questionId)));
+    const years = paperYears(past);
+    const historyOf = (year) => {
+      const taken = attempts.filter((a) => a.title === `IAT ${year} paper`);
+      if (taken.length) return `Taken ${taken.length === 1 ? 'once' : `${taken.length} times`}. Best score: ${Math.max(...taken.map((a) => a.score.marks))}.`;
+      const met = past.filter((q) => q.year === year && seen.has(q.id)).length;
+      return met ? `Not taken yet. You have met ${met} of its questions in other tests.` : 'Not taken yet.';
+    };
+    const history = h('span', { class: 'muted', role: 'status' });
+    const showHistory = () => { history.textContent = historyOf(Number(select.value)); };
+    const select = h('select', { id: 'past-year', onchange: showHistory }, years.map((year) => h('option', { value: year }, year)));
+    const button = h('button', {
+      class: 'primary',
+      onclick: () => run(button, 'The test could not start', () =>
+        begin([], (questions) => buildPastPaper(questions, Number(select.value)))),
+    }, 'Start paper');
+    if (years.length) showHistory();
     return h('section', { class: 'panel' },
       h('h2', {}, 'Previous year paper'),
-      h('p', {}, 'The exact paper: 60 questions in their original order, in 180 minutes.'),
-      years.length ? h('ul', { class: 'past years' }, years.map((year) => {
-        const title = `IAT ${year} paper`;
-        const taken = attempts.filter((a) => a.title === title);
-        const met = past.filter((q) => q.year === year && seen.has(q.id)).length;
-        const note = taken.length ? `Taken ${taken.length === 1 ? 'once' : `${taken.length} times`}, best ${Math.max(...taken.map((a) => a.score.marks))}`
-          : met ? `${met} of its questions already seen in other tests` : 'Not taken yet';
-        const button = h('button', {
-          'aria-label': `Start ${title}`,
-          onclick: () => run(button, 'The test could not start', () => begin([], (questions) => buildPastPaper(questions, year))),
-        }, 'Start');
-        return h('li', {}, h('strong', {}, `IAT ${year}`), h('span', { class: 'muted' }, note), button);
-      }))
-        : [h('p', {}, 'The papers belong to IISER, so they are not on this public site. ',
-          'Choose the file iat-past-papers.json once, and this browser will keep it.'),
-        h('div', { class: 'row' }, h('label', { for: 'past-file' }, 'Past papers file'), file)]);
+      h('p', {}, 'Choose a year. You get the 60 questions asked that year, in 180 minutes.'),
+      years.length ? h('div', { class: 'row' }, h('label', { for: 'past-year' }, 'Year'), select, button, history)
+        : h('p', { class: 'muted' }, 'Previous year questions are not available yet.'),
+      owner && ownerTools(years.length > 0));
+  }
+
+  // Only the site owner sees this.
+  function ownerTools(stored) {
+    const file = h('input', {
+      type: 'file', accept: '.json,application/json', id: 'past-file',
+      onchange: () => file.files[0] && run(file, 'The questions could not be stored', () => storePast(file.files[0])),
+    });
+    return h('details', { class: 'subject', open: !stored },
+      h('summary', {}, stored ? 'Owner: replace the stored questions' : 'Owner: store the questions'),
+      h('p', {}, 'Choose iat-past-papers.json. Everyone who signs in can then use the questions.'),
+      h('div', { class: 'row' }, h('label', { for: 'past-file' }, 'Questions file'), file));
   }
 
   function mock() {
@@ -84,7 +95,7 @@ export function showBuilder(show, { user, synced, signOut, map, counts, attempts
     return h('section', { class: 'panel' },
       h('h2', {}, 'Mock paper'),
       h('p', {}, '60 questions in 180 minutes, 15 from each subject, picked at random. ',
-        past.length ? 'Mixes past-paper questions with new ones.' : 'Uses new questions only until you add the past papers file.'),
+        past.length ? 'Mixes past-paper questions with new ones.' : 'Uses new questions only for now.'),
       shortfall.length > 0 && h('p', { class: 'muted' }, 'Not available yet. Questions so far: ',
         `${shortfall.map((s) => `${name[s.subject]} ${s.have} of ${s.need}`).join(', ')}.`),
       button);
