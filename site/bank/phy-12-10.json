@@ -103,5 +103,170 @@
   ],
   "answer": 0,
   "solution": "While one end of the wavefront travels $v\\tau$ in medium 1, the other end travels $v_2\\tau$ in medium 2. This gives $\\dfrac{\\sin i}{\\sin r}=\\dfrac v{v_2}$. So $v_2=v\\dfrac{\\sin30^\\circ}{\\sin45^\\circ}=\\dfrac v{\\sqrt2}$."
+ },
+ {
+  "id": "phy-12-10-q008",
+  "section": "phy-12-10.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Light from a very distant star reaches the earth. What is the shape of the part of the wavefront that enters a telescope, and why?",
+  "options": [
+   "Practically plane, because it is a tiny part of a very large sphere",
+   "Spherical with a small radius, because the star is a point source",
+   "Cylindrical, because the tube of the telescope is a cylinder",
+   "Practically plane, because a star gives out light in one direction only"
+  ],
+  "answer": 0,
+  "solution": "A point source sends out spherical wavefronts. After a very long distance the radius of the sphere is so large that a small part of it is as good as flat. This is why starlight can be treated as a parallel beam."
+ },
+ {
+  "id": "phy-12-10-q009",
+  "section": "phy-12-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A point source of light is inside a large block of glass of refractive index $1.5$. At one moment a certain wavefront is a sphere of radius $2.0\\ \\text{m}$. What is the radius of this wavefront $10\\ \\text{ns}$ later, by Huygens' construction? (Take $c=3\\times10^8\\ \\text{m s}^{-1}$.)",
+  "options": [
+   "$4.0\\ \\text{m}$",
+   "$5.0\\ \\text{m}$",
+   "$6.5\\ \\text{m}$",
+   "$2.0\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "In Huygens' construction each point of the wavefront sends out wavelets of radius $vt$. Here $v=\\dfrac{3\\times10^8}{1.5}=2\\times10^8\\ \\text{m s}^{-1}$, so $vt=2.0\\ \\text{m}$. The common tangent to all the wavelets is a sphere of radius $2.0+2.0=4.0\\ \\text{m}$."
+ },
+ {
+  "id": "phy-12-10-q010",
+  "section": "phy-12-10.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Circular ripples of wavelength $4\\ \\text{cm}$ spread out from a point on a pond. P and Q are at opposite ends of a diameter of one ripple, $18\\ \\text{cm}$ apart. What is the phase difference between the oscillations of the water at P and at Q?",
+  "options": [
+   "Zero",
+   "$9\\pi$",
+   "$\\dfrac\\pi2$",
+   "$\\dfrac{3\\pi}2$"
+  ],
+  "answer": 0,
+  "solution": "P and Q are both $9\\ \\text{cm}$ from the source, so the wave takes the same time to reach them. They are on the same wavefront, and all points of a wavefront oscillate in phase. The distance between P and Q does not matter, because the wave does not travel from one to the other."
+ },
+ {
+  "id": "phy-12-10-q011",
+  "section": "phy-12-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A convex lens brings a parallel beam to a focus F. Compare a ray through the middle of the lens with a ray near its edge. Which statement about the time from the same incident plane wavefront to F is correct?",
+  "options": [
+   "Both rays take the same time",
+   "The middle ray takes less time, because its path is shorter",
+   "The middle ray takes more time, because it goes through more glass",
+   "The edge ray takes less time, because it goes through less glass"
+  ],
+  "answer": 0,
+  "solution": "The middle ray has the shorter path but goes through more glass, where light is slower. The edge ray has a longer path, mostly in air. The two effects cancel exactly. This is why all parts of the wavefront arrive at F in phase."
+ },
+ {
+  "id": "phy-12-10-q012",
+  "section": "phy-12-10.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Light of wavelength $600\\ \\text{nm}$ in air enters glass of refractive index $1.5$. What are its frequency and wavelength in the glass? (Take $c=3\\times10^8\\ \\text{m s}^{-1}$.)",
+  "options": [
+   "$5\\times10^{14}\\ \\text{Hz}$ and $400\\ \\text{nm}$",
+   "$5\\times10^{14}\\ \\text{Hz}$ and $900\\ \\text{nm}$",
+   "$7.5\\times10^{14}\\ \\text{Hz}$ and $400\\ \\text{nm}$",
+   "$3.3\\times10^{14}\\ \\text{Hz}$ and $600\\ \\text{nm}$"
+  ],
+  "answer": 0,
+  "solution": "The number of crests arriving at the surface each second equals the number leaving it, so the frequency does not change: $\\dfrac{3\\times10^8}{600\\times10^{-9}}=5\\times10^{14}\\ \\text{Hz}$. The speed falls to $\\dfrac c{1.5}$, so the wavelength falls to $\\dfrac{600}{1.5}=400\\ \\text{nm}$."
+ },
+ {
+  "id": "phy-12-10-q013",
+  "section": "phy-12-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Four equal light waves, each of intensity $I_0$, reach a point. In case 1 the four sources are coherent and all the waves arrive in phase. In case 2 the sources are independent lamps. What are the intensities in the two cases?",
+  "options": [
+   "$16I_0$ and $4I_0$",
+   "$4I_0$ and $4I_0$",
+   "$16I_0$ and $0$",
+   "$8I_0$ and $4I_0$"
+  ],
+  "answer": 0,
+  "solution": "In phase, the amplitudes add: the amplitude is 4 times as large and the intensity $4^2=16$ times $I_0$. For independent sources the phase differences change rapidly and at random, so on average the intensities simply add up: $4I_0$."
+ },
+ {
+  "id": "phy-12-10-q014",
+  "section": "phy-12-10.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two needles $S_1$ and $S_2$ move up and down in phase in a water tank and make waves of wavelength $2\\ \\text{cm}$. At which of these points is there constructive interference?",
+  "options": [
+   "$S_1P=16\\ \\text{cm}$, $S_2P=10\\ \\text{cm}$",
+   "$S_1P=16\\ \\text{cm}$, $S_2P=11\\ \\text{cm}$",
+   "$S_1P=13\\ \\text{cm}$, $S_2P=10\\ \\text{cm}$",
+   "$S_1P=11\\ \\text{cm}$, $S_2P=10\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "The path difference must be a whole number of wavelengths. $16-10=6\\ \\text{cm}=3\\lambda$ is constructive. The others are $5\\ \\text{cm}=2.5\\lambda$, $3\\ \\text{cm}=1.5\\lambda$ and $1\\ \\text{cm}=0.5\\lambda$, which are all destructive."
+ },
+ {
+  "id": "phy-12-10-q015",
+  "section": "phy-12-10.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the diffraction pattern of a single narrow slit on a distant screen, how does the central bright band compare with the other bright bands?",
+  "options": [
+   "It is twice as wide as the others and much brighter",
+   "It has the same width and brightness as the others",
+   "It is half as wide as the others and much brighter",
+   "It has the same width as the others and is much brighter"
+  ],
+  "answer": 0,
+  "solution": "The dark lines are at $\\sin\\theta=\\pm\\dfrac\\lambda a,\\pm\\dfrac{2\\lambda}a,\\dots$ with none at the centre. So the central band stretches from $-\\dfrac\\lambda a$ to $+\\dfrac\\lambda a$, twice the width of the others. The brightness falls quickly on both sides. In double slit interference the fringes have equal widths."
+ },
+ {
+  "id": "phy-12-10-q016",
+  "section": "phy-12-10.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Light of wavelength $650\\ \\text{nm}$ falls normally on a single slit. The first dark line of the diffraction pattern is at an angle of $30^\\circ$ to the straight-on direction. What is the width of the slit?",
+  "options": [
+   "$1.3\\ \\mu\\text{m}$",
+   "$0.33\\ \\mu\\text{m}$",
+   "$0.65\\ \\mu\\text{m}$",
+   "$2.6\\ \\mu\\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The first dark line is at $a\\sin\\theta=\\lambda$. $a=\\dfrac{650\\ \\text{nm}}{\\sin30^\\circ}=1300\\ \\text{nm}=1.3\\ \\mu\\text{m}$. In a single slit $a\\sin\\theta=\\lambda$ gives darkness, not brightness: the light from the two halves of the slit cancels in pairs."
+ },
+ {
+  "id": "phy-12-10-q017",
+  "section": "phy-12-10.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Unpolarised light of intensity $I_0$ passes through two polaroids one after the other. The light that comes out has intensity $\\dfrac{3I_0}8$. What is the angle between the pass-axes of the two polaroids?",
+  "options": [
+   "$30^\\circ$",
+   "$60^\\circ$",
+   "$45^\\circ$",
+   "$52^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "The first polaroid passes $\\dfrac{I_0}2$, whatever way it is turned. The second passes $\\dfrac{I_0}2\\cos^2\\theta=\\dfrac{3I_0}8$, so $\\cos^2\\theta=\\dfrac34$ and $\\theta=30^\\circ$. Forgetting the first factor of $\\dfrac12$ would give $52^\\circ$."
+ },
+ {
+  "id": "phy-12-10-q018",
+  "section": "phy-12-10.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Light from a source is viewed through one polaroid. As the polaroid is turned through one full turn about the direction of the light, the brightness falls to zero twice and is greatest twice. What can be said about the light from the source?",
+  "options": [
+   "It is linearly polarised",
+   "It is unpolarised",
+   "It is a mixture of unpolarised and polarised light",
+   "It is made of two different colours"
+  ],
+  "answer": 0,
+  "solution": "For linearly polarised light the intensity passed is $I_0\\cos^2\\theta$, which is zero at two positions in a full turn. Unpolarised light would keep the same brightness, $\\dfrac{I_0}2$, at all positions. A mixture would vary in brightness but never fall to zero."
  }
 ]

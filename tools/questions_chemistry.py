@@ -1733,5 +1733,7 @@ q("12-10.5", 1, "In a sample of double-stranded DNA, 22% of the bases are adenin
   num((100 - sum(_dna.values())) / 2, 28, 22, 56, 39))
 
 
+bank.load_more("chemistry")
+
 if __name__ == "__main__":
     sys.exit(bank.main())

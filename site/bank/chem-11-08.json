@@ -178,5 +178,230 @@
   ],
   "answer": 0,
   "solution": "The two carbon atoms of C=C are $sp^2$, the two of C≡C are $sp$, and the methyl carbon is $sp^3$."
+ },
+ {
+  "id": "chem-11-08-q013",
+  "section": "chem-11-08.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which molecule do all the atoms lie in one plane?",
+  "options": [
+   "[[smiles:C=C]]",
+   "[[smiles:CC]]",
+   "[[smiles:CC=C]]",
+   "[[smiles:CC#C]]"
+  ],
+  "answer": 0,
+  "solution": "The bonds of an $sp^2$ carbon lie in one plane, and the $\\pi$ bond of ethene stops the two halves from turning. Any $sp^3$ carbon is tetrahedral, so a $\\ce{CH3}$ group always has hydrogen atoms outside the plane. Ethane, propene and propyne each contain a $\\ce{CH3}$ group."
+ },
+ {
+  "id": "chem-11-08-q014",
+  "section": "chem-11-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which molecule is the single bond between the second and the third carbon atom the shortest?",
+  "options": [
+   "[[smiles:C#CC#C]]",
+   "[[smiles:C=CC=C]]",
+   "[[smiles:CCC=C]]",
+   "[[smiles:CCCC]]"
+  ],
+  "answer": 0,
+  "solution": "An s orbital is closer to the nucleus than a p orbital, so more s-character gives shorter bonds. In butadiyne this bond joins two $sp$ carbon atoms (50% s each). In buta-1,3-diene it joins two $sp^2$ carbon atoms, in but-1-ene one $sp^3$ and one $sp^2$, and in butane two $sp^3$ carbon atoms."
+ },
+ {
+  "id": "chem-11-08-q015",
+  "section": "chem-11-08.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the molecular formula of the compound with this bond-line structure?\n[[smiles:CC(C)C(=O)C=C]]",
+  "options": [
+   "$\\ce{C6H10O}$",
+   "$\\ce{C6H12O}$",
+   "$\\ce{C5H8O}$",
+   "$\\ce{C6H8O}$"
+  ],
+  "answer": 0,
+  "solution": "Every corner and every free end of a line is a carbon atom: 6 here. Each carbon carries enough hydrogen atoms to have four bonds. The structure is $\\ce{(CH3)2CHCOCH=CH2}$, with $3+3+1+0+1+2=10$ H atoms. A saturated compound $\\ce{C6H14O}$ would have 4 more H atoms: 2 fewer for each of C=O and C=C."
+ },
+ {
+  "id": "chem-11-08-q016",
+  "section": "chem-11-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which bond-line structure shows the compound $\\ce{(CH3)2CHCH2CH(OH)CH=CH2}$?",
+  "options": [
+   "[[smiles:CC(C)CC(O)C=C]]",
+   "[[smiles:CC(C)C(O)CC=C]]",
+   "[[smiles:CC(C)CC(O)CC]]",
+   "[[smiles:CC(C)CCOC=C]]"
+  ],
+  "answer": 0,
+  "solution": "Read the formula from the left: a carbon with two methyl groups, then $\\ce{CH2}$, then a carbon with OH, then $\\ce{CH=CH2}$. So there is one $\\ce{CH2}$ between the branch and the C–OH carbon, and the double bond is on the next carbon after it. The oxygen is an OH group, not part of the chain."
+ },
+ {
+  "id": "chem-11-08-q017",
+  "section": "chem-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which compound is heterocyclic but NOT aromatic?",
+  "options": [
+   "[[smiles:C1CCOC1]]",
+   "[[smiles:C1=CC=NC=C1]]",
+   "[[smiles:C1=COC=C1]]",
+   "[[smiles:C1CCCCC1]]"
+  ],
+  "answer": 0,
+  "solution": "A heterocyclic ring contains at least one atom other than carbon. Tetrahydrofuran has an oxygen atom in the ring and only single bonds, so it behaves like an open-chain ether. Pyridine and furan are heterocyclic and have 6 $\\pi$ electrons round the ring, so they are aromatic. Cyclohexane contains only carbon in its ring."
+ },
+ {
+  "id": "chem-11-08-q018",
+  "section": "chem-11-08.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which two compounds are neighbouring members of one homologous series?",
+  "options": [
+   "$\\ce{CH3CHO}$ and $\\ce{CH3CH2CHO}$",
+   "$\\ce{CH3OH}$ and $\\ce{CH3OCH3}$",
+   "$\\ce{CH3COOH}$ and $\\ce{CH3COOCH3}$",
+   "$\\ce{CH2=CH2}$ and $\\ce{CH3CH3}$"
+  ],
+  "answer": 0,
+  "solution": "Neighbouring members of a series differ by $\\ce{CH2}$ and have the same functional group. Ethanal and propanal are both aldehydes. Methanol and methoxymethane also differ by $\\ce{CH2}$, but one is an alcohol and the other an ether. Ethanoic acid is an acid, and methyl ethanoate is an ester. Ethene and ethane differ by $\\ce{H2}$."
+ },
+ {
+  "id": "chem-11-08-q019",
+  "section": "chem-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which functional groups are attached to the benzene ring in vanillin?\n[[smiles:COC1=C(O)C=CC(C=O)=C1]]",
+  "options": [
+   "Aldehyde, ether and phenolic OH",
+   "Ketone, ether and phenolic OH",
+   "Carboxylic acid and ether",
+   "Aldehyde and ester"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{-CHO}$ is an aldehyde group: its C=O carbon carries a hydrogen atom. In a ketone it would be joined to two carbon atoms. $\\ce{-OCH3}$ is an ether group, and an OH group on a benzene ring is phenolic. A carboxylic acid or an ester would need a C=O and an O on the same carbon atom."
+ },
+ {
+  "id": "chem-11-08-q020",
+  "section": "chem-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the IUPAC name of $\\ce{CH3-CH(C2H5)-CH2-CH(CH3)-CH3}$?",
+  "options": [
+   "2,4-Dimethylhexane",
+   "3,5-Dimethylhexane",
+   "4-Ethyl-2-methylpentane",
+   "2-Ethyl-4-methylpentane"
+  ],
+  "answer": 0,
+  "solution": "Look for the longest chain first. It runs through the ethyl group: $\\ce{CH3CH2-CH(CH3)-CH2-CH(CH3)-CH3}$, with 6 carbon atoms. Two methyl groups are on it. Counting from one end gives 3,5 and from the other end 2,4. The lower set, 2,4, is correct."
+ },
+ {
+  "id": "chem-11-08-q021",
+  "section": "chem-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the IUPAC name of $\\ce{HOCH2CH2COCH3}$?",
+  "options": [
+   "4-Hydroxybutan-2-one",
+   "1-Hydroxybutan-3-one",
+   "3-Oxobutan-1-ol",
+   "4-Hydroxybutanal"
+  ],
+  "answer": 0,
+  "solution": "The molecule has an OH group and a ketone group. In the order of priority a ketone comes before an alcohol, so the name ends in -one and OH becomes the prefix hydroxy. The chain is numbered so that C=O gets the lower number, 2. OH is then on C4. An aldehyde would have CHO at the end of the chain."
+ },
+ {
+  "id": "chem-11-08-q022",
+  "section": "chem-11-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which two compounds are metamers?",
+  "options": [
+   "Diethyl ether and methyl propyl ether",
+   "Diethyl ether and butan-1-ol",
+   "Butan-1-ol and butan-2-ol",
+   "Butane and 2-methylpropane"
+  ],
+  "answer": 0,
+  "solution": "Metamers have the same molecular formula and the same functional group, but the alkyl chains on the two sides of this group are different: 2 + 2 carbon atoms in one ether and 1 + 3 in the other. The other pairs show functional group isomerism, position isomerism and chain isomerism."
+ },
+ {
+  "id": "chem-11-08-q023",
+  "section": "chem-11-08.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these acids is the strongest?",
+  "options": [
+   "$\\ce{FCH2COOH}$",
+   "$\\ce{ClCH2COOH}$",
+   "$\\ce{ClCH2CH2COOH}$",
+   "$\\ce{CH3COOH}$"
+  ],
+  "answer": 0,
+  "solution": "A halogen atom pulls electrons through the $\\sigma$ bonds (the $-I$ effect). This spreads out the negative charge of the $\\ce{COO-}$ ion and makes it more stable, so the acid is stronger. Fluorine is more electronegative than chlorine. The effect becomes weak very quickly with distance, so chlorine on the next carbon atom helps much less."
+ },
+ {
+  "id": "chem-11-08-q024",
+  "section": "chem-11-08.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An organic compound is fused with a small amount of sodium and the product is boiled with water. When $\\ce{Fe^3+}$ ions are added to a part of this extract, a blood-red colour appears at once. Which compound could it be?",
+  "options": [
+   "Thiourea, $\\ce{(NH2)2CS}$",
+   "Urea, $\\ce{(NH2)2CO}$",
+   "Benzenesulphonic acid, $\\ce{C6H5SO3H}$",
+   "Aniline, $\\ce{C6H5NH2}$"
+  ],
+  "answer": 0,
+  "solution": "The red colour is due to $\\ce{[Fe(SCN)]^2+}$. The thiocyanate ion needs carbon, nitrogen and sulphur in the same compound: $\\ce{Na + C + N + S -> NaSCN}$. Urea and aniline contain nitrogen but no sulphur (they give $\\ce{CN-}$, and Prussian blue in the test for nitrogen). Benzenesulphonic acid contains sulphur but no nitrogen (it gives $\\ce{S^2-}$)."
+ },
+ {
+  "id": "chem-11-08-q025",
+  "section": "chem-11-08.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Before silver nitrate is added to a sodium fusion extract to test for halogens, the extract is boiled with concentrated nitric acid. Why is this necessary if the compound also contains nitrogen or sulphur?",
+  "options": [
+   "It removes cyanide and sulphide ions, which also form precipitates with silver ions",
+   "It changes covalently bound halogen into halide ions",
+   "It changes the halide ions into free halogen, which reacts with silver ions",
+   "It dissolves the silver halide, so that its colour can be seen"
+  ],
+  "answer": 0,
+  "solution": "Nitrogen and sulphur are present in the extract as $\\ce{CN-}$ and $\\ce{S^2-}$. Silver ions would give white AgCN and black $\\ce{Ag2S}$, which could be mistaken for a silver halide or hide it. Boiling with $\\ce{HNO3}$ drives them off as HCN and $\\ce{H2S}$. The halogen was already changed into halide ions by the fusion with sodium."
+ },
+ {
+  "id": "chem-11-08-q026",
+  "section": "chem-11-08.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A compound is fused with sodium. The extract is boiled with nitric acid, and silver nitrate is added. A yellow precipitate forms that does not dissolve in ammonia solution. Which compound was tested?",
+  "options": [
+   "Iodoethane",
+   "Chloroethane",
+   "Nitroethane",
+   "Ethanethiol"
+  ],
+  "answer": 0,
+  "solution": "The colour and the behaviour in ammonia tell the silver halides apart. AgCl is white and dissolves easily in ammonia. AgBr is pale yellow and dissolves with difficulty. AgI is yellow and does not dissolve. Nitroethane and ethanethiol contain no halogen, so they give no silver halide after boiling with nitric acid."
+ },
+ {
+  "id": "chem-11-08-q027",
+  "section": "chem-11-08.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "0.30 g of a compound that contains only carbon, hydrogen and oxygen is burned completely. It gives 0.44 g of $\\ce{CO2}$ and 0.18 g of $\\ce{H2O}$. What is the percentage of oxygen in the compound? (C = 12, H = 1, O = 16)",
+  "options": [
+   "53%",
+   "40%",
+   "47%",
+   "60%"
+  ],
+  "answer": 0,
+  "solution": "C: $\\dfrac{12}{44}\\times0.44=0.12$ g, which is 40%. H: $\\dfrac{2}{18}\\times0.18=0.02$ g, which is 6.7%. The oxygen in the products comes partly from the air, so it cannot be used directly. The percentage of oxygen is what is left: $100-40-6.7=53\\%$."
  }
 ]

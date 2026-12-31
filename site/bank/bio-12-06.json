@@ -133,5 +133,320 @@
   ],
   "answer": 0,
   "solution": "The early atmosphere is thought to have been reducing, so there was no free $\\ce{O2}$. Miller passed electric discharges through methane, hydrogen, ammonia and water vapour and found that amino acids had formed."
+ },
+ {
+  "id": "bio-12-06-q010",
+  "section": "bio-12-06.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Broth is boiled in two flasks. Flask 1 is sealed while hot; flask 2 is left open. After some days only flask 2 is full of microbes. What does this result show about the origin of the microbes?",
+  "options": [
+   "They came from microbes in the air",
+   "They arose from the dead material of the broth",
+   "They arose from the chemicals of the glass",
+   "They survived the boiling in flask 2 but not in flask 1"
+  ],
+  "answer": 0,
+  "solution": "Both flasks had the same broth and the same boiling, so if life arose from broth, both would have microbes. The only difference is contact with air, which carries living cells. Pasteur's experiments of this type showed that life comes only from pre-existing life and ended the theory of spontaneous generation."
+ },
+ {
+  "id": "bio-12-06-q011",
+  "section": "bio-12-06.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In what order did the following appear on the early earth, according to the idea of Oparin and Haldane?\n(i) Cells\n(ii) Simple organic molecules such as amino acids\n(iii) Inorganic substances such as ammonia and water vapour\n(iv) Giant molecules such as RNA and protein",
+  "options": [
+   "(iii), (ii), (iv), (i)",
+   "(ii), (iii), (iv), (i)",
+   "(iii), (iv), (i), (ii)",
+   "(iii), (i), (ii), (iv)"
+  ],
+  "answer": 0,
+  "solution": "Chemical evolution came before life. Inorganic substances reacted, with energy from lightning and heat, to give small organic molecules. These joined into large molecules, some of which could be copied. Cells came last."
+ },
+ {
+  "id": "bio-12-06-q012",
+  "section": "bio-12-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Four beetles of one species live in the same forest.\nP: lives 5 years, 12 surviving offspring\nQ: lives 2 years, 40 surviving offspring\nR: lives 3 years, 25 surviving offspring\nS: lives 6 years, no offspring\nWhich beetle has the highest fitness in the Darwinian sense?",
+  "options": [
+   "Q",
+   "S",
+   "P",
+   "R"
+  ],
+  "answer": 0,
+  "solution": "Darwin's fitness means reproductive success: how many offspring an individual leaves in the next generation. Q leaves the most, though it lives the shortest. Strength or a long life counts only if it leads to more offspring, so S has a fitness of zero."
+ },
+ {
+  "id": "bio-12-06-q013",
+  "section": "bio-12-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which observation goes against the idea that all species were created as they are today and never change?",
+  "options": [
+   "Old rocks hold many life forms that no longer exist",
+   "Offspring of dogs are always dogs",
+   "Different species live in deserts and in seas",
+   "No animal can live for long without food"
+  ],
+  "answer": 0,
+  "solution": "Special creation says that the variety of life has always been the same. Fossils show that some life forms died out and that others appeared at different times in the history of the earth. The other three statements are true but fit either view."
+ },
+ {
+  "id": "bio-12-06-q014",
+  "section": "bio-12-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "All plants in a field were grown from cuttings of one plant, and no mutations have taken place. A new disease kills most of them at random. Why can natural selection not make this population more resistant?",
+  "options": [
+   "The plants have no inherited differences",
+   "Selection acts only on animals",
+   "The population is too large for selection",
+   "Plants grown from cuttings cannot reproduce"
+  ],
+  "answer": 0,
+  "solution": "Natural selection needs individuals that differ in inherited characters, so that some leave more offspring than others. These plants are genetically identical. Which of them survive is a matter of chance, and the survivors pass on the same genes as the dead ones had."
+ },
+ {
+  "id": "bio-12-06-q015",
+  "section": "bio-12-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a town blackened by soot, dark-winged moths became far more common than white-winged ones of the same species. Later the air was cleaned, and pale lichens grew again on the tree trunks. What change in the moths is expected, and why?",
+  "options": [
+   "White-winged moths increase, because birds now see the dark ones more easily",
+   "White-winged moths increase, because dark moths turn white in clean air",
+   "Dark-winged moths increase further, because their colour is inherited",
+   "There is no change, because the white form had been completely wiped out"
+  ],
+  "answer": 0,
+  "solution": "Predators pick out moths that stand out against their background. On pale trunks the dark moths are easy to see, so more white-winged moths survive and breed. A single moth does not change its colour. A variant is rarely wiped out completely, so white-winged moths are still there to be selected."
+ },
+ {
+  "id": "bio-12-06-q016",
+  "section": "bio-12-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "On a group of islands live 13 species of small birds with beaks suited to seeds, insects, buds or cactus. Which finding would best support the view that they arose by adaptive radiation?",
+  "options": [
+   "Their DNA shows that all come from one island ancestor",
+   "Their DNA shows that each is closest to a different mainland species",
+   "All of them eat the same food in the same way",
+   "Birds of the same size also live on other islands of the world"
+  ],
+  "answer": 0,
+  "solution": "In adaptive radiation one ancestral stock gives rise to many species that spread into different habitats of an area. So the species should be more closely related to each other than to birds elsewhere. If each were closest to a different mainland bird, they would have come by many separate arrivals."
+ },
+ {
+  "id": "bio-12-06-q017",
+  "section": "bio-12-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The Tasmanian wolf, a marsupial, and the placental wolf look very much alike. The marsupials of Australia came from one marsupial ancestor. What does the likeness of the two wolves show?",
+  "options": [
+   "Convergent evolution: similar ways of life led to similar forms in two groups",
+   "Divergent evolution: one wolf changed into two forms in Australia",
+   "Genetic drift: the likeness arose in one small population",
+   "Gene flow: the two wolves often bred with each other"
+  ],
+  "answer": 0,
+  "solution": "Marsupials and placental mammals each went through their own adaptive radiation. In both groups a hunter on the ground evolved, and similar needs selected similar bodies. The two wolves are therefore not close relatives: the Tasmanian wolf is closer to a kangaroo than to the placental wolf."
+ },
+ {
+  "id": "bio-12-06-q018",
+  "section": "bio-12-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One seed-eating species reaches two places: a new volcanic island group with varied habitats and no other birds, and a mainland forest already full of bird species. Where is adaptive radiation more likely, and why?",
+  "options": [
+   "On the islands, because many habitats and foods are not yet used by others",
+   "On the islands, because there is no natural selection there",
+   "In the forest, because competition gives every newcomer a new habitat",
+   "In the forest, because more species always produce more species"
+  ],
+  "answer": 0,
+  "solution": "Where habitats are empty, groups of the newcomer can spread into different ways of life and adapt to each. In the full forest, established species already use most foods and habitats and compete with the newcomer. Selection does act on the islands; it is what shapes the different beaks."
+ },
+ {
+  "id": "bio-12-06-q019",
+  "section": "bio-12-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A blacksmith builds strong arms through years of work. According to Lamarck and according to our present knowledge, what will his children born later be like?",
+  "options": [
+   "Lamarck: born with stronger arms; present view: not affected by his training",
+   "Lamarck: not affected by his training; present view: born with stronger arms",
+   "Both: born with stronger arms",
+   "Both: not affected by his training"
+  ],
+  "answer": 0,
+  "solution": "Lamarck thought that characters gained by use of an organ are passed on, as in his story of the giraffe's neck. We now know that exercise does not change the genes in the sperms in this way, so the children do not inherit the effect. Selection acts only on differences that are inherited."
+ },
+ {
+  "id": "bio-12-06-q020",
+  "section": "bio-12-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "When the food supply changes, a new, better adapted type of bacterium can take over a culture within days. A similar change in a fish population would take a very long time. What is the main reason?",
+  "options": [
+   "Bacteria have a much shorter generation time",
+   "Bacteria can choose the mutations they need",
+   "Fish do not show inherited variation",
+   "Natural selection does not act on fish"
+  ],
+  "answer": 0,
+  "solution": "Selection changes a population from one generation to the next. Bacteria may pass through dozens of generations in a day, while a fish generation takes months or years. Mutation is random in both, and both show inherited variation on which selection acts."
+ },
+ {
+  "id": "bio-12-06-q021",
+  "section": "bio-12-06.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In a new medium, bacterium type A doubles every 60 minutes and its variant B doubles every 20 minutes. At the start there are 1024 cells of A for each cell of B. After how long are the two types equally common, if none die?",
+  "options": [
+   "5 hours",
+   "10 hours",
+   "3 hours 20 minutes",
+   "6 hours 40 minutes"
+  ],
+  "answer": 0,
+  "solution": "In one hour A becomes 2 times and B becomes $2^3=8$ times as many, so the ratio of B to A grows 4 times per hour. To make up a factor of $1024=4^5$, 5 hours are needed. A rare variant can thus take over quickly if it is fitter in the new conditions."
+ },
+ {
+  "id": "bio-12-06-q022",
+  "section": "bio-12-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How did the view of de Vries on the cause of new species differ from Darwin's?",
+  "options": [
+   "De Vries: sudden large mutations; Darwin: selection of small variations over a long time",
+   "De Vries: small variations over a long time; Darwin: sudden large mutations",
+   "De Vries: use and disuse of organs; Darwin: sudden large mutations",
+   "De Vries: selection of small variations; Darwin: characters gained during life"
+  ],
+  "answer": 0,
+  "solution": "De Vries worked on evening primrose and saw large differences arise suddenly. He thought that one large step (saltation) can make a species. For Darwin evolution was gradual: many small inherited variations are selected. Use and disuse was Lamarck's idea."
+ },
+ {
+  "id": "bio-12-06-q023",
+  "section": "bio-12-06.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Colonies of bacteria on a plate without antibiotic are copied, by pressing velvet on them, onto several plates with the antibiotic. On all these plates resistant colonies grow at the same positions. The bacteria had never met the antibiotic before. What does this show?",
+  "options": [
+   "The mutations came before the antibiotic",
+   "The antibiotic caused the resistance mutations",
+   "Every cell can become resistant when it needs to",
+   "Resistance is not inherited"
+  ],
+  "answer": 0,
+  "solution": "If the antibiotic caused the mutations, or if cells changed when needed, resistant colonies would appear at different, random positions on each plate. The same positions mean that these colonies were already resistant on the first plate. Mutations arise at random, and the antibiotic only selects them."
+ },
+ {
+  "id": "bio-12-06-q024",
+  "section": "bio-12-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Darwin could show that inherited variation leads to evolution by selection. Which question did he leave unanswered, which genetics later answered?",
+  "options": [
+   "How new inherited variation arises and is passed on",
+   "Whether individuals of a species differ from each other",
+   "Whether more offspring are born than can survive",
+   "Whether some individuals leave more offspring than others"
+  ],
+  "answer": 0,
+  "solution": "Darwin observed variation, the excess of offspring and unequal success, and built his theory on them. He did not know what variation is or how it is inherited, and he did not make use of Mendel's factors. Mutation, recombination and the behaviour of genes explain this."
+ },
+ {
+  "id": "bio-12-06-q025",
+  "section": "bio-12-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which order did these groups first appear in the history of the earth?",
+  "options": [
+   "Invertebrates, jawless fish, amphibians, reptiles",
+   "Jawless fish, invertebrates, amphibians, reptiles",
+   "Invertebrates, amphibians, jawless fish, reptiles",
+   "Invertebrates, jawless fish, reptiles, amphibians"
+  ],
+  "answer": 0,
+  "solution": "Invertebrates were active by about 500 million years ago. Jawless fish came later. Fish with strong lobed fins gave rise to the first amphibians, and amphibians gave rise to reptiles."
+ },
+ {
+  "id": "bio-12-06-q026",
+  "section": "bio-12-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Early reptiles could spread into dry regions where amphibians could not breed. Which new feature made this possible?",
+  "options": [
+   "Eggs with a thick shell",
+   "Lungs, which no amphibian has",
+   "Four legs, which no amphibian has",
+   "Young that develop inside the mother and feed on milk"
+  ],
+  "answer": 0,
+  "solution": "Amphibian eggs have no shell and must be laid in water or in very wet places. The thick-shelled egg freed reptiles from water for breeding. Adult amphibians already had lungs and four legs. Feeding the young on milk is a feature of mammals."
+ },
+ {
+  "id": "bio-12-06-q027",
+  "section": "bio-12-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In South America many native mammals disappeared after the continent joined North America, but the pouched mammals of Australia survived. What explains the difference?",
+  "options": [
+   "Australia stayed isolated, with no strong competitors",
+   "Pouched mammals are fitter than all other mammals",
+   "Australia joined Asia, and new mammals helped the pouched ones",
+   "The climate of Australia has never changed"
+  ],
+  "answer": 0,
+  "solution": "When the two Americas joined through continental drift, the North American animals moved south and replaced many native forms. Drift kept Australia separate, so its marsupials faced no such competition. They are not better in general: placental mammals brought there by man have harmed many of them."
+ },
+ {
+  "id": "bio-12-06-q028",
+  "section": "bio-12-06.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three fossil human skulls have brain capacities of about 700 cc (P), 900 cc (Q) and 1400 cc (R). Which identification is the most likely?",
+  "options": [
+   "P Homo habilis, Q Homo erectus, R Neanderthal man",
+   "P Homo erectus, Q Homo habilis, R Neanderthal man",
+   "P Neanderthal man, Q Homo erectus, R Homo habilis",
+   "P Homo habilis, Q Neanderthal man, R Homo erectus"
+  ],
+  "answer": 0,
+  "solution": "Homo habilis had a brain of 650 to 800 cc, Homo erectus about 900 cc and Neanderthal man about 1400 cc. The size of the brain increased from the earlier to the later of these forms."
+ },
+ {
+  "id": "bio-12-06-q029",
+  "section": "bio-12-06.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cave was used by Neanderthal people about 60,000 years ago. Which find in the layers of that time would contradict what is known of human history?",
+  "options": [
+   "Stores of grain from cultivated wheat",
+   "A human skeleton laid in a grave",
+   "Stone tools used to clean animal hides",
+   "Bones of hunted wild animals"
+  ],
+  "answer": 0,
+  "solution": "Agriculture began only about 10,000 years ago, so cultivated grain cannot be 60,000 years old. Neanderthals buried their dead and used hides to cover their bodies, and they lived long before farming, by hunting and gathering."
+ },
+ {
+  "id": "bio-12-06-q030",
+  "section": "bio-12-06.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The skull of a baby chimpanzee looks more like the skull of an adult human than the skull of an adult chimpanzee does. What is this observation taken to suggest?",
+  "options": [
+   "Humans and chimpanzees are related through a common ancestor",
+   "Humans developed from baby chimpanzees",
+   "Adult humans have a smaller brain than adult chimpanzees",
+   "Chimpanzees will change into humans in future"
+  ],
+  "answer": 0,
+  "solution": "The two species start from a similar plan, which points to common ancestry. In the chimpanzee the jaws and face then grow strongly, while the human skull keeps a large rounded brain case and a flat face. No living ape is the ancestor of man, and evolution has no fixed goal."
  }
 ]

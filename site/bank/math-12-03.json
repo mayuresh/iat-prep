@@ -133,5 +133,155 @@
   ],
   "answer": 0,
   "solution": "The three entries above the diagonal are free: $3^3=27$ choices, and those below copy them. The diagonal must be $0,0,0$ (1 way) or an arrangement of $1,0,-1$ ($3!=6$ ways), so 7 choices. The total is $27\\times7=189$."
+ },
+ {
+  "id": "math-12-03-q010",
+  "section": "math-12-03.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A matrix has 36 elements. How many different orders can it have?",
+  "options": [
+   "9",
+   "5",
+   "36",
+   "18"
+  ],
+  "answer": 0,
+  "solution": "A matrix of order $m\\times n$ has $mn$ elements, so $m$ can be any divisor of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. That gives 9 orders. $4\\times9$ and $9\\times4$ are different orders, so each counts separately (5 counts such pairs once)."
+ },
+ {
+  "id": "math-12-03-q011",
+  "section": "math-12-03.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$A=[a_{ij}]$ is a $3\\times3$ matrix with $a_{ij}=i^2-2j$. What is $a_{23}-a_{32}$?",
+  "options": [
+   "$-7$",
+   "$7$",
+   "$3$",
+   "$0$"
+  ],
+  "answer": 0,
+  "solution": "In $a_{ij}$, $i$ is the row number and $j$ is the column number. $a_{23}=2^2-2(3)=-2$ and $a_{32}=3^2-2(2)=5$. The difference is $-2-5=-7$. Mixing up rows and columns gives $+7$."
+ },
+ {
+  "id": "math-12-03-q012",
+  "section": "math-12-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a $3\\times4$ matrix $A=[a_{ij}]$, $a_{ij}$ is the number of books sold by shop $i$ on day $j$. What does $a_{12}+a_{22}+a_{32}$ give?",
+  "options": [
+   "The books sold by all three shops together on day 2",
+   "The books sold by shop 2 on the first three days",
+   "The books sold by shop 2 on all four days",
+   "The books sold by all three shops together on days 1 to 3"
+  ],
+  "answer": 0,
+  "solution": "The matrix has 3 rows, one for each shop, and 4 columns, one for each day. In $a_{12}$, $a_{22}$ and $a_{32}$ the column number is always 2, while the row number goes through all the shops. So we are adding column 2: the total for day 2."
+ },
+ {
+  "id": "math-12-03-q013",
+  "section": "math-12-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which matrix is a scalar matrix but NOT an identity matrix?",
+  "options": [
+   "$\\begin{bmatrix}3&0\\\\0&3\\end{bmatrix}$",
+   "$\\begin{bmatrix}3&0\\\\0&-3\\end{bmatrix}$",
+   "$\\begin{bmatrix}3&3\\\\3&3\\end{bmatrix}$",
+   "$\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$"
+  ],
+  "answer": 0,
+  "solution": "A scalar matrix has zeros outside the main diagonal and equal numbers on it. $\\begin{bmatrix}3&0\\\\0&3\\end{bmatrix}$ fits. With 3 and $-3$ on the diagonal the matrix is only diagonal. With 3 everywhere it is not even diagonal. The last matrix is a scalar matrix, but it is the identity."
+ },
+ {
+  "id": "math-12-03-q014",
+  "section": "math-12-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which statement is TRUE?",
+  "options": [
+   "Every scalar matrix is a diagonal matrix",
+   "Every diagonal matrix is a scalar matrix",
+   "Every zero matrix is a square matrix",
+   "Every square matrix with only 1s on its main diagonal is an identity matrix"
+  ],
+  "answer": 0,
+  "solution": "A scalar matrix is a diagonal matrix whose diagonal elements are equal, so it is always diagonal. The reverse fails for $\\begin{bmatrix}1&0\\\\0&2\\end{bmatrix}$. A zero matrix can have any order, such as $2\\times3$. $\\begin{bmatrix}1&5\\\\0&1\\end{bmatrix}$ has 1s on its diagonal but is not an identity matrix."
+ },
+ {
+  "id": "math-12-03-q015",
+  "section": "math-12-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For which real values of $x$ is $\\begin{bmatrix}x-1&x^2-x-6\\\\x^2+x-12&5\\end{bmatrix}$ a diagonal matrix?",
+  "options": [
+   "$x=3$ only",
+   "$x=3$ or $x=-2$",
+   "$x=3$, $x=-2$ or $x=-4$",
+   "$x=6$ only"
+  ],
+  "answer": 0,
+  "solution": "Both elements outside the main diagonal must be 0. $x^2-x-6=(x-3)(x+2)=0$ gives $x=3$ or $-2$. $x^2+x-12=(x-3)(x+4)=0$ gives $x=3$ or $-4$. Only $x=3$ makes both zero. ($x=6$ makes the diagonal elements equal, which is not needed.)"
+ },
+ {
+  "id": "math-12-03-q016",
+  "section": "math-12-03.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$A$ is a $3\\times2$ matrix and $B$ is a $3\\times4$ matrix. Which product is defined?",
+  "options": [
+   "$A'B$",
+   "$AB$",
+   "$AB'$",
+   "$BA$"
+  ],
+  "answer": 0,
+  "solution": "A product is defined when the number of columns of the first matrix equals the number of rows of the second. $A'$ has order $2\\times3$ and $B$ has 3 rows, so $A'B$ is defined, with order $2\\times4$. In $AB$ and $AB'$, $A$ has 2 columns but $B$ has 3 rows and $B'$ has 4. In $BA$, $B$ has 4 columns but $A$ has 3 rows."
+ },
+ {
+  "id": "math-12-03-q017",
+  "section": "math-12-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$A$ and $B$ are any two square matrices of the same order. Which matrix is always equal to $(A'B)'$?",
+  "options": [
+   "$B'A$",
+   "$AB'$",
+   "$BA'$",
+   "$A'B'$"
+  ],
+  "answer": 0,
+  "solution": "The transpose of a product is the product of the transposes in the reverse order: $(A'B)'=B'(A')'=B'A$, because $(A')'=A$. Forgetting to reverse the order gives $AB'$, which is different in general."
+ },
+ {
+  "id": "math-12-03-q018",
+  "section": "math-12-03.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "If $A=\\begin{bmatrix}1&-2&3\\end{bmatrix}$, what is $AA'$?",
+  "options": [
+   "$[14]$",
+   "$[6]$",
+   "$\\begin{bmatrix}1&4&9\\end{bmatrix}$",
+   "$\\begin{bmatrix}1&-2&3\\\\-2&4&-6\\\\3&-6&9\\end{bmatrix}$"
+  ],
+  "answer": 0,
+  "solution": "$A$ is $1\\times3$ and $A'$ is $3\\times1$, so $AA'$ is a $1\\times1$ matrix: $[1\\cdot1+(-2)(-2)+3\\cdot3]=[14]$. The $3\\times3$ matrix is $A'A$. The order of multiplication matters."
+ },
+ {
+  "id": "math-12-03-q019",
+  "section": "math-12-03.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$A^{-1}=\\begin{bmatrix}1&2\\\\0&1\\end{bmatrix}$ and $B^{-1}=\\begin{bmatrix}1&0\\\\3&1\\end{bmatrix}$. What is $(AB)^{-1}$?",
+  "options": [
+   "$\\begin{bmatrix}1&2\\\\3&7\\end{bmatrix}$",
+   "$\\begin{bmatrix}7&2\\\\3&1\\end{bmatrix}$",
+   "$\\begin{bmatrix}7&-2\\\\-3&1\\end{bmatrix}$",
+   "$\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$"
+  ],
+  "answer": 0,
+  "solution": "$(AB)^{-1}=B^{-1}A^{-1}$, in the reverse order: $\\begin{bmatrix}1&0\\\\3&1\\end{bmatrix}\\begin{bmatrix}1&2\\\\0&1\\end{bmatrix}=\\begin{bmatrix}1&2\\\\3&7\\end{bmatrix}$. The product $A^{-1}B^{-1}=\\begin{bmatrix}7&2\\\\3&1\\end{bmatrix}$ is $(BA)^{-1}$, which is different."
  }
 ]

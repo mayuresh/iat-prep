@@ -103,5 +103,80 @@
   ],
   "answer": 0,
   "solution": "The square root needs $-3\\le x\\le3$. The denominator is 0 when $[x]=1$, which happens for every $x$ with $1\\le x<2$, not only at $x=1$. Removing these leaves $[-3,1)\\cup[2,3]$."
+ },
+ {
+  "id": "math-11-02-q008",
+  "section": "math-11-02.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The ordered pairs $(2x+y,\\ x-y)$ and $(8,\\ 1)$ are equal. What is $xy$?",
+  "options": [
+   "6",
+   "5",
+   "8",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Two ordered pairs are equal only if their first entries are equal and their second entries are equal: $2x+y=8$ and $x-y=1$. Adding, $3x=9$, so $x=3$, $y=2$ and $xy=6$."
+ },
+ {
+  "id": "math-11-02-q009",
+  "section": "math-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$(1,p)$, $(2,q)$ and $(3,r)$ are three elements of $A\\times B$, where $p$, $q$ and $r$ are all different. If $A\\times B$ has fewer than 12 elements, how many elements does it have?",
+  "options": [
+   "9",
+   "3",
+   "6",
+   "10"
+  ],
+  "answer": 0,
+  "solution": "$A$ contains 1, 2, 3 and $B$ contains $p$, $q$, $r$, so each has at least 3 elements. If either had 4 or more, $n(A\\times B)=n(A)\\,n(B)$ would be at least 12. So both have exactly 3 elements and $A\\times B$ has 9. It pairs every element of $A$ with every element of $B$, not just 1 with $p$, 2 with $q$ and 3 with $r$."
+ },
+ {
+  "id": "math-11-02-q010",
+  "section": "math-11-02.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$A$ has 5 elements, $B$ has 6 elements, and $A\\cap B$ has 2 elements. How many elements does $(A\\times B)\\cap(B\\times A)$ have?",
+  "options": [
+   "4",
+   "2",
+   "30",
+   "60"
+  ],
+  "answer": 0,
+  "solution": "If $(x,y)$ is in both products, then $x\\in A$ and $x\\in B$, and also $y\\in B$ and $y\\in A$. So both $x$ and $y$ are in $A\\cap B$. There are 2 choices for each, giving $2\\times2=4$ pairs."
+ },
+ {
+  "id": "math-11-02-q011",
+  "section": "math-11-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A relation $R$ on $\\mathbb{N}=\\{1,2,3,\\ldots\\}$ is $R=\\{(x,y):x+3y=12\\}$. What is the domain of $R$?",
+  "options": [
+   "$\\{3,6,9\\}$",
+   "$\\{1,2,3\\}$",
+   "$\\{3,6,9,12\\}$",
+   "$\\{0,3,6,9,12\\}$"
+  ],
+  "answer": 0,
+  "solution": "Put $y=1,2,3$ to get $x=9,6,3$. $y=4$ gives $x=0$, which is not a natural number. So $R=\\{(9,1),(6,2),(3,3)\\}$. The domain is the set of first entries, $\\{3,6,9\\}$. $\\{1,2,3\\}$ is the range."
+ },
+ {
+  "id": "math-11-02-q012",
+  "section": "math-11-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "There are exactly 1024 relations from a set $A$ to a set $B$. $B$ has more than one element, and $A$ has more elements than $B$. How many elements does $A$ have?",
+  "options": [
+   "5",
+   "10",
+   "32",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "There are $2^{mn}$ relations from a set with $m$ elements to a set with $n$ elements. $1024=2^{10}$, so $mn=10$. With $n>1$ and $m>n$, we get $m=5$ and $n=2$."
  }
 ]

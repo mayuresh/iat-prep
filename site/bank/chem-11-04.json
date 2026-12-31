@@ -283,5 +283,185 @@
   ],
   "answer": 0,
   "solution": "A hydrogen bond needs a hydrogen atom attached to N, O or F, and a lone pair on another such atom. Propanone has the lone pairs on its oxygen, but all its hydrogen atoms are on carbon. So it can only accept hydrogen bonds from water."
+ },
+ {
+  "id": "chem-11-04-q020",
+  "section": "chem-11-04.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which molecule does the central atom have exactly eight electrons in its valence shell?",
+  "options": [
+   "$\\ce{PCl3}$",
+   "$\\ce{BCl3}$",
+   "$\\ce{SF4}$",
+   "$\\ce{XeF2}$"
+  ],
+  "answer": 0,
+  "solution": "Each single bond adds one electron to those of the central atom. P: $5+3=8$. B: $3+3=6$, an incomplete octet. S: $6+4=10$ and Xe: $8+2=10$, both expanded octets. The octet rule has many exceptions of these two kinds."
+ },
+ {
+  "id": "chem-11-04-q021",
+  "section": "chem-11-04.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The enthalpy of formation of $\\ce{KCl(s)}$ is $-436.7\\ \\text{kJ mol}^{-1}$. For potassium the enthalpy of sublimation is 89.2 and the ionization enthalpy is $418.6\\ \\text{kJ mol}^{-1}$. The bond enthalpy of $\\ce{Cl2}$ is 243 and the electron gain enthalpy of Cl is $-348.6\\ \\text{kJ mol}^{-1}$. What is the lattice enthalpy of KCl, for $\\ce{KCl(s) -> K+(g) + Cl-(g)}$?",
+  "options": [
+   "$717\\ \\text{kJ mol}^{-1}$",
+   "$839\\ \\text{kJ mol}^{-1}$",
+   "$281\\ \\text{kJ mol}^{-1}$",
+   "$156\\ \\text{kJ mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Go from the solid to the elements ($+436.7$) and then to the gaseous ions: $89.2+418.6+\\frac12\\times243-348.6=280.7$. The sum is $436.7+280.7=717\\ \\text{kJ mol}^{-1}$. Only one Cl atom is needed, so only half of the bond enthalpy counts."
+ },
+ {
+  "id": "chem-11-04-q022",
+  "section": "chem-11-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which compound has the largest lattice enthalpy? (Ionic radii in pm: $\\ce{Li+}$ 76, $\\ce{Na+}$ 102, $\\ce{Mg^2+}$ 72, $\\ce{Ca^2+}$ 100, $\\ce{F-}$ 133, $\\ce{O^2-}$ 140.)",
+  "options": [
+   "$\\ce{MgO}$",
+   "$\\ce{CaO}$",
+   "$\\ce{LiF}$",
+   "$\\ce{NaF}$"
+  ],
+  "answer": 0,
+  "solution": "The attraction between ions grows with the product of their charges and falls with the distance between them. The product is $2\\times2=4$ in the oxides and 1 in the fluorides. Of the two oxides, MgO has the smaller cation, so its ions are closer together."
+ },
+ {
+  "id": "chem-11-04-q023",
+  "section": "chem-11-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The change $\\ce{Na(g) + Cl(g) -> Na+(g) + Cl-(g)}$ needs $147\\ \\text{kJ mol}^{-1}$. Still, solid sodium chloride is very stable compared with the separate atoms. Why?",
+  "options": [
+   "Much more than $147\\ \\text{kJ mol}^{-1}$ is released when the gaseous ions form the crystal",
+   "Chlorine releases more energy when it gains an electron than sodium needs to lose one",
+   "Ions with an octet of electrons need no energy to form from the atoms",
+   "The crystal takes in another $147\\ \\text{kJ mol}^{-1}$ when the gaseous ions come together"
+  ],
+  "answer": 0,
+  "solution": "Removing the electron from Na costs $496\\ \\text{kJ mol}^{-1}$ and Cl gives back only $349\\ \\text{kJ mol}^{-1}$. The octets alone do not pay for this. The lattice of NaCl releases $788\\ \\text{kJ mol}^{-1}$ as it forms, because each ion is attracted by many ions of opposite charge."
+ },
+ {
+  "id": "chem-11-04-q024",
+  "section": "chem-11-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The potential energy of two hydrogen atoms is plotted against the distance between their nuclei. The curve has a minimum. What is true at this minimum?",
+  "options": [
+   "The attractive and repulsive forces between the atoms balance",
+   "There is no repulsion between the two nuclei",
+   "The two atoms have the same energy as when they are far apart",
+   "The attraction between the atoms is just beginning"
+  ],
+  "answer": 0,
+  "solution": "As the atoms approach, attraction (nucleus and electron of different atoms) is at first greater than repulsion, and the energy falls. At the minimum the two balance: this distance is the bond length, 74 pm. The depth of the minimum is the bond enthalpy. At a smaller distance repulsion wins and the energy rises steeply."
+ },
+ {
+  "id": "chem-11-04-q025",
+  "section": "chem-11-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two atoms lie on the $z$ axis. One orbital of the first atom comes near one orbital of the second. Which pair has zero overlap, so that no bond can form?",
+  "options": [
+   "$s$ and $p_x$",
+   "$s$ and $p_z$",
+   "$p_x$ and $p_x$",
+   "$p_z$ and $p_z$"
+  ],
+  "answer": 0,
+  "solution": "The $s$ orbital has the same sign everywhere. It meets the positive lobe of $p_x$ on one side of the axis and the negative lobe on the other side, and the two parts cancel. $s$–$p_z$ and $p_z$–$p_z$ overlap head-on ($\\sigma$), and $p_x$–$p_x$ overlap sideways ($\\pi$)."
+ },
+ {
+  "id": "chem-11-04-q026",
+  "section": "chem-11-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Solid phosphorus pentachloride consists of the ions $\\ce{[PCl4]+}$ and $\\ce{[PCl6]-}$. What is the hybridisation of phosphorus in the cation and in the anion, in that order?",
+  "options": [
+   "$sp^3$ and $sp^3d^2$",
+   "$sp^3d$ and $sp^3d$",
+   "$sp^3$ and $sp^3d$",
+   "$sp^3d^2$ and $sp^3$"
+  ],
+  "answer": 0,
+  "solution": "The cation has four bond pairs and no lone pair on P: four hybrid orbitals, $sp^3$, tetrahedral. The anion has six bond pairs: $sp^3d^2$, octahedral. Only the $\\ce{PCl5}$ molecule of the gas has five bond pairs ($sp^3d$, trigonal bipyramidal)."
+ },
+ {
+  "id": "chem-11-04-q027",
+  "section": "chem-11-04.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The 2p orbitals of two identical atoms combine to form molecular orbitals. How many molecular orbitals are formed, and how many of them are antibonding?",
+  "options": [
+   "6, of which 3 are antibonding",
+   "6, of which 2 are antibonding",
+   "3, of which 1 is antibonding",
+   "12, of which 6 are antibonding"
+  ],
+  "answer": 0,
+  "solution": "The number of molecular orbitals equals the number of atomic orbitals that combine: $3+3=6$. Each pair of atomic orbitals gives one bonding and one antibonding orbital, so three are antibonding: one $\\sigma^*$ and two $\\pi^*$. (Each can hold two electrons, 12 in all.)"
+ },
+ {
+  "id": "chem-11-04-q028",
+  "section": "chem-11-04.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Orbital energies: H 1s $-13.6$ eV, F 2p $-18.6$ eV, F 2s $-40.2$ eV. In HF, the 1s orbital of hydrogen combines mainly with the $2p_z$ orbital of fluorine ($z$ is the bond axis) and hardly with the 2s orbital. Why?",
+  "options": [
+   "The energy of 1s of H is much closer to that of $2p_z$ than to that of 2s",
+   "The 2s orbital does not have the right symmetry about the bond axis",
+   "The 2s orbital of fluorine is empty, so it has no electrons to share",
+   "The $2p_z$ orbital has a lower energy than the 2s orbital of fluorine"
+  ],
+  "answer": 0,
+  "solution": "Atomic orbitals combine well only if their energies are nearly the same, their symmetry about the axis is the same, and they overlap strongly. Both 2s and $2p_z$ have the right symmetry. The difference is the energy: 5 eV for 2p, but 27 eV for 2s."
+ },
+ {
+  "id": "chem-11-04-q029",
+  "section": "chem-11-04.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The 1s orbitals of two hydrogen atoms are combined by subtraction, $\\psi_A-\\psi_B$. How does the resulting molecular orbital differ from the one made by addition?",
+  "options": [
+   "It has a nodal plane between the nuclei and a higher energy",
+   "It has a nodal plane between the nuclei and a lower energy",
+   "It has more electron density between the nuclei and a higher energy",
+   "It has more electron density between the nuclei and a lower energy"
+  ],
+  "answer": 0,
+  "solution": "Half-way between the nuclei the two wave functions are equal, so their difference is zero: a nodal plane (destructive interference). With little electron density there, the nuclei repel each other. This is the antibonding orbital $\\sigma^*1s$, and its energy is higher than that of the 1s orbitals. Addition gives the bonding orbital $\\sigma1s$."
+ },
+ {
+  "id": "chem-11-04-q030",
+  "section": "chem-11-04.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "2-Nitrophenol boils at a lower temperature than 4-nitrophenol and can be separated from it by steam distillation. Why?",
+  "options": [
+   "In 2-nitrophenol the hydrogen bond is inside the molecule, so the molecules attract each other less",
+   "In 2-nitrophenol there is no hydrogen bond of any kind",
+   "2-Nitrophenol has a smaller molar mass than 4-nitrophenol",
+   "In 4-nitrophenol the hydrogen bond is inside the molecule, so the molecules attract each other less"
+  ],
+  "answer": 0,
+  "solution": "In 2-nitrophenol the OH group is next to the $\\ce{NO2}$ group, and its hydrogen atom bonds to an oxygen atom of the same molecule. In 4-nitrophenol the groups are too far apart, so the OH groups form hydrogen bonds to other molecules and hold them together. The two are isomers, so their molar masses are equal."
+ },
+ {
+  "id": "chem-11-04-q031",
+  "section": "chem-11-04.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Fluorine is more electronegative than oxygen, but water ($100\\ ^\\circ$C) boils at a higher temperature than hydrogen fluoride ($20\\ ^\\circ$C). What is the best explanation?",
+  "options": [
+   "A water molecule can take part in more hydrogen bonds than an HF molecule",
+   "A single O–H···O hydrogen bond is stronger than a single F–H···F hydrogen bond",
+   "HF has no lone pairs, so it cannot accept a hydrogen bond",
+   "Water molecules are heavier than HF molecules"
+  ],
+  "answer": 0,
+  "solution": "A water molecule has two H atoms and two lone pairs, so it can form up to four hydrogen bonds. HF has three lone pairs but only one H atom, so on average each molecule takes part in only two. Each bond in HF is in fact stronger, but there are fewer of them."
  }
 ]

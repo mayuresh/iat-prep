@@ -165,5 +165,95 @@
   ],
   "answer": 0,
   "solution": "The determinant is $x(x-1)-6=x^2-x-6$. The left part needs $x^2-x>0$, so $x<0$ or $x>1$. The right part needs $x^2-x-12\\le0$, so $-3\\le x\\le4$. Both hold on $[-3,0)\\cup(1,4]$."
+ },
+ {
+  "id": "math-12-04-q012",
+  "section": "math-12-04.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the area of the triangle with vertices $(1,-2)$, $(4,3)$ and $(-2,5)$?",
+  "options": [
+   "18",
+   "36",
+   "9",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "Area $=\\dfrac12\\left|\\,1(3-5)+4(5-(-2))+(-2)(-2-3)\\,\\right|=\\dfrac12\\,|-2+28+10|=18$. (36 forgets the factor $\\dfrac12$.)"
+ },
+ {
+  "id": "math-12-04-q013",
+  "section": "math-12-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For which values of $k$ do the points $(1,0)$, $(k,4)$ and $(2,k-1)$ lie on one straight line?",
+  "options": [
+   "$3$ or $-1$",
+   "$3$ only",
+   "$-3$ or $1$",
+   "$5$ only"
+  ],
+  "answer": 0,
+  "solution": "Three points are collinear when the triangle they form has area 0: $\\begin{vmatrix}1&0&1\\\\k&4&1\\\\2&k-1&1\\end{vmatrix}=0$. Expanding along the first row, $1(4-(k-1))+(k(k-1)-8)=0$, which simplifies to $k^2-2k-3=0$. So $(k-3)(k+1)=0$ and $k=3$ or $-1$."
+ },
+ {
+  "id": "math-12-04-q014",
+  "section": "math-12-04.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the cofactor of the element $-1$ in $\\begin{vmatrix}2&-1&3\\\\0&4&1\\\\5&-2&1\\end{vmatrix}$?",
+  "options": [
+   "$5$",
+   "$-5$",
+   "$9$",
+   "$-9$"
+  ],
+  "answer": 0,
+  "solution": "$-1$ is in row 1 and column 2. Delete that row and column: the minor is $\\begin{vmatrix}0&1\\\\5&1\\end{vmatrix}=0-5=-5$. The cofactor is $(-1)^{1+2}\\times(-5)=5$."
+ },
+ {
+  "id": "math-12-04-q015",
+  "section": "math-12-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$A=[a_{ij}]$ is a $3\\times3$ matrix with $|A|=7$, and $A_{ij}$ is the cofactor of $a_{ij}$. What is $a_{11}A_{21}+a_{12}A_{22}+a_{13}A_{23}$?",
+  "options": [
+   "$0$",
+   "$7$",
+   "$-7$",
+   "$49$"
+  ],
+  "answer": 0,
+  "solution": "The elements are from row 1 but the cofactors are from row 2. This sum is the determinant of the matrix we get by writing row 1 in place of row 2. That matrix has two equal rows, so the value is 0. We get $|A|=7$ only when the elements and cofactors come from the same row."
+ },
+ {
+  "id": "math-12-04-q016",
+  "section": "math-12-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The second column of a $3\\times3$ determinant is $2,\\,-1,\\,3$ (from top to bottom), and the minors of these elements are $4,\\,5,\\,-2$. What is the value of the determinant?",
+  "options": [
+   "$-7$",
+   "$7$",
+   "$-3$",
+   "$3$"
+  ],
+  "answer": 0,
+  "solution": "The cofactor signs in the second column are $-,+,-$. So the value is $2(-4)+(-1)(5)+3(-(-2))=-8-5+6=-7$. (Using the minors without signs gives $8-5-6=-3$.)"
+ },
+ {
+  "id": "math-12-04-q017",
+  "section": "math-12-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$A=\\begin{bmatrix}k&3\\\\1&4\\end{bmatrix}$ and $A(\\operatorname{adj}A)=\\begin{bmatrix}5&0\\\\0&5\\end{bmatrix}$. What is $k$?",
+  "options": [
+   "$2$",
+   "$\\dfrac12$",
+   "$5$",
+   "$7$"
+  ],
+  "answer": 0,
+  "solution": "For every square matrix, $A(\\operatorname{adj}A)=|A|\\,I$. So $|A|=5$. Here $|A|=4k-3$, which gives $4k=8$ and $k=2$."
  }
 ]

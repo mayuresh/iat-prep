@@ -103,5 +103,125 @@
   ],
   "answer": 0,
   "solution": "In a fern the antherozoids must swim through water to the archegonium. In Pinus, air currents carry pollen to the ovule and a pollen tube discharges the male gametes near the archegonia. The ovules of Pinus are naked; an ovary is found only in angiosperms."
+ },
+ {
+  "id": "bio-11-03-q008",
+  "section": "bio-11-03.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In an alga the two fusing gametes are equal in size and neither has a flagellum. Which alga could it be?",
+  "options": [
+   "Spirogyra",
+   "Ulothrix",
+   "Eudorina",
+   "Fucus"
+  ],
+  "answer": 0,
+  "solution": "Gametes of equal size mean isogamy, seen in both Ulothrix and Spirogyra. Those of Ulothrix have flagella and those of Spirogyra do not. Eudorina has gametes of unequal size, and Fucus has a large non-motile egg and small motile male gametes."
+ },
+ {
+  "id": "bio-11-03-q009",
+  "section": "bio-11-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The green leafy part of a moss plant carrying a young sporophyte is kept in the dark, but the sporophyte still receives light. The sporophyte soon stops growing. What does this show?",
+  "options": [
+   "The sporophyte is fed by the gametophyte",
+   "The gametophyte is fed by the sporophyte",
+   "The sporophyte is a free-living plant",
+   "The sporophyte has its own true roots"
+  ],
+  "answer": 0,
+  "solution": "In bryophytes the green gametophyte is the main plant. The sporophyte stays attached to it and draws food from it, so when the gametophyte cannot photosynthesise the sporophyte suffers. True roots are absent in mosses."
+ },
+ {
+  "id": "bio-11-03-q010",
+  "section": "bio-11-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Many ferns grow a metre tall while mosses stay a few centimetres high. Which feature of ferns best explains this?",
+  "options": [
+   "They have xylem and phloem",
+   "They have a cuticle made of silica",
+   "They do not need water for fertilisation",
+   "Their main plant body is haploid"
+  ],
+  "answer": 0,
+  "solution": "Pteridophytes are the first land plants with vascular tissues. Xylem carries water up and gives support, and phloem carries food. Ferns still need water for fertilisation, and their main plant body is the diploid sporophyte."
+ },
+ {
+  "id": "bio-11-03-q011",
+  "section": "bio-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Fern spores land on open soil that is hot and dry for most of the year. Adult ferns could survive there, but no new ferns appear. What is the best explanation?",
+  "options": [
+   "The prothallus needs damp shade, and sperms need water to reach the egg",
+   "The spores must first be fertilised by pollen",
+   "The spores can grow only on the parent plant",
+   "The prothallus grows only inside a seed"
+  ],
+  "answer": 0,
+  "solution": "A spore grows into a small free-living prothallus, not straight into a fern. The prothallus needs a cool, damp, shady place, and its antherozoids must swim to the archegonium. Pollen and seeds are not formed by ferns."
+ },
+ {
+  "id": "bio-11-03-q012",
+  "section": "bio-11-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Young Cycas plants grow in poor sand. When the cyanobacteria in their small, coral-shaped roots are killed, the plants become pale and grow slowly. Which substance are they most likely short of?",
+  "options": [
+   "Nitrogen compounds",
+   "Carbon dioxide",
+   "Oxygen",
+   "Water"
+  ],
+  "answer": 0,
+  "solution": "The coralloid roots of Cycas shelter cyanobacteria that fix nitrogen from the air into a form the plant can use. Without them the plant lacks nitrogen for proteins and chlorophyll. In Pinus the root partner is a fungus instead."
+ },
+ {
+  "id": "bio-11-03-q013",
+  "section": "bio-11-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An unknown tree has no flowers at present. Which single find under the tree would prove that it is an angiosperm?",
+  "options": [
+   "A fruit with seeds enclosed in it",
+   "A seed with a hard coat lying on a woody scale",
+   "A piece of wood with xylem and phloem",
+   "A strobilus that sheds pollen grains"
+  ],
+  "answer": 0,
+  "solution": "Only angiosperms have ovules inside an ovary, and the ovary ripens into a fruit around the seeds. Gymnosperms also have wood, pollen and seeds, but their seeds lie bare on scales."
+ },
+ {
+  "id": "bio-11-03-q014",
+  "section": "bio-11-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Wolffia is a green speck about a millimetre long that floats on ponds. Why is it grouped with the mango tree and not with the algae?",
+  "options": [
+   "It forms flowers in which its ovules develop",
+   "It contains chlorophyll and makes its own food",
+   "It lives in fresh water",
+   "It can multiply without seeds"
+  ],
+  "answer": 0,
+  "solution": "Size and habitat do not decide the group. Angiosperms are the plants whose pollen and ovules develop in flowers, and Wolffia has very tiny flowers. Algae also have chlorophyll, live in water and multiply without seeds, so those points would not separate them."
+ },
+ {
+  "id": "bio-11-03-q015",
+  "section": "bio-11-03.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The seeds of angiosperms have one or two cotyledons, and the group is divided into two classes on this basis. Which two plants belong to the same class?",
+  "options": [
+   "Wheat and onion",
+   "Maize and pea",
+   "Mustard and grass",
+   "Sunflower and banana"
+  ],
+  "answer": 0,
+  "solution": "Wheat and onion are both monocotyledons, with one cotyledon in the seed. In each other pair one plant is a monocotyledon (maize, grass, banana) and the other a dicotyledon (pea, mustard, sunflower)."
  }
 ]

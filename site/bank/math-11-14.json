@@ -103,5 +103,50 @@
   ],
   "answer": 0,
   "solution": "The product is odd only when all three numbers are odd: $\\binom53=10$ of the $\\binom{10}3=120$ choices. So the probability of an even product is $1-\\dfrac{10}{120}=\\dfrac{11}{12}$."
+ },
+ {
+  "id": "math-11-14-q008",
+  "section": "math-11-14.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A die is thrown once. Which two events are mutually exclusive but not exhaustive?",
+  "options": [
+   "'A prime number' and 'a multiple of 4'",
+   "'An odd number' and 'an even number'",
+   "'A prime number' and 'an odd number'",
+   "'A number less than 5' and 'a number greater than 3'"
+  ],
+  "answer": 0,
+  "solution": "Mutually exclusive events cannot happen together, and exhaustive events cover all outcomes. $\\{2,3,5\\}$ and $\\{4\\}$ have nothing in common, but 1 and 6 are in neither. Odd and even are both exclusive and exhaustive. Prime and odd share 3 and 5. $\\{1,2,3,4\\}$ and $\\{4,5,6\\}$ share 4."
+ },
+ {
+  "id": "math-11-14-q009",
+  "section": "math-11-14.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two dice are thrown. $E$ is the event 'both numbers are even'. Which event is 'not $E$'?",
+  "options": [
+   "At least one number is odd",
+   "Both numbers are odd",
+   "Exactly one number is odd",
+   "The sum of the numbers is odd"
+  ],
+  "answer": 0,
+  "solution": "'Not $E$' contains every outcome that is not in $E$. If it is false that both are even, then one or both of them are odd. 'Both odd' leaves out outcomes like $(2,3)$. 'Exactly one odd', which is the same as an odd sum, leaves out outcomes like $(3,5)$."
+ },
+ {
+  "id": "math-11-14-q010",
+  "section": "math-11-14.1",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A coin is tossed twice, and the sample space is $\\{HH,HT,TH,TT\\}$. An event with more than one sample point is a compound event. How many different compound events are there?",
+  "options": [
+   "11",
+   "12",
+   "16",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Every subset of the sample space is an event, so there are $2^4=16$ events. The empty set (the impossible event) and the 4 simple events, with one sample point each, are not compound. That leaves $16-1-4=11$."
  }
 ]

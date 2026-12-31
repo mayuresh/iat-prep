@@ -178,5 +178,140 @@
   ],
   "answer": 0,
   "solution": "The energy is $13.6\\,\\dfrac{Z^2}{n^2}$ eV. For $\\ce{Be^3+}$ in $n=2$, $\\dfrac{16}{4}=4$. $\\ce{He+}$ in $n=1$ also gives $\\dfrac41=4$. The others give 1, 9 and $\\dfrac94$."
+ },
+ {
+  "id": "chem-11-02-q013",
+  "section": "chem-11-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In an oil-drop experiment, the charges on three drops are $-4.8\\times10^{-19}$ C, $-8.0\\times10^{-19}$ C and $-11.2\\times10^{-19}$ C. What is the largest value of the basic unit of charge that fits all three results?",
+  "options": [
+   "$1.6\\times10^{-19}$ C",
+   "$3.2\\times10^{-19}$ C",
+   "$4.8\\times10^{-19}$ C",
+   "$0.8\\times10^{-19}$ C"
+  ],
+  "answer": 0,
+  "solution": "The charge on every drop must be a whole number of units. With $1.6\\times10^{-19}$ C the drops have 3, 5 and 7 units. The value $3.2\\times10^{-19}$ C is the difference between the drops, but it would give 1.5, 2.5 and 3.5 units. $0.8\\times10^{-19}$ C also fits, but it is not the largest."
+ },
+ {
+  "id": "chem-11-02-q014",
+  "section": "chem-11-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The hydrogen in a discharge tube is replaced by neon. Which measured quantity changes?",
+  "options": [
+   "The charge-to-mass ratio of the positive (canal) rays",
+   "The charge-to-mass ratio of the cathode rays",
+   "The charge on one cathode ray particle",
+   "The direction in which an electric field bends cathode rays"
+  ],
+  "answer": 0,
+  "solution": "Cathode rays are electrons, and electrons are the same in every element. The positive rays are what is left of the gas atoms after they lose electrons. A neon ion is much heavier than a hydrogen ion, so its charge-to-mass ratio is smaller."
+ },
+ {
+  "id": "chem-11-02-q015",
+  "section": "chem-11-02.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An electron and a proton enter the space between two charged plates with the same velocity. How do their deflections compare?",
+  "options": [
+   "The electron is deflected much more, and in the opposite direction",
+   "The electron is deflected much more, and in the same direction",
+   "The proton is deflected much more, and in the opposite direction",
+   "Both are deflected equally, but in opposite directions"
+  ],
+  "answer": 0,
+  "solution": "The charges are equal in size and opposite in sign, so the forces are equal and opposite. But the electron is about 1840 times lighter, so the same force moves it aside much more. A lighter particle is deflected more."
+ },
+ {
+  "id": "chem-11-02-q016",
+  "section": "chem-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the gold foil experiment, about 1 alpha particle in 20 000 bounced back. Why does Thomson's model of the atom fail to explain this?",
+  "options": [
+   "Its positive charge is spread out, so it cannot push a fast alpha particle back",
+   "Its electrons are too heavy to be pushed aside by an alpha particle",
+   "It has so much empty space that an alpha particle would never be deflected",
+   "It gives the atom an overall charge, which attracts alpha particles"
+  ],
+  "answer": 0,
+  "solution": "To turn round a fast, heavy alpha particle there must be a very strong repulsion. This is possible only if all the positive charge, and nearly all the mass, sits in a very small volume: the nucleus. In Thomson's model the charge is thinly spread over the whole atom."
+ },
+ {
+  "id": "chem-11-02-q017",
+  "section": "chem-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An ion $\\ce{X^2-}$ has 18 electrons and 18 neutrons. Which atom is an isobar of X?",
+  "options": [
+   "$\\ce{^{34}_{17}Cl}$",
+   "$\\ce{^{32}_{16}S}$",
+   "$\\ce{^{36}_{18}Ar}$",
+   "$\\ce{^{35}_{17}Cl}$"
+  ],
+  "answer": 0,
+  "solution": "The ion has 2 extra electrons, so X has 16 protons, and its mass number is $16+18=34$. An isobar has the same mass number but a different atomic number: $\\ce{^{34}_{17}Cl}$. $\\ce{^{32}_{16}S}$ is an isotope of X. $\\ce{^{36}Ar}$ has the same number of neutrons and of electrons as the ion, but not the same mass number."
+ },
+ {
+  "id": "chem-11-02-q018",
+  "section": "chem-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "According to classical physics, what should happen to an electron that moves in a circular orbit as in Rutherford's model?",
+  "options": [
+   "It loses energy as radiation and spirals into the nucleus",
+   "It keeps its energy, because its speed is constant",
+   "It moves away from the nucleus, because it gains energy",
+   "It gives out light of a few fixed wavelengths only"
+  ],
+  "answer": 0,
+  "solution": "A particle in a circular orbit changes direction all the time, so it is accelerated even if its speed is constant. An accelerated charge must radiate. The electron would lose energy steadily and fall into the nucleus in about $10^{-8}$ s. Real atoms are stable, so the model needed Bohr's correction."
+ },
+ {
+  "id": "chem-11-02-q019",
+  "section": "chem-11-02.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Light of a fixed frequency, above the threshold, falls on a metal. The brightness (intensity) of the light is doubled. What happens to the ejected electrons?",
+  "options": [
+   "Twice as many are ejected per second, with the same maximum kinetic energy",
+   "The same number are ejected per second, with twice the maximum kinetic energy",
+   "Twice as many are ejected per second, with twice the maximum kinetic energy",
+   "The same number are ejected per second, with the same maximum kinetic energy"
+  ],
+  "answer": 0,
+  "solution": "Brighter light of the same frequency has more photons, but each photon has the same energy $h\\nu$. One photon ejects one electron, so the number doubles. The kinetic energy $h\\nu-h\\nu_0$ depends only on the frequency."
+ },
+ {
+  "id": "chem-11-02-q020",
+  "section": "chem-11-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The lines in the spectrum of hydrogen follow $\\bar\\nu=109677\\left(\\dfrac1{n_1^2}-\\dfrac1{n_2^2}\\right)\\ \\text{cm}^{-1}$. The line with the longest wavelength in the Balmer series ($n_1=2$) is at 656 nm. Where is the line with the longest wavelength in the Lyman series ($n_1=1$)?",
+  "options": [
+   "122 nm",
+   "91 nm",
+   "365 nm",
+   "486 nm"
+  ],
+  "answer": 0,
+  "solution": "The longest wavelength means the smallest difference, so $n_2=n_1+1$. For Balmer the bracket is $\\frac14-\\frac19=\\frac5{36}$. For Lyman it is $1-\\frac14=\\frac34$. $\\lambda=656\\times\\dfrac{5/36}{3/4}=122$ nm. The value 91 nm is the shortest wavelength of the Lyman series ($n_2=\\infty$)."
+ },
+ {
+  "id": "chem-11-02-q021",
+  "section": "chem-11-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which part of Bohr's model of the hydrogen atom is in conflict with Heisenberg's uncertainty principle?",
+  "options": [
+   "The electron moves in an orbit with an exact radius and an exact speed",
+   "The electron can have only certain values of energy",
+   "Light is given out when the electron drops to a lower energy level",
+   "The electron is held by the attraction of the positive nucleus"
+  ],
+  "answer": 0,
+  "solution": "A path means that the position and the velocity are both known exactly at every moment. The uncertainty principle says that this is impossible for a particle as light as an electron. The other three ideas are kept in quantum mechanics, where the orbit is replaced by an orbital."
  }
 ]

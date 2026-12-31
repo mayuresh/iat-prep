@@ -9,11 +9,16 @@ import { h } from './dom.js';
 import { showSignIn } from './view-sign-in.js';
 import { showBuilder } from './view-builder.js';
 import { showExam } from './view-exam.js';
+import { showReadiness } from './view-readiness.js';
+import { readiness, mergeMarks, buildTopicTest } from './readiness.js';
 import { showResult } from './view-result.js';
 
 const root = document.getElementById('app');
 const SYNC_WAIT_MS = 8000;
 let user = null;
+
+const withTimeLimit = (work) => Promise.race([work, new Promise((_, reject) =>
+  setTimeout(reject, SYNC_WAIT_MS, new Error('The account took too long to answer')))]);
 
 /** Copies results between this browser and the account. Returns false when the account is out of reach. */
 async function sync() {
@@ -23,7 +28,7 @@ async function sync() {
       fetch: () => cloud.fetchAttempts(id),
       upload: (attempt) => cloud.uploadAttempt(id, attempt),
     });
-    await Promise.race([work, new Promise((_, reject) => setTimeout(reject, SYNC_WAIT_MS, new Error('The account took too long to answer')))]);
+    await withTimeLimit(work);
     return true;
   } catch (error) {
     console.error(error);
@@ -66,11 +71,26 @@ function runExam(session, questions, map) {
 const chaptersIn = (items, counts) =>
   [...new Set(items.map((i) => i.section.split('.')[0]))].filter((c) => counts[c]);
 
+/** Same for the topics marked as incomplete. */
+async function syncMarks() {
+  const { id } = user;
+  try {
+    const remote = await cloud.fetchMarks(id);
+    if (user?.id !== id) return;
+    const local = storage.loadMarks();
+    const merged = mergeMarks(local, remote);
+    storage.saveMarks(merged);
+    if (Object.keys(merged).some((k) => merged[k] !== remote[k])) await cloud.uploadMarks(id, merged);
+  } catch (error) {
+    console.error(error);
+  }
+}
+
 async function home() {
   const visitor = user;
   const [topicData, counts, past, synced, owner] = await Promise.all([
     loadTopicMap(), loadBankIndex(), loadPastPapers({ version: cloud.pastVersion, papers: cloud.fetchPastPapers }),
-    sync(), cloud.isOwner(user.id),
+    sync(), cloud.isOwner(user.id), withTimeLimit(syncMarks()).catch(console.error),
   ]);
   if (user !== visitor) return; // signed out while loading
   const map = createTopicMap(topicData);
@@ -85,7 +105,34 @@ async function home() {
     storage.clearSession(); // its questions have since been removed from the bank
   }
 
+  // build receives the questions of these chapters plus every past question.
+  const begin = async (chapterIds, build) => {
+    const questions = [...await loadQuestions(chapterIds), ...past];
+    const next = createSession(build(questions, storage.seenCounts()), Date.now());
+    storage.saveSession(next);
+    runExam(next, questions, map);
+  };
+
+  const openReadiness = (chapterId = null) => showReadiness(show, {
+    map,
+    chapterId,
+    progress: readiness(map, storage.loadAttempts(), storage.loadMarks()),
+    open: openReadiness,
+    home: () => home().catch(showFailure),
+    test: (id, sectionIds, title) => begin([id], (questions) =>
+      buildTopicTest(questions, sectionIds, { attempts: storage.loadAttempts(), marks: storage.loadMarks(), title })),
+    markIncomplete: (sectionIds) => {
+      const now = Date.now();
+      if (!storage.saveMarks(mergeMarks(storage.loadMarks(), Object.fromEntries(sectionIds.map((id) => [id, now]))))) {
+        throw new Error('This browser could not save it');
+      }
+      syncMarks(); // if this fails, the next visit to the first screen sends it
+    },
+  });
+
   showBuilder(show, {
+    progress: readiness(map, storage.loadAttempts(), storage.loadMarks()),
+    openReadiness: () => openReadiness(),
     user,
     synced,
     signOut: cloud.leave,
@@ -103,13 +150,7 @@ async function home() {
       await cloud.storePastPapers(readPastPapers(await file.text()));
       await home();
     },
-    // build receives the questions of these chapters plus every past question.
-    begin: async (chapterIds, build) => {
-      const questions = [...await loadQuestions(chapterIds), ...past];
-      const session = createSession(build(questions, storage.seenCounts()), Date.now());
-      storage.saveSession(session);
-      runExam(session, questions, map);
-    },
+    begin,
   });
 }
 

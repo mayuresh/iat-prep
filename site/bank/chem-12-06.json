@@ -197,5 +197,290 @@
   ],
   "answer": 0,
   "solution": "The Grignard reagent $\\ce{CH3CH2MgBr}$ has a negatively polarised carbon, which takes a proton from water. From $\\ce{D2O}$ it takes D. The same reaction with ordinary water destroys the reagent, which is why the ether must be dry."
+ },
+ {
+  "id": "chem-12-06-q014",
+  "section": "chem-12-06.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which of these compounds is the chlorine atom bonded to an $sp^2$ hybridised carbon atom?",
+  "options": [
+   "[[smiles:C=CCl]]",
+   "[[smiles:C=CCCl]]",
+   "[[smiles:ClCc1ccccc1]]",
+   "[[smiles:ClC1CCCC1]]"
+  ],
+  "answer": 0,
+  "solution": "In chloroethene (vinyl chloride) chlorine is on a carbon atom of the double bond itself: a vinylic halide. In an allylic halide it is on the carbon next to the double bond, in a benzylic halide on the carbon next to the ring, and in chlorocyclopentane on a ring carbon with only single bonds. All of these are $sp^3$."
+ },
+ {
+  "id": "chem-12-06-q015",
+  "section": "chem-12-06.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "These bromides all have the formula $\\ce{C5H11Br}$. Which one is a secondary alkyl bromide?",
+  "options": [
+   "[[smiles:CC(Br)C(C)C]]",
+   "[[smiles:BrCCC(C)C]]",
+   "[[smiles:CCC(C)(C)Br]]",
+   "[[smiles:CC(C)(C)CBr]]"
+  ],
+  "answer": 0,
+  "solution": "Count the carbon atoms joined to the carbon that carries bromine. Two of them make the bromide secondary. How branched the rest of the chain is does not matter: a bromide of the type $\\ce{R-CH2-Br}$ is primary even if the next carbon carries three methyl groups."
+ },
+ {
+  "id": "chem-12-06-q016",
+  "section": "chem-12-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the IUPAC name of this compound?\n[[smiles:C=CC(C)CCl]]",
+  "options": [
+   "4-Chloro-3-methylbut-1-ene",
+   "1-Chloro-2-methylbut-3-ene",
+   "4-Chloro-2-methylbut-1-ene",
+   "4-Chloro-3-methylbut-2-ene"
+  ],
+  "answer": 0,
+  "solution": "The chain has four carbon atoms. The double bond must get the lowest possible number, so count from its end: but-1-ene. Then methyl is on C3 and chlorine on C4. Counting from the chlorine end would give the double bond number 3, which is wrong."
+ },
+ {
+  "id": "chem-12-06-q017",
+  "section": "chem-12-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many of the structural isomers of $\\ce{C3H6Cl2}$ are geminal dihalides?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "In a geminal dihalide both halogen atoms are on the same carbon atom: 1,1-dichloropropane and 2,2-dichloropropane. The other two isomers are 1,2-dichloropropane, which is vicinal (neighbouring carbon atoms), and 1,3-dichloropropane, which is neither."
+ },
+ {
+  "id": "chem-12-06-q018",
+  "section": "chem-12-06.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the IUPAC name of isobutyl chloride?",
+  "options": [
+   "1-Chloro-2-methylpropane",
+   "2-Chloro-2-methylpropane",
+   "2-Chlorobutane",
+   "1-Chlorobutane"
+  ],
+  "answer": 0,
+  "solution": "The isobutyl group is $\\ce{(CH3)2CH-CH2}$–, so the chlorine is on an end carbon and the methyl branch is on the next one. 2-Chloro-2-methylpropane is tert-butyl chloride, 2-chlorobutane is sec-butyl chloride and 1-chlorobutane is n-butyl chloride."
+ },
+ {
+  "id": "chem-12-06-q019",
+  "section": "chem-12-06.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which order of carbon–halogen bond enthalpies in $\\ce{CH3X}$ is correct?",
+  "options": [
+   "$\\ce{C-I}$ < $\\ce{C-Br}$ < $\\ce{C-Cl}$ < $\\ce{C-F}$",
+   "$\\ce{C-F}$ < $\\ce{C-Cl}$ < $\\ce{C-Br}$ < $\\ce{C-I}$",
+   "$\\ce{C-I}$ < $\\ce{C-Cl}$ < $\\ce{C-Br}$ < $\\ce{C-F}$",
+   "$\\ce{C-Cl}$ < $\\ce{C-Br}$ < $\\ce{C-I}$ < $\\ce{C-F}$"
+  ],
+  "answer": 0,
+  "solution": "From F to I the halogen atom becomes larger, so the bond becomes longer and the orbitals overlap less well. The bond becomes weaker: about 452, 351, 293 and 234 kJ mol⁻¹. This is why iodoalkanes are the most reactive haloalkanes."
+ },
+ {
+  "id": "chem-12-06-q020",
+  "section": "chem-12-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Fluorine is more electronegative than chlorine, but $\\ce{CH3Cl}$ (1.86 D) has a slightly larger dipole moment than $\\ce{CH3F}$ (1.85 D). Why?",
+  "options": [
+   "The C–Cl bond is longer, and this outweighs the smaller charges on its atoms",
+   "The partial charges on the atoms are larger in the C–Cl bond",
+   "The C–F bond is so strong that it is not polar",
+   "Fluorine gives its lone pairs to carbon, so the dipole of the C–F bond points towards carbon"
+  ],
+  "answer": 0,
+  "solution": "Dipole moment is charge multiplied by distance. The charges are larger in the C–F bond, but that bond is only 139 pm long. The C–Cl bond is 178 pm long. The two effects nearly cancel, and chlorine wins by a little."
+ },
+ {
+  "id": "chem-12-06-q021",
+  "section": "chem-12-06.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The ion $\\ce{CN-}$ reacts with bromomethane. Which atom of bromomethane does it attack, and why?",
+  "options": [
+   "Carbon, because it has a partial positive charge",
+   "Bromine, because it has a partial positive charge",
+   "Carbon, because it has a partial negative charge",
+   "Bromine, because it has a partial negative charge"
+  ],
+  "answer": 0,
+  "solution": "Bromine is more electronegative than carbon, so it pulls the bonding electrons towards itself: $\\ce{C}^{\\delta+}{-}\\ce{Br}^{\\delta-}$. The nucleophile $\\ce{CN-}$ is rich in electrons and goes to the carbon atom, which is short of them. Bromine leaves as $\\ce{Br-}$."
+ },
+ {
+  "id": "chem-12-06-q022",
+  "section": "chem-12-06.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which reagent changes bromoethane into fluoroethane (Swarts reaction)?",
+  "options": [
+   "$\\ce{AgF}$",
+   "$\\ce{NaI}$ in dry acetone",
+   "$\\ce{F2}$ in sunlight",
+   "$\\ce{SOCl2}$"
+  ],
+  "answer": 0,
+  "solution": "Heating an alkyl chloride or bromide with a metal fluoride such as $\\ce{AgF}$, $\\ce{Hg2F2}$ or $\\ce{SbF3}$ puts fluorine in the place of the other halogen. $\\ce{NaI}$ in acetone gives the iodide (Finkelstein reaction). $\\ce{F2}$ reacts too violently and attacks the C–H bonds, and $\\ce{SOCl2}$ is used with alcohols."
+ },
+ {
+  "id": "chem-12-06-q023",
+  "section": "chem-12-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which method gives 1-chloropropane that is easiest to obtain pure?",
+  "options": [
+   "Propan-1-ol with $\\ce{SOCl2}$",
+   "Propane with $\\ce{Cl2}$ in sunlight",
+   "Propene with $\\ce{HCl}$",
+   "Propan-2-ol with concentrated $\\ce{HCl}$ and $\\ce{ZnCl2}$"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{CH3CH2CH2OH + SOCl2 -> CH3CH2CH2Cl + SO2 + HCl}$. Both by-products are gases and escape. Chlorination of propane gives a mixture of isomers and compounds with more chlorine. Propene adds HCl by Markovnikov's rule, and propan-2-ol has its OH on C2, so both give 2-chloropropane."
+ },
+ {
+  "id": "chem-12-06-q024",
+  "section": "chem-12-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Benzene reacts with iodine only if an oxidising agent such as $\\ce{HNO3}$ or $\\ce{HIO4}$ is present. What does the oxidising agent do?",
+  "options": [
+   "It removes the HI that is formed, so the reaction cannot go back",
+   "It oxidises the benzene ring to a phenol",
+   "It changes iodobenzene into a more stable compound",
+   "It dissolves the iodine, which benzene cannot do"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{C6H6 + I2 <=> C6H5I + HI}$ is reversible: HI is a reducing agent and turns iodobenzene back into benzene. The oxidising agent changes HI into $\\ce{I2}$, so the equilibrium moves to the right. Iodine does dissolve in benzene, so that is not the problem."
+ },
+ {
+  "id": "chem-12-06-q025",
+  "section": "chem-12-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How can aniline be changed into chlorobenzene?",
+  "options": [
+   "$\\ce{NaNO2}$ and $\\ce{HCl}$ at 273–278 K, then $\\ce{Cu2Cl2}$",
+   "Concentrated $\\ce{HCl}$ and $\\ce{ZnCl2}$",
+   "$\\ce{Cl2}$ with $\\ce{FeCl3}$",
+   "$\\ce{NaNO2}$ and $\\ce{HCl}$ at 273–278 K, then $\\ce{KI}$"
+  ],
+  "answer": 0,
+  "solution": "The amino group is first changed into a diazonium group, $\\ce{-N2+}$, which leaves easily as $\\ce{N2}$. Copper(I) chloride then puts Cl in its place (Sandmeyer reaction). $\\ce{HCl}$ alone only forms the salt of aniline, $\\ce{Cl2}$ puts chlorine on the ring but leaves the nitrogen there, and $\\ce{KI}$ gives iodobenzene."
+ },
+ {
+  "id": "chem-12-06-q026",
+  "section": "chem-12-06.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Toluene reacts with chlorine in the dark in the presence of $\\ce{FeCl3}$. What are the main products?",
+  "options": [
+   "1-Chloro-2-methylbenzene and 1-chloro-4-methylbenzene",
+   "Chlorophenylmethane (benzyl chloride) only",
+   "1-Chloro-3-methylbenzene only",
+   "Chlorobenzene and chloromethane"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{FeCl3}$ is a Lewis acid that helps chlorine attack the ring as an electrophile. The methyl group directs it to the ortho and para positions. Benzyl chloride would form without the catalyst in light, because then chlorine radicals attack the side chain."
+ },
+ {
+  "id": "chem-12-06-q027",
+  "section": "chem-12-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which order of boiling points of these isomers of $\\ce{C4H9Br}$ is correct?",
+  "options": [
+   "2-Bromo-2-methylpropane < 2-bromobutane < 1-bromobutane",
+   "1-Bromobutane < 2-bromobutane < 2-bromo-2-methylpropane",
+   "2-Bromobutane < 2-bromo-2-methylpropane < 1-bromobutane",
+   "2-Bromo-2-methylpropane < 1-bromobutane < 2-bromobutane"
+  ],
+  "answer": 0,
+  "solution": "All three have the same molar mass, so the shape decides. A straight molecule has the largest surface in contact with its neighbours and the strongest van der Waals forces. The more branched the molecule, the closer it is to a ball, and the lower its boiling point."
+ },
+ {
+  "id": "chem-12-06-q028",
+  "section": "chem-12-06.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The three dichlorobenzenes boil at almost the same temperature, but 1,4-dichlorobenzene melts at a much higher temperature than the other two. Why?",
+  "options": [
+   "Its symmetrical molecules fit better into the crystal lattice",
+   "Its molar mass is larger than that of the other two",
+   "Its molecules have the largest dipole moment",
+   "Its molecules form hydrogen bonds with each other"
+  ],
+  "answer": 0,
+  "solution": "Melting breaks up the crystal, so it matters how well the molecules pack. The para isomer is the most symmetrical and packs best. Its two C–Cl dipoles point in opposite directions, so its dipole moment is zero. All three isomers have the same molar mass."
+ },
+ {
+  "id": "chem-12-06-q029",
+  "section": "chem-12-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Haloalkanes are polar, but they dissolve only very slightly in water. Why?",
+  "options": [
+   "The attractions they form with water are weaker than the hydrogen bonds of water that must be broken",
+   "They react with water at once to form alkenes",
+   "They are attracted to each other by hydrogen bonds",
+   "Their densities are larger than the density of water"
+  ],
+  "answer": 0,
+  "solution": "To make room for a haloalkane molecule, hydrogen bonds between water molecules have to be broken. The new haloalkane–water attractions give back less energy than this costs. In an organic solvent, the old and the new attractions are about equally strong, so haloalkanes dissolve well. Density does not decide solubility."
+ },
+ {
+  "id": "chem-12-06-q030",
+  "section": "chem-12-06.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Why is chloroform kept in dark bottles that are closed and completely filled?",
+  "options": [
+   "Air slowly oxidises it in light to poisonous phosgene",
+   "It absorbs water from the air and becomes hydrochloric acid",
+   "Light changes it into carbon tetrachloride",
+   "It catches fire in air when light falls on it"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{2CHCl3 + O2 -> 2COCl2 + 2HCl}$. The reaction needs light and oxygen: the dark glass keeps out the light and the full bottle leaves no room for air. Phosgene, $\\ce{COCl2}$ (carbonyl chloride), is an extremely poisonous gas."
+ },
+ {
+  "id": "chem-12-06-q031",
+  "section": "chem-12-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Very small amounts of the insecticide DDT in the environment can build up to large amounts in the bodies of animals. Which properties of DDT cause this?",
+  "options": [
+   "It is chemically stable and dissolves in fat",
+   "It is chemically stable and dissolves in water",
+   "It reacts quickly with proteins and is volatile",
+   "It breaks down quickly into poisonous chlorine"
+  ],
+  "answer": 0,
+  "solution": "A body can get rid of a substance by breaking it down or by dissolving it in water and passing it out. DDT is broken down very slowly and is stored in fatty tissue, so each new meal adds to the amount already there."
+ },
+ {
+  "id": "chem-12-06-q032",
+  "section": "chem-12-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the stratosphere, ultraviolet light sets free a chlorine atom from the freon $\\ce{CCl2F2}$. Why can this single atom destroy thousands of ozone molecules?",
+  "options": [
+   "It is formed again at the end of each cycle of reactions, so it can attack again",
+   "It splits into many smaller particles, each of which attacks ozone",
+   "It joins with ozone to form a new freon molecule",
+   "It attracts ultraviolet light, which then destroys the ozone"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{Cl + O3 -> ClO + O2}$ and then $\\ce{ClO + O -> Cl + O2}$. The chlorine atom comes back unchanged and starts the next cycle: this is a radical chain reaction. Freons reach the stratosphere because they are so unreactive that nothing destroys them lower down."
  }
 ]

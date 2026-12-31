@@ -45,3 +45,10 @@ test('every question is complete and valid', () => {
     }
   }
 });
+
+test('every topic that counts towards readiness can be completed: at least 3 questions', () => {
+  const have = {};
+  for (const q of files.flatMap((f) => json(`bank/${f}`))) if (!q.extraTopic) have[q.section] = (have[q.section] ?? 0) + 1;
+  const short = map.allChapters().flatMap((c) => map.topicsOf(c.id)).filter((s) => (have[s.id] ?? 0) < 3).map((s) => s.id);
+  assert.deepEqual(short, []);
+});

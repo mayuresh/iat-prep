@@ -148,5 +148,50 @@
   ],
   "answer": 0,
   "solution": "If a white ball is moved (probability $\\frac25$), Box II has 5 white out of 6. If a black ball is moved (probability $\\frac35$), it has 4 white out of 6. By Bayes' theorem, $\\dfrac{\\frac25\\cdot\\frac56}{\\frac25\\cdot\\frac56+\\frac35\\cdot\\frac46}=\\dfrac{10}{10+12}=\\dfrac5{11}$."
+ },
+ {
+  "id": "math-12-13-q011",
+  "section": "math-12-13.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A box has 4 good bulbs and 3 defective bulbs. Bulbs are taken out one at a time at random and not put back. What is the probability that the first defective bulb is the third one taken out?",
+  "options": [
+   "$\\dfrac6{35}$",
+   "$\\dfrac{48}{343}$",
+   "$\\dfrac37$",
+   "$\\dfrac{18}{35}$"
+  ],
+  "answer": 0,
+  "solution": "The order must be good, good, defective. By the multiplication theorem, $P=\\dfrac47\\times\\dfrac36\\times\\dfrac35=\\dfrac{36}{210}=\\dfrac6{35}$. Each factor is a conditional probability, given what was already taken out. ($\\dfrac{48}{343}$ is the answer if the bulbs are put back.)"
+ },
+ {
+  "id": "math-12-13-q012",
+  "section": "math-12-13.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$P(A)=0.6$, $P(B)=0.4$ and $P(B|A)=0.5$. What is $P(A|B)$?",
+  "options": [
+   "0.75",
+   "0.5",
+   "0.3",
+   "0.6"
+  ],
+  "answer": 0,
+  "solution": "By the multiplication theorem, $P(A\\cap B)=P(A)\\,P(B|A)=0.6\\times0.5=0.3$. The same product can be written $P(B)\\,P(A|B)$, so $P(A|B)=\\dfrac{0.3}{0.4}=0.75$. $P(A|B)$ and $P(B|A)$ are different in general."
+ },
+ {
+  "id": "math-12-13-q013",
+  "section": "math-12-13.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A disease affects 1% of the people in a city. A test is positive for 90% of the people who have the disease and for 5% of those who do not. A person chosen at random tests positive. What is the probability that this person has the disease?",
+  "options": [
+   "$\\dfrac2{13}$",
+   "$\\dfrac9{10}$",
+   "$\\dfrac1{100}$",
+   "$\\dfrac{18}{19}$"
+  ],
+  "answer": 0,
+  "solution": "By Bayes' theorem, $\\dfrac{0.01\\times0.90}{0.01\\times0.90+0.99\\times0.05}=\\dfrac{0.0090}{0.0090+0.0495}=\\dfrac{90}{585}=\\dfrac2{13}$. Think of 10,000 people: 100 have the disease and 90 of them test positive, while 495 of the 9,900 healthy people also test positive. So most positive results come from healthy people."
  }
 ]

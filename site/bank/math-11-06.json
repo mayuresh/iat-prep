@@ -103,5 +103,35 @@
   ],
   "answer": 0,
   "solution": "Choose 3 different values in $\\binom53=10$ ways. Only one order of them is increasing, so $f(1),f(2),f(3)$ are then fixed. $f(4)$ and $f(5)$ are free, with $5\\times5=25$ choices. The total is $10\\times25=250$."
+ },
+ {
+  "id": "math-11-06-q008",
+  "section": "math-11-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A code has 4 letters, each chosen from A, B, C, D, E. A letter may be used more than once, but two letters next to each other must be different. How many such codes are there?",
+  "options": [
+   "320",
+   "625",
+   "120",
+   "500"
+  ],
+  "answer": 0,
+  "solution": "The first letter can be any of 5. Each later letter can be anything except the one just before it: 4 choices each. By the multiplication principle, there are $5\\times4\\times4\\times4=320$ codes. (120 would mean that no letter is ever repeated.)"
+ },
+ {
+  "id": "math-11-06-q009",
+  "section": "math-11-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "There are 4 roads from town P to town Q and 3 roads from Q to town R. In how many ways can Arun go from P to R through Q and come back to P through Q without using any road twice?",
+  "options": [
+   "72",
+   "144",
+   "24",
+   "12"
+  ],
+  "answer": 0,
+  "solution": "Going: $4\\times3=12$ ways. Coming back, one road between R and Q is already used, leaving 2, and one road between Q and P is used, leaving 3: $2\\times3=6$ ways. The total is $12\\times6=72$. ($144$ would allow the same roads again.)"
  }
 ]

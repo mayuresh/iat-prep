@@ -120,5 +120,95 @@
   ],
   "answer": 0,
   "solution": "Put the vertex at the origin with edges of length 1 along the axes. The two directions are $(1,1,1)$ and $(1,1,0)$. So $\\cos\\theta=\\dfrac{1+1+0}{\\sqrt3\\,\\sqrt2}=\\dfrac2{\\sqrt6}=\\sqrt{\\dfrac23}$. ($\\dfrac1{\\sqrt3}$ is for the cube's diagonal and an edge.)"
+ },
+ {
+  "id": "math-12-11-q009",
+  "section": "math-12-11.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which are the direction cosines of the line through the points $(2,-1,4)$ and $(5,3,4)$?",
+  "options": [
+   "$\\dfrac35,\\ \\dfrac45,\\ 0$",
+   "$3,\\ 4,\\ 0$",
+   "$\\dfrac37,\\ \\dfrac47,\\ 0$",
+   "$\\dfrac35,\\ \\dfrac45,\\ 1$"
+  ],
+  "answer": 0,
+  "solution": "The differences of the coordinates, $3,4,0$, are direction ratios. Divide them by the distance between the points, $\\sqrt{9+16+0}=5$, to get direction cosines. Their squares must add up to 1: $\\dfrac9{25}+\\dfrac{16}{25}+0=1$."
+ },
+ {
+  "id": "math-12-11-q010",
+  "section": "math-12-11.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What are direction ratios of the line $\\dfrac{3-x}2=\\dfrac{y+1}4=\\dfrac{2z-6}5$?",
+  "options": [
+   "$-4,\\ 8,\\ 5$",
+   "$2,\\ 4,\\ 5$",
+   "$-2,\\ 4,\\ 5$",
+   "$4,\\ 8,\\ 5$"
+  ],
+  "answer": 0,
+  "solution": "Direction ratios can be read off only when $x$, $y$ and $z$ have coefficient $+1$. Rewrite the line as $\\dfrac{x-3}{-2}=\\dfrac{y+1}4=\\dfrac{z-3}{5/2}$. The direction ratios are $-2,\\,4,\\,\\dfrac52$, or, multiplying by 2, $-4,\\,8,\\,5$."
+ },
+ {
+  "id": "math-12-11-q011",
+  "section": "math-12-11.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At which point does the line through $(1,0,2)$ and $(3,1,-1)$ meet the XY-plane?",
+  "options": [
+   "$\\left(\\dfrac73,\\ \\dfrac23,\\ 0\\right)$",
+   "$\\left(\\dfrac53,\\ \\dfrac13,\\ 0\\right)$",
+   "$(2,\\ 1,\\ 0)$",
+   "$\\left(\\dfrac43,\\ \\dfrac23,\\ 0\\right)$"
+  ],
+  "answer": 0,
+  "solution": "The direction is $(2,1,-3)$, so points of the line are $(1+2\\lambda,\\ \\lambda,\\ 2-3\\lambda)$. In the XY-plane $z=0$, so $\\lambda=\\dfrac23$. The point is $\\left(1+\\dfrac43,\\ \\dfrac23,\\ 0\\right)=\\left(\\dfrac73,\\ \\dfrac23,\\ 0\\right)$."
+ },
+ {
+  "id": "math-12-11-q012",
+  "section": "math-12-11.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which is the vector equation of the line that passes through $(2,-1,3)$ and is parallel to $\\dfrac{x-5}3=\\dfrac y2=\\dfrac{4-z}1$?",
+  "options": [
+   "$\\vec r=(2\\hat i-\\hat j+3\\hat k)+\\lambda(3\\hat i+2\\hat j-\\hat k)$",
+   "$\\vec r=(2\\hat i-\\hat j+3\\hat k)+\\lambda(3\\hat i+2\\hat j+\\hat k)$",
+   "$\\vec r=(3\\hat i+2\\hat j-\\hat k)+\\lambda(2\\hat i-\\hat j+3\\hat k)$",
+   "$\\vec r=(2\\hat i-\\hat j+3\\hat k)+\\lambda(5\\hat i+4\\hat k)$"
+  ],
+  "answer": 0,
+  "solution": "A line through the point $\\vec a$ parallel to $\\vec b$ is $\\vec r=\\vec a+\\lambda\\vec b$. Here $\\dfrac{4-z}1=\\dfrac{z-4}{-1}$, so $\\vec b=3\\hat i+2\\hat j-\\hat k$. $5\\hat i+4\\hat k$ is a point on the given line, not its direction."
+ },
+ {
+  "id": "math-12-11-q013",
+  "section": "math-12-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For which value of $k$ are the lines $\\dfrac{x-1}1=\\dfrac{2-y}2=\\dfrac zk$ and $\\dfrac{x+3}3=\\dfrac yk=\\dfrac{z-5}{-1}$ perpendicular?",
+  "options": [
+   "$1$",
+   "$-3$",
+   "$-1$",
+   "$3$"
+  ],
+  "answer": 0,
+  "solution": "Write $\\dfrac{2-y}2$ as $\\dfrac{y-2}{-2}$. The direction ratios are $1,-2,k$ and $3,k,-1$. For perpendicular lines $1\\cdot3+(-2)k+k(-1)=0$, so $3-3k=0$ and $k=1$. (Using $+2$ instead of $-2$ gives $k=-3$.)"
+ },
+ {
+  "id": "math-12-11-q014",
+  "section": "math-12-11.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the distance between the parallel lines $\\vec r=(\\hat i+2\\hat j)+\\lambda(2\\hat i+\\hat j+2\\hat k)$ and $\\vec r=(\\hat i+5\\hat j+3\\hat k)+\\mu(2\\hat i+\\hat j+2\\hat k)$?",
+  "options": [
+   "$3$",
+   "$3\\sqrt2$",
+   "$9$",
+   "$1$"
+  ],
+  "answer": 0,
+  "solution": "For parallel lines with direction $\\vec b$, the distance is $\\dfrac{|\\vec b\\times(\\vec a_2-\\vec a_1)|}{|\\vec b|}$. Here $\\vec a_2-\\vec a_1=3\\hat j+3\\hat k$, and $\\vec b\\times(3\\hat j+3\\hat k)=-3\\hat i-6\\hat j+6\\hat k$, of magnitude 9. With $|\\vec b|=3$, the distance is $\\dfrac93=3$. ($3\\sqrt2$ is the distance between the two given points, which is not along the common perpendicular.)"
  }
 ]

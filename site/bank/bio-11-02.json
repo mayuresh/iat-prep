@@ -118,5 +118,155 @@
   ],
   "answer": 0,
   "solution": "Only the algal partner (phycobiont) has chlorophyll, so it makes the food. The fungal partner (mycobiont) provides shelter and absorbs mineral nutrients and water. Both gain, so it is mutualism, not parasitism."
+ },
+ {
+  "id": "bio-11-02-q009",
+  "section": "bio-11-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Penicillin kills many bacteria by stopping them from building their cell wall. Which organism would you expect to be unaffected by it?",
+  "options": [
+   "Mycoplasma",
+   "Nostoc",
+   "Vibrio",
+   "Bacillus"
+  ],
+  "answer": 0,
+  "solution": "A drug that attacks wall building cannot harm a cell that never makes a wall. Mycoplasma has no cell wall at all. Nostoc is a cyanobacterium, and like Vibrio and Bacillus it has a wall."
+ },
+ {
+  "id": "bio-11-02-q010",
+  "section": "bio-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Thick beds of 'diatomaceous earth' are found where diatoms lived long ago, but no such beds are left by Euglena. Why?",
+  "options": [
+   "Diatom walls contain silica, which does not decay",
+   "Diatom cells contain more chlorophyll, which does not decay",
+   "Diatoms have a protein pellicle that turns to stone",
+   "Diatoms are multicellular and leave wood behind"
+  ],
+  "answer": 0,
+  "solution": "The two overlapping shells of a diatom contain silica, so they remain after the cell dies and pile up over a very long time. Euglena has no wall, only a flexible protein-rich pellicle, which decays."
+ },
+ {
+  "id": "bio-11-02-q011",
+  "section": "bio-11-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A mould on stale bread has a mycelium without cross walls. Its asexual spores form inside a sporangium. Which fungus could it be?",
+  "options": [
+   "Rhizopus",
+   "Aspergillus",
+   "Penicillium",
+   "Agaricus"
+  ],
+  "answer": 0,
+  "solution": "An aseptate, coenocytic mycelium with spores formed inside a sporangium is typical of phycomycetes such as Rhizopus. Aspergillus and Penicillium are septate and carry conidia on the outside of special hyphae. Agaricus is a septate basidiomycete."
+ },
+ {
+  "id": "bio-11-02-q012",
+  "section": "bio-11-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A fungus was placed in Deuteromycetes because only its conidia were known. Later it was seen to form four sexual spores on the outside of club-shaped cells. Where should it be placed now?",
+  "options": [
+   "Basidiomycetes",
+   "Ascomycetes",
+   "Phycomycetes",
+   "It should stay in Deuteromycetes"
+  ],
+  "answer": 0,
+  "solution": "Deuteromycetes is a group for fungi whose sexual stage is not known. Four spores borne outside a basidium are basidiospores, so the fungus belongs to Basidiomycetes. Ascospores form inside a sac, the ascus."
+ },
+ {
+  "id": "bio-11-02-q013",
+  "section": "bio-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The Venus fly trap catches and digests insects. Why is it still placed in Kingdom Plantae?",
+  "options": [
+   "Its cells have chloroplasts and cellulose walls",
+   "It is multicellular, and animals are not",
+   "It cannot carry out any chemical digestion",
+   "It lives on dead insects, as every plant can"
+  ],
+  "answer": 0,
+  "solution": "Insectivorous plants are only partly heterotrophic. They make their own sugar by photosynthesis, and their cells have the plant features: chloroplasts and cellulose walls. The insects mainly supply nitrogen."
+ },
+ {
+  "id": "bio-11-02-q014",
+  "section": "bio-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Plants show alternation of generations. Which event begins the gametophytic phase, and which begins the sporophytic phase?",
+  "options": [
+   "Meiosis begins the gametophytic, and fertilisation the sporophytic",
+   "Fertilisation begins the gametophytic, and meiosis the sporophytic",
+   "Mitosis begins the gametophytic, and meiosis the sporophytic",
+   "Fertilisation begins both phases"
+  ],
+  "answer": 0,
+  "solution": "Meiosis in the diploid sporophyte gives haploid spores, which grow into the gametophyte. Gametes from the gametophyte fuse, and the diploid zygote grows into the sporophyte. Mitosis keeps the chromosome number the same, so it cannot switch from one phase to the other."
+ },
+ {
+  "id": "bio-11-02-q015",
+  "section": "bio-11-02.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A multicellular organism could belong to Plantae or to Fungi. Which finding would settle that it is a plant?",
+  "options": [
+   "It has chlorophyll in chloroplasts",
+   "It has a cell wall around each cell",
+   "It has a true nucleus in each cell",
+   "It has mitochondria in its cells"
+  ],
+  "answer": 0,
+  "solution": "Both plants and fungi are eukaryotes, so both have a true nucleus, mitochondria and cell walls. Only plants have chlorophyll. The walls also differ: mainly cellulose in plants, chitin in fungi."
+ },
+ {
+  "id": "bio-11-02-q016",
+  "section": "bio-11-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A mushroom and an earthworm both live on dead leaves. How does the way they take in food differ?",
+  "options": [
+   "The earthworm swallows food and digests it inside its body; the mushroom absorbs dissolved food",
+   "The mushroom swallows food and digests it inside its body; the earthworm absorbs dissolved food",
+   "Both swallow solid food, but only the earthworm digests it",
+   "The earthworm makes its own food; the mushroom does not"
+  ],
+  "answer": 0,
+  "solution": "Animals are holozoic: they ingest food and digest it in an internal cavity. Fungi are absorptive: enzymes act outside the body and the soluble products are taken in. Neither can photosynthesise."
+ },
+ {
+  "id": "bio-11-02-q017",
+  "section": "bio-11-02.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which feature is true of all members of Kingdom Animalia but of no member of Kingdom Fungi?",
+  "options": [
+   "Their cells have no cell wall",
+   "They are heterotrophic",
+   "Their cells have a true nucleus",
+   "They can store food as glycogen"
+  ],
+  "answer": 0,
+  "solution": "Animal cells have only a cell membrane, while fungal cells have a wall containing chitin. Both kingdoms are eukaryotic and heterotrophic, and fungi, like animals, can store glycogen."
+ },
+ {
+  "id": "bio-11-02-q018",
+  "section": "bio-11-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A hawk eats only snakes and lizards. If all green plants in its area died, what would happen to the hawk in the long run?",
+  "options": [
+   "It would starve, because its food chain begins with plants",
+   "It would not be affected, because it eats only animals",
+   "It would switch to making its own food",
+   "It would live on the glycogen of its prey for ever"
+  ],
+  "answer": 0,
+  "solution": "Every animal depends on plants directly or indirectly. Insects and mice eat plants, reptiles eat them, and the hawk eats the reptiles. Without plants, each link of the chain fails in turn."
  }
 ]

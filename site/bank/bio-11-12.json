@@ -133,5 +133,185 @@
   ],
   "answer": 0,
   "solution": "Yeasts poison themselves to death when the alcohol concentration reaches about 13 per cent. Fermentation needs no oxygen, and glycolysis can go on without the Krebs' cycle as long as $\\ce{NAD+}$ is formed again."
+ },
+ {
+  "id": "bio-11-12-q010",
+  "section": "bio-11-12.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The trunk of a tree is very thick, yet it has no special organs for breathing. Why do its living cells not run short of oxygen?",
+  "options": [
+   "They lie in thin layers near the surface, and lenticels let air in",
+   "They get oxygen from the xylem, which carries it as gas from the leaves",
+   "They make their own oxygen by photosynthesis inside the wood",
+   "They do not respire, because all cells of a trunk are dead"
+  ],
+  "answer": 0,
+  "solution": "Most of the inner wood is dead and needs no oxygen. The living cells are inside and beneath the bark, close to the air, and lenticels in the bark allow gases to diffuse. Plant parts also respire more slowly than animals."
+ },
+ {
+  "id": "bio-11-12-q011",
+  "section": "bio-11-12.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In bright light the chloroplasts of a leaf release 50 units of $\\ce{O2}$ per hour, while its mitochondria use 8 units per hour. Assume that respiration is the same in the dark. What gas exchange with the air is measured (i) in light and (ii) in the dark?",
+  "options": [
+   "(i) 42 units of $\\ce{O2}$ given out, (ii) 8 units taken in",
+   "(i) 50 units of $\\ce{O2}$ given out, (ii) 8 units taken in",
+   "(i) 58 units of $\\ce{O2}$ given out, (ii) no exchange",
+   "(i) 42 units of $\\ce{O2}$ given out, (ii) no exchange"
+  ],
+  "answer": 0,
+  "solution": "Leaves respire all the time, in light as well as in the dark. In light part of the oxygen from photosynthesis is used at once by the mitochondria, so $50-8=42$ units leave the leaf. In the dark only respiration goes on and 8 units are taken in."
+ },
+ {
+  "id": "bio-11-12-q012",
+  "section": "bio-11-12.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Burning glucose and respiring it both give $\\ce{CO2}$ and water. What does a cell gain by breaking glucose down in many small steps?",
+  "options": [
+   "Some of the energy can be trapped as ATP",
+   "More total energy is released from each glucose molecule",
+   "No oxygen is needed at any stage",
+   "No heat is given out at any stage"
+  ],
+  "answer": 0,
+  "solution": "The total energy released depends only on the starting and end products, so it is the same. When it is released in small steps, some steps can be coupled to making ATP. Part of the energy still leaves as heat, and oxygen is still needed."
+ },
+ {
+  "id": "bio-11-12-q013",
+  "section": "bio-11-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Glycolysis gives a net gain of 2 ATP from glucose. If a cell extract is given fructose 1,6-bisphosphate instead of glucose, how many ATP are gained directly in glycolysis from each molecule as it changes to pyruvic acid?",
+  "options": [
+   "4 ATP",
+   "2 ATP",
+   "3 ATP",
+   "8 ATP"
+  ],
+  "answer": 0,
+  "solution": "Two ATP are used in changing glucose to fructose 1,6-bisphosphate: one at each phosphorylation. Starting from the bisphosphate, these are not spent. The later steps make 4 ATP, two from each triose, so the net gain is 4."
+ },
+ {
+  "id": "bio-11-12-q014",
+  "section": "bio-11-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Mature human red blood cells have no mitochondria. Which process can still give them ATP from glucose?",
+  "options": [
+   "Glycolysis, because it takes place in the cytoplasm",
+   "The Krebs' cycle, because it takes place in the cytoplasm",
+   "Electron transport, because it needs only haemoglobin",
+   "None, so these cells do not need ATP"
+  ],
+  "answer": 0,
+  "solution": "The enzymes of glycolysis are in the cytoplasm, and all living cells have them. The Krebs' cycle and electron transport need mitochondria. Red blood cells need ATP, for example for their ion pumps, and turn pyruvic acid to lactic acid."
+ },
+ {
+  "id": "bio-11-12-q015",
+  "section": "bio-11-12.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "All the $\\ce{NAD+}$ in a cell extract has been changed to NADH, and nothing turns it back. Glucose and ATP are then added. Which step of glycolysis is stopped directly?",
+  "options": [
+   "3-phosphoglyceraldehyde to 1,3-bisphosphoglyceric acid",
+   "Glucose to glucose 6-phosphate",
+   "Fructose 6-phosphate to fructose 1,6-bisphosphate",
+   "Phosphoenolpyruvate to pyruvic acid"
+  ],
+  "answer": 0,
+  "solution": "Only one step of glycolysis is an oxidation: two hydrogen atoms are removed from PGAL and given to $\\ce{NAD+}$. Without $\\ce{NAD+}$ it stops. The other steps listed use or make ATP, but none of them needs $\\ce{NAD+}$."
+ },
+ {
+  "id": "bio-11-12-q016",
+  "section": "bio-11-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "During a fast sprint, muscle cells change pyruvic acid to lactic acid, although this step makes no ATP. What do the cells gain from it?",
+  "options": [
+   "$\\ce{NAD+}$ is formed again, so glycolysis can go on",
+   "Oxygen is released for the mitochondria",
+   "$\\ce{CO2}$ is removed from the blood",
+   "Pyruvic acid is stored as an energy-rich fat"
+  ],
+  "answer": 0,
+  "solution": "Glycolysis needs $\\ce{NAD+}$. When oxygen is short, the mitochondria cannot reoxidise NADH fast enough. Passing its hydrogen to pyruvic acid gives lactic acid and $\\ce{NAD+}$, so glycolysis can keep making its 2 ATP per glucose."
+ },
+ {
+  "id": "bio-11-12-q017",
+  "section": "bio-11-12.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Take 3 ATP for each NADH and 2 ATP for each $\\ce{FADH2}$. How many ATP (counting GTP as ATP) are formed when one molecule of pyruvic acid is completely oxidised in a mitochondrion?",
+  "options": [
+   "15",
+   "12",
+   "30",
+   "38"
+  ],
+  "answer": 0,
+  "solution": "Pyruvic acid to acetyl CoA gives 1 NADH. One turn of the Krebs' cycle gives 3 NADH, 1 $\\ce{FADH2}$ and 1 GTP. So $4\\times3+1\\times2+1=15$. The figure 12 leaves out the first step, and 30 is for two pyruvic acids."
+ },
+ {
+  "id": "bio-11-12-q018",
+  "section": "bio-11-12.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The figure of 38 ATP for each glucose assumes that none of the intermediates is used for making other compounds. In a growing cell, acetyl CoA and acids of the Krebs' cycle are drawn off to make fats and amino acids. What follows?",
+  "options": [
+   "Fewer than 38 ATP are gained from each glucose",
+   "Exactly 38 ATP are still gained from each glucose",
+   "More than 38 ATP are gained, because fats hold more energy",
+   "No ATP is gained, because the cycle stops completely"
+  ],
+  "answer": 0,
+  "solution": "Every carbon compound that is taken out of the pathway is not oxidised, so its NADH and $\\ce{FADH2}$ are never formed. The balance sheet is a theoretical maximum. The pathway goes on, but with a smaller gain."
+ },
+ {
+  "id": "bio-11-12-q019",
+  "section": "bio-11-12.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The net gain of 38 ATP for each glucose assumes 3 ATP for every NADH. In some cells, electrons from the NADH made in glycolysis are handed over to FAD in the mitochondria, and each pair gives only 2 ATP. What is the net gain then?",
+  "options": [
+   "36",
+   "34",
+   "37",
+   "28"
+  ],
+  "answer": 0,
+  "solution": "Glycolysis makes 2 NADH for each glucose. Each now gives 2 ATP instead of 3, a loss of 1 each. So the net gain is $38-2=36$. The other 8 NADH are made inside the mitochondria and are not affected."
+ },
+ {
+  "id": "bio-11-12-q020",
+  "section": "bio-11-12.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Germinating seeds take in 50 mL of $\\ce{O2}$ and give out 35 mL of $\\ce{CO2}$ in the same time. Which substance are they mainly respiring?",
+  "options": [
+   "Fat",
+   "Starch",
+   "Sucrose",
+   "Organic acids"
+  ],
+  "answer": 0,
+  "solution": "RQ $=\\dfrac{35}{50}=0.7$, which is typical of fats. They contain little oxygen, so more must be taken in. Carbohydrates such as starch and sucrose give 1, and organic acids give more than 1."
+ },
+ {
+  "id": "bio-11-12-q021",
+  "section": "bio-11-12.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Yeast in a sugar solution first takes in 20 mL of $\\ce{O2}$ and gives out 20 mL of $\\ce{CO2}$ per minute. Later it takes in 5 mL of $\\ce{O2}$ and gives out 25 mL of $\\ce{CO2}$ per minute. How does the RQ change, and what does this show?",
+  "options": [
+   "It rises from 1 to 5; part of the sugar is now being fermented",
+   "It rises from 1 to 5; the yeast is now respiring only fats",
+   "It falls from 1 to 0.2; part of the sugar is now being fermented",
+   "It stays at 1; the yeast respires sugar throughout"
+  ],
+  "answer": 0,
+  "solution": "RQ is $\\ce{CO2}$ given out divided by $\\ce{O2}$ taken in: $\\tfrac{20}{20}=1$, then $\\tfrac{25}{5}=5$. Alcoholic fermentation gives $\\ce{CO2}$ without using $\\ce{O2}$, so it raises the RQ far above 1. Fats would lower it to about 0.7."
  }
 ]

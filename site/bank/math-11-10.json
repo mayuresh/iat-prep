@@ -133,5 +133,95 @@
   ],
   "answer": 0,
   "solution": "$x^2+(y-1)^2=\\dfrac{(y-4)^2}4$ simplifies to $4x^2+3y^2=12$, an ellipse. Putting $y=0$ gives $x^2=3$, so $x=\\pm\\sqrt3$."
+ },
+ {
+  "id": "math-11-10-q010",
+  "section": "math-11-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Every line on the surface of a double cone makes an angle of $40^\\circ$ with the axis. A plane that does not pass through the vertex makes an angle of $65^\\circ$ with the axis. In which curve does it cut the cone?",
+  "options": [
+   "An ellipse",
+   "A parabola",
+   "A hyperbola",
+   "A circle"
+  ],
+  "answer": 0,
+  "solution": "Compare the angle $\\beta=65^\\circ$ of the plane with the angle $\\alpha=40^\\circ$ of the cone. When $\\alpha<\\beta<90^\\circ$, the plane cuts right across one half of the cone in a closed curve, an ellipse. It is a circle only when $\\beta=90^\\circ$."
+ },
+ {
+  "id": "math-11-10-q011",
+  "section": "math-11-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Every line on the surface of a double cone makes an angle of $35^\\circ$ with the axis. A plane that does not pass through the vertex makes an angle $\\beta$ with the axis, and it cuts both halves (nappes) of the cone. Which value of $\\beta$ is possible?",
+  "options": [
+   "$20^\\circ$",
+   "$35^\\circ$",
+   "$50^\\circ$",
+   "$90^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "The plane meets both nappes only when it is steeper than the sides of the cone, that is $\\beta<35^\\circ$. The curve is then a hyperbola, with one branch on each nappe. $35^\\circ$ gives a parabola, $50^\\circ$ an ellipse and $90^\\circ$ a circle, each on one nappe only."
+ },
+ {
+  "id": "math-11-10-q012",
+  "section": "math-11-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Every line on the surface of a double cone makes an angle of $50^\\circ$ with the axis. A plane passes through the vertex and makes an angle of $30^\\circ$ with the axis. What does the plane have in common with the cone?",
+  "options": [
+   "A pair of intersecting lines",
+   "One point",
+   "One straight line",
+   "A hyperbola"
+  ],
+  "answer": 0,
+  "solution": "The plane goes through the vertex, so the section is a special (degenerate) one. Since $30^\\circ<50^\\circ$, the plane passes inside the cone and cuts its surface along two lines that meet at the vertex. If the angle were $50^\\circ$ it would touch the cone along one line, and if it were more, it would meet the cone at the vertex only."
+ },
+ {
+  "id": "math-11-10-q013",
+  "section": "math-11-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$A$ is $(-3,0)$ and $B$ is $(3,0)$. A point $P$ moves so that $PA+PB=10$. What is the largest possible area of triangle $PAB$?",
+  "options": [
+   "12",
+   "15",
+   "24",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "$P$ moves on an ellipse with foci $A$ and $B$. $2a=10$ and $c=3$, so $a=5$ and $b=\\sqrt{25-9}=4$. The base $AB$ is 6, and the greatest height is $b=4$, at the end of the minor axis. The area is $\\dfrac12\\times6\\times4=12$."
+ },
+ {
+  "id": "math-11-10-q014",
+  "section": "math-11-10.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which points are the foci of the hyperbola $\\dfrac{y^2}9-\\dfrac{x^2}{16}=1$?",
+  "options": [
+   "$(0,\\pm5)$",
+   "$(\\pm5,0)$",
+   "$(0,\\pm\\sqrt7)$",
+   "$(0,\\pm4)$"
+  ],
+  "answer": 0,
+  "solution": "The $y^2$ term is positive, so the transverse axis and the foci are on the y-axis. Here $a^2=9$, $b^2=16$ and $c^2=a^2+b^2=25$, so the foci are $(0,\\pm5)$. ($c^2=a^2-b^2$ is for the ellipse, not the hyperbola.)"
+ },
+ {
+  "id": "math-11-10-q015",
+  "section": "math-11-10.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A hyperbola has foci $(\\pm6,0)$ and eccentricity 2. What is the length of its latus rectum?",
+  "options": [
+   "18",
+   "9",
+   "$6\\sqrt3$",
+   "54"
+  ],
+  "answer": 0,
+  "solution": "$c=6$ and $e=\\dfrac ca=2$, so $a=3$ and $b^2=c^2-a^2=27$. The latus rectum is $\\dfrac{2b^2}a=\\dfrac{54}3=18$. (9 is only half of it, and $6\\sqrt3$ is the conjugate axis $2b$.)"
  }
 ]

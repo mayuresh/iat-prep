@@ -103,5 +103,125 @@
   ],
   "answer": 0,
   "solution": "The derivative has lower degree than $f$, so $f$ must have degree 2 with leading coefficient 1. Let $f(x)=x^2+bx+c$. Then $f(x)-f'(x)=x^2+(b-2)x+(c-b)$, which gives $b=2$ and $c=2$. So $f(3)=9+6+2=17$."
+ },
+ {
+  "id": "math-11-12-q008",
+  "section": "math-11-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A stone falls $5t^2$ metres in the first $t$ seconds. Its average velocity between $t=1$ and $t=4$ is equal to its velocity at which instant?",
+  "options": [
+   "$t=2.5$ s",
+   "$t=2$ s",
+   "$t=3$ s",
+   "$t=1.5$ s"
+  ],
+  "answer": 0,
+  "solution": "The average velocity is $\\dfrac{5\\cdot4^2-5\\cdot1^2}{4-1}=\\dfrac{75}3=25$ m/s. The velocity at time $t$ is the limit of $\\dfrac{5(t+h)^2-5t^2}h=10t+5h$ as $h\\to0$, which is $10t$. So $10t=25$ and $t=2.5$ s."
+ },
+ {
+  "id": "math-11-12-q009",
+  "section": "math-11-12.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The average velocity of a car was measured over shorter and shorter intervals ending or starting at $t=3$ s:\nfrom 2.9 s to 3 s: 17.7 m/s\nfrom 2.99 s to 3 s: 17.97 m/s\nfrom 3 s to 3.01 s: 18.03 m/s\nfrom 3 s to 3.1 s: 18.3 m/s\nWhich value do these measurements suggest for the velocity at $t=3$ s?",
+  "options": [
+   "18 m/s",
+   "17.97 m/s",
+   "18.03 m/s",
+   "18.3 m/s"
+  ],
+  "answer": 0,
+  "solution": "The velocity at an instant is the value that the average velocities approach as the interval shrinks to zero. From the left they rise ($17.7,\\ 17.97,\\ldots$) and from the right they fall ($18.3,\\ 18.03,\\ldots$), both towards 18. The numbers 17.97 and 18.03 are still averages over intervals of 0.01 s."
+ },
+ {
+  "id": "math-11-12-q010",
+  "section": "math-11-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$P(1,1)$ and $Q(1+h,\\,(1+h)^3)$ are two points on the curve $y=x^3$, with $h\\ne0$. What is the slope of the line $PQ$?",
+  "options": [
+   "$3+3h+h^2$",
+   "$3$",
+   "$3h+3h^2+h^3$",
+   "$3+h^2$"
+  ],
+  "answer": 0,
+  "solution": "Slope $=\\dfrac{(1+h)^3-1}{(1+h)-1}=\\dfrac{3h+3h^2+h^3}h=3+3h+h^2$. As $h\\to0$, $Q$ moves towards $P$ and this approaches 3, which is the slope of the tangent at $P$, that is, the derivative at $x=1$. The line $PQ$ itself does not have slope 3 in general."
+ },
+ {
+  "id": "math-11-12-q011",
+  "section": "math-11-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$f(x)=kx+1$ for $x<2$, $f(2)=7$, and $f(x)=x^2-k$ for $x>2$. For which value of $k$ does $\\displaystyle\\lim_{x\\to2}f(x)$ exist?",
+  "options": [
+   "$1$",
+   "$3$",
+   "$-3$",
+   "No value of $k$"
+  ],
+  "answer": 0,
+  "solution": "The left limit is $2k+1$ and the right limit is $4-k$. They must be equal: $2k+1=4-k$, so $k=1$ and the limit is 3. The value $f(2)=7$ does not matter, because a limit depends only on values near 2, not at 2. ($k=3$ comes from making the left limit equal to $f(2)$.)"
+ },
+ {
+  "id": "math-11-12-q012",
+  "section": "math-11-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{1+3x}-\\sqrt{1-x}}x$?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "Multiply the top and bottom by $\\sqrt{1+3x}+\\sqrt{1-x}$. The top becomes $(1+3x)-(1-x)=4x$, so the expression is $\\dfrac4{\\sqrt{1+3x}+\\sqrt{1-x}}$. As $x\\to0$ this tends to $\\dfrac4{1+1}=2$."
+ },
+ {
+  "id": "math-11-12-q013",
+  "section": "math-11-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$x^\\circ$ means $x$ degrees. What is $\\displaystyle\\lim_{x\\to0}\\frac{\\sin x^\\circ}x$?",
+  "options": [
+   "$\\dfrac\\pi{180}$",
+   "$1$",
+   "$\\dfrac{180}\\pi$",
+   "$0$"
+  ],
+  "answer": 0,
+  "solution": "The result $\\displaystyle\\lim_{\\theta\\to0}\\frac{\\sin\\theta}\\theta=1$ is true only when $\\theta$ is in radians. Here $x^\\circ=\\dfrac{\\pi x}{180}$ radians, so $\\dfrac{\\sin x^\\circ}x=\\dfrac\\pi{180}\\cdot\\dfrac{\\sin(\\pi x/180)}{\\pi x/180}\\to\\dfrac\\pi{180}$."
+ },
+ {
+  "id": "math-11-12-q014",
+  "section": "math-11-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\lim_{x\\to\\pi}\\frac{\\sin x}{\\pi^2-x^2}$?",
+  "options": [
+   "$\\dfrac1{2\\pi}$",
+   "$-\\dfrac1{2\\pi}$",
+   "$1$",
+   "$\\dfrac1\\pi$"
+  ],
+  "answer": 0,
+  "solution": "Put $t=\\pi-x$, so $t\\to0$. Then $\\sin x=\\sin(\\pi-t)=\\sin t$ and $\\pi^2-x^2=(\\pi-x)(\\pi+x)=t(2\\pi-t)$. The limit is $\\displaystyle\\lim_{t\\to0}\\frac{\\sin t}t\\cdot\\frac1{2\\pi-t}=\\frac1{2\\pi}$."
+ },
+ {
+  "id": "math-11-12-q015",
+  "section": "math-11-12.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\lim_{x\\to e}\\frac{\\log_ex-1}{x-e}$?",
+  "options": [
+   "$\\dfrac1e$",
+   "$1$",
+   "$e$",
+   "$0$"
+  ],
+  "answer": 0,
+  "solution": "Put $x=e+h$. Then $\\log_ex-1=\\log_e(e+h)-\\log_ee=\\log_e\\left(1+\\dfrac he\\right)$. So the expression is $\\dfrac1e\\cdot\\dfrac{\\log_e(1+h/e)}{h/e}$, and since $\\displaystyle\\lim_{t\\to0}\\frac{\\log_e(1+t)}t=1$, the limit is $\\dfrac1e$."
  }
 ]

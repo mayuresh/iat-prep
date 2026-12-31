@@ -1198,5 +1198,7 @@ q("12-13.5", 3, "Box I has 2 white and 3 black balls. Box II has 4 white and 1 b
   num(chance(_moves, lambda o: o[0] == "W", lambda o: o[1] == "W"), 5 / 11, 2 / 5, 1 / 3, 11 / 15), covers="2026-15")
 
 
+bank.load_more("maths")
+
 if __name__ == "__main__":
     sys.exit(bank.main())

@@ -103,5 +103,305 @@
   ],
   "answer": 0,
   "solution": "Its 90 divisions cover $100^\\circ\\text{C}$. The reading is $59-5=54$ divisions above the ice point, so the true temperature is $\\dfrac{54}{90}\\times100=60^\\circ\\text{C}$."
+ },
+ {
+  "id": "phy-11-10-q008",
+  "section": "phy-11-10.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A $1\\ \\text{kg}$ iron ball at $60^\\circ\\text{C}$ is put in contact with a $10\\ \\text{kg}$ iron block at $40^\\circ\\text{C}$. Which way does heat flow, and why?",
+  "options": [
+   "From the ball to the block, because the ball is at the higher temperature",
+   "From the block to the ball, because the block has more internal energy",
+   "There is no flow, because both are made of iron",
+   "From the block to the ball, because the block has the larger mass"
+  ],
+  "answer": 0,
+  "solution": "The direction of heat flow depends only on temperature: from the hotter body to the colder one. The larger block may contain more internal energy in all, but this does not decide the direction. The flow stops when the temperatures are equal."
+ },
+ {
+  "id": "phy-11-10-q009",
+  "section": "phy-11-10.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which of these is the body warmed by a transfer of heat to it?",
+  "options": [
+   "A cold spoon becomes warm in a cup of hot tea",
+   "Your hands become warm when you rub them together",
+   "The air in a bicycle pump becomes warm when it is compressed quickly",
+   "A nail becomes warm when it is hammered"
+  ],
+  "answer": 0,
+  "solution": "Heat is energy that passes from one body to another because of a difference in temperature. This happens between the tea and the spoon. In the other three cases the temperature rises because work is done on the body: against friction, by the piston, or by the hammer."
+ },
+ {
+  "id": "phy-11-10-q010",
+  "section": "phy-11-10.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A cup of tea at $80^\\circ\\text{C}$ and a glass of water at $5^\\circ\\text{C}$ stand on a table in a large room at $30^\\circ\\text{C}$. What happens in the next few hours?",
+  "options": [
+   "The tea gives heat to the room, the water takes heat from it, and both reach $30^\\circ\\text{C}$",
+   "Both give heat to the room, and both reach a temperature below $30^\\circ\\text{C}$",
+   "The tea gives heat to the room, but the water stays at $5^\\circ\\text{C}$",
+   "Both reach the average of their temperatures, $42.5^\\circ\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "Each body exchanges heat with its surroundings until the temperatures are equal. The tea is hotter than the room, so it loses heat. The water is colder, so it gains heat. The room is so large that its own temperature hardly changes, and both end at $30^\\circ\\text{C}$."
+ },
+ {
+  "id": "phy-11-10-q011",
+  "section": "phy-11-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At what temperature do a Celsius thermometer and a Fahrenheit thermometer show the same number?",
+  "options": [
+   "$-40\\ ^\\circ$",
+   "$0\\ ^\\circ$",
+   "$32\\ ^\\circ$",
+   "$-32\\ ^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "The scales are related by $\\dfrac{t_F-32}{180}=\\dfrac{t_C}{100}$. Put $t_F=t_C=t$: $100t-3200=180t$, so $t=-40^\\circ$."
+ },
+ {
+  "id": "phy-11-10-q012",
+  "section": "phy-11-10.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "During a day the temperature rises by $15\\ ^\\circ\\text{C}$. What is this rise on the Fahrenheit scale?",
+  "options": [
+   "$27\\ ^\\circ\\text{F}$",
+   "$59\\ ^\\circ\\text{F}$",
+   "$15\\ ^\\circ\\text{F}$",
+   "$8.3\\ ^\\circ\\text{F}$"
+  ],
+  "answer": 0,
+  "solution": "The interval between the ice point and the steam point is 100 degrees on the Celsius scale and 180 on the Fahrenheit scale. A rise of $15\\ ^\\circ\\text{C}$ is $15\\times\\dfrac{180}{100}=27\\ ^\\circ\\text{F}$. For a difference in temperature, 32 is not added; $59\\ ^\\circ\\text{F}$ is the reading that corresponds to $15\\ ^\\circ\\text{C}$."
+ },
+ {
+  "id": "phy-11-10-q013",
+  "section": "phy-11-10.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The pressure in a constant-volume gas thermometer is $6.0\\times10^4\\ \\text{Pa}$ when its bulb is in melting ice (273 K). In a warm liquid the pressure is $7.5\\times10^4\\ \\text{Pa}$. What is the temperature of the liquid, to the nearest kelvin?",
+  "options": [
+   "$341\\ \\text{K}$",
+   "$218\\ \\text{K}$",
+   "$288\\ \\text{K}$",
+   "$298\\ \\text{K}$"
+  ],
+  "answer": 0,
+  "solution": "At constant volume, the pressure of a gas is proportional to its absolute temperature: $T=273\\times\\dfrac{7.5}{6.0}=341\\ \\text{K}$, which is $68^\\circ\\text{C}$."
+ },
+ {
+  "id": "phy-11-10-q014",
+  "section": "phy-11-10.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two accurate liquid-in-glass thermometers with different liquids can differ slightly at some temperatures between the fixed points. Constant-volume thermometers with different gases at low density agree with each other. Why?",
+  "options": [
+   "All gases at low density expand with temperature in the same way, but liquids do not",
+   "Gases have no mass, so they do not affect the reading",
+   "The volume of a gas does not depend on temperature, but the volume of a liquid does",
+   "Gas thermometers are not affected by the pressure of the gas"
+  ],
+  "answer": 0,
+  "solution": "Different liquids expand in slightly different ways between the ice point and the steam point. All low-density gases follow the same relation, $PV=\\mu RT$. So the reading does not depend on which gas is used, and gas thermometers are a good basis for the absolute scale."
+ },
+ {
+  "id": "phy-11-10-q015",
+  "section": "phy-11-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A fixed amount of an ideal gas has volume $V$ at $27^\\circ\\text{C}$. It is heated to $127^\\circ\\text{C}$ and its pressure is doubled. What is its new volume?",
+  "options": [
+   "$\\dfrac{2V}3$",
+   "$\\dfrac{8V}3$",
+   "$\\dfrac{3V}8$",
+   "$2.35V$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{PV}T$ is constant. The absolute temperatures are $300\\ \\text{K}$ and $400\\ \\text{K}$, so $V'=V\\times\\dfrac{400}{300}\\times\\dfrac12=\\dfrac{2V}3$. Celsius values must not be used in the gas equation; they would give $2.35V$."
+ },
+ {
+  "id": "phy-11-10-q016",
+  "section": "phy-11-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A steel rod is held between two rigid walls so that it cannot expand. It has no stress at $20^\\circ\\text{C}$. What is the stress in it at $45^\\circ\\text{C}$? (Coefficient of linear expansion $=1.2\\times10^{-5}\\ \\text{K}^{-1}$, Young's modulus $=2.0\\times10^{11}\\ \\text{Pa}$.)",
+  "options": [
+   "$6.0\\times10^{7}\\ \\text{Pa}$",
+   "$1.1\\times10^{8}\\ \\text{Pa}$",
+   "$2.4\\times10^{6}\\ \\text{Pa}$",
+   "$3.0\\times10^{8}\\ \\text{Pa}$"
+  ],
+  "answer": 0,
+  "solution": "The walls stop a fractional expansion of $\\alpha\\Delta T=1.2\\times10^{-5}\\times25=3.0\\times10^{-4}$, so the rod has a compressive strain of this size. The stress is $Y\\times$ strain $=2.0\\times10^{11}\\times3.0\\times10^{-4}=6.0\\times10^7\\ \\text{Pa}$. The length of the rod does not matter."
+ },
+ {
+  "id": "phy-11-10-q017",
+  "section": "phy-11-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A strong flask is filled to the brim with water at $4^\\circ\\text{C}$. Ignore the change in the volume of the flask itself. What happens if the flask is warmed to $10^\\circ\\text{C}$, and what happens if instead it is cooled to $1^\\circ\\text{C}$?",
+  "options": [
+   "Water overflows in both cases",
+   "Water overflows on warming, and the level falls on cooling",
+   "The level falls on warming, and water overflows on cooling",
+   "The level falls in both cases"
+  ],
+  "answer": 0,
+  "solution": "Water has its greatest density at $4^\\circ\\text{C}$, so a given mass has its least volume there. Whether it is warmed or cooled from $4^\\circ\\text{C}$, it expands and overflows. This is why lakes freeze from the top: water colder than $4^\\circ\\text{C}$ is less dense and stays at the surface."
+ },
+ {
+  "id": "phy-11-10-q018",
+  "section": "phy-11-10.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A heater of power $200\\ \\text{W}$ warms $0.50\\ \\text{kg}$ of a liquid from $25^\\circ\\text{C}$ to $45^\\circ\\text{C}$ in $100\\ \\text{s}$. Heat losses and the heat capacity of the container are negligible. What is the specific heat capacity of the liquid?",
+  "options": [
+   "$2000\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$",
+   "$1000\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$",
+   "$500\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$",
+   "$889\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The heat supplied is $200\\times100=2.0\\times10^4\\ \\text{J}$. $s=\\dfrac{\\Delta Q}{m\\Delta T}=\\dfrac{2.0\\times10^4}{0.50\\times20}=2000\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$. The rise in temperature is $20\\ \\text{K}$; the final temperature itself is not used."
+ },
+ {
+  "id": "phy-11-10-q019",
+  "section": "phy-11-10.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which property of water makes it a good coolant for a car engine, and also makes the sea warm up more slowly than the land?",
+  "options": [
+   "Its high specific heat capacity",
+   "Its low density compared with metals",
+   "Its large latent heat of fusion",
+   "Its low viscosity"
+  ],
+  "answer": 0,
+  "solution": "Water has a very high specific heat capacity, about 4200 J for each kilogram and kelvin. So a given mass of water can take in a lot of heat with only a small rise in temperature. The latent heat of fusion matters only when ice melts."
+ },
+ {
+  "id": "phy-11-10-q020",
+  "section": "phy-11-10.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The specific heat capacity of copper is $390\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$ and its molar mass is $64\\ \\text{g mol}^{-1}$. How much heat is needed to raise the temperature of $2$ moles of copper by $10\\ \\text{K}$, to the nearest joule?",
+  "options": [
+   "$499\\ \\text{J}$",
+   "$250\\ \\text{J}$",
+   "$7800\\ \\text{J}$",
+   "$61\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "The mass is $2\\times0.064=0.128\\ \\text{kg}$. $\\Delta Q=ms\\Delta T=0.128\\times390\\times10=499\\ \\text{J}$. In terms of moles, the molar specific heat capacity is $0.064\\times390=25\\ \\text{J mol}^{-1}\\,\\text{K}^{-1}$."
+ },
+ {
+  "id": "phy-11-10-q021",
+  "section": "phy-11-10.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $0.50\\ \\text{kg}$ piece of metal at $100^\\circ\\text{C}$ is dropped into $0.30\\ \\text{kg}$ of water at $20^\\circ\\text{C}$ in a calorimeter of heat capacity $140\\ \\text{J K}^{-1}$. The final temperature is $30^\\circ\\text{C}$. No heat is lost. What is the specific heat capacity of the metal? (For water it is $4200\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$.)",
+  "options": [
+   "$400\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$",
+   "$360\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$",
+   "$280\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$",
+   "$800\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Heat lost by the metal = heat gained by the water and the calorimeter. $0.50\\times s\\times70=(0.30\\times4200+140)\\times10=14000$, so $s=400\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$. Leaving out the calorimeter would give 360."
+ },
+ {
+  "id": "phy-11-10-q022",
+  "section": "phy-11-10.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Three liquids A, B and C are at $12^\\circ\\text{C}$, $20^\\circ\\text{C}$ and $28^\\circ\\text{C}$. Equal masses of A and B mixed together reach $16^\\circ\\text{C}$. Equal masses of B and C mixed together reach $23^\\circ\\text{C}$. What temperature do equal masses of A and C reach? (No heat is lost and there are no reactions.)",
+  "options": [
+   "$18\\ ^\\circ\\text{C}$",
+   "$20\\ ^\\circ\\text{C}$",
+   "$19.5\\ ^\\circ\\text{C}$",
+   "$22\\ ^\\circ\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "A and B: $s_A(16-12)=s_B(20-16)$, so $s_A=s_B$. B and C: $s_B(23-20)=s_C(28-23)$, so $s_C=\\dfrac35s_B$. A and C: $s_A(T-12)=\\dfrac35s_A(28-T)$, so $5T-60=84-3T$ and $T=18^\\circ\\text{C}$."
+ },
+ {
+  "id": "phy-11-10-q023",
+  "section": "phy-11-10.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Ice at $0^\\circ\\text{C}$ is heated by a heater of constant power. It melts, and the water then warms to $100^\\circ\\text{C}$. What is the ratio of the time taken for melting to the time taken for warming the water? (Latent heat of fusion $=80\\ \\text{cal g}^{-1}$, specific heat capacity of water $=1\\ \\text{cal g}^{-1}\\,^\\circ\\text{C}^{-1}$. No heat is lost.)",
+  "options": [
+   "$4:5$",
+   "$5:4$",
+   "$1:1$",
+   "$1:80$"
+  ],
+  "answer": 0,
+  "solution": "For each gram, melting needs $80\\ \\text{cal}$ and warming needs $1\\times100=100\\ \\text{cal}$. At constant power the times are in the same ratio: $80:100=4:5$. While the ice melts the temperature stays at $0^\\circ\\text{C}$, although heat is being supplied all the time."
+ },
+ {
+  "id": "phy-11-10-q024",
+  "section": "phy-11-10.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Why does food take longer to cook in an open pan of boiling water high in the mountains than at sea level?",
+  "options": [
+   "The air pressure is lower, so water boils at a lower temperature",
+   "The air pressure is lower, so water boils at a higher temperature",
+   "The air is colder, so the water never boils",
+   "The latent heat of vaporisation of water is zero at high altitude"
+  ],
+  "answer": 0,
+  "solution": "Water boils at the temperature at which its vapour pressure equals the pressure of the air above it. In the mountains this pressure is lower, so water boils below $100^\\circ\\text{C}$ and cannot get hotter than this in an open pan. A pressure cooker does the opposite: it raises the pressure and so the boiling point."
+ },
+ {
+  "id": "phy-11-10-q025",
+  "section": "phy-11-10.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "On a sunny afternoon at the coast, a breeze usually blows from the sea towards the land. What is the cause?",
+  "options": [
+   "The land becomes hotter than the sea, the air above it rises, and cooler air from the sea takes its place",
+   "The sea becomes hotter than the land, the air above it rises, and pushes air towards the land",
+   "Heat is conducted through the air from the sea to the land and carries the air with it",
+   "Radiation from the Sun pushes the air towards the land"
+  ],
+  "answer": 0,
+  "solution": "This is natural convection. The land has a smaller specific heat capacity than water, so it warms up faster in sunlight. The air above it expands, becomes less dense and rises. Cooler, denser air from above the sea flows in. Conduction and radiation transfer heat without moving air as a whole."
+ },
+ {
+  "id": "phy-11-10-q026",
+  "section": "phy-11-10.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A body in a room at $20^\\circ\\text{C}$ cools according to Newton's law of cooling. At $80^\\circ\\text{C}$ it cools at $3.0\\ ^\\circ\\text{C}$ per minute. At what rate does it cool when its temperature is $50^\\circ\\text{C}$?",
+  "options": [
+   "$1.5\\ ^\\circ\\text{C min}^{-1}$",
+   "$1.9\\ ^\\circ\\text{C min}^{-1}$",
+   "$3.0\\ ^\\circ\\text{C min}^{-1}$",
+   "$0.75\\ ^\\circ\\text{C min}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The rate of cooling is proportional to the difference from the surroundings. This is $60\\ ^\\circ\\text{C}$ at first and $30\\ ^\\circ\\text{C}$ later, so the rate falls to half: $1.5\\ ^\\circ\\text{C}$ per minute. Using the ratio of the temperatures, $\\dfrac{50}{80}$, would be wrong."
+ },
+ {
+  "id": "phy-11-10-q027",
+  "section": "phy-11-10.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a room at $20^\\circ\\text{C}$, a pan of soup cools from $62^\\circ\\text{C}$ to $58^\\circ\\text{C}$ in 4 minutes. About how long does it take to cool from $42^\\circ\\text{C}$ to $38^\\circ\\text{C}$?",
+  "options": [
+   "$8\\ \\text{minutes}$",
+   "$4\\ \\text{minutes}$",
+   "$6\\ \\text{minutes}$",
+   "$16\\ \\text{minutes}$"
+  ],
+  "answer": 0,
+  "solution": "The average temperature is $60^\\circ\\text{C}$ in the first case, $40\\ ^\\circ\\text{C}$ above the room. In the second it is $40^\\circ\\text{C}$, only $20\\ ^\\circ\\text{C}$ above the room. The rate is half as large, so the same fall of $4\\ ^\\circ\\text{C}$ takes about twice as long: 8 minutes."
  }
 ]

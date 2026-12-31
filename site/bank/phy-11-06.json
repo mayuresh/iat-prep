@@ -118,5 +118,380 @@
   ],
   "answer": 0,
   "solution": "There is no external torque, so $L=I\\omega$ is conserved. The kinetic energy is $\\dfrac{L^2}{2I}$, so it becomes 3 times as large. The extra energy comes from the work she does pulling her arms in."
+ },
+ {
+  "id": "phy-11-06-q009",
+  "section": "phy-11-06.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Particles of $1\\ \\text{kg}$, $2\\ \\text{kg}$ and $3\\ \\text{kg}$ are at the points $(0,0)$, $(3,0)$ and $(0,4)$, with distances in metres. Where is their centre of mass?",
+  "options": [
+   "$(1,\\ 2)$",
+   "$(1,\\ 1.33)$",
+   "$(2,\\ 1)$",
+   "$(1.5,\\ 2)$"
+  ],
+  "answer": 0,
+  "solution": "$X=\\dfrac{1\\times0+2\\times3+3\\times0}{6}=1\\ \\text{m}$ and $Y=\\dfrac{3\\times4}{6}=2\\ \\text{m}$. The point $(1,1.33)$ is the centroid, which would be right only for equal masses."
+ },
+ {
+  "id": "phy-11-06-q010",
+  "section": "phy-11-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A uniform wire of length $2L$ is bent at its midpoint into an L shape with two perpendicular arms of length $L$. How far from the corner is its centre of mass?",
+  "options": [
+   "$\\dfrac{L}{2\\sqrt2}$",
+   "$\\dfrac{L}{\\sqrt2}$",
+   "$\\dfrac L4$",
+   "$\\dfrac L2$"
+  ],
+  "answer": 0,
+  "solution": "Replace each arm by a particle at its middle, at $\\left(\\dfrac L2,0\\right)$ and $\\left(0,\\dfrac L2\\right)$. The centre of mass is halfway between them, at $\\left(\\dfrac L4,\\dfrac L4\\right)$. Its distance from the corner is $\\dfrac{\\sqrt2L}4=\\dfrac{L}{2\\sqrt2}$. This point is not on the wire at all."
+ },
+ {
+  "id": "phy-11-06-q011",
+  "section": "phy-11-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A shell is fired over level ground and would land at a distance $R$ from the gun. At its highest point it breaks into two equal pieces. One piece loses all its velocity and falls straight down. Where does the other piece land? (Ignore air resistance.)",
+  "options": [
+   "At $\\dfrac{3R}2$ from the gun",
+   "At $R$ from the gun",
+   "At $2R$ from the gun",
+   "At $\\dfrac{5R}4$ from the gun"
+  ],
+  "answer": 0,
+  "solution": "The explosion involves only internal forces, so the centre of mass still lands at $R$. The first piece lands at $\\dfrac R2$. For equal masses $\\dfrac12\\left(\\dfrac R2+x\\right)=R$, so $x=\\dfrac{3R}2$. Both pieces reach the ground together, because neither has a vertical velocity at the top."
+ },
+ {
+  "id": "phy-11-06-q012",
+  "section": "phy-11-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two blocks of $2\\ \\text{kg}$ and $3\\ \\text{kg}$ on a frictionless table are joined by a light spring. A constant horizontal force of $10\\ \\text{N}$ pulls the $3\\ \\text{kg}$ block away from the other. What is the acceleration of the centre of mass of the two blocks while the spring is stretching?",
+  "options": [
+   "$2.0\\ \\text{m s}^{-2}$",
+   "$3.3\\ \\text{m s}^{-2}$",
+   "$5.0\\ \\text{m s}^{-2}$",
+   "$0\\ \\text{m s}^{-2}$"
+  ],
+  "answer": 0,
+  "solution": "The spring forces are internal and cancel in pairs. The centre of mass moves as if the whole mass were there and the external force acted on it: $\\dfrac{10}{2+3}=2.0\\ \\text{m s}^{-2}$. This holds at every moment, even though each block has a changing acceleration."
+ },
+ {
+  "id": "phy-11-06-q013",
+  "section": "phy-11-06.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A $3\\ \\text{kg}$ particle moves at $4\\ \\text{m s}^{-1}$ along the x-axis and a $4\\ \\text{kg}$ particle moves at $4\\ \\text{m s}^{-1}$ along the y-axis. What is the magnitude of the total momentum of the system?",
+  "options": [
+   "$20\\ \\text{kg m s}^{-1}$",
+   "$28\\ \\text{kg m s}^{-1}$",
+   "$4\\ \\text{kg m s}^{-1}$",
+   "$14\\ \\text{kg m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The momenta are vectors: $12\\hat i$ and $16\\hat j$. The total is $12\\hat i+16\\hat j$, with magnitude $\\sqrt{12^2+16^2}=20\\ \\text{kg m s}^{-1}$."
+ },
+ {
+  "id": "phy-11-06-q014",
+  "section": "phy-11-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A body moving through empty space, far from any other body, breaks into several pieces because of an explosion inside it. Which of these changes?",
+  "options": [
+   "The total kinetic energy of the pieces",
+   "The total linear momentum of the pieces",
+   "The velocity of the centre of mass",
+   "The path of the centre of mass"
+  ],
+  "answer": 0,
+  "solution": "There is no external force, so the total momentum $M\\vec V$ stays constant. The centre of mass keeps its velocity and its straight path. The kinetic energy increases, because chemical energy released in the explosion becomes kinetic energy of the pieces."
+ },
+ {
+  "id": "phy-11-06-q015",
+  "section": "phy-11-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two particles attract each other and are released from rest. No other force acts on them. At some moment one moves at $6\\ \\text{m s}^{-1}$ and the other at $2\\ \\text{m s}^{-1}$. What is the speed of their centre of mass at this moment?",
+  "options": [
+   "$0\\ \\text{m s}^{-1}$",
+   "$4\\ \\text{m s}^{-1}$",
+   "$3\\ \\text{m s}^{-1}$",
+   "$8\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The attraction is an internal force, so the total momentum stays at its starting value, zero. $M\\vec V=\\vec P=0$, so the centre of mass stays at rest. The masses must be in the ratio $1:3$, so that the two momenta are equal and opposite."
+ },
+ {
+  "id": "phy-11-06-q016",
+  "section": "phy-11-06.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$\\vec A=2\\hat i+\\hat j$ and $\\vec B=\\hat i-3\\hat j$. What is $\\vec A\\times\\vec B$?",
+  "options": [
+   "$-7\\hat k$",
+   "$7\\hat k$",
+   "$-5\\hat k$",
+   "$-\\hat k$"
+  ],
+  "answer": 0,
+  "solution": "$\\hat i\\times\\hat j=\\hat k$, $\\hat j\\times\\hat i=-\\hat k$ and $\\hat i\\times\\hat i=\\hat j\\times\\hat j=0$. So $\\vec A\\times\\vec B=2(-3)\\hat k-(1)(1)\\hat k=-7\\hat k$. The value $-1$ is the scalar product."
+ },
+ {
+  "id": "phy-11-06-q017",
+  "section": "phy-11-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two adjacent sides of a parallelogram are $\\hat i+2\\hat j+2\\hat k$ and $2\\hat i+\\hat j-2\\hat k$, with lengths in metres. What is its area?",
+  "options": [
+   "$9\\ \\text{m}^2$",
+   "$0\\ \\text{m}^2$",
+   "$4.5\\ \\text{m}^2$",
+   "$6\\ \\text{m}^2$"
+  ],
+  "answer": 0,
+  "solution": "The area is $|\\vec A\\times\\vec B|$. Here $\\vec A\\times\\vec B=-6\\hat i+6\\hat j-3\\hat k$, with magnitude $\\sqrt{36+36+9}=9$. Check: $\\vec A\\cdot\\vec B=2+2-4=0$, so this is a square of side 3."
+ },
+ {
+  "id": "phy-11-06-q018",
+  "section": "phy-11-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For two non-zero vectors, $|\\vec A\\times\\vec B|=\\sqrt3\\,(\\vec A\\cdot\\vec B)$. What is the angle between them?",
+  "options": [
+   "$60^\\circ$",
+   "$30^\\circ$",
+   "$45^\\circ$",
+   "$120^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "$AB\\sin\\theta=\\sqrt3AB\\cos\\theta$, so $\\tan\\theta=\\sqrt3$ and $\\theta=60^\\circ$. At $120^\\circ$ the scalar product would be negative, but the magnitude on the left cannot be."
+ },
+ {
+  "id": "phy-11-06-q019",
+  "section": "phy-11-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A rigid body turns about the z-axis with angular velocity $3\\hat k\\ \\text{rad s}^{-1}$. What is the velocity of the point of the body at $\\vec r=(2\\hat i+4\\hat j)\\ \\text{m}$?",
+  "options": [
+   "$(-12\\hat i+6\\hat j)\\ \\text{m s}^{-1}$",
+   "$(12\\hat i-6\\hat j)\\ \\text{m s}^{-1}$",
+   "$(6\\hat i+12\\hat j)\\ \\text{m s}^{-1}$",
+   "$(6\\hat i-12\\hat j)\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$\\vec v=\\vec\\omega\\times\\vec r=3\\hat k\\times(2\\hat i+4\\hat j)=6\\hat j-12\\hat i$. The velocity is at right angles to $\\vec r$. $6\\hat i+12\\hat j$ is along $\\vec r$, which is impossible for a body that turns about this axis."
+ },
+ {
+  "id": "phy-11-06-q020",
+  "section": "phy-11-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The minute hand of a clock is 1.5 times as long as the hour hand. What is the ratio of the speed of the tip of the minute hand to that of the hour hand?",
+  "options": [
+   "18",
+   "12",
+   "8",
+   "90"
+  ],
+  "answer": 0,
+  "solution": "The minute hand turns once in 1 hour and the hour hand once in 12 hours, so the ratio of angular speeds is 12. With $v=\\omega r$, the ratio of speeds is $12\\times1.5=18$."
+ },
+ {
+  "id": "phy-11-06-q021",
+  "section": "phy-11-06.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A door is being opened. Its handle is $80\\ \\text{cm}$ from the line of the hinges, and a nail in the door is $20\\ \\text{cm}$ from this line. How do the motions of the handle and the nail compare at any moment?",
+  "options": [
+   "They have the same angular velocity, and the handle has 4 times the speed",
+   "They have the same speed, and the nail has 4 times the angular velocity",
+   "They have the same angular velocity and the same speed",
+   "The handle has 4 times the angular velocity and 4 times the speed"
+  ],
+  "answer": 0,
+  "solution": "In a rigid body that turns about a fixed axis, every point turns through the same angle in the same time. So the angular velocity is the same for the whole door. The linear speed $v=\\omega r$ is proportional to the distance from the axis: $80:20=4:1$."
+ },
+ {
+  "id": "phy-11-06-q022",
+  "section": "phy-11-06.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A force $\\vec F=(4\\hat i-\\hat j)\\ \\text{N}$ acts at the point $\\vec r=(\\hat i+2\\hat j)\\ \\text{m}$. What is its torque about the origin?",
+  "options": [
+   "$-9\\hat k\\ \\text{N m}$",
+   "$9\\hat k\\ \\text{N m}$",
+   "$7\\hat k\\ \\text{N m}$",
+   "$2\\hat k\\ \\text{N m}$"
+  ],
+  "answer": 0,
+  "solution": "$\\vec\\tau=\\vec r\\times\\vec F=[(1)(-1)-(2)(4)]\\hat k=-9\\hat k\\ \\text{N m}$. The order matters: $\\vec F\\times\\vec r$ would give $+9\\hat k$."
+ },
+ {
+  "id": "phy-11-06-q023",
+  "section": "phy-11-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $2\\ \\text{kg}$ particle moves at a constant $3\\ \\text{m s}^{-1}$ along the line $y=4\\ \\text{m}$ in the x-y plane. What happens to the magnitude of its angular momentum about the origin as it moves?",
+  "options": [
+   "It stays constant at $24\\ \\text{kg m}^2\\,\\text{s}^{-1}$",
+   "It stays constant at zero, because the path is straight",
+   "It increases, because the distance from the origin increases",
+   "It decreases, because the angle between $\\vec r$ and $\\vec p$ changes"
+  ],
+  "answer": 0,
+  "solution": "$L=rp\\sin\\theta$, and $r\\sin\\theta$ is the perpendicular distance from the origin to the line, always $4\\ \\text{m}$. So $L=4\\times2\\times3=24\\ \\text{kg m}^2\\,\\text{s}^{-1}$ at all times. This fits $\\vec\\tau=\\dfrac{d\\vec L}{dt}$, since no force acts on the particle. A particle need not move in a circle to have angular momentum."
+ },
+ {
+  "id": "phy-11-06-q024",
+  "section": "phy-11-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A uniform metre scale balances at the $40\\ \\text{cm}$ mark when a mass of $50\\ \\text{g}$ is hung at the $10\\ \\text{cm}$ mark. What is the mass of the scale?",
+  "options": [
+   "$150\\ \\text{g}$",
+   "$75\\ \\text{g}$",
+   "$50\\ \\text{g}$",
+   "$37.5\\ \\text{g}$"
+  ],
+  "answer": 0,
+  "solution": "The weight of the uniform scale acts at its centre, the $50\\ \\text{cm}$ mark, $10\\ \\text{cm}$ from the support. The $50\\ \\text{g}$ mass is $30\\ \\text{cm}$ from the support on the other side. Equal moments: $50\\times30=m\\times10$, so $m=150\\ \\text{g}$."
+ },
+ {
+  "id": "phy-11-06-q025",
+  "section": "phy-11-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A uniform plank $4\\ \\text{m}$ long and of mass $20\\ \\text{kg}$ rests on supports at its two ends. A $60\\ \\text{kg}$ person stands $1\\ \\text{m}$ from the left end. What force does the left support exert on the plank? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$550\\ \\text{N}$",
+   "$250\\ \\text{N}$",
+   "$400\\ \\text{N}$",
+   "$450\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "Take moments about the right end. The left support acts $4\\ \\text{m}$ away, the person $3\\ \\text{m}$ away and the centre of the plank $2\\ \\text{m}$ away. $N\\times4=600\\times3+200\\times2=2200$, so $N=550\\ \\text{N}$. The right support carries the other $250\\ \\text{N}$."
+ },
+ {
+  "id": "phy-11-06-q026",
+  "section": "phy-11-06.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A uniform disc and a thin ring have the same mass and the same moment of inertia, each about the axis through its centre and perpendicular to its plane. What is the ratio of the radius of the disc to the radius of the ring?",
+  "options": [
+   "$\\sqrt2:1$",
+   "$1:1$",
+   "$2:1$",
+   "$1:\\sqrt2$"
+  ],
+  "answer": 0,
+  "solution": "For the disc $I=\\dfrac12MR_d^2$, and for the ring $I=MR_r^2$. Setting them equal gives $R_d^2=2R_r^2$, so the ratio is $\\sqrt2:1$. The disc must be larger because much of its mass is close to the axis."
+ },
+ {
+  "id": "phy-11-06-q027",
+  "section": "phy-11-06.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Three particles, each of mass $m$, are at the corners of an equilateral triangle of side $a$. What is the moment of inertia of the system about an axis through one corner, perpendicular to the plane of the triangle?",
+  "options": [
+   "$2ma^2$",
+   "$3ma^2$",
+   "$ma^2$",
+   "$\\dfrac32ma^2$"
+  ],
+  "answer": 0,
+  "solution": "$I=\\sum m_ir_i^2$, where $r_i$ is the distance from the axis. The particle on the axis contributes nothing. The other two are at distance $a$, so $I=ma^2+ma^2=2ma^2$."
+ },
+ {
+  "id": "phy-11-06-q028",
+  "section": "phy-11-06.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A thin uniform rod of length $L$ turns about an axis through its centre, perpendicular to its length. What is its radius of gyration about this axis?",
+  "options": [
+   "$\\dfrac{L}{2\\sqrt3}$",
+   "$\\dfrac{L}{\\sqrt3}$",
+   "$\\dfrac L4$",
+   "$\\dfrac L{12}$"
+  ],
+  "answer": 0,
+  "solution": "$I=\\dfrac{ML^2}{12}=Mk^2$, so $k=\\dfrac{L}{\\sqrt{12}}=\\dfrac{L}{2\\sqrt3}$. It is the distance from the axis at which a single particle of mass $M$ would have the same moment of inertia. It is not the average distance of the mass from the axis, which is $\\dfrac L4$."
+ },
+ {
+  "id": "phy-11-06-q029",
+  "section": "phy-11-06.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A wheel turning at $6\\ \\text{rad s}^{-1}$ is given a constant angular acceleration of $2\\ \\text{rad s}^{-2}$. What is its angular speed after it has turned through $40\\ \\text{rad}$?",
+  "options": [
+   "$14\\ \\text{rad s}^{-1}$",
+   "$12.6\\ \\text{rad s}^{-1}$",
+   "$86\\ \\text{rad s}^{-1}$",
+   "$11\\ \\text{rad s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The equations have the same form as for motion in a straight line: $\\omega^2=\\omega_0^2+2\\alpha\\theta=36+2\\times2\\times40=196$, so $\\omega=14\\ \\text{rad s}^{-1}$."
+ },
+ {
+  "id": "phy-11-06-q030",
+  "section": "phy-11-06.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A fan turning at 600 revolutions per minute is switched off. It slows down uniformly and stops in $20\\ \\text{s}$. How many revolutions does it make while it is slowing down?",
+  "options": [
+   "$100$",
+   "$200$",
+   "$628$",
+   "$6000$"
+  ],
+  "answer": 0,
+  "solution": "The average rate is half the initial rate: $300$ revolutions per minute, which is 5 per second. In $20\\ \\text{s}$ it makes $5\\times20=100$ revolutions. ($628$ is the angle in radians.)"
+ },
+ {
+  "id": "phy-11-06-q031",
+  "section": "phy-11-06.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A wheel starts from rest with a constant angular acceleration of $4\\ \\text{rad s}^{-2}$. Through what angle does it turn during the third second, that is, from $t=2\\ \\text{s}$ to $t=3\\ \\text{s}$?",
+  "options": [
+   "$10\\ \\text{rad}$",
+   "$18\\ \\text{rad}$",
+   "$12\\ \\text{rad}$",
+   "$4\\ \\text{rad}$"
+  ],
+  "answer": 0,
+  "solution": "$\\theta=\\dfrac12\\alpha t^2=2t^2$. The angle turned in the third second is $2(3^2-2^2)=10\\ \\text{rad}$. $18\\ \\text{rad}$ is the total angle in $3\\ \\text{s}$."
+ },
+ {
+  "id": "phy-11-06-q032",
+  "section": "phy-11-06.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A flywheel with moment of inertia $2\\ \\text{kg m}^2$ is at rest. A constant torque of $10\\ \\text{N m}$ acts on it for $4\\ \\text{s}$. How much work does the torque do in this time?",
+  "options": [
+   "$400\\ \\text{J}$",
+   "$40\\ \\text{J}$",
+   "$800\\ \\text{J}$",
+   "$200\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "$\\alpha=\\dfrac\\tau I=5\\ \\text{rad s}^{-2}$, so after $4\\ \\text{s}$, $\\omega=20\\ \\text{rad s}^{-1}$. The work done equals the rotational kinetic energy, $\\dfrac12I\\omega^2=\\dfrac12\\times2\\times20^2=400\\ \\text{J}$. The product of torque and time, $40$, is the angular momentum, not the work."
+ },
+ {
+  "id": "phy-11-06-q033",
+  "section": "phy-11-06.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A turntable with moment of inertia $0.6\\ \\text{kg m}^2$ turns freely about a vertical axis at 40 revolutions per minute. A disc that is not turning, with moment of inertia $0.2\\ \\text{kg m}^2$, is dropped gently on it so that both have the same axis. At what rate do they turn together, in revolutions per minute?",
+  "options": [
+   "$30$",
+   "$34.6$",
+   "$40$",
+   "$13.3$"
+  ],
+  "answer": 0,
+  "solution": "The friction between them is internal and there is no external torque about the axis, so angular momentum is conserved: $0.6\\times40=(0.6+0.2)N$, and $N=30$. Kinetic energy is not conserved, because friction acts until both turn at the same rate. (Assuming that it is conserved would give 34.6.)"
  }
 ]

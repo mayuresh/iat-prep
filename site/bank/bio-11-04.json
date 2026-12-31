@@ -118,5 +118,35 @@
   ],
   "answer": 0,
   "solution": "Segmentation, jointed appendages and an open circulatory system together identify arthropods. Annelids are segmented but have closed circulation. Molluscs are unsegmented. Chordates have closed circulation."
+ },
+ {
+  "id": "bio-11-04-q009",
+  "section": "bio-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which list puts the animals in order from the simplest to the most complex level of body organisation?",
+  "options": [
+   "Sponge, jelly fish, flatworm, earthworm",
+   "Jelly fish, sponge, flatworm, earthworm",
+   "Sponge, flatworm, jelly fish, earthworm",
+   "Sponge, jelly fish, earthworm, flatworm"
+  ],
+  "answer": 0,
+  "solution": "Sponges have only loose groups of cells (cellular level). Jelly fish have tissues. Flatworms have organs. In the earthworm, organs work together as organ systems."
+ },
+ {
+  "id": "bio-11-04-q010",
+  "section": "bio-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A section of the body wall of Hydra shows an outer layer, a jelly-like middle layer and an inner layer. A student calls Hydra triploblastic. What is wrong with this?",
+  "options": [
+   "The middle layer is mesoglea, which is not a germ layer",
+   "The outer layer is mesoderm, so there are only two layers",
+   "The inner layer is a coelom and not a tissue",
+   "Only animals with a notochord can be triploblastic"
+  ],
+  "answer": 0,
+  "solution": "Triploblastic animals have a third germ layer, the mesoderm, between ectoderm and endoderm. In Hydra the material between these two is mesoglea, an undifferentiated layer, so Hydra is diploblastic. Many triploblastic animals, such as earthworms, have no notochord."
  }
 ]

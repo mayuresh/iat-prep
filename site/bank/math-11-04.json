@@ -196,5 +196,80 @@
   ],
   "answer": 0,
   "solution": "$z^n=\\cos n\\theta+i\\sin n\\theta$, so the powers repeat only if some $n\\theta$ with $n\\ne0$ is a whole number of turns $2k\\pi$. That needs $\\theta$ to be a rational multiple of $\\pi$. For $\\dfrac{7\\pi}9$ the powers repeat after $n=18$. Note that $\\dfrac{22}7$ is only close to $\\pi$, not equal to it."
+ },
+ {
+  "id": "math-11-04-q014",
+  "section": "math-11-04.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$x$ and $y$ are real numbers with $(x+2y)+(2x-y)i=4+3i$. What is $x^2+y^2$?",
+  "options": [
+   "5",
+   "3",
+   "25",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "Two complex numbers are equal only if their real parts are equal and their imaginary parts are equal: $x+2y=4$ and $2x-y=3$. So $x=2$, $y=1$ and $x^2+y^2=5$."
+ },
+ {
+  "id": "math-11-04-q015",
+  "section": "math-11-04.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Let $z=7-\\sqrt{-9}$. Which statement is TRUE?",
+  "options": [
+   "$\\operatorname{Re}z=7$ and $\\operatorname{Im}z=-3$",
+   "$\\operatorname{Re}z=7$ and $\\operatorname{Im}z=-3i$",
+   "$\\operatorname{Re}z=7$ and $\\operatorname{Im}z=3$",
+   "$\\operatorname{Re}z=10$ and $\\operatorname{Im}z=0$"
+  ],
+  "answer": 0,
+  "solution": "$\\sqrt{-9}=3i$, so $z=7-3i=7+(-3)i$. In $a+ib$, the imaginary part is the real number $b$, without the $i$. Here $b=-3$."
+ },
+ {
+  "id": "math-11-04-q016",
+  "section": "math-11-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For which real values of $k$ is $(k^2-5k+6)+(k^2-4)i$ a real number different from 0?",
+  "options": [
+   "$k=-2$ only",
+   "$k=2$ only",
+   "$k=2$ or $k=-2$",
+   "$k=3$ only"
+  ],
+  "answer": 0,
+  "solution": "The number is real when its imaginary part is 0: $k^2-4=0$, so $k=\\pm2$. At $k=2$ the real part $4-10+6$ is also 0, so the number is 0. At $k=-2$ it is $4+10+6=20$. ($k=3$ makes the real part 0, not the imaginary part.)"
+ },
+ {
+  "id": "math-11-04-q017",
+  "section": "math-11-04.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the value of $\\sqrt{-4}\\times\\sqrt{-9}$?",
+  "options": [
+   "$-6$",
+   "$6$",
+   "$6i$",
+   "$-6i$"
+  ],
+  "answer": 0,
+  "solution": "$\\sqrt{-4}=2i$ and $\\sqrt{-9}=3i$, so the product is $6i^2=-6$. The rule $\\sqrt a\\,\\sqrt b=\\sqrt{ab}$ cannot be used when both $a$ and $b$ are negative. It would wrongly give $\\sqrt{36}=6$."
+ },
+ {
+  "id": "math-11-04-q018",
+  "section": "math-11-04.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The point $P$ represents $-\\sqrt3+i$ in the Argand plane, and $O$ is the origin. What angle does $OP$ make with the positive real axis, measured anticlockwise?",
+  "options": [
+   "$\\dfrac{5\\pi}6$",
+   "$\\dfrac{2\\pi}3$",
+   "$\\dfrac\\pi6$",
+   "$\\dfrac{11\\pi}6$"
+  ],
+  "answer": 0,
+  "solution": "$P=(-\\sqrt3,1)$ is in the second quadrant. $r=\\sqrt{3+1}=2$, so $\\cos\\theta=-\\dfrac{\\sqrt3}2$ and $\\sin\\theta=\\dfrac12$, which gives $\\theta=\\pi-\\dfrac\\pi6=\\dfrac{5\\pi}6$. From $\\tan\\theta=-\\dfrac1{\\sqrt3}$ alone we could wrongly choose $\\dfrac{11\\pi}6$, which is in the fourth quadrant."
  }
 ]

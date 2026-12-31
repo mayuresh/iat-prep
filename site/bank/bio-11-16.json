@@ -133,5 +133,230 @@
   ],
   "answer": 0,
   "solution": "Without enough insulin action, blood glucose rises too high for the tubules to take it all back, and fats are broken down to ketone bodies. In diabetes insipidus the urine is plentiful and dilute but has no glucose."
+ },
+ {
+  "id": "bio-11-16-q010",
+  "section": "bio-11-16.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A thin slice is cut entirely from the medulla of a human kidney. Which structure will NOT be found in it?",
+  "options": [
+   "A glomerulus",
+   "A collecting duct",
+   "A loop of Henle",
+   "The vasa recta"
+  ],
+  "answer": 0,
+  "solution": "Malpighian corpuscles (glomerulus with Bowman's capsule) and the convoluted tubules lie in the cortex. The loops of Henle, the vasa recta beside them and the collecting ducts run through the medulla."
+ },
+ {
+  "id": "bio-11-16-q011",
+  "section": "bio-11-16.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A drop of filtrate has just entered Bowman's capsule. Which path does it follow until it leaves the kidney?",
+  "options": [
+   "Proximal tubule, loop of Henle, distal tubule, collecting duct, renal pelvis",
+   "Distal tubule, loop of Henle, proximal tubule, collecting duct, renal pelvis",
+   "Proximal tubule, collecting duct, loop of Henle, distal tubule, renal pelvis",
+   "Loop of Henle, proximal tubule, distal tubule, renal pelvis, collecting duct"
+  ],
+  "answer": 0,
+  "solution": "The proximal tubule is the part nearest to the capsule and the distal tubule the part farthest along. The distal tubules of many nephrons open into one collecting duct, which leads to the renal pelvis and then the ureter."
+ },
+ {
+  "id": "bio-11-16-q012",
+  "section": "bio-11-16.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A patient's urine contains a large amount of albumin, a plasma protein. Which part of the kidney is most likely damaged?",
+  "options": [
+   "The filtering layers of the glomerulus",
+   "The cells of the collecting duct",
+   "The descending limb of the loop of Henle",
+   "The wall of the renal pelvis"
+  ],
+  "answer": 0,
+  "solution": "Healthy filtration layers let through almost everything in plasma except proteins. Protein in the urine shows that these layers have become leaky. The later parts of the tubule receive the filtrate only after this step."
+ },
+ {
+  "id": "bio-11-16-q013",
+  "section": "bio-11-16.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Filtrate is sampled at three points: P, the start of the descending limb; Q, the bend of a long loop of Henle; R, the top of the ascending limb. Where is it most concentrated, and why?",
+  "options": [
+   "At Q, because water leaves the descending limb",
+   "At R, because salt is pumped into the ascending limb",
+   "At P, because the proximal tubule removes only water",
+   "At R, because water leaves the ascending limb"
+  ],
+  "answer": 0,
+  "solution": "The descending limb lets water out but hardly any electrolytes, so the filtrate becomes more concentrated down to the bend. The ascending limb does not let water out but allows salts to leave, so the filtrate becomes dilute again by R."
+ },
+ {
+  "id": "bio-11-16-q014",
+  "section": "bio-11-16.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A drug stops the transport of NaCl out of the ascending limb of the loop of Henle. What happens to the urine?",
+  "options": [
+   "Its volume rises and it becomes dilute",
+   "Its volume rises and it becomes more concentrated",
+   "Its volume falls and it becomes more concentrated",
+   "Its volume falls and it becomes dilute"
+  ],
+  "answer": 0,
+  "solution": "NaCl from the ascending limb makes the medulla concentrated. Without it the gradient is lost, so water is no longer drawn out of the collecting duct. More water stays in the urine, which is plentiful and dilute. Some drugs used to increase urine flow act in this way."
+ },
+ {
+  "id": "bio-11-16-q015",
+  "section": "bio-11-16.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The vasa recta form a U-shaped loop beside the loop of Henle. Suppose that blood instead entered at the cortex, ran straight down through the medulla and left at its inner end. What would be the main effect?",
+  "options": [
+   "Blood would carry salt away and the gradient in the medulla would weaken",
+   "Blood would bring more salt and the gradient in the medulla would increase",
+   "The glomerulus would no longer filter blood",
+   "Glucose would no longer be reabsorbed"
+  ],
+  "answer": 0,
+  "solution": "In the U-shaped vessel, blood picks up NaCl on its way down and gives it back on its way up. If it left at the inner end, the salt picked up would be carried away. The gradient would be washed out, and the urine could not be concentrated."
+ },
+ {
+  "id": "bio-11-16-q016",
+  "section": "bio-11-16.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A large volume of saline is run into a patient's vein, and the atria of the heart are stretched. The heart releases a hormone in response. What does this hormone do?",
+  "options": [
+   "It widens blood vessels and lowers the blood pressure",
+   "It narrows blood vessels and raises the blood pressure",
+   "It makes the adrenal cortex release more aldosterone",
+   "It makes the hypothalamus release more ADH"
+  ],
+  "answer": 0,
+  "solution": "Extra blood flow to the atria releases atrial natriuretic factor (ANF). It dilates the vessels and lowers the pressure, so it acts as a check on the renin-angiotensin mechanism. More aldosterone or ADH would keep back even more fluid."
+ },
+ {
+  "id": "bio-11-16-q017",
+  "section": "bio-11-16.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The sensory nerves from the wall of the urinary bladder stop working, but the kidneys and the motor nerves are healthy. What is the most likely result?",
+  "options": [
+   "The bladder fills, but the person feels no urge to empty it",
+   "The kidneys stop forming urine as the bladder fills",
+   "The bladder contracts all the time and stays empty",
+   "The urine becomes rich in glucose"
+  ],
+  "answer": 0,
+  "solution": "Stretch receptors in the bladder wall tell the CNS that it is filling. If these signals do not arrive, the reflex is not started and no urge is felt, so the bladder becomes overfull. Urine formation in the kidneys does not depend on this reflex."
+ },
+ {
+  "id": "bio-11-16-q018",
+  "section": "bio-11-16.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which two actions take place together when urine is passed?",
+  "options": [
+   "The bladder muscle contracts and the urethral sphincter relaxes",
+   "The bladder muscle relaxes and the urethral sphincter contracts",
+   "Both the bladder muscle and the urethral sphincter contract",
+   "Both the bladder muscle and the urethral sphincter relax"
+  ],
+  "answer": 0,
+  "solution": "Motor messages from the CNS make the smooth muscle of the bladder contract, which pushes the urine out. At the same time the sphincter guarding the urethra must relax to open the way. While the bladder is filling, the opposite holds."
+ },
+ {
+  "id": "bio-11-16-q019",
+  "section": "bio-11-16.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Both kidneys of a patient have stopped working. Which waste product is still removed from the body at nearly the normal rate?",
+  "options": [
+   "$\\ce{CO2}$",
+   "Urea",
+   "Creatinine",
+   "Extra $\\ce{K+}$"
+  ],
+  "answer": 0,
+  "solution": "The lungs remove about 200 mL of $\\ce{CO2}$ every minute and do not depend on the kidneys. Urea, creatinine and extra potassium ions leave mainly in the urine, so they collect in the blood."
+ },
+ {
+  "id": "bio-11-16-q020",
+  "section": "bio-11-16.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A stone blocks the bile duct. The patient's skin turns yellow and the faeces become pale. What explains both changes?",
+  "options": [
+   "Bilirubin cannot leave the liver in bile, so it collects in the blood",
+   "Bilirubin is lost in the bile faster than it is made",
+   "Urea cannot leave the liver in bile, so it collects in the skin",
+   "Sebum cannot leave the skin, so it turns yellow"
+  ],
+  "answer": 0,
+  "solution": "The liver excretes bilirubin, a yellow product of haemoglobin breakdown, in bile, and it then passes out with the faeces. With the duct blocked, less of it reaches the intestine, so the faeces are pale, and its level in the blood rises. Urea leaves by the kidneys."
+ },
+ {
+  "id": "bio-11-16-q021",
+  "section": "bio-11-16.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Sweat contains NaCl, a little urea and lactic acid. What is the main function of sweating?",
+  "options": [
+   "To cool the surface of the body",
+   "To remove most of the urea made by the body",
+   "To make a waxy, oily cover for the skin",
+   "To raise the amount of salt in the blood"
+  ],
+  "answer": 0,
+  "solution": "When sweat evaporates, it takes heat from the skin. The small amounts of waste it removes are only a side benefit; most urea leaves in the urine. The oily cover of the skin comes from sebaceous glands."
+ },
+ {
+  "id": "bio-11-16-q022",
+  "section": "bio-11-16.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In an artificial kidney, blood flows through a tube of porous cellophane placed in a dialysing fluid. How should this fluid compare with normal plasma?",
+  "options": [
+   "Same glucose and salts, but no urea",
+   "Same urea, but no glucose or salts",
+   "Pure water with no dissolved substances",
+   "Same glucose, salts and urea"
+  ],
+  "answer": 0,
+  "solution": "Substances cross the cellophane by diffusion, from high to low concentration. With no urea in the fluid, urea leaves the blood. Equal glucose and salts on both sides means that these useful substances are not lost. In pure water they would be lost too."
+ },
+ {
+  "id": "bio-11-16-q023",
+  "section": "bio-11-16.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "During haemodialysis, heparin is added to the blood before it enters the machine, and anti-heparin before it returns to the body. Why are both needed?",
+  "options": [
+   "Heparin stops clotting in the tubes, and anti-heparin allows normal clotting again in the body",
+   "Heparin breaks down urea in the tubes, and anti-heparin removes the products",
+   "Heparin starts clotting in the tubes, and anti-heparin dissolves the clots",
+   "Heparin kills germs in the tubes, and anti-heparin restores the white blood cells"
+  ],
+  "answer": 0,
+  "solution": "Blood tends to clot when it touches a foreign surface, which would block the machine; heparin is an anticoagulant and prevents this. If it stayed active in the body, the patient could bleed dangerously from a small wound, so its effect is cancelled."
+ },
+ {
+  "id": "bio-11-16-q024",
+  "section": "bio-11-16.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Match each term (P to R) with its meaning (i to iii).\nP. Uremia\nQ. Renal calculi\nR. Glomerulonephritis\n(i) Inflammation of the filtering tufts of the kidney\n(ii) Build-up of urea in the blood\n(iii) Hard masses of crystallised salts in the kidney",
+  "options": [
+   "P-(ii), Q-(iii), R-(i)",
+   "P-(iii), Q-(ii), R-(i)",
+   "P-(ii), Q-(i), R-(iii)",
+   "P-(i), Q-(iii), R-(ii)"
+  ],
+  "answer": 0,
+  "solution": "The names help: '-emia' refers to blood, a calculus is a stone, and '-itis' means inflammation. Kidney stones are often made of oxalates. Uremia is the result when failing kidneys no longer remove urea."
  }
 ]

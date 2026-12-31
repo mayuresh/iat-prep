@@ -16,9 +16,13 @@ covers      past-paper questions this is a variation of, e.g. "2023-4 2025-11" (
 figure      (path under site/, alt text)
 fixed       True keeps the option order
 
+Questions added later live in tools/more_<subject>_<class>.py, each with a function add(q).
+`--check --only 11` checks the original questions plus the class 11 additions.
+
 Ids come from the position within a chapter, and saved results refer to them:
 add questions at the end of a chapter, and never reorder or delete.
 """
+import importlib
 import json
 import re
 import sys
@@ -28,6 +32,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TEXT = Path(tempfile.gettempdir()) / "iat-ncert-text"
+# Opening sections that teach nothing testable. site/js/topic-map.js has the same rule.
+PREAMBLE = re.compile(r"(General )?Introduction|What do we Know\?")
+PER_TOPIC = 3  # different right answers needed to complete a topic (site/js/readiness.js)
 PAST = {f"{year}-{n}" for year in range(2020, 2027) for n in range(1, 16)}
 
 
@@ -54,7 +61,6 @@ class Bank:
         self.stems = set()
         self.quoted = 0
         self.texts = {}
-        self.sections = {}  # past question -> section of its first variation
 
     def q(self, section, difficulty, stem, options, solution, check, extra=None, covers="", figure=None, fixed=False):
         chapter = f"{self.subject}-{section.split('.')[0]}"
@@ -89,8 +95,24 @@ class Bank:
             if ref not in PAST:
                 bad(f"unknown past question {ref}")
             self.covered.add(ref)
-            self.sections.setdefault(ref, item["section"])
         items.append({**item, "options": options, "answer": 0, "solution": solution})
+
+    def load_more(self, name):
+        only_class = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
+        if only_class and "--check" not in sys.argv:
+            sys.exit("--only works with --check, because the JSON needs every question")
+        for cls in ("11", "12"):
+            module = f"more_{name}_{cls}"
+            if only_class in (None, cls) and (ROOT / "tools" / f"{module}.py").exists():
+                importlib.import_module(module).add(self.q)
+
+    def short_topics(self):
+        """{section id: questions missing} for counted topics; extra-topic questions do not count."""
+        have = {}
+        for item in (i for items in self.items.values() for i in items if "extraTopic" not in i):
+            have[item["section"]] = have.get(item["section"], 0) + 1
+        return {s["id"]: PER_TOPIC - have.get(s["id"], 0) for c in self.chapters.values() for s in c["sections"]
+                if s["inSyllabus"] and not PREAMBLE.fullmatch(s["title"]) and have.get(s["id"], 0) < PER_TOPIC}
 
     def chapter_text(self, chapter):
         file = self.chapters[f"{self.subject}-{chapter}"]["ncertFile"]
@@ -106,6 +128,9 @@ class Bank:
               f"{total - self.quoted} calculated, {self.quoted} from NCERT text")
         print("chapters without questions:", ", ".join(sorted(set(self.chapters) - set(self.items))) or "none")
         print(f"past questions without a variation ({len(missing)}):", " ".join(missing) or "none")
+        short = {t: n for t, n in self.short_topics().items() if "--only" not in sys.argv or f"-{sys.argv[sys.argv.index('--only') + 1]}-" in t}
+        print(f"topics short of {PER_TOPIC} questions ({len(short)}, {sum(short.values())} missing):",
+              " ".join(f"{t}(+{n})" for t, n in short.items()) or "none")
         if self.problems:
             print(f"{len(self.problems)} problem(s), nothing written:", *self.problems, sep="\n  ")
             return 1

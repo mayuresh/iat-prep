@@ -130,5 +130,425 @@
   ],
   "answer": 0,
   "solution": "$\\varepsilon=I(R+r)$: $1.0(2+r)=0.5(5+r)$, so $r=1\\ \\Omega$ and $\\varepsilon=3.0\\ \\text{V}$. The terminal voltages $2.0\\ \\text{V}$ and $2.5\\ \\text{V}$ are smaller than the emf because of the drop across $r$."
+ },
+ {
+  "id": "phy-12-03-q009",
+  "section": "phy-12-03.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The current in a wire is $i=3t^2$, with $i$ in amperes and $t$ in seconds. How much charge passes through a cross-section of the wire between $t=1\\ \\text{s}$ and $t=3\\ \\text{s}$?",
+  "options": [
+   "$26\\ \\text{C}$",
+   "$24\\ \\text{C}$",
+   "$12\\ \\text{C}$",
+   "$30\\ \\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "Current is the rate of flow of charge, so $q=\\displaystyle\\int_1^3 3t^2\\,dt=3^3-1^3=26\\ \\text{C}$. Multiplying the average of the first and last currents, $15\\ \\text{A}$, by $2\\ \\text{s}$ gives $30\\ \\text{C}$. That is wrong, because the current does not rise evenly."
+ },
+ {
+  "id": "phy-12-03-q010",
+  "section": "phy-12-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a salt solution, $2\\times10^{16}$ positive ions pass to the right through a cross-section each second, and $3\\times10^{16}$ negative ions pass to the left. Each ion has a charge of size $1.6\\times10^{-19}\\ \\text{C}$. What is the electric current?",
+  "options": [
+   "$8\\ \\text{mA}$ to the right",
+   "$1.6\\ \\text{mA}$ to the left",
+   "$8\\ \\text{mA}$ to the left",
+   "$1.6\\ \\text{mA}$ to the right"
+  ],
+  "answer": 0,
+  "solution": "Negative charge moving to the left has the same effect as positive charge moving to the right. So the two flows add: $(2+3)\\times10^{16}\\times1.6\\times10^{-19}=8\\times10^{-3}\\ \\text{A}$, to the right."
+ },
+ {
+  "id": "phy-12-03-q011",
+  "section": "phy-12-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An electron moves round a circle of radius $5\\times10^{-11}\\ \\text{m}$ at $2.2\\times10^6\\ \\text{m s}^{-1}$. What is the average current at a point on the circle? (Take $e=1.6\\times10^{-19}\\ \\text{C}$.)",
+  "options": [
+   "$1.1\\ \\text{mA}$",
+   "$7.0\\ \\text{mA}$",
+   "$0.18\\ \\text{mA}$",
+   "$2.2\\ \\text{mA}$"
+  ],
+  "answer": 0,
+  "solution": "The electron passes the point once in each period $T=\\dfrac{2\\pi r}v=\\dfrac{2\\pi\\times5\\times10^{-11}}{2.2\\times10^6}=1.43\\times10^{-16}\\ \\text{s}$. The current is $\\dfrac eT=\\dfrac{1.6\\times10^{-19}}{1.43\\times10^{-16}}\\approx1.1\\times10^{-3}\\ \\text{A}$."
+ },
+ {
+  "id": "phy-12-03-q012",
+  "section": "phy-12-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The free electrons in a copper wire move fast at room temperature even when the wire is not connected to a battery. Why is there no current in it?",
+  "options": [
+   "As many electrons cross any section in one direction as in the opposite direction",
+   "The electrons move only at the surface of the wire",
+   "The positive ions move along with the electrons and cancel the current",
+   "The electrons stop each time they meet an ion and do not move again"
+  ],
+  "answer": 0,
+  "solution": "The thermal velocities of the electrons point in all directions at random. On average the flows in opposite directions are equal, so no net charge is carried. An electric field adds a small drift in one direction, and that is the current."
+ },
+ {
+  "id": "phy-12-03-q013",
+  "section": "phy-12-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two thin discs with fixed charges $+Q$ and $-Q$ are attached to the two ends of a neutral metal cylinder. Nothing else is connected. What current flows in the cylinder?",
+  "options": [
+   "A current that lasts for a very short time and then stops",
+   "A steady current that goes on for ever",
+   "No current at any time, because the cylinder is neutral",
+   "A current that slowly grows, because the electrons keep speeding up"
+  ],
+  "answer": 0,
+  "solution": "The field of the discs drives the free electrons towards the $+Q$ end. They collect there and cancel the field inside the metal, and then the current stops. A steady current needs a device such as a cell that keeps replacing the charges at the ends."
+ },
+ {
+  "id": "phy-12-03-q014",
+  "section": "phy-12-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which charged particles carry the electric current in a copper wire, and which carry it in a solution of salt in water?",
+  "options": [
+   "Electrons in the wire, and both positive and negative ions in the solution",
+   "Electrons in both",
+   "Both positive and negative ions in both",
+   "Positive copper ions in the wire, and electrons in the solution"
+  ],
+  "answer": 0,
+  "solution": "In a solid metal the positive ions are held in fixed positions, and only the free electrons move. In an electrolyte there are no free electrons, but the ions of both signs can move through the liquid, in opposite directions."
+ },
+ {
+  "id": "phy-12-03-q015",
+  "section": "phy-12-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A wire of resistance $8\\ \\Omega$ is stretched evenly until it is $1.5$ times as long. Its volume does not change. What is its resistance now?",
+  "options": [
+   "$18\\ \\Omega$",
+   "$12\\ \\Omega$",
+   "$8\\ \\Omega$",
+   "$5.3\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "$R=\\dfrac{\\rho l}A$. The length becomes $1.5$ times as large. The volume $lA$ is fixed, so the area is divided by $1.5$. The resistance is multiplied by $1.5^2=2.25$: $8\\times2.25=18\\ \\Omega$."
+ },
+ {
+  "id": "phy-12-03-q016",
+  "section": "phy-12-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A solid metal block measures $a\\times2a\\times4a$. Its resistance can be measured between any pair of opposite faces. What is the ratio of the largest resistance to the smallest?",
+  "options": [
+   "$16:1$",
+   "$4:1$",
+   "$8:1$",
+   "$2:1$"
+  ],
+  "answer": 0,
+  "solution": "$R=\\dfrac{\\rho l}A$. The largest is along $4a$, where the area is $a\\times2a$: $R=\\dfrac{4a\\rho}{2a^2}=\\dfrac{2\\rho}a$. The smallest is along $a$, where the area is $2a\\times4a$: $R=\\dfrac{a\\rho}{8a^2}=\\dfrac\\rho{8a}$. The ratio is $16$, because both length and area change."
+ },
+ {
+  "id": "phy-12-03-q017",
+  "section": "phy-12-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A current of $2\\ \\text{A}$ flows in a copper wire with a cross-section of $1\\ \\text{mm}^2$. The resistivity of copper is $1.7\\times10^{-8}\\ \\Omega\\,\\text{m}$. What is the electric field inside the wire?",
+  "options": [
+   "$3.4\\times10^{-2}\\ \\text{V m}^{-1}$",
+   "$8.5\\times10^{-9}\\ \\text{V m}^{-1}$",
+   "$3.4\\times10^{-8}\\ \\text{V m}^{-1}$",
+   "$1.2\\times10^{8}\\ \\text{V m}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The current density is $j=\\dfrac IA=\\dfrac2{10^{-6}}=2\\times10^6\\ \\text{A m}^{-2}$. Ohm's law in the form $E=\\rho j$ gives $1.7\\times10^{-8}\\times2\\times10^6=3.4\\times10^{-2}\\ \\text{V m}^{-1}$. The length of the wire is not needed."
+ },
+ {
+  "id": "phy-12-03-q018",
+  "section": "phy-12-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A copper wire with a cross-section of $1.0\\ \\text{mm}^2$ carries a current of $1.36\\ \\text{A}$. There are $8.5\\times10^{28}$ free electrons in each cubic metre. What is the drift speed of the electrons? (Take $e=1.6\\times10^{-19}\\ \\text{C}$.)",
+  "options": [
+   "$0.10\\ \\text{mm s}^{-1}$",
+   "$1.0\\ \\text{mm s}^{-1}$",
+   "$10\\ \\text{mm s}^{-1}$",
+   "$1.0\\times10^{5}\\ \\text{mm s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$v_d=\\dfrac I{neA}=\\dfrac{1.36}{8.5\\times10^{28}\\times1.6\\times10^{-19}\\times10^{-6}}=1.0\\times10^{-4}\\ \\text{m s}^{-1}=0.10\\ \\text{mm s}^{-1}$. The drift is very slow. A lamp still lights at once, because the electric field is set up along the whole circuit almost immediately."
+ },
+ {
+  "id": "phy-12-03-q019",
+  "section": "phy-12-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A potential difference $V$ is applied across a copper wire of length $L$ and diameter $d$. In a second experiment the potential difference is $2V$ and the wire is of copper with length $2L$ and diameter $\\dfrac d2$, at the same temperature. How does the drift speed of the electrons compare with that in the first experiment?",
+  "options": [
+   "It is the same",
+   "It is 2 times as large",
+   "It is 4 times as large",
+   "It is one quarter as large"
+  ],
+  "answer": 0,
+  "solution": "$v_d=\\dfrac{eE\\tau}m$ with $E=\\dfrac VL$. The field $\\dfrac{2V}{2L}$ is unchanged, and so is $\\tau$, so the drift speed is the same. The diameter affects the current, which falls to one quarter, but not the drift speed."
+ },
+ {
+  "id": "phy-12-03-q020",
+  "section": "phy-12-03.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A certain device carries a current of 10 mA when 1 V is applied across it. When the 1 V is applied the other way round, the current is less than 0.001 mA. In what way does this device fail to obey Ohm's law?",
+  "options": [
+   "Its current depends on the sign of the voltage, not only on its size",
+   "Its current is proportional to the voltage in both directions",
+   "It has several voltages for the same current",
+   "Its current is zero for every voltage"
+  ],
+  "answer": 0,
+  "solution": "An ohmic conductor would carry 10 mA in the opposite direction. In this device the size of the current depends on the direction of the voltage. A semiconductor diode behaves like this."
+ },
+ {
+  "id": "phy-12-03-q021",
+  "section": "phy-12-03.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The current in a filament lamp is $0.20\\ \\text{A}$ at $1\\ \\text{V}$ and $0.50\\ \\text{A}$ at $4\\ \\text{V}$. Which statement is correct?",
+  "options": [
+   "The lamp does not obey Ohm's law, because its resistance rises from $5\\ \\Omega$ to $8\\ \\Omega$",
+   "The lamp obeys Ohm's law, because the current rises with the voltage",
+   "The lamp does not obey Ohm's law, because its resistance falls from $8\\ \\Omega$ to $5\\ \\Omega$",
+   "The lamp obeys Ohm's law, with a resistance of $10\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac VI$ is $\\dfrac1{0.20}=5\\ \\Omega$ and then $\\dfrac4{0.50}=8\\ \\Omega$. Ohm's law needs $V$ to be proportional to $I$, so that $\\dfrac VI$ is constant. It is not enough that the current rises. The filament gets hot, and this raises its resistance."
+ },
+ {
+  "id": "phy-12-03-q022",
+  "section": "phy-12-03.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The graph of current against voltage for a piece of GaAs rises, then falls for a range of voltages, and then rises again. Which statement about this material is correct?",
+  "options": [
+   "The same current can flow at more than one voltage",
+   "The same voltage always gives more than one current",
+   "It obeys Ohm's law in the range where the current falls",
+   "Its resistance is zero in the range where the current falls"
+  ],
+  "answer": 0,
+  "solution": "A horizontal line (one value of current) can cut a graph that rises, falls and rises again at more than one point. So there is more than one voltage for the same current. In the falling part more voltage gives less current, which is the opposite of what Ohm's law says."
+ },
+ {
+  "id": "phy-12-03-q023",
+  "section": "phy-12-03.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which list gives copper, silicon and glass in order of increasing resistivity at room temperature?",
+  "options": [
+   "Copper, silicon, glass",
+   "Glass, silicon, copper",
+   "Silicon, copper, glass",
+   "Copper, glass, silicon"
+  ],
+  "answer": 0,
+  "solution": "Metals such as copper have the lowest resistivity, about $10^{-8}\\ \\Omega\\,\\text{m}$. Insulators such as glass have resistivities more than $10^{18}$ times as large. Semiconductors such as silicon lie in between."
+ },
+ {
+  "id": "phy-12-03-q024",
+  "section": "phy-12-03.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A rod $10\\ \\text{cm}$ long with a cross-section of $1\\ \\text{mm}^2$ has a resistance of $5\\times10^7\\ \\Omega$. Which kind of material is it most likely to be?",
+  "options": [
+   "A semiconductor",
+   "A metal",
+   "An insulator such as rubber",
+   "A superconductor"
+  ],
+  "answer": 0,
+  "solution": "$\\rho=\\dfrac{RA}l=\\dfrac{5\\times10^7\\times10^{-6}}{0.1}=500\\ \\Omega\\,\\text{m}$. Metals have resistivities of $10^{-8}$ to $10^{-6}\\ \\Omega\\,\\text{m}$, and insulators above about $10^{10}\\ \\Omega\\,\\text{m}$. This value lies in between. The large resistance is due mostly to the thin shape."
+ },
+ {
+  "id": "phy-12-03-q025",
+  "section": "phy-12-03.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A very small amount of a suitable impurity is mixed into a pure semiconductor. What happens to its resistivity, and why is this useful?",
+  "options": [
+   "It falls by a large factor, so the material can be given the properties needed for electronic devices",
+   "It rises by a large factor, so the material becomes a good insulator",
+   "It does not change, so the material makes good standard resistors",
+   "It falls to zero, so the material becomes a superconductor"
+  ],
+  "answer": 0,
+  "solution": "Suitable impurities add charge carriers. A pure semiconductor has few carriers, so even a few impurity atoms in a million lower the resistivity a great deal. Diodes and transistors are made in this way."
+ },
+ {
+  "id": "phy-12-03-q026",
+  "section": "phy-12-03.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A copper wire and a germanium rod, both at room temperature, are cooled in liquid nitrogen. What happens to their resistances?",
+  "options": [
+   "The resistance of the copper falls and that of the germanium rises",
+   "Both resistances fall",
+   "Both resistances rise",
+   "The resistance of the copper rises and that of the germanium falls"
+  ],
+  "answer": 0,
+  "solution": "In copper the number of free electrons hardly changes. When it is cold the electrons collide less often, so the resistance falls. In germanium cooling greatly reduces the number of free electrons, and this effect wins: the resistance rises."
+ },
+ {
+  "id": "phy-12-03-q027",
+  "section": "phy-12-03.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A metal wire has resistance $20\\ \\Omega$ at $20^\\circ\\text{C}$. Its temperature coefficient of resistance, referred to $20^\\circ\\text{C}$, is $4\\times10^{-3}\\ {}^\\circ\\text{C}^{-1}$. At what temperature is its resistance $26\\ \\Omega$?",
+  "options": [
+   "$95\\ {}^\\circ\\text{C}$",
+   "$75\\ {}^\\circ\\text{C}$",
+   "$325\\ {}^\\circ\\text{C}$",
+   "$55\\ {}^\\circ\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "$26=20\\left[1+4\\times10^{-3}(T-20)\\right]$ gives $T-20=\\dfrac{0.3}{4\\times10^{-3}}=75$. So $T=95^\\circ\\text{C}$. The formula gives the rise above the reference temperature, so the $20^\\circ$ must be added."
+ },
+ {
+  "id": "phy-12-03-q028",
+  "section": "phy-12-03.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A metal wire of resistance $10\\ \\Omega$ has temperature coefficient $+4\\times10^{-3}\\ {}^\\circ\\text{C}^{-1}$. It is to be joined in series with a carbon resistor of temperature coefficient $-5\\times10^{-4}\\ {}^\\circ\\text{C}^{-1}$, so that the total resistance does not change with temperature. What must the resistance of the carbon resistor be? (All values are at the same reference temperature.)",
+  "options": [
+   "$80\\ \\Omega$",
+   "$10\\ \\Omega$",
+   "$1.25\\ \\Omega$",
+   "$20\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "The rise of one must equal the fall of the other: $R_1\\alpha_1\\Delta T=R_2|\\alpha_2|\\Delta T$. $R_2=\\dfrac{10\\times4\\times10^{-3}}{5\\times10^{-4}}=80\\ \\Omega$. The carbon has the smaller coefficient, so its resistance must be larger."
+ },
+ {
+  "id": "phy-12-03-q029",
+  "section": "phy-12-03.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two lamps are marked $220\\ \\text{V}, 100\\ \\text{W}$ and $220\\ \\text{V}, 25\\ \\text{W}$. They are connected in series across a $220\\ \\text{V}$ supply. What total power do they use? (Take their resistances as constant.)",
+  "options": [
+   "$20\\ \\text{W}$",
+   "$125\\ \\text{W}$",
+   "$62.5\\ \\text{W}$",
+   "$5\\ \\text{W}$"
+  ],
+  "answer": 0,
+  "solution": "$R=\\dfrac{V^2}P$, so the $25\\ \\text{W}$ lamp has 4 times the resistance of the other. In series $\\dfrac1P=\\dfrac1{100}+\\dfrac1{25}$, so $P=20\\ \\text{W}$. The $25\\ \\text{W}$ lamp has the larger resistance and is the brighter of the two here."
+ },
+ {
+  "id": "phy-12-03-q030",
+  "section": "phy-12-03.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A power station sends a fixed power to a town through cables of fixed resistance. The voltage of the supply is raised from $11\\ \\text{kV}$ to $110\\ \\text{kV}$. How does the power lost as heat in the cables change?",
+  "options": [
+   "It becomes 100 times smaller",
+   "It becomes 10 times smaller",
+   "It becomes 100 times larger",
+   "It does not change, because the power sent is the same"
+  ],
+  "answer": 0,
+  "solution": "The current is $I=\\dfrac PV$, so 10 times the voltage needs one tenth of the current. The loss in the cables is $I^2R_c$, which falls by a factor of $10^2=100$. Using $\\dfrac{V^2}{R_c}$ is wrong, because $V$ is not the voltage across the cables."
+ },
+ {
+  "id": "phy-12-03-q031",
+  "section": "phy-12-03.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A battery of emf $8.0\\ \\text{V}$ and internal resistance $0.5\\ \\Omega$ is being charged with a current of $3.0\\ \\text{A}$. What is the potential difference between its terminals?",
+  "options": [
+   "$9.5\\ \\text{V}$",
+   "$6.5\\ \\text{V}$",
+   "$8.0\\ \\text{V}$",
+   "$1.5\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "While charging, the current is pushed into the positive terminal, against the emf. The terminal voltage must supply both the emf and the drop in the internal resistance: $V=\\varepsilon+Ir=8.0+1.5=9.5\\ \\text{V}$. It would be $6.5\\ \\text{V}$ if the battery were delivering $3.0\\ \\text{A}$."
+ },
+ {
+  "id": "phy-12-03-q032",
+  "section": "phy-12-03.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A voltmeter of very high resistance reads $1.50\\ \\text{V}$ across a cell on open circuit. When a $4.0\\ \\Omega$ resistor is connected across the cell, the reading falls to $1.20\\ \\text{V}$. What is the internal resistance of the cell?",
+  "options": [
+   "$1.0\\ \\Omega$",
+   "$0.30\\ \\Omega$",
+   "$5.0\\ \\Omega$",
+   "$0.80\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "On open circuit the reading is the emf. With the resistor the current is $\\dfrac{1.20}{4.0}=0.30\\ \\text{A}$. The missing $0.30\\ \\text{V}$ is dropped inside the cell: $r=\\dfrac{0.30}{0.30}=1.0\\ \\Omega$."
+ },
+ {
+  "id": "phy-12-03-q033",
+  "section": "phy-12-03.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Five cells, each of emf $1.5\\ \\text{V}$ and internal resistance $0.2\\ \\Omega$, are connected in series to an $8\\ \\Omega$ resistor. By mistake one cell is put in the wrong way round. What current flows?",
+  "options": [
+   "$0.50\\ \\text{A}$",
+   "$0.83\\ \\text{A}$",
+   "$0.67\\ \\text{A}$",
+   "$0.56\\ \\text{A}$"
+  ],
+  "answer": 0,
+  "solution": "The reversed cell cancels one of the others, so the net emf is $4\\times1.5-1.5=4.5\\ \\text{V}$. Its internal resistance still counts, so the total resistance is $8+5\\times0.2=9\\ \\Omega$. The current is $\\dfrac{4.5}9=0.50\\ \\text{A}$."
+ },
+ {
+  "id": "phy-12-03-q034",
+  "section": "phy-12-03.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cell of emf $2\\ \\text{V}$ and internal resistance $1\\ \\Omega$ and a cell of emf $5\\ \\text{V}$ and internal resistance $2\\ \\Omega$ are connected in parallel, positive terminal to positive terminal. What is the emf of the combination?",
+  "options": [
+   "$3.0\\ \\text{V}$",
+   "$3.5\\ \\text{V}$",
+   "$7.0\\ \\text{V}$",
+   "$4.0\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "$\\varepsilon_{eq}=\\dfrac{\\varepsilon_1/r_1+\\varepsilon_2/r_2}{1/r_1+1/r_2}=\\dfrac{2+2.5}{1.5}=3.0\\ \\text{V}$. As a check, a current of $\\dfrac{5-2}{3}=1\\ \\text{A}$ goes round the two cells, so the terminal voltage is $5-2=3\\ \\text{V}$. It is not the plain average of the emfs."
+ },
+ {
+  "id": "phy-12-03-q035",
+  "section": "phy-12-03.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Four identical cells, each of internal resistance $r$, send the same current through a resistor $R$ whether they are joined in series or in parallel. What is $R$?",
+  "options": [
+   "$r$",
+   "$4r$",
+   "$\\dfrac r4$",
+   "$2r$"
+  ],
+  "answer": 0,
+  "solution": "In series $I=\\dfrac{4\\varepsilon}{R+4r}$. In parallel the emf is $\\varepsilon$ and the internal resistance $\\dfrac r4$, so $I=\\dfrac\\varepsilon{R+r/4}$. Setting these equal: $4R+r=R+4r$, so $R=r$. For a larger $R$ the series arrangement gives more current."
+ },
+ {
+  "id": "phy-12-03-q036",
+  "section": "phy-12-03.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $12\\ \\text{V}$ battery and a $6\\ \\text{V}$ battery, each with internal resistance $1\\ \\Omega$, are connected in parallel, positive terminal to positive terminal. A $4\\ \\Omega$ resistor is connected across them. What is the current in the $6\\ \\text{V}$ battery?",
+  "options": [
+   "$2\\ \\text{A}$, and the battery is being charged",
+   "$2\\ \\text{A}$, and the battery is delivering current",
+   "$4\\ \\text{A}$, and the battery is delivering current",
+   "Zero"
+  ],
+  "answer": 0,
+  "solution": "Let the common terminal voltage be $V$. By the junction rule $\\dfrac{12-V}1+\\dfrac{6-V}1=\\dfrac V4$, so $V=8\\ \\text{V}$. For the $6\\ \\text{V}$ battery, $\\dfrac{6-8}1=-2\\ \\text{A}$: the current goes into its positive terminal and charges it. The $12\\ \\text{V}$ battery gives $4\\ \\text{A}$ and the resistor takes $2\\ \\text{A}$."
  }
 ]

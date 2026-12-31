@@ -103,5 +103,125 @@
   ],
   "answer": 0,
   "solution": "Producers are the first trophic level, so the levels are grass 1, grasshopper 2, frog 3, snake 4, eagle 5. Consumers are counted from the herbivore, so the snake is the third, or tertiary, consumer."
+ },
+ {
+  "id": "bio-12-12-q008",
+  "section": "bio-12-12.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a forest, tall trees form the top layer, shrubs grow below them, and herbs and grasses cover the ground. What is this arrangement called?",
+  "options": [
+   "Stratification",
+   "Species composition",
+   "Succession",
+   "Trophic structure"
+  ],
+  "answer": 0,
+  "solution": "Stratification is the vertical distribution of species at different levels. Species composition is the list and number of species, without their position. Succession is a change of the community with time. Trophic structure is about who eats whom."
+ },
+ {
+  "id": "bio-12-12-q009",
+  "section": "bio-12-12.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "All bacteria and fungi are removed from a pond, but the plants and animals stay. What will be the first serious problem for the pond as an ecosystem?",
+  "options": [
+   "Dead matter piles up, with its minerals locked in it",
+   "Sunlight can no longer enter the water",
+   "Phytoplankton can no longer carry out photosynthesis without these microbes",
+   "Zooplankton become producers"
+  ],
+  "answer": 0,
+  "solution": "Decomposers break down dead matter and release its minerals for reuse by the autotrophs. Without them the nutrients stay locked in dead bodies, and in time the producers lack minerals. Phytoplankton have their own chlorophyll and do not need microbes for photosynthesis itself."
+ },
+ {
+  "id": "bio-12-12-q010",
+  "section": "bio-12-12.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each part of a pond ecosystem (P to S) with its role (i to iv).\nP. Zooplankton\nQ. Phytoplankton\nR. Dissolved salts\nS. Fungi at the bottom\n(i) Autotrophic component\n(ii) Abiotic component\n(iii) Consumers\n(iv) Decomposers",
+  "options": [
+   "P-(iii), Q-(i), R-(ii), S-(iv)",
+   "P-(i), Q-(iii), R-(ii), S-(iv)",
+   "P-(iii), Q-(i), R-(iv), S-(ii)",
+   "P-(iv), Q-(i), R-(ii), S-(iii)"
+  ],
+  "answer": 0,
+  "solution": "Phytoplankton are tiny photosynthetic organisms, so they are autotrophs. Zooplankton are small animals and similar forms that feed on them. Dissolved salts are not living, so they are abiotic. Fungi, bacteria and flagellates at the bottom decompose dead matter."
+ },
+ {
+  "id": "bio-12-12-q011",
+  "section": "bio-12-12.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The net primary productivity of the whole biosphere is about 170 billion tons a year. The oceans give 55 billion tons of this, though they cover about $70\\%$ of the earth's surface. About how many times as productive as the oceans is the land, per unit area?",
+  "options": [
+   "5 times",
+   "2 times",
+   "3 times",
+   "0.5 times"
+  ],
+  "answer": 0,
+  "solution": "Land gives $170-55=115$ billion tons from $30\\%$ of the surface. The ratio per unit area is $\\dfrac{115/30}{55/70}\\approx4.9$, about 5. The value 2 compares only the total amounts, $\\tfrac{115}{55}$, and ignores the areas."
+ },
+ {
+  "id": "bio-12-12-q012",
+  "section": "bio-12-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why does humus make a soil fertile for a long time instead of only for a few weeks?",
+  "options": [
+   "Microbes break it down very slowly, so minerals come out bit by bit",
+   "Microbes break it down at once, so all minerals are free on the first day",
+   "It fixes nitrogen from the air by itself",
+   "It contains no minerals, so it cannot be washed away"
+  ],
+  "answer": 0,
+  "solution": "Humus is a dark, colloidal substance that resists microbial action and decomposes extremely slowly. It acts as a store of nutrients, which are set free little by little by mineralisation. Minerals that were all freed at once would soon be washed out by rain."
+ },
+ {
+  "id": "bio-12-12-q013",
+  "section": "bio-12-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a forest, animals eat only a small part of the leaves produced in a year; the rest fall to the ground. Through which path does most of the energy fixed by the trees flow, and with which organisms does this path begin?",
+  "options": [
+   "Detritus food chain; fungi and bacteria that feed on dead matter",
+   "Grazing food chain; herbivores that eat living leaves",
+   "Detritus food chain; green plants that take up dead matter",
+   "Grazing food chain; carnivores that eat herbivores"
+  ],
+  "answer": 0,
+  "solution": "On land, much more energy flows through the detritus food chain than through the grazing food chain. The detritus chain starts from dead organic matter, which decomposers such as fungi and bacteria use as food. In water, the grazing food chain is the main path. Green plants do not take energy from dead matter."
+ },
+ {
+  "id": "bio-12-12-q014",
+  "section": "bio-12-12.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One large tree feeds 5000 insects. The insects are eaten by 100 small birds, and these by 4 hawks. What is the shape of the pyramid of numbers, from the producer to the top?",
+  "options": [
+   "Narrow at the base, widest at the insects, then narrower",
+   "Widest at the base and narrower at each step",
+   "Narrowest at the base and wider at each step",
+   "Equally wide at all steps"
+  ],
+  "answer": 0,
+  "solution": "The numbers are 1, 5000, 100 and 4. The tree is a single organism, so the base is narrow, but its huge size lets it feed thousands of insects. A pyramid of energy for the same food chain would be upright."
+ },
+ {
+  "id": "bio-12-12-q015",
+  "section": "bio-12-12.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A sparrow eats seeds in the morning and insects that feed on plants in the evening. What problem does it show for the use of ecological pyramids?",
+  "options": [
+   "One species can belong to two trophic levels",
+   "A bird cannot be a consumer of plants",
+   "A sparrow loses no energy as heat",
+   "Birds cannot be counted in a pyramid"
+  ],
+  "answer": 0,
+  "solution": "When it eats seeds the sparrow is a primary consumer, at the second trophic level. When it eats plant-eating insects it is a secondary consumer, at the third. Ecological pyramids assume a simple food chain with each species at one level. They also leave out saprophytes."
  }
 ]

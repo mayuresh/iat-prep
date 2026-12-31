@@ -163,5 +163,320 @@
   ],
   "answer": 0,
   "solution": "Bromine water gives 2,4,6-tribromoaniline. The amino group is changed into a diazonium group, and $\\ce{H3PO2}$ replaces this by H. The result is 1,3,5-tribromobenzene, which cannot be made directly from benzene, because Br directs to ortho and para."
+ },
+ {
+  "id": "chem-12-09-q012",
+  "section": "chem-12-09.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The C–N–C angle in trimethylamine is 108°, a little less than the tetrahedral angle. Why?",
+  "options": [
+   "The lone pair on nitrogen pushes the three bonds closer together",
+   "The nitrogen atom is $sp^2$ hybridised",
+   "The three methyl groups attract each other",
+   "The nitrogen atom has no lone pair, so nothing keeps the bonds apart"
+  ],
+  "answer": 0,
+  "solution": "Nitrogen has three bond pairs and one lone pair in four $sp^3$ orbitals. A lone pair takes up more room than a bond pair, so the bonds are pushed together. The molecule is a pyramid with nitrogen at the top."
+ },
+ {
+  "id": "chem-12-09-q013",
+  "section": "chem-12-09.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Trimethylamine, $\\ce{(CH3)3N}$, reacts with iodomethane to give the ion $\\ce{(CH3)4N+}$. How does the arrangement of the groups around nitrogen change?",
+  "options": [
+   "From pyramidal to tetrahedral, while nitrogen stays $sp^3$ hybridised",
+   "From planar to tetrahedral, while nitrogen changes from $sp^2$ to $sp^3$",
+   "From pyramidal to square planar, while nitrogen changes from $sp^3$ to $dsp^2$",
+   "It does not change: it is pyramidal in both, and nitrogen stays $sp^3$ hybridised"
+  ],
+  "answer": 0,
+  "solution": "In the amine there are three bonds and one lone pair: four $sp^3$ orbitals, pyramidal shape. The lone pair then forms the fourth bond. Four bonds and no lone pair give a regular tetrahedron. The number of electron pairs, and so the hybridisation, stays the same."
+ },
+ {
+  "id": "chem-12-09-q014",
+  "section": "chem-12-09.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Trimethylamine combines with boron trifluoride to give $\\ce{(CH3)3N-BF3}$. Which feature of the amine makes this possible?",
+  "options": [
+   "The lone pair on nitrogen, which it can share with boron",
+   "An empty orbital on nitrogen, which accepts electrons from boron",
+   "A hydrogen atom on nitrogen, which it can give to fluorine",
+   "The positive charge on nitrogen, which attracts fluorine"
+  ],
+  "answer": 0,
+  "solution": "Boron in $\\ce{BF3}$ has only six electrons in its outer shell and one empty orbital. Nitrogen gives it the unshared pair, so the amine is a Lewis base and $\\ce{BF3}$ is a Lewis acid. The same lone pair makes amines take up $\\ce{H+}$. Trimethylamine has no hydrogen on nitrogen."
+ },
+ {
+  "id": "chem-12-09-q015",
+  "section": "chem-12-09.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these is a secondary amine?",
+  "options": [
+   "[[smiles:CNC(C)C]]",
+   "[[smiles:CC(C)N]]",
+   "[[smiles:CC(C)(C)N]]",
+   "[[smiles:CN(C)CC]]"
+  ],
+  "answer": 0,
+  "solution": "For amines, count the carbon atoms on nitrogen, not on the carbon next to it. N-Methylpropan-2-amine has two. Propan-2-amine and 2-methylpropan-2-amine each have one, so they are primary, although their alkyl groups are secondary and tertiary. The amine with three carbon atoms on nitrogen is tertiary."
+ },
+ {
+  "id": "chem-12-09-q016",
+  "section": "chem-12-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many structural isomers of $\\ce{C5H13N}$ are tertiary amines?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Three alkyl groups on nitrogen must have five carbon atoms together: $1+1+3$ or $1+2+2$. The first gives two amines, because $\\ce{C3H7}$ can be propyl or propan-2-yl. The second gives one, with one methyl and two ethyl groups. Total: 3."
+ },
+ {
+  "id": "chem-12-09-q017",
+  "section": "chem-12-09.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the IUPAC name of $\\ce{CH3CH2-N(CH3)2}$?",
+  "options": [
+   "N,N-Dimethylethanamine",
+   "N-Ethyl-N-methylmethanamine",
+   "N,N-Dimethylmethanamine",
+   "N-Methylpropan-2-amine"
+  ],
+  "answer": 0,
+  "solution": "The longest carbon chain on nitrogen gives the parent name: ethanamine. The other two groups on nitrogen are methyl groups, and the locant N is written for each of them. The second name uses the shorter chain, methane, as the parent."
+ },
+ {
+  "id": "chem-12-09-q018",
+  "section": "chem-12-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the IUPAC name of this compound?\n[[smiles:CC(N)CCCN]]",
+  "options": [
+   "Pentane-1,4-diamine",
+   "Pentane-2,5-diamine",
+   "Butane-1,4-diamine",
+   "1-Methylbutane-1,4-diamine"
+  ],
+  "answer": 0,
+  "solution": "The longest chain has five carbon atoms. Numbering from the right gives 1,4 and from the left 2,5, so 1,4 is correct. The end carbon on the left belongs to the main chain, so it must not be named as a methyl group. The e of pentane is kept before -diamine."
+ },
+ {
+  "id": "chem-12-09-q019",
+  "section": "chem-12-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which structure is N-ethyl-2-methylaniline?",
+  "options": [
+   "[[smiles:CCNc1ccccc1C]]",
+   "[[smiles:CNc1ccccc1CC]]",
+   "[[smiles:CCNc1ccc(C)cc1]]",
+   "[[smiles:CCN(C)c1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "The locant N means that the ethyl group is on the nitrogen atom. The number 2 means that the methyl group is on the ring carbon next to the one that carries nitrogen. In the wrong structures the two groups have changed places, or the methyl group is on C4 of the ring or on nitrogen."
+ },
+ {
+  "id": "chem-12-09-q020",
+  "section": "chem-12-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Propanamide, $\\ce{CH3CH2CONH2}$, gives amine P with $\\ce{LiAlH4}$ (and then water) and amine Q with $\\ce{Br2}$ and NaOH. What are P and Q?",
+  "options": [
+   "P is propan-1-amine and Q is ethanamine",
+   "P is ethanamine and Q is propan-1-amine",
+   "Both are propan-1-amine",
+   "Both are ethanamine"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{LiAlH4}$ changes C=O into $\\ce{CH2}$, so all three carbon atoms stay. In the Hoffmann bromamide reaction the ethyl group moves from the carbonyl carbon to nitrogen, and the carbonyl carbon is lost as carbonate. The amine has one carbon atom less than the amide."
+ },
+ {
+  "id": "chem-12-09-q021",
+  "section": "chem-12-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Ethanamine is prepared by heating bromoethane with ammonia in ethanol. Why is a large excess of ammonia used?",
+  "options": [
+   "So that bromoethane meets ammonia more often than it meets the ethanamine already formed",
+   "So that all the ethanamine is changed into a quaternary ammonium salt",
+   "So that ammonia removes HBr from bromoethane and forms ethene",
+   "So that ammonia reduces the bromoethane"
+  ],
+  "answer": 0,
+  "solution": "Ethanamine is itself a nucleophile and reacts with more bromoethane to give secondary and tertiary amines and a quaternary salt. If ammonia molecules are far more numerous, most of the bromoethane reacts with them and the primary amine is the main product."
+ },
+ {
+  "id": "chem-12-09-q022",
+  "section": "chem-12-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "These four compounds have nearly the same molar mass. Which order of boiling points is correct?",
+  "options": [
+   "2-methylbutane < N-ethylethanamine < butan-1-amine < butan-1-ol",
+   "2-methylbutane < N-ethylethanamine < butan-1-ol < butan-1-amine",
+   "2-methylbutane < butan-1-amine < N-ethylethanamine < butan-1-ol",
+   "N-ethylethanamine < 2-methylbutane < butan-1-amine < butan-1-ol"
+  ],
+  "answer": 0,
+  "solution": "The alkane has no hydrogen bonds. The secondary amine has one N–H per molecule and the primary amine has two, so the primary amine is held together better. O–H hydrogen bonds are stronger than N–H hydrogen bonds, because oxygen is more electronegative than nitrogen, so the alcohol boils highest."
+ },
+ {
+  "id": "chem-12-09-q023",
+  "section": "chem-12-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Molecules of trimethylamine cannot form hydrogen bonds with each other. Why is trimethylamine still very soluble in water?",
+  "options": [
+   "Its nitrogen atom accepts hydrogen bonds from water molecules",
+   "Its nitrogen atom gives a hydrogen atom to water",
+   "Its three methyl groups form hydrogen bonds with water",
+   "It reacts with water to give methanol and ammonia"
+  ],
+  "answer": 0,
+  "solution": "There is no hydrogen atom on nitrogen, so the molecules cannot give a hydrogen bond. But nitrogen has a lone pair that can accept one: $\\ce{(CH3)3N}\\cdots\\ce{H-O-H}$. This works well because the methyl groups are small. Amines with long chains are almost insoluble."
+ },
+ {
+  "id": "chem-12-09-q024",
+  "section": "chem-12-09.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Why is the diazotisation of aniline carried out at 273–278 K, and why is the product used at once?",
+  "options": [
+   "The diazonium salt is unstable and decomposes when it gets warmer",
+   "Aniline is a gas above 278 K",
+   "Nitrous acid is formed only at temperatures below 278 K",
+   "The diazonium salt freezes and becomes inactive when it is stored"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{C6H5N2+}$ loses nitrogen gas easily. In water that is not kept cold it changes into phenol. Resonance with the ring makes it just stable enough to be used in cold solution for a short time."
+ },
+ {
+  "id": "chem-12-09-q025",
+  "section": "chem-12-09.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Aniline is changed into benzenediazonium chloride with $\\ce{NaNO2}$ and $\\ce{HCl}$. What is the smallest number of moles of $\\ce{HCl}$ needed for one mole of aniline?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{C6H5NH2 + NaNO2 + 2HCl -> C6H5N2+Cl- + NaCl + 2H2O}$. One mole of HCl sets nitrous acid free from sodium nitrite: $\\ce{NaNO2 + HCl -> HNO2 + NaCl}$. The second is used when nitrous acid reacts with aniline, and it provides the chloride ion of the salt."
+ },
+ {
+  "id": "chem-12-09-q026",
+  "section": "chem-12-09.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which amine gives a diazonium salt that can be kept for a short time in solution at 273–278 K, when it is treated with $\\ce{NaNO2}$ and HCl?",
+  "options": [
+   "[[smiles:Cc1ccc(N)cc1]]",
+   "[[smiles:NCc1ccccc1]]",
+   "[[smiles:NC1CCCCC1]]",
+   "[[smiles:CNc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "The amine must be primary and its nitrogen must be bonded directly to an aromatic ring. The ring then stabilises the $\\ce{-N2+}$ group by resonance. The $\\ce{NH2}$ groups of phenylmethanamine and cyclohexanamine are on $sp^3$ carbon atoms, so their diazonium ions lose $\\ce{N2}$ at once. N-Methylaniline is a secondary amine and does not give a diazonium salt."
+ },
+ {
+  "id": "chem-12-09-q027",
+  "section": "chem-12-09.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which benzenediazonium salt can be filtered off from water and kept at room temperature?",
+  "options": [
+   "The fluoroborate, $\\ce{C6H5N2+BF4-}$",
+   "The chloride, $\\ce{C6H5N2+Cl-}$",
+   "The bromide, $\\ce{C6H5N2+Br-}$",
+   "The hydrogensulphate, $\\ce{C6H5N2+HSO4-}$"
+  ],
+  "answer": 0,
+  "solution": "Most diazonium salts dissolve easily in water and decompose unless they are kept cold. The fluoroborate is insoluble and stable at room temperature. This is used to make fluorobenzene: the solid is filtered off, dried and then heated."
+ },
+ {
+  "id": "chem-12-09-q028",
+  "section": "chem-12-09.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Chlorobenzene is almost insoluble in water, but benzenediazonium chloride dissolves readily. Why?",
+  "options": [
+   "Benzenediazonium chloride consists of ions, which water molecules surround",
+   "Benzenediazonium chloride has a smaller molar mass than chlorobenzene",
+   "Benzenediazonium chloride is a liquid at room temperature",
+   "The nitrogen atoms of benzenediazonium chloride carry hydrogen atoms that form hydrogen bonds"
+  ],
+  "answer": 0,
+  "solution": "Benzenediazonium chloride is a colourless crystalline salt, $\\ce{C6H5N2+}$ and $\\ce{Cl-}$. Water separates the ions and surrounds them. In chlorobenzene the chlorine is held by a covalent bond. The diazonium ion has no N–H bonds, and its salt is heavier than chlorobenzene."
+ },
+ {
+  "id": "chem-12-09-q029",
+  "section": "chem-12-09.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cold solution that contains 0.020 mol of benzenediazonium chloride is warmed until the salt has reacted completely with water. What volume of gas, measured at 273 K and 1 atm, is given off? (Molar volume 22.4 L)",
+  "options": [
+   "448 mL",
+   "224 mL",
+   "896 mL",
+   "672 mL"
+  ],
+  "answer": 0,
+  "solution": "The salt is stable only in the cold. When it is warmed, $\\ce{C6H5N2+Cl- + H2O -> C6H5OH + N2 + HCl}$. Each mole gives one mole of $\\ce{N2}$, because both nitrogen atoms leave as one molecule: $0.020\\times22.4=0.448$ L. Phenol and HCl stay in the solution."
+ },
+ {
+  "id": "chem-12-09-q030",
+  "section": "chem-12-09.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which is the best way to make fluorobenzene?",
+  "options": [
+   "Diazotise aniline, add $\\ce{HBF4}$ and heat the dry precipitate",
+   "Treat benzene with $\\ce{F2}$ and $\\ce{FeF3}$",
+   "Heat chlorobenzene with aqueous $\\ce{NaF}$",
+   "Diazotise aniline and add $\\ce{CuCN}$"
+  ],
+  "answer": 0,
+  "solution": "Fluorine reacts too violently with benzene. Chlorobenzene does not exchange its chlorine for a nucleophile under ordinary conditions, because its C–Cl bond has some double bond character. The diazonium group, however, leaves easily as $\\ce{N2}$: $\\ce{C6H5N2+BF4- -> C6H5F + N2 + BF3}$. $\\ce{CuCN}$ would give cyanobenzene."
+ },
+ {
+  "id": "chem-12-09-q031",
+  "section": "chem-12-09.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which starting material and reagent give cyanobenzene easily?",
+  "options": [
+   "Benzenediazonium chloride with $\\ce{CuCN}$",
+   "Chlorobenzene with aqueous $\\ce{KCN}$",
+   "Phenol with aqueous $\\ce{KCN}$",
+   "Benzene with aqueous $\\ce{KCN}$"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{CN-}$ is a nucleophile. The electron-rich ring of benzene, chlorobenzene or phenol does not react with it, and Cl and OH are held too strongly by the ring. $\\ce{-N2+}$ is an excellent leaving group, because it becomes the very stable molecule $\\ce{N2}$."
+ },
+ {
+  "id": "chem-12-09-q032",
+  "section": "chem-12-09.10",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Nitrobenzene is treated with (i) $\\ce{Br2}$ and $\\ce{FeBr3}$, (ii) Sn and HCl, then NaOH, (iii) $\\ce{NaNO2}$ and HCl at 273–278 K, and (iv) warm water. What is the final product?",
+  "options": [
+   "[[smiles:Oc1cccc(Br)c1]]",
+   "[[smiles:Oc1ccc(Br)cc1]]",
+   "[[smiles:Oc1ccccc1Br]]",
+   "[[smiles:Nc1cccc(Br)c1]]"
+  ],
+  "answer": 0,
+  "solution": "(i) The nitro group directs bromine to the meta position. (ii) It is then reduced: 3-bromoaniline. (iii) The amino group becomes $\\ce{-N2+}$. (iv) Water replaces it by OH: 3-bromophenol. Direct bromination of phenol cannot give this compound, because OH directs bromine to the ortho and para positions."
  }
 ]

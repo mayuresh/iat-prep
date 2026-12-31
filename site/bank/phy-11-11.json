@@ -103,5 +103,365 @@
   ],
   "answer": 0,
   "solution": "The work done on the gas is the area under its curve on a P-V diagram. In adiabatic compression the gas also gets hotter, so its pressure rises most steeply and the area is greatest. At constant pressure the area is least."
+ },
+ {
+  "id": "phy-11-11-q008",
+  "section": "phy-11-11.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two gases are in rigid vessels of different sizes. The vessels are separated only by a wall that conducts heat, and are insulated from everything else. After a long time, which quantity must have the same value for both gases?",
+  "options": [
+   "Temperature",
+   "Pressure",
+   "Internal energy",
+   "Number of molecules per unit volume"
+  ],
+  "answer": 0,
+  "solution": "A conducting (diathermic) wall lets energy flow until the two systems are in thermal equilibrium. Thermal equilibrium means equal temperatures. The wall cannot move, so the pressures can stay different, and the internal energies depend also on the amounts of gas."
+ },
+ {
+  "id": "phy-11-11-q009",
+  "section": "phy-11-11.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Gas A at $300\\ \\text{K}$ and gas B at $500\\ \\text{K}$ are in rigid vessels on the two sides of an adiabatic wall. The vessels are also insulated from the surroundings. What happens?",
+  "options": [
+   "Neither gas changes: each keeps its own pressure and temperature",
+   "Both gases reach $400\\ \\text{K}$",
+   "The pressures become equal, but the temperatures do not",
+   "Heat flows slowly from B to A until the temperatures are equal"
+  ],
+  "answer": 0,
+  "solution": "An adiabatic wall does not let heat pass. The vessels are rigid, so no work is done either. The energy of each gas is unchanged, and any pair of states can exist side by side. Only if a conducting wall takes its place do the gases move towards thermal equilibrium."
+ },
+ {
+  "id": "phy-11-11-q010",
+  "section": "phy-11-11.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two rigid vessels hold helium: 1 mole at $300\\ \\text{K}$ in the first and 3 moles at $500\\ \\text{K}$ in the second. They are placed in contact through a conducting wall and are insulated from the surroundings. What is the temperature when they reach thermal equilibrium?",
+  "options": [
+   "$450\\ \\text{K}$",
+   "$400\\ \\text{K}$",
+   "$350\\ \\text{K}$",
+   "$500\\ \\text{K}$"
+  ],
+  "answer": 0,
+  "solution": "No work is done, and no energy leaves the system, so the total internal energy is unchanged. $1\\times C_V(T-300)=3\\times C_V(500-T)$ gives $4T=1800$, so $T=450\\ \\text{K}$. The simple average, $400\\ \\text{K}$, would be right only for equal amounts."
+ },
+ {
+  "id": "phy-11-11-q011",
+  "section": "phy-11-11.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Body P is in thermal equilibrium with body R. Body Q is also in thermal equilibrium with R. P and Q have never touched. What does the zeroth law of thermodynamics say?",
+  "options": [
+   "If P and Q are brought into contact, no net heat will flow between them",
+   "P and Q contain equal amounts of internal energy",
+   "P and Q must be made of the same material",
+   "Nothing can be said about P and Q until they are brought into contact"
+  ],
+  "answer": 0,
+  "solution": "Two systems that are each in thermal equilibrium with a third system are in thermal equilibrium with each other. So P and Q have the same temperature, and no net heat flows on contact. Their internal energies depend on mass and material as well, so these need not be equal."
+ },
+ {
+  "id": "phy-11-11-q012",
+  "section": "phy-11-11.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which physical quantity gets its formal definition from the zeroth law of thermodynamics?",
+  "options": [
+   "Temperature",
+   "Heat",
+   "Internal energy",
+   "Entropy"
+  ],
+  "answer": 0,
+  "solution": "The zeroth law tells us that systems in thermal equilibrium with each other share the value of one physical quantity. This quantity is called temperature. Internal energy is the quantity connected with the first law."
+ },
+ {
+  "id": "phy-11-11-q013",
+  "section": "phy-11-11.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The same thermometer is placed in turn in three liquids A, B and C until its reading is steady. It reads $37^\\circ\\text{C}$ in A, $37^\\circ\\text{C}$ in B and $22^\\circ\\text{C}$ in C. There is 10 times as much of liquid A as of liquid B. Which statement is correct?",
+  "options": [
+   "No net heat flows between A and B on contact, but heat flows from B to C on contact",
+   "Heat flows from A to B on contact, because there is more of A",
+   "No net heat flows between any two of the liquids on contact",
+   "Heat flows from C to B on contact, because C has to warm up the thermometer less"
+  ],
+  "answer": 0,
+  "solution": "The thermometer plays the part of the third system in the zeroth law. It is in equilibrium with A and with B at the same reading, so A and B are in equilibrium with each other, whatever their amounts. C has a lower temperature, so it takes heat from B on contact."
+ },
+ {
+  "id": "phy-11-11-q014",
+  "section": "phy-11-11.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A closed, insulated box of gas is at rest. The box is then carried in a train that moves at a steady $100\\ \\text{km h}^{-1}$. The state of the gas inside (pressure, volume and temperature) is the same as before. What can be said about the internal energy of the gas?",
+  "options": [
+   "It is the same as before",
+   "It is greater, because the molecules now also move with the train",
+   "It is smaller, because part of it has become kinetic energy of the box",
+   "It is zero while the box is moving"
+  ],
+  "answer": 0,
+  "solution": "Internal energy is the energy of the molecules in the frame in which the centre of mass of the gas is at rest. It covers their disordered motion and the energy of the forces between them. The kinetic energy of the box as a whole is not included, so the internal energy has not changed."
+ },
+ {
+  "id": "phy-11-11-q015",
+  "section": "phy-11-11.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these phrases has NO meaning in thermodynamics?",
+  "options": [
+   "The heat contained in a gas",
+   "The internal energy of a gas",
+   "The heat supplied to a gas",
+   "The work done by a gas"
+  ],
+  "answer": 0,
+  "solution": "Heat is energy on the way from one body to another because of a temperature difference. It can be supplied or given out, but a body does not contain heat. What a gas in a given state has is internal energy, which is a state variable. Work, like heat, describes a process."
+ },
+ {
+  "id": "phy-11-11-q016",
+  "section": "phy-11-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $5\\ \\text{kg}$ weight falls slowly through $2\\ \\text{m}$ and turns a paddle in water inside a well-insulated vessel. This is repeated 10 times. The kinetic energy of the weight is negligible. How much does the internal energy of the water increase? (Take $g=10\\ \\text{m s}^{-2}$ and ignore the vessel.)",
+  "options": [
+   "$1000\\ \\text{J}$",
+   "$0\\ \\text{J}$",
+   "$100\\ \\text{J}$",
+   "$238\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "No heat enters, but work is done on the water: $10\\times mgh=10\\times5\\times10\\times2=1000\\ \\text{J}$. All of it becomes internal energy. Work can raise the internal energy just as heat can, so an insulated system need not have constant internal energy."
+ },
+ {
+  "id": "phy-11-11-q017",
+  "section": "phy-11-11.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A gas in a cylinder gives out $150\\ \\text{J}$ of heat while a piston does $400\\ \\text{J}$ of work on it. By how much does the internal energy of the gas change?",
+  "options": [
+   "$250\\ \\text{J}$",
+   "$-250\\ \\text{J}$",
+   "$550\\ \\text{J}$",
+   "$-550\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta Q=-150\\ \\text{J}$, since heat leaves the gas. $\\Delta W$ is the work done by the gas, $-400\\ \\text{J}$. $\\Delta U=\\Delta Q-\\Delta W=-150+400=+250\\ \\text{J}$."
+ },
+ {
+  "id": "phy-11-11-q018",
+  "section": "phy-11-11.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A gas goes from state 1 to state 2 along one path, taking in $80\\ \\text{J}$ of heat and doing $30\\ \\text{J}$ of work. Along another path between the same states it does $10\\ \\text{J}$ of work. How much heat does it take in along the second path?",
+  "options": [
+   "$60\\ \\text{J}$",
+   "$100\\ \\text{J}$",
+   "$80\\ \\text{J}$",
+   "$40\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "Internal energy is a state variable, so $\\Delta U$ is the same for both paths: $80-30=50\\ \\text{J}$. Along the second path $\\Delta Q=\\Delta U+\\Delta W=50+10=60\\ \\text{J}$. Heat and work depend on the path, but their difference does not."
+ },
+ {
+  "id": "phy-11-11-q019",
+  "section": "phy-11-11.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$10\\ \\text{g}$ of a liquid boils away completely at a constant pressure of $1.0\\times10^5\\ \\text{Pa}$. The latent heat of vaporisation is $8.0\\times10^5\\ \\text{J kg}^{-1}$. The volume increases by $5.0\\times10^{-3}\\ \\text{m}^3$. What is the increase in internal energy?",
+  "options": [
+   "$7500\\ \\text{J}$",
+   "$8000\\ \\text{J}$",
+   "$8500\\ \\text{J}$",
+   "$500\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "The heat supplied is $\\Delta Q=0.010\\times8.0\\times10^5=8000\\ \\text{J}$. The vapour pushes back the atmosphere and does work $P\\Delta V=500\\ \\text{J}$. So $\\Delta U=8000-500=7500\\ \\text{J}$. Although the temperature does not change, the internal energy increases, because the molecules are pulled apart."
+ },
+ {
+  "id": "phy-11-11-q020",
+  "section": "phy-11-11.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$2$ moles of an ideal gas need $1000\\ \\text{J}$ of heat for a rise in temperature of $25\\ \\text{K}$ at constant volume. How much heat is needed for the same rise at constant pressure? (Take $R=8.3\\ \\text{J mol}^{-1}\\,\\text{K}^{-1}$.)",
+  "options": [
+   "$1415\\ \\text{J}$",
+   "$585\\ \\text{J}$",
+   "$1208\\ \\text{J}$",
+   "$1000\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "The internal energy rises by the same $1000\\ \\text{J}$, because it depends only on temperature. At constant pressure the gas also does work $P\\Delta V=\\mu R\\Delta T=2\\times8.3\\times25=415\\ \\text{J}$. The total is $1415\\ \\text{J}$. This is the meaning of $C_P-C_V=R$."
+ },
+ {
+  "id": "phy-11-11-q021",
+  "section": "phy-11-11.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The molar mass of silver is $108\\ \\text{g mol}^{-1}$. Use the law of equipartition of energy to estimate its specific heat capacity at ordinary temperatures. (Take $R=8.31\\ \\text{J mol}^{-1}\\,\\text{K}^{-1}$.)",
+  "options": [
+   "$231\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$",
+   "$115\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$",
+   "$77\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$",
+   "$24.9\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Each atom of a solid vibrates in three dimensions, with average energy $3k_BT$ (kinetic and potential). For a mole $U=3RT$, so $C=3R=24.9\\ \\text{J mol}^{-1}\\,\\text{K}^{-1}$. Per kilogram this is $\\dfrac{24.9}{0.108}=231\\ \\text{J kg}^{-1}\\,\\text{K}^{-1}$. The measured value is about 236."
+ },
+ {
+  "id": "phy-11-11-q022",
+  "section": "phy-11-11.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A box of gas in equilibrium is imagined to be divided into two equal parts. For which set does each quantity have half its earlier value in each part?",
+  "options": [
+   "Internal energy, volume, mass",
+   "Internal energy, temperature, mass",
+   "Pressure, volume, density",
+   "Pressure, temperature, density"
+  ],
+  "answer": 0,
+  "solution": "Quantities that depend on the size of the system are called extensive: internal energy, volume and mass are halved. Pressure, temperature and density are intensive. They have the same value in each part as in the whole gas."
+ },
+ {
+  "id": "phy-11-11-q023",
+  "section": "phy-11-11.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A gas is rushing into an evacuated space just after a partition has been removed. Why can the gas not be shown by a point on a P-V diagram at this moment?",
+  "options": [
+   "It is not in equilibrium, so it has no single value of pressure",
+   "Its temperature is too low for the ideal gas equation to hold",
+   "Its volume is zero until it fills the whole space",
+   "It does no work, and a P-V diagram shows only gases that do work"
+  ],
+  "answer": 0,
+  "solution": "State variables such as pressure and temperature describe equilibrium states, in which they have one value for the whole gas. During the rush the pressure differs from place to place. Once the gas has settled, it can again be shown by a point."
+ },
+ {
+  "id": "phy-11-11-q024",
+  "section": "phy-11-11.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For a fixed amount of an ideal gas in equilibrium, which pair of statements describes a possible new equilibrium state, compared with the present state ($P$, $V$, $T$)?",
+  "options": [
+   "Pressure $2P$, volume $V$, temperature $2T$",
+   "Pressure $2P$, volume $V$, temperature $T$",
+   "Pressure $2P$, volume $2V$, temperature $2T$",
+   "Pressure $\\dfrac P2$, volume $V$, temperature $2T$"
+  ],
+  "answer": 0,
+  "solution": "The state variables are not independent. They are connected by the equation of state $PV=\\mu RT$, so $\\dfrac{PV}T$ must keep its value for a fixed amount of gas. Only for $2P,V,2T$ is it unchanged. Once two of the variables are chosen, the third is fixed."
+ },
+ {
+  "id": "phy-11-11-q025",
+  "section": "phy-11-11.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Four claims are made for an engine that works in a cycle. In each cycle it takes heat $Q_1$ from one hot body, does work $W$ and gives heat $Q_2$ to a colder body. Which claim satisfies the first law of thermodynamics but breaks the second law, whatever the temperatures are?",
+  "options": [
+   "$Q_1=1000\\ \\text{J}$, $W=1000\\ \\text{J}$, $Q_2=0\\ \\text{J}$",
+   "$Q_1=1000\\ \\text{J}$, $W=400\\ \\text{J}$, $Q_2=600\\ \\text{J}$",
+   "$Q_1=1000\\ \\text{J}$, $W=700\\ \\text{J}$, $Q_2=500\\ \\text{J}$",
+   "$Q_1=1000\\ \\text{J}$, $W=100\\ \\text{J}$, $Q_2=900\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "The first law needs $Q_1=W+Q_2$. This fails only for the engine with $W=700\\ \\text{J}$ and $Q_2=500\\ \\text{J}$. The second law (Kelvin-Planck statement) says that a cyclic engine cannot turn all the heat from a reservoir into work, so $Q_2=0$ is impossible. The other two are allowed if the temperature difference is large enough."
+ },
+ {
+  "id": "phy-11-11-q026",
+  "section": "phy-11-11.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A refrigerator moves heat from its cold inside to a warmer kitchen. Why does this not contradict the second law of thermodynamics?",
+  "options": [
+   "The transfer is not the sole result, because work is also supplied from outside",
+   "The second law applies only to engines, not to refrigerators",
+   "The heat given to the kitchen is less than the heat taken from the inside",
+   "The inside of the refrigerator is really warmer than the kitchen"
+  ],
+  "answer": 0,
+  "solution": "The Clausius statement forbids a process whose sole result is a transfer of heat from a colder to a hotter body. In a refrigerator, a compressor does work. This work also ends up as heat, so the kitchen receives more heat than was taken from the inside."
+ },
+ {
+  "id": "phy-11-11-q027",
+  "section": "phy-11-11.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A ship takes heat from sea water, turns all of it into work to drive its propellers, and leaves the sea slightly cooler. There is no other effect. What is wrong with this plan?",
+  "options": [
+   "It obeys conservation of energy but breaks the second law of thermodynamics",
+   "It breaks conservation of energy but obeys the second law of thermodynamics",
+   "It breaks both laws",
+   "It breaks neither law; it is only a problem of building good machines"
+  ],
+  "answer": 0,
+  "solution": "The energy balance is correct: the work equals the heat taken in. But the sole result would be that heat from a single reservoir turns completely into work, and the Kelvin-Planck statement of the second law forbids this. An engine must also give some heat to a colder body."
+ },
+ {
+  "id": "phy-11-11-q028",
+  "section": "phy-11-11.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which process is the closest to a reversible process?",
+  "options": [
+   "A gas in a cylinder with a frictionless piston is compressed very slowly while it stays at the temperature of its surroundings",
+   "A gas expands into an empty vessel when a valve is opened",
+   "A hot stone cools in a bucket of cold water",
+   "A block sliding on a rough floor comes to rest slowly"
+  ],
+  "answer": 0,
+  "solution": "A reversible process has to pass through equilibrium states (quasi-static) and must have no friction or other losses. The slow compression meets both conditions. The free expansion passes through states that are not in equilibrium. The stone loses heat across a large temperature difference. In the last case friction turns mechanical energy into internal energy."
+ },
+ {
+  "id": "phy-11-11-q029",
+  "section": "phy-11-11.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A gas expands extremely slowly at constant temperature by pushing a piston, and there is friction between the piston and the cylinder. The gas is then compressed just as slowly back to its first state. Was the whole process reversible?",
+  "options": [
+   "No, because work was lost against friction and the surroundings are not back in their first state",
+   "Yes, because the process was extremely slow at every stage",
+   "Yes, because the gas is back in its first state",
+   "No, because the internal energy of the gas is greater at the end"
+  ],
+  "answer": 0,
+  "solution": "Being quasi-static is necessary but not enough. Friction takes work in both directions and turns it into heat, so the surroundings end up having supplied work and received heat. For a reversible process both the system and the surroundings must return to their first states. The gas itself does return, so its internal energy is unchanged."
+ },
+ {
+  "id": "phy-11-11-q030",
+  "section": "phy-11-11.10",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "One mole of an ideal gas at $300\\ \\text{K}$ expands freely into a vacuum until its volume is doubled. It is then compressed slowly at $300\\ \\text{K}$ back to its first volume. The gas is now in its first state. How much heat have the surroundings gained in all? (Take $R=8.31\\ \\text{J mol}^{-1}\\,\\text{K}^{-1}$ and $\\ln2=0.693$.)",
+  "options": [
+   "$1728\\ \\text{J}$",
+   "$0\\ \\text{J}$",
+   "$-1728\\ \\text{J}$",
+   "$3740\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "In the free expansion no heat and no work are exchanged. In the slow compression, work $RT\\ln2=8.31\\times300\\times0.693=1728\\ \\text{J}$ is done on the gas, and the same amount of heat passes to the surroundings. So work has been turned into heat in the surroundings. This cannot be undone completely, which is why free expansion is irreversible."
+ },
+ {
+  "id": "phy-11-11-q031",
+  "section": "phy-11-11.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A Carnot engine works between a source at $400\\ \\text{K}$ and a sink at $300\\ \\text{K}$. The temperature of the sink stays the same. To what temperature must the source be raised to double the efficiency?",
+  "options": [
+   "$600\\ \\text{K}$",
+   "$800\\ \\text{K}$",
+   "$500\\ \\text{K}$",
+   "$700\\ \\text{K}$"
+  ],
+  "answer": 0,
+  "solution": "At first $\\eta=1-\\dfrac{300}{400}=0.25$. For $\\eta=0.50$, $\\dfrac{300}{T_1}=0.50$, so $T_1=600\\ \\text{K}$. Doubling the source temperature is not needed."
  }
 ]

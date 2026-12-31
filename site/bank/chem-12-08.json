@@ -238,5 +238,320 @@
   ],
   "answer": 0,
   "solution": "In this reaction a hydrogen on the α-carbon, the one next to COOH, is replaced by a halogen. In 2,2-dimethylpropanoic acid the α-carbon carries three methyl groups and no hydrogen."
+ },
+ {
+  "id": "chem-12-08-q017",
+  "section": "chem-12-08.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the IUPAC name of this compound?\n[[smiles:CC(C)CC(C)=O]]",
+  "options": [
+   "4-Methylpentan-2-one",
+   "2-Methylpentan-4-one",
+   "3-Methylpentan-2-one",
+   "4-Methylpentanal"
+  ],
+  "answer": 0,
+  "solution": "The longest chain through the C=O group has five carbon atoms. Numbering starts from the end nearer to the C=O group, which makes it C2, and the methyl group is then on C4. The C=O carbon is joined to two carbon atoms, so the compound is a ketone, not an aldehyde."
+ },
+ {
+  "id": "chem-12-08-q018",
+  "section": "chem-12-08.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Propanone has a much larger dipole moment (2.9 D) than methoxymethane (1.3 D), although both contain carbon and oxygen. Why?",
+  "options": [
+   "A structure with $\\ce{C+}$ and $\\ce{O-}$ contributes to the C=O group, so the charges are larger",
+   "The oxygen atom of propanone is more electronegative than that of an ether",
+   "The C=O bond is longer than the C–O bond",
+   "Propanone molecules form hydrogen bonds with each other"
+  ],
+  "answer": 0,
+  "solution": "The $\\pi$ electrons of C=O are easily pulled towards oxygen: $\\ce{C=O <-> C+-O-}$. This makes the charges larger than in a C–O single bond. The C=O bond is in fact shorter than C–O. The same charges explain why nucleophiles attack the carbonyl carbon."
+ },
+ {
+  "id": "chem-12-08-q019",
+  "section": "chem-12-08.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "How many $\\sigma$ bonds and $\\pi$ bonds are there in prop-2-enal, $\\ce{CH2=CH-CHO}$?",
+  "options": [
+   "7 $\\sigma$ and 2 $\\pi$",
+   "9 $\\sigma$ and 2 $\\pi$",
+   "7 $\\sigma$ and 1 $\\pi$",
+   "5 $\\sigma$ and 2 $\\pi$"
+  ],
+  "answer": 0,
+  "solution": "$\\sigma$ bonds: four C–H, two between carbon atoms and one between carbon and oxygen, 7 in all. Each double bond (C=C and C=O) adds one $\\pi$ bond. The carbonyl carbon forms three $\\sigma$ bonds in one plane, about 120° apart: it is $sp^2$ hybridised."
+ },
+ {
+  "id": "chem-12-08-q020",
+  "section": "chem-12-08.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Butane, propanal and propan-1-ol have nearly the same molar mass. They boil at 273 K, 322 K and 370 K. Why is propanal in the middle?",
+  "options": [
+   "It has dipole–dipole attractions, but its molecules cannot form hydrogen bonds with each other",
+   "It has weaker hydrogen bonds than propan-1-ol has",
+   "It has no attractions between its molecules except those also found in butane",
+   "It breaks up into smaller molecules when it is heated"
+  ],
+  "answer": 0,
+  "solution": "The polar C=O groups attract each other more strongly than the non-polar butane molecules do. But the hydrogen atoms of propanal are all bonded to carbon, so there is no hydrogen bonding between its molecules. Propan-1-ol has an O–H group and does form hydrogen bonds."
+ },
+ {
+  "id": "chem-12-08-q021",
+  "section": "chem-12-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Propanone molecules cannot form hydrogen bonds with each other. Why does propanone still mix with water in all proportions?",
+  "options": [
+   "Its oxygen atom accepts hydrogen bonds from water molecules",
+   "Its hydrogen atoms form hydrogen bonds with the oxygen of water",
+   "It reacts completely with water to form an alcohol",
+   "Its molecules are not polar, so they fit between the water molecules"
+  ],
+  "answer": 0,
+  "solution": "A hydrogen bond needs a hydrogen atom on O, N or F and a lone pair to accept it. Propanone has no such hydrogen, but its C=O oxygen has lone pairs. Water provides the hydrogen: $\\ce{(CH3)2C=O}\\cdots\\ce{H-O-H}$."
+ },
+ {
+  "id": "chem-12-08-q022",
+  "section": "chem-12-08.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these ketones is the least soluble in water?",
+  "options": [
+   "Octan-2-one",
+   "Propanone",
+   "Butan-2-one",
+   "Pentan-2-one"
+  ],
+  "answer": 0,
+  "solution": "Every one of them has a single C=O group that can form hydrogen bonds with water. The longer the hydrocarbon chain, the larger the part of the molecule that water does not attract. Octan-2-one has the longest chain."
+ },
+ {
+  "id": "chem-12-08-q023",
+  "section": "chem-12-08.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Bakelite, the plastic used for electrical switches, is a polymer of two compounds. Which ones?",
+  "options": [
+   "Phenol and methanal",
+   "Phenol and propanone",
+   "Urea and ethanal",
+   "Benzaldehyde and methanol"
+  ],
+  "answer": 0,
+  "solution": "Methanal (formaldehyde) links the rings of phenol molecules together. With urea in place of phenol, it gives the resins used in wood glues."
+ },
+ {
+  "id": "chem-12-08-q024",
+  "section": "chem-12-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A glass flask is wet with water and has some grease on it. Why is propanone a good liquid for rinsing it clean and dry?",
+  "options": [
+   "It mixes with water, dissolves many organic substances and evaporates easily",
+   "It does not mix with water, so it pushes the water out",
+   "It reacts with grease to form a soap",
+   "It has a higher boiling point than water, so it stays liquid"
+  ],
+  "answer": 0,
+  "solution": "The C=O group forms hydrogen bonds with water, and the two methyl groups are attracted to non-polar substances such as grease. Propanone boils at 329 K, so the last traces evaporate quickly. For these reasons it is one of the most common solvents in industry."
+ },
+ {
+  "id": "chem-12-08-q025",
+  "section": "chem-12-08.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Industry uses ethanal mainly as a starting material for other compounds. Which type of reaction changes ethanal into ethanoic acid?",
+  "options": [
+   "Oxidation",
+   "Reduction",
+   "Dehydration",
+   "Hydrolysis"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{2CH3CHO + O2 -> 2CH3COOH}$. An aldehyde has a hydrogen atom on its C=O carbon, and oxidation changes this C–H into C–OH. Reduction would give ethanol."
+ },
+ {
+  "id": "chem-12-08-q026",
+  "section": "chem-12-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the IUPAC name of this acid?\n[[smiles:OC(=O)CC(C)C(=O)O]]",
+  "options": [
+   "2-Methylbutanedioic acid",
+   "3-Methylbutanedioic acid",
+   "2-Methylpropanedioic acid",
+   "2-Methylpentanedioic acid"
+  ],
+  "answer": 0,
+  "solution": "The longest chain contains both COOH groups and has four carbon atoms, because the carboxyl carbons are counted: butanedioic acid. Start from the end that gives the methyl group the lower number, 2."
+ },
+ {
+  "id": "chem-12-08-q027",
+  "section": "chem-12-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Nucleophiles such as HCN add to the C=O group of ethanal but not to the C=O group of ethanoic acid. Which feature of the COOH group explains this?",
+  "options": [
+   "The OH oxygen shares a lone pair with the C=O carbon and makes it less positive",
+   "The C=O carbon of the COOH group is $sp^3$ hybridised",
+   "The OH oxygen takes electrons from the C=O carbon by resonance and makes it more positive",
+   "The COOH group has no polar bonds"
+  ],
+  "answer": 0,
+  "solution": "In the resonance structure $\\ce{R-C(O^-)=O^+H}$ the OH oxygen has given a lone pair towards the carbon atom. The carbon is then less electrophilic than in an aldehyde, so nucleophiles are less attracted to it. It is still $sp^2$ hybridised, with bond angles of about 120°."
+ },
+ {
+  "id": "chem-12-08-q028",
+  "section": "chem-12-08.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the IUPAC name of $\\ce{CH2=CH-CH2-COOH}$?",
+  "options": [
+   "But-3-enoic acid",
+   "But-1-enoic acid",
+   "Prop-2-enoic acid",
+   "But-2-enoic acid"
+  ],
+  "answer": 0,
+  "solution": "The carbon atom of the COOH group is always C1, even if the double bond then gets a higher number. Counting from it, the double bond starts at C3. The chain has four carbon atoms, because the COOH carbon is counted."
+ },
+ {
+  "id": "chem-12-08-q029",
+  "section": "chem-12-08.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which compound does NOT give benzoic acid when it is heated with alkaline $\\ce{KMnO4}$ and then acidified?",
+  "options": [
+   "[[smiles:CC(C)(C)c1ccccc1]]",
+   "[[smiles:CCc1ccccc1]]",
+   "[[smiles:CC(C)c1ccccc1]]",
+   "[[smiles:CCCc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "The oxidation starts at the carbon atom next to the ring and needs at least one hydrogen atom on it. A tert-butyl group has none there, so it is not affected. All the other side chains, whatever their length, are oxidised down to one COOH group."
+ },
+ {
+  "id": "chem-12-08-q030",
+  "section": "chem-12-08.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which reagents change 1-bromopropane into butanoic acid?",
+  "options": [
+   "$\\ce{KCN}$, then heating with $\\ce{H3O+}$",
+   "Aqueous $\\ce{NaOH}$, then acidified $\\ce{KMnO4}$",
+   "$\\ce{Mg}$ in dry ether, then methanal, then $\\ce{H3O+}$",
+   "Alcoholic $\\ce{KOH}$, then hot acidified $\\ce{KMnO4}$"
+  ],
+  "answer": 0,
+  "solution": "Butanoic acid has one carbon atom more than the bromide. $\\ce{CN-}$ brings this carbon in, and hydrolysis changes $\\ce{-CN}$ into $\\ce{-COOH}$. The second route gives propanoic acid, with no extra carbon. The Grignard route with methanal gives butan-1-ol (carbon dioxide would be needed for the acid). The last route goes through propene, which is broken into ethanoic acid and $\\ce{CO2}$."
+ },
+ {
+  "id": "chem-12-08-q031",
+  "section": "chem-12-08.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An ester $\\ce{C4H8O2}$ is hydrolysed with dilute acid to an acid X and an alcohol Y. Oxidation of Y with acidified $\\ce{K2Cr2O7}$ also gives X. What is the ester?",
+  "options": [
+   "[[smiles:CCOC(C)=O]]",
+   "[[smiles:CCC(=O)OC]]",
+   "[[smiles:CCCOC=O]]",
+   "[[smiles:CC(C)OC=O]]"
+  ],
+  "answer": 0,
+  "solution": "Oxidation of a primary alcohol to an acid keeps the number of carbon atoms, so X and Y must have two carbon atoms each: ethanoic acid and ethanol. The ester is ethyl ethanoate. The other esters split into pieces with three carbon atoms and one carbon atom."
+ },
+ {
+  "id": "chem-12-08-q032",
+  "section": "chem-12-08.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "These four compounds all have a molar mass of 60 g mol⁻¹. Which one has the highest boiling point?",
+  "options": [
+   "Ethanoic acid",
+   "Propan-1-ol",
+   "Methoxyethane",
+   "Methyl methanoate"
+  ],
+  "answer": 0,
+  "solution": "Two molecules of a carboxylic acid hold each other with two hydrogen bonds, and this association is stronger than in an alcohol. Ethanoic acid boils at 391 K and propan-1-ol at 370 K. The ether and the ester have no O–H group and boil near room temperature or below it."
+ },
+ {
+  "id": "chem-12-08-q033",
+  "section": "chem-12-08.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The molar mass of ethanoic acid is measured by dissolving it in benzene and finding the lowering of the freezing point. The result is close to 120 g mol⁻¹, not 60 g mol⁻¹. Why?",
+  "options": [
+   "Two molecules are held together by hydrogen bonds in benzene",
+   "Two molecules lose water and form ethanoic anhydride in benzene",
+   "Each molecule breaks up into two ions in benzene",
+   "Each molecule forms a hydrogen bond with a benzene molecule"
+  ],
+  "answer": 0,
+  "solution": "Benzene cannot form strong hydrogen bonds with the acid, so the acid molecules pair up with each other as dimers. The solution has half as many particles as expected, and the molar mass seems to be twice as large. The anhydride would have a molar mass of 102. Splitting into ions would make the value smaller, not larger."
+ },
+ {
+  "id": "chem-12-08-q034",
+  "section": "chem-12-08.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these acids mixes with cold water in all proportions?",
+  "options": [
+   "Propanoic acid",
+   "Benzoic acid",
+   "Octanoic acid",
+   "Decanoic acid"
+  ],
+  "answer": 0,
+  "solution": "The COOH group forms hydrogen bonds with water, but water does not attract the hydrocarbon part. Aliphatic acids with up to four carbon atoms are miscible with water. In benzoic acid and in long-chain acids the hydrocarbon part is too large."
+ },
+ {
+  "id": "chem-12-08-q035",
+  "section": "chem-12-08.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Nylon-6,6 is made from hexane-1,6-diamine and a dicarboxylic acid. Both monomers have six carbon atoms. Which acid is used?",
+  "options": [
+   "[[smiles:OC(=O)CCCCC(=O)O]]",
+   "[[smiles:OC(=O)CCCCCCC(=O)O]]",
+   "[[smiles:OC(=O)CCC(=O)O]]",
+   "[[smiles:CCCCCC(=O)O]]"
+  ],
+  "answer": 0,
+  "solution": "It is hexanedioic acid (adipic acid). Count the two COOH carbons as well: 2 + 4 = 6. The acid needs a COOH group at each end so that the chain can grow in both directions. Hexanoic acid has six carbon atoms but only one COOH group."
+ },
+ {
+  "id": "chem-12-08-q036",
+  "section": "chem-12-08.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Vinegar is a solution of ethanoic acid. 10.0 mL of a vinegar needs 8.4 mL of 1.0 M NaOH for neutralisation. How many grams of ethanoic acid are there in 100 mL of the vinegar? ($\\ce{CH3COOH}=60\\ \\text{g mol}^{-1}$)",
+  "options": [
+   "5.0 g",
+   "8.4 g",
+   "0.50 g",
+   "10 g"
+  ],
+  "answer": 0,
+  "solution": "Moles of acid = moles of NaOH $=8.4\\times1.0=8.4$ mmol in 10.0 mL. In 100 mL there are 84 mmol, and $0.084\\times60=5.0$ g. Ethanoic acid has only one acidic hydrogen, so it reacts 1 : 1."
+ },
+ {
+  "id": "chem-12-08-q037",
+  "section": "chem-12-08.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these compounds is a soap?",
+  "options": [
+   "$\\ce{C17H35COONa}$",
+   "$\\ce{CH3COONa}$",
+   "$\\ce{C6H5COONa}$",
+   "$\\ce{HCOONa}$"
+  ],
+  "answer": 0,
+  "solution": "Soaps are sodium or potassium salts of higher fatty acids. The long hydrocarbon chain mixes with grease and the $\\ce{-COO^-}$ end is attracted to water. Sodium benzoate, $\\ce{C6H5COONa}$, is used as a food preservative. The two small salts have no long chain to hold grease."
  }
 ]

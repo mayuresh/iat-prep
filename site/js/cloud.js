@@ -34,6 +34,12 @@ export async function fetchAttempts(userId) {
 
 export const uploadAttempt = (userId, attempt) => setDoc(doc(attemptsOf(userId), attempt.id), attempt);
 
+const marksOf = (userId) => doc(db, 'users', userId, 'state', 'readiness');
+
+/** Topics marked as incomplete: { sectionId: time }. */
+export const fetchMarks = async (userId) => (await getDoc(marksOf(userId))).data()?.incomplete ?? {};
+export const uploadMarks = (userId, incomplete) => setDoc(marksOf(userId), { incomplete });
+
 const pastIndex = doc(db, 'pastPapers', 'index');
 
 /** { version, years } of the stored papers, or null when there are none. */

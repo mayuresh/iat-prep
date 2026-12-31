@@ -118,5 +118,290 @@
   ],
   "answer": 0,
   "solution": "The main axis keeps growing, so the inflorescence is racemose. Flowers open from the base towards the tip, which is acropetal succession. In a cymose inflorescence the axis ends in a flower and its growth is limited."
+ },
+ {
+  "id": "bio-11-05-q009",
+  "section": "bio-11-05.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Fine ink marks are made 1 mm apart along the tip of a growing root. After a day, some marks are much farther apart than others. Where has the spacing increased most?",
+  "options": [
+   "Just behind the zone of dividing cells",
+   "On the root cap at the very tip",
+   "In the zone that bears root hairs",
+   "In the oldest part of the root, near the stem"
+  ],
+  "answer": 0,
+  "solution": "New cells form in the meristematic zone, but most of the lengthening happens in the zone just behind it, the region of elongation. Cells that bear root hairs have already matured and no longer lengthen."
+ },
+ {
+  "id": "bio-11-05-q010",
+  "section": "bio-11-05.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Seedlings pulled roughly out of the soil and replanted often wilt, even in wet soil. Which damage is the most likely cause?",
+  "options": [
+   "Loss of the root hairs in the region of maturation",
+   "Loss of root hairs in the meristematic region",
+   "Loss of the cuticle on the root cap",
+   "Loss of the stomata of the young roots"
+  ],
+  "answer": 0,
+  "solution": "Root hairs are delicate extensions of epidermal cells in the region of maturation. They provide most of the surface that absorbs water. If they are torn off, the leaves lose water faster than the roots replace it. The dividing zone bears no root hairs."
+ },
+ {
+  "id": "bio-11-05-q011",
+  "section": "bio-11-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A potato tuber grows underground, yet it is a stem and not a root. Which observation supports this?",
+  "options": [
+   "It has nodes with buds, seen as its 'eyes'",
+   "It stores a large amount of starch",
+   "It has no chlorophyll when dug up",
+   "It takes in water from the soil"
+  ],
+  "answer": 0,
+  "solution": "Nodes, internodes and buds are found on stems and never on roots. Each eye of a potato is a node with buds that can grow into shoots. Storing starch does not decide it, because roots such as the sweet potato do that too."
+ },
+ {
+  "id": "bio-11-05-q012",
+  "section": "bio-11-05.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The plumule of a germinating bean embryo is destroyed, but the radicle is unharmed. Which part of the seedling will fail to develop from the embryo axis?",
+  "options": [
+   "The stem with its leaves",
+   "The tap root",
+   "The root hairs",
+   "The lateral roots"
+  ],
+  "answer": 0,
+  "solution": "The stem and the leaves it bears develop from the plumule. The radicle forms the primary root, which then gives lateral roots and root hairs, so these can still appear."
+ },
+ {
+  "id": "bio-11-05-q013",
+  "section": "bio-11-05.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A straight, unbranched piece of stem has 9 nodes, with one node at each end. Each internode is 4 cm long. How long is the piece, ignoring the thickness of the nodes?",
+  "options": [
+   "32 cm",
+   "36 cm",
+   "40 cm",
+   "28 cm"
+  ],
+  "answer": 0,
+  "solution": "An internode is the part of the stem between two nodes that follow each other. Nine nodes in a row have 8 internodes between them, so the length is $8\\times4=32$ cm."
+ },
+ {
+  "id": "bio-11-05-q014",
+  "section": "bio-11-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How can you tell whether a small green blade is a whole simple leaf or just one leaflet of a compound leaf?",
+  "options": [
+   "Look for a bud in its axil: a leaf has one, a leaflet does not",
+   "Look for a bud in its axil: a leaflet has one, a leaf does not",
+   "Look for veins: only a whole leaf has them",
+   "Look at the colour: leaflets have no chlorophyll"
+  ],
+  "answer": 0,
+  "solution": "A bud lies in the axil of the petiole of every leaf, simple or compound. Leaflets sit on the rachis or at the tip of the petiole and have no bud in their axils. Leaflets have veins and are green, like any blade."
+ },
+ {
+  "id": "bio-11-05-q015",
+  "section": "bio-11-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A leaf has a base that wraps around the stem like a sheath, and its main veins run side by side without forming a network. From which plant did it most likely come?",
+  "options": [
+   "Wheat",
+   "Mustard",
+   "China rose",
+   "Pea"
+  ],
+  "answer": 0,
+  "solution": "A sheathing leaf base and parallel venation are features of monocotyledons such as wheat. Mustard, china rose and pea are dicotyledons, whose veinlets form a network (reticulate venation)."
+ },
+ {
+  "id": "bio-11-05-q016",
+  "section": "bio-11-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three twigs have 6 nodes each. Twig P has 12 leaves in facing pairs, twig Q has 6 leaves and twig R has 24 leaves. Which types of phyllotaxy do P, Q and R show?",
+  "options": [
+   "P opposite, Q alternate, R whorled",
+   "P alternate, Q opposite, R whorled",
+   "P whorled, Q alternate, R opposite",
+   "P opposite, Q whorled, R alternate"
+  ],
+  "answer": 0,
+  "solution": "Divide leaves by nodes. P has 2 at each node, facing each other: opposite, as in guava. Q has 1: alternate, as in china rose. R has 4 at each node: more than two make a whorl, as in Alstonia."
+ },
+ {
+  "id": "bio-11-05-q017",
+  "section": "bio-11-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In an inflorescence the main axis ends in a flower, and further flowers form lower down on side branches. Where is the oldest flower, and what is the type?",
+  "options": [
+   "At the tip of the axis; cymose",
+   "At the base of the axis; cymose",
+   "At the tip of the axis; racemose",
+   "At the base of the axis; racemose"
+  ],
+  "answer": 0,
+  "solution": "When the tip of the axis turns into a flower, that flower is the first and the axis can grow no longer. Younger flowers lie below it: basipetal order, a cymose inflorescence. In a racemose one the axis keeps growing and the oldest flowers are at the base."
+ },
+ {
+  "id": "bio-11-05-q018",
+  "section": "bio-11-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A flower is described as a modified shoot. What happens to a shoot tip when it turns into a flower?",
+  "options": [
+   "Its internodes stay short, and floral parts form at the nodes in place of leaves",
+   "Its internodes grow long, and floral parts form between the nodes",
+   "Its nodes disappear, and the petals grow from root tissue",
+   "Its leaves fall off, and each leaf scar becomes a petal"
+  ],
+  "answer": 0,
+  "solution": "The shoot apical meristem becomes a floral meristem. The axis stays condensed because the internodes do not lengthen, and the successive nodes produce sepals, petals, stamens and carpels where a normal shoot would bear leaves."
+ },
+ {
+  "id": "bio-11-05-q019",
+  "section": "bio-11-05.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these vegetables is a fruit in the botanical sense?",
+  "options": [
+   "Brinjal",
+   "Carrot",
+   "Potato",
+   "Cabbage"
+  ],
+  "answer": 0,
+  "solution": "A fruit is a ripened ovary, and cutting a brinjal shows seeds inside it. A carrot is a root, a potato is an underground stem and a cabbage is a bud of leaves."
+ },
+ {
+  "id": "bio-11-05-q020",
+  "section": "bio-11-05.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Flowers of a tomato plant are kept free of pollen and sprayed with a growth regulator. They still form fruits. What is expected of these fruits?",
+  "options": [
+   "They are parthenocarpic and have no proper seeds",
+   "They are parthenocarpic and have the usual seeds",
+   "They are formed from the petals and have no pericarp",
+   "They are drupes, each with a single seed"
+  ],
+  "answer": 0,
+  "solution": "A fruit formed without fertilisation is parthenocarpic. The ovary wall still grows into the pericarp, but the ovules were not fertilised, so no proper seeds form. The method is used to grow seedless fruits."
+ },
+ {
+  "id": "bio-11-05-q021",
+  "section": "bio-11-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Mature seeds of pea and castor are cut open and stained for stored food. In which part is most of the food expected in each?",
+  "options": [
+   "Pea: cotyledons; castor: endosperm",
+   "Pea: endosperm; castor: cotyledons",
+   "Pea: endosperm; castor: endosperm",
+   "Pea: seed coat; castor: radicle"
+  ],
+  "answer": 0,
+  "solution": "Both seeds formed an endosperm at first. In pea the embryo uses it up while the seed develops, and the food ends in the thick cotyledons. In castor the endosperm remains as the storage tissue, so the seed is endospermic."
+ },
+ {
+  "id": "bio-11-05-q022",
+  "section": "bio-11-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each seed part (P to S) with its description (i to iv).\nP. Hilum\nQ. Micropyle\nR. Testa\nS. Coleorhiza\n(i) Sheath around the radicle of a maize embryo\n(ii) Scar where the seed was attached to the fruit\n(iii) Outer layer of the seed coat\n(iv) Small pore in the seed coat",
+  "options": [
+   "P-(ii), Q-(iv), R-(iii), S-(i)",
+   "P-(iv), Q-(ii), R-(iii), S-(i)",
+   "P-(ii), Q-(iv), R-(i), S-(iii)",
+   "P-(iii), Q-(iv), R-(ii), S-(i)"
+  ],
+  "answer": 0,
+  "solution": "The hilum is the attachment scar, and the micropyle is the tiny pore just above it. The seed coat has an outer testa and an inner tegmen. In cereals the radicle is covered by the coleorhiza and the plumule by the coleoptile."
+ },
+ {
+  "id": "bio-11-05-q023",
+  "section": "bio-11-05.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The floral formula of a flower is $\\oplus\\ K_{2+2}\\ C_4\\ A_{2+4}\\ G_{\\underline{(2)}}$. What does it say about the flower?",
+  "options": [
+   "6 stamens in two whorls, free petals, fused carpels, superior ovary",
+   "6 stamens in two whorls, fused petals, free carpels, superior ovary",
+   "8 stamens in one whorl, free petals, fused carpels, inferior ovary",
+   "4 stamens in two whorls, free petals, free carpels, inferior ovary"
+  ],
+  "answer": 0,
+  "solution": "$A_{2+4}$ means whorls of 2 and 4 stamens. Brackets show fusion: there are none around the 4 petals, but there are around the 2 carpels. A line below the figure for G shows a superior ovary. This is the formula of mustard."
+ },
+ {
+  "id": "bio-11-05-q024",
+  "section": "bio-11-05.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a floral formula a line is drawn above the symbols C and A, joining them, and A is written without brackets as $A_5$. What does this mean?",
+  "options": [
+   "Five stamens, free from one another but attached to the petals",
+   "Five stamens, fused with one another but free from the petals",
+   "Five stamens, free from one another and from the petals",
+   "Five petals, fused with one another and with the sepals"
+  ],
+  "answer": 0,
+  "solution": "A line above the symbols shows adhesion, which is union between different whorls: the stamens are epipetalous. Brackets show cohesion, union within one whorl. There are no brackets around 5, so the stamens are not joined to each other."
+ },
+ {
+  "id": "bio-11-05-q025",
+  "section": "bio-11-05.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Three of these plants belong to the family Solanaceae. Which one does not?",
+  "options": [
+   "Sweet potato",
+   "Potato",
+   "Brinjal",
+   "Chilli"
+  ],
+  "answer": 0,
+  "solution": "Potato, brinjal and chilli are members of the potato family. The sweet potato, in spite of its name, is a swollen root of a plant of another family, Convolvulaceae. Similar names or uses do not show relationship; floral features do."
+ },
+ {
+  "id": "bio-11-05-q026",
+  "section": "bio-11-05.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cross section is cut through the ovary of a Solanum flower. What will it show?",
+  "options": [
+   "Two chambers, with many ovules on a swollen central placenta",
+   "One chamber, with a single ovule attached at its base",
+   "One chamber, with ovules in two rows along one side",
+   "Five chambers, each with a single ovule on the outer wall"
+  ],
+  "answer": 0,
+  "solution": "In Solanaceae the two carpels are fused into an ovary with two chambers. The placentation is axile, and the placenta is swollen and bears many ovules. That is why a tomato or brinjal has so many seeds."
+ },
+ {
+  "id": "bio-11-05-q027",
+  "section": "bio-11-05.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which single observation about an unknown flower would rule out the family Solanaceae?",
+  "options": [
+   "It has ten stamens in two bundles",
+   "It has five united sepals that stay on the fruit",
+   "It has stamens attached to the petals",
+   "It has a superior ovary with many ovules"
+  ],
+  "answer": 0,
+  "solution": "Flowers of Solanaceae have five separate stamens attached to the petals, five united sepals that persist, and a superior ovary with many ovules. Ten stamens in two bundles (diadelphous) is typical of the pea."
  }
 ]

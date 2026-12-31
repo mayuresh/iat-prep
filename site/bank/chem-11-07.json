@@ -133,5 +133,125 @@
   ],
   "answer": 0,
   "solution": "Treat the ions separately. In $\\ce{NH4+}$: $x+4=+1$, $x=-3$. In $\\ce{NO3-}$: $x-6=-1$, $x=+5$. The average of +1 hides this difference."
+ },
+ {
+  "id": "chem-11-07-q010",
+  "section": "chem-11-07.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In the reaction $\\ce{Fe3O4 + 4H2 -> 3Fe + 4H2O}$, which substance is oxidised according to the classical definition, and why?",
+  "options": [
+   "$\\ce{H2}$, because oxygen is added to it",
+   "$\\ce{Fe3O4}$, because it contains oxygen",
+   "$\\ce{H2}$, because hydrogen is removed from the iron oxide",
+   "$\\ce{Fe3O4}$, because oxygen is removed from it"
+  ],
+  "answer": 0,
+  "solution": "Oxidation was first defined as the addition of oxygen. Hydrogen takes up oxygen and becomes water, so it is oxidised. $\\ce{Fe3O4}$ loses oxygen and is reduced. One cannot happen without the other: this is why such reactions are called redox reactions."
+ },
+ {
+  "id": "chem-11-07-q011",
+  "section": "chem-11-07.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which reaction is the first substance oxidised, although no oxygen is added to it?",
+  "options": [
+   "$\\ce{H2S + Cl2 -> 2HCl + S}$",
+   "$\\ce{C2H4 + H2 -> C2H6}$",
+   "$\\ce{2HgO -> 2Hg + O2}$",
+   "$\\ce{2FeCl3 + H2 -> 2FeCl2 + 2HCl}$"
+  ],
+  "answer": 0,
+  "solution": "Removing hydrogen is also oxidation, so $\\ce{H2S}$ is oxidised to S. In the other reactions the first substance is reduced: ethene gains hydrogen, the Hg in $\\ce{HgO}$ loses oxygen, and $\\ce{FeCl3}$ loses the electronegative element chlorine."
+ },
+ {
+  "id": "chem-11-07-q012",
+  "section": "chem-11-07.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What happens in the reaction $\\ce{2HgCl2 + SnCl2 -> Hg2Cl2 + SnCl4}$?",
+  "options": [
+   "$\\ce{SnCl2}$ is oxidised, because chlorine, an electronegative element, is added to it",
+   "$\\ce{SnCl2}$ is reduced, because chlorine, an electronegative element, is added to it",
+   "$\\ce{HgCl2}$ is oxidised, because mercury, an electropositive element, is added to it",
+   "Nothing is oxidised or reduced, because no oxygen or hydrogen takes part"
+  ],
+  "answer": 0,
+  "solution": "Adding an electronegative element is oxidation, whether it is oxygen, chlorine or sulphur. $\\ce{SnCl2}$ gains chlorine and is oxidised. In $\\ce{Hg2Cl2}$ there is more mercury for each chlorine atom than in $\\ce{HgCl2}$, so $\\ce{HgCl2}$ is reduced."
+ },
+ {
+  "id": "chem-11-07-q013",
+  "section": "chem-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "5.4 g of aluminium reacts completely with excess copper(II) sulphate solution: $\\ce{2Al + 3Cu^2+ -> 2Al^3+ + 3Cu}$. How many moles of electrons pass from aluminium to copper ions? (Al = 27)",
+  "options": [
+   "0.60 mol",
+   "0.20 mol",
+   "0.40 mol",
+   "1.2 mol"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{Al -> Al^3+ + 3e-}$. 5.4 g is $\\dfrac{5.4}{27}=0.20$ mol of Al, and each atom loses 3 electrons: $0.60$ mol. Check with copper: 0.30 mol of $\\ce{Cu^2+}$ takes 2 electrons each, which is also 0.60 mol."
+ },
+ {
+  "id": "chem-11-07-q014",
+  "section": "chem-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Four metals form 2+ ions. Metal P placed in a solution of Q nitrate becomes coated with Q. Nothing happens when P is placed in a solution of R nitrate, or when R is placed in a solution of S nitrate. What is the order of the tendency to lose electrons? (The four tendencies are all different.)",
+  "options": [
+   "S > R > P > Q",
+   "Q > P > R > S",
+   "P > Q > R > S",
+   "R > S > P > Q"
+  ],
+  "answer": 0,
+  "solution": "A metal passes electrons to the ions of a metal with a smaller tendency to lose electrons. P gives electrons to $\\ce{Q^2+}$, so P > Q. P cannot give electrons to $\\ce{R^2+}$, so R > P. R cannot give electrons to $\\ce{S^2+}$, so S > R. Zinc, copper and silver are ordered in the same way: Zn > Cu > Ag."
+ },
+ {
+  "id": "chem-11-07-q015",
+  "section": "chem-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the role of hydrogen in the reaction $\\ce{Ca + H2 -> CaH2}$?",
+  "options": [
+   "It gains electrons and is the oxidising agent",
+   "It gains electrons and is the reducing agent",
+   "It loses electrons and is the reducing agent",
+   "It loses electrons and is the oxidising agent"
+  ],
+  "answer": 0,
+  "solution": "Calcium hydride is ionic: $\\ce{Ca^2+}$ and two $\\ce{H-}$ ions. $\\ce{Ca -> Ca^2+ + 2e-}$ and $\\ce{H2 + 2e- -> 2H-}$. Hydrogen accepts electrons, so it is reduced, and it is the oxidising agent. With non-metals such as oxygen, hydrogen is the reducing agent, but not with very electropositive metals."
+ },
+ {
+  "id": "chem-11-07-q016",
+  "section": "chem-11-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A zinc rod in $\\ce{Zn^2+}$ solution and a silver rod in $\\ce{Ag+}$ solution are joined by a wire and a salt bridge. $E^\\circ$ is $-0.76$ V for $\\ce{Zn^2+/Zn}$ and $+0.80$ V for $\\ce{Ag+/Ag}$. What happens under standard conditions when the switch is closed?",
+  "options": [
+   "Electrons flow through the wire from zinc to silver, and the silver rod gets heavier",
+   "Electrons flow through the wire from silver to zinc, and the zinc rod gets heavier",
+   "Electrons flow through the salt bridge from zinc to silver, and the silver rod gets heavier",
+   "Electrons flow through the wire from zinc to silver, and the zinc rod gets heavier"
+  ],
+  "answer": 0,
+  "solution": "The couple with the lower potential gives electrons: $\\ce{Zn -> Zn^2+ + 2e-}$, so the zinc rod dissolves slowly. The electrons travel through the wire to the silver rod, where $\\ce{Ag+ + e- -> Ag}$ is deposited. In the salt bridge ions move, not electrons."
+ },
+ {
+  "id": "chem-11-07-q017",
+  "section": "chem-11-07.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The standard electrode potentials of three metal couples are $\\ce{X^2+/X}$ $-0.40$ V, $\\ce{Y^2+/Y}$ $+0.15$ V and $\\ce{Z^2+/Z}$ $-2.90$ V. Which of the metals can reduce $\\ce{H+}$ ions to $\\ce{H2}$ under standard conditions?",
+  "options": [
+   "X and Z only",
+   "Y only",
+   "Z only",
+   "X, Y and Z"
+  ],
+  "answer": 0,
+  "solution": "The potential of $\\ce{H+/H2}$ is 0.00 V. A couple with a negative potential is a stronger reducing agent than $\\ce{H+/H2}$, so its metal gives electrons to $\\ce{H+}$. This is true of X and Z. Y has a positive potential and does not react with $\\ce{H+}$. Z is the strongest reducing agent of the three."
  }
 ]

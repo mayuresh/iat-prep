@@ -103,5 +103,185 @@
   ],
   "answer": 0,
   "solution": "$\\overrightarrow{AB}=2\\hat i+\\hat j+2\\hat k$ and $\\overrightarrow{AC}=\\hat i+2\\hat j-2\\hat k$. Both have length 3, and $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=2+2-4=0$. So there is a right angle at $A$ and $AB=AC$."
+ },
+ {
+  "id": "math-12-10-q008",
+  "section": "math-12-10.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$P$ is the point $(2,-3,6)$ and $O$ is the origin. What is the cosine of the angle between $\\overrightarrow{OP}$ and the positive y-axis?",
+  "options": [
+   "$-\\dfrac37$",
+   "$\\dfrac37$",
+   "$-3$",
+   "$-\\dfrac3{49}$"
+  ],
+  "answer": 0,
+  "solution": "$|\\overrightarrow{OP}|=\\sqrt{4+9+36}=7$. The direction cosine for the y-axis is $\\dfrac yr=-\\dfrac37$. It is negative because the angle with the positive y-axis is more than $90^\\circ$. ($-3$ is a direction ratio. A cosine cannot be less than $-1$.)"
+ },
+ {
+  "id": "math-12-10-q009",
+  "section": "math-12-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The position vector of a point $P$ has magnitude 12 and direction cosines $\\dfrac13,\\,-\\dfrac23,\\,\\dfrac23$. What are the coordinates of $P$?",
+  "options": [
+   "$(4,\\,-8,\\,8)$",
+   "$(12,\\,-24,\\,24)$",
+   "$(1,\\,-2,\\,2)$",
+   "$(4,\\,8,\\,8)$"
+  ],
+  "answer": 0,
+  "solution": "If the magnitude is $r$ and the direction cosines are $l,m,n$, then $P=(lr,\\,mr,\\,nr)=(4,-8,8)$. Check: $\\sqrt{16+64+64}=12$."
+ },
+ {
+  "id": "math-12-10-q010",
+  "section": "math-12-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which angles can be the angles that a vector makes with the positive x-, y- and z-axes?",
+  "options": [
+   "$60^\\circ,\\ 60^\\circ,\\ 45^\\circ$",
+   "$45^\\circ,\\ 45^\\circ,\\ 45^\\circ$",
+   "$60^\\circ,\\ 60^\\circ,\\ 60^\\circ$",
+   "$30^\\circ,\\ 45^\\circ,\\ 90^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "Direction cosines satisfy $l^2+m^2+n^2=1$. For $60^\\circ,60^\\circ,45^\\circ$: $\\dfrac14+\\dfrac14+\\dfrac12=1$. The other sets give $\\dfrac32$, $\\dfrac34$ and $\\dfrac34+\\dfrac12+0=\\dfrac54$, so no vector makes those angles."
+ },
+ {
+  "id": "math-12-10-q011",
+  "section": "math-12-10.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$ABCDEF$ is a regular hexagon, with its vertices named in order. Which vector is equal to $\\overrightarrow{AB}$?",
+  "options": [
+   "$\\overrightarrow{ED}$",
+   "$\\overrightarrow{DE}$",
+   "$\\overrightarrow{BC}$",
+   "$\\overrightarrow{FC}$"
+  ],
+  "answer": 0,
+  "solution": "Equal vectors have the same magnitude and the same direction. The side opposite to $AB$ is $DE$, and going from $E$ to $D$ is in the same direction as from $A$ to $B$. $\\overrightarrow{DE}$ is the negative of $\\overrightarrow{AB}$. $\\overrightarrow{BC}$ has the same length but another direction. $\\overrightarrow{FC}$ has the same direction but is twice as long."
+ },
+ {
+  "id": "math-12-10-q012",
+  "section": "math-12-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which statement about non-zero vectors is TRUE?",
+  "options": [
+   "Two equal vectors are always collinear",
+   "Two collinear vectors with the same magnitude are always equal",
+   "Two vectors with the same magnitude are always collinear",
+   "Two unit vectors are always equal"
+  ],
+  "answer": 0,
+  "solution": "Equal vectors have the same direction, so they are parallel to the same line and hence collinear. The second statement fails for $\\vec a$ and $-\\vec a$, which have opposite directions. $\\hat i$ and $\\hat j$ have the same magnitude but are neither collinear nor equal, so the last two statements fail."
+ },
+ {
+  "id": "math-12-10-q013",
+  "section": "math-12-10.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A boat sails 3 km east, then 4 km north, then straight back to where it started. Which describes its total displacement vector?",
+  "options": [
+   "The zero vector, which has no definite direction",
+   "A vector of magnitude 12 km",
+   "A vector of magnitude 5 km",
+   "A unit vector pointing back to the start"
+  ],
+  "answer": 0,
+  "solution": "The boat ends where it began, so the initial and terminal points of the total displacement are the same. That is the zero vector: its magnitude is 0 and it cannot be given a definite direction. The boat sails $3+4+5=12$ km, but that is the distance, not the displacement."
+ },
+ {
+  "id": "math-12-10-q014",
+  "section": "math-12-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$ABCDEF$ is a regular hexagon. $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}+\\overrightarrow{AE}+\\overrightarrow{AF}=\\lambda\\,\\overrightarrow{AD}$. What is $\\lambda$?",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Opposite sides are equal vectors: $\\overrightarrow{AB}=\\overrightarrow{ED}$ and $\\overrightarrow{AF}=\\overrightarrow{CD}$. So $\\overrightarrow{AB}+\\overrightarrow{AE}=\\overrightarrow{AE}+\\overrightarrow{ED}=\\overrightarrow{AD}$ and $\\overrightarrow{AC}+\\overrightarrow{AF}=\\overrightarrow{AC}+\\overrightarrow{CD}=\\overrightarrow{AD}$. With $\\overrightarrow{AD}$ itself, the sum is $3\\,\\overrightarrow{AD}$."
+ },
+ {
+  "id": "math-12-10-q015",
+  "section": "math-12-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$A$, $B$, $C$ and $D$ are any four points. What is $\\overrightarrow{AB}+\\overrightarrow{BC}-\\overrightarrow{DC}$?",
+  "options": [
+   "$\\overrightarrow{AD}$",
+   "$\\overrightarrow{DA}$",
+   "$\\overrightarrow{AC}$",
+   "$\\overrightarrow{BD}$"
+  ],
+  "answer": 0,
+  "solution": "By the triangle law, $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$. Also $-\\overrightarrow{DC}=\\overrightarrow{CD}$. So the sum is $\\overrightarrow{AC}+\\overrightarrow{CD}=\\overrightarrow{AD}$: going from $A$ to $B$ to $C$ to $D$ gives the same displacement as going straight from $A$ to $D$."
+ },
+ {
+  "id": "math-12-10-q016",
+  "section": "math-12-10.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$|\\vec a|=5$ and $|\\vec b|=3$. Which value can $|\\vec a+\\vec b|$ NOT have?",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "The sum is longest, $5+3=8$, when the vectors have the same direction, and shortest, $5-3=2$, when they have opposite directions. For other angles it takes the values in between, including 5. It can never be 1, because in a triangle one side cannot be less than the difference of the other two."
+ },
+ {
+  "id": "math-12-10-q017",
+  "section": "math-12-10.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The vectors $2\\hat i-3\\hat j+4\\hat k$ and $-4\\hat i+m\\hat j+n\\hat k$ are collinear. What is $m+n$?",
+  "options": [
+   "$-2$",
+   "$2$",
+   "$14$",
+   "$-14$"
+  ],
+  "answer": 0,
+  "solution": "One vector must be a scalar multiple of the other. Comparing the $\\hat i$ components, the scalar is $-2$. So $m=(-2)(-3)=6$ and $n=(-2)(4)=-8$, and $m+n=-2$."
+ },
+ {
+  "id": "math-12-10-q018",
+  "section": "math-12-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$A$ and $B$ have position vectors $\\hat i+2\\hat j-\\hat k$ and $4\\hat i-\\hat j+5\\hat k$. $P$ divides $AB$ internally in the ratio $2:1$, with $AP$ longer than $PB$. What is the position vector of $P$?",
+  "options": [
+   "$3\\hat i+3\\hat k$",
+   "$2\\hat i+\\hat j+\\hat k$",
+   "$7\\hat i-4\\hat j+11\\hat k$",
+   "$\\dfrac52\\hat i+\\dfrac12\\hat j+2\\hat k$"
+  ],
+  "answer": 0,
+  "solution": "$P$ is nearer to $B$, so $B$ gets the larger weight: $\\dfrac{2\\vec b+1\\vec a}{2+1}=\\dfrac{(8+1)\\hat i+(-2+2)\\hat j+(10-1)\\hat k}3=3\\hat i+3\\hat k$. $2\\hat i+\\hat j+\\hat k$ has the weights the wrong way round, and $7\\hat i-4\\hat j+11\\hat k$ divides $AB$ externally."
+ },
+ {
+  "id": "math-12-10-q019",
+  "section": "math-12-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\vec a=3\\hat i-\\hat j+\\hat k$ and $\\vec b=-2\\hat i+3\\hat j+\\hat k$. Which vector has magnitude 6 and the same direction as $\\vec a+\\vec b$?",
+  "options": [
+   "$2\\hat i+4\\hat j+4\\hat k$",
+   "$6\\hat i+12\\hat j+12\\hat k$",
+   "$\\hat i+2\\hat j+2\\hat k$",
+   "$-2\\hat i-4\\hat j-4\\hat k$"
+  ],
+  "answer": 0,
+  "solution": "$\\vec a+\\vec b=\\hat i+2\\hat j+2\\hat k$, which has magnitude $\\sqrt{1+4+4}=3$. Multiply it by $\\dfrac63=2$. (Multiplying by 6 gives magnitude 18, because $\\hat i+2\\hat j+2\\hat k$ is not a unit vector.)"
  }
 ]

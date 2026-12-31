@@ -118,5 +118,155 @@
   ],
   "answer": 0,
   "solution": "Calcium ions are needed for the chain of reactions that turns prothrombin into thrombin. Thrombin changes the soluble fibrinogen into threads of fibrin, which form the clot. Fibrinogen is already present in plasma, but it does not turn into fibrin."
+ },
+ {
+  "id": "bio-11-15-q009",
+  "section": "bio-11-15.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Compared with blood from the same person, what does the tissue fluid contain?",
+  "options": [
+   "Similar ions, but few large proteins or red cells",
+   "Similar red cells, but no mineral ions",
+   "More large proteins and more red cells",
+   "Similar proteins, but no water or glucose"
+  ],
+  "answer": 0,
+  "solution": "Water and small dissolved substances pass out of the capillaries. Large proteins and most of the blood cells are held back, so tissue fluid is colourless and has less protein than plasma. Ions pass freely, so their distribution is similar."
+ },
+ {
+  "id": "bio-11-15-q010",
+  "section": "bio-11-15.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Some hours after a meal of fried food, the lymph coming from a person's intestine looks milky. Why?",
+  "options": [
+   "Digested fats enter the lacteals of the villi",
+   "Digested proteins enter the lacteals of the villi",
+   "Red blood cells burst and enter the lymph",
+   "Glucose turns to starch in the lymph"
+  ],
+  "answer": 0,
+  "solution": "Each villus has a small lymph vessel, the lacteal. Fats are taken up by the lacteals as tiny droplets, which make the lymph cloudy. Glucose and amino acids pass into the blood capillaries instead."
+ },
+ {
+  "id": "bio-11-15-q011",
+  "section": "bio-11-15.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A red blood cell travels from a vein in the leg to an artery in the brain by the shortest route. How many times does it pass through the heart, and does it pass through the lungs?",
+  "options": [
+   "Twice, and it passes through the lungs once",
+   "Once, and it does not pass through the lungs",
+   "Once, and it passes through the lungs once",
+   "Twice, and it does not pass through the lungs"
+  ],
+  "answer": 0,
+  "solution": "Blood from the leg enters the right side of the heart, goes to the lungs and returns to the left side of the heart, which sends it to the brain. So it crosses the heart twice, once on each side. This is double circulation."
+ },
+ {
+  "id": "bio-11-15-q012",
+  "section": "bio-11-15.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Some medicines are largely broken down before they reach the rest of the body if they are swallowed, but not if they are injected into an arm vein. Which feature of the circulation explains this?",
+  "options": [
+   "The hepatic portal vein takes blood from the intestine to the liver first",
+   "The coronary system takes blood from the intestine to the heart first",
+   "The pulmonary artery takes blood from the stomach to the lungs first",
+   "The renal artery takes blood from the intestine to the kidneys first"
+  ],
+  "answer": 0,
+  "solution": "Substances absorbed in the gut do not go straight into the general circulation. The hepatic portal vein carries them to the liver, whose enzymes can change or destroy them. A medicine injected into an arm vein reaches the heart without passing through the liver first."
+ },
+ {
+  "id": "bio-11-15-q013",
+  "section": "bio-11-15.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In cross section, one vessel has a thick middle layer of smooth muscle and elastic fibres. A vessel beside it, of similar width, has a thin middle layer. Which vessel is which, and why?",
+  "options": [
+   "The first is an artery, which must withstand high pressure",
+   "The first is a vein, which must withstand high pressure",
+   "The first is an artery, which must let gases diffuse out",
+   "The first is a vein, which must push blood by its own beat"
+  ],
+  "answer": 0,
+  "solution": "The tunica media is thick in arteries. Blood enters them straight from the heart at high pressure, so the wall must stretch and spring back. Veins carry blood at low pressure and have a thinner middle layer. Gases are exchanged only in capillaries."
+ },
+ {
+  "id": "bio-11-15-q014",
+  "section": "bio-11-15.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a heart transplant all nerves to the heart are cut, yet the new heart beats regularly. Why?",
+  "options": [
+   "Its own nodal tissue starts each beat",
+   "The nerves grow back within minutes",
+   "The brain controls it through the blood vessels",
+   "Its valves open and close and so make it contract"
+  ],
+  "answer": 0,
+  "solution": "The human heart is myogenic: the impulse for each beat arises in the SAN, a patch of special muscle. Nerves only change the pace. The valves open and close because of the pressure of the blood; they do not cause the beat."
+ },
+ {
+  "id": "bio-11-15-q015",
+  "section": "bio-11-15.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A person with a transplanted heart, which has no nerve supply, starts to run. The heart rate does rise, but only after a few minutes. What is the most likely cause of the rise?",
+  "options": [
+   "Hormones from the adrenal medulla in the blood",
+   "Signals along sympathetic nerves to the SAN",
+   "Signals along parasympathetic nerves to the SAN",
+   "A second pacemaker formed during the operation"
+  ],
+  "answer": 0,
+  "solution": "Without nerves, the quick rise caused by sympathetic signals is missing. The adrenal medulla releases its hormones into the blood, and they also raise the heart rate, but this takes longer. Parasympathetic signals would lower the rate."
+ },
+ {
+  "id": "bio-11-15-q016",
+  "section": "bio-11-15.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A patient's blood pressure is measured on several days and is about 155/95 mm Hg each time. What does this show?",
+  "options": [
+   "Hypertension; 155 is the pressure when the ventricles contract",
+   "Hypertension; 155 is the pressure when the ventricles relax",
+   "Normal pressure; 155 is the pressure when the ventricles contract",
+   "Low pressure; 95 is the pressure when the ventricles contract"
+  ],
+  "answer": 0,
+  "solution": "The first figure is the systolic (pumping) pressure and the second the diastolic (resting) pressure. The normal value is about 120/80. Repeated readings of 140/90 or more show hypertension, which can harm the heart, brain and kidneys."
+ },
+ {
+  "id": "bio-11-15-q017",
+  "section": "bio-11-15.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Fatty deposits have narrowed the coronary arteries of a man. He has chest pain when he climbs stairs, but not when he rests. Why?",
+  "options": [
+   "During effort the heart muscle needs more oxygen than the narrow arteries can bring",
+   "During effort the heart muscle needs less oxygen, so blood collects in it",
+   "During rest the coronary arteries become blocked completely",
+   "During effort the blood in the ventricles cannot leave the heart"
+  ],
+  "answer": 0,
+  "solution": "The heart muscle gets its oxygen through the coronary arteries. At rest the reduced flow is still enough. During effort the heart works harder, and the narrowed arteries cannot supply enough, which causes the pain called angina."
+ },
+ {
+  "id": "bio-11-15-q018",
+  "section": "bio-11-15.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each condition (P to R) with what has happened (i to iii).\nP. Heart failure\nQ. Cardiac arrest\nR. Heart attack\n(i) The heart has stopped beating\n(ii) The heart beats but does not pump enough blood for the body's needs\n(iii) Heart muscle is suddenly damaged by a poor blood supply",
+  "options": [
+   "P-(ii), Q-(i), R-(iii)",
+   "P-(i), Q-(ii), R-(iii)",
+   "P-(iii), Q-(i), R-(ii)",
+   "P-(i), Q-(iii), R-(ii)"
+  ],
+  "answer": 0,
+  "solution": "The three are often confused. In heart failure pumping is too weak, and the lungs become congested. In cardiac arrest the beat stops. In a heart attack part of the muscle is damaged because its blood supply is cut off."
  }
 ]

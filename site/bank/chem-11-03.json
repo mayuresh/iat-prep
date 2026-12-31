@@ -133,5 +133,170 @@
   ],
   "answer": 0,
   "solution": "The second electron of sodium must come from $\\ce{Na+}$, which has the stable neon configuration $2s^2\\,2p^6$. In the other three it still comes from the third shell."
+ },
+ {
+  "id": "chem-11-03-q010",
+  "section": "chem-11-03.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Sulphur (atomic weight 32), selenium and tellurium (atomic weight 128) form one of Dobereiner's triads. What atomic weight does the law of triads predict for selenium?",
+  "options": [
+   "80",
+   "64",
+   "96",
+   "160"
+  ],
+  "answer": 0,
+  "solution": "In a triad the middle element has an atomic weight about half-way between the other two: $\\dfrac{32+128}{2}=80$. The measured value is 79. The rule worked for only a few sets of elements, so it was not taken seriously at the time."
+ },
+ {
+  "id": "chem-11-03-q011",
+  "section": "chem-11-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Mendeleev knew that the atomic weight of tellurium (128) is a little greater than that of iodine (127). How did he place the two elements, and why?",
+  "options": [
+   "Tellurium first, because iodine is similar to chlorine and bromine",
+   "Iodine first, because his table followed atomic weights without exception",
+   "Tellurium first, because he knew that it has the lower atomic number",
+   "Both in the same group, because their atomic weights are almost equal"
+  ],
+  "answer": 0,
+  "solution": "Mendeleev used the order of atomic weights as a rule, but he put similar properties first. Iodine clearly belongs with the halogens, so it had to follow tellurium. He thought that the atomic weights might have been measured wrongly. Atomic numbers were not known until much later."
+ },
+ {
+  "id": "chem-11-03-q012",
+  "section": "chem-11-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Mendeleev left a gap under silicon for an unknown element E, which he called eka-silicon. Which formulas did he predict for its oxide and chloride?",
+  "options": [
+   "$\\ce{EO2}$ and $\\ce{ECl4}$",
+   "$\\ce{E2O3}$ and $\\ce{ECl3}$",
+   "$\\ce{EO2}$ and $\\ce{ECl2}$",
+   "$\\ce{E2O5}$ and $\\ce{ECl5}$"
+  ],
+  "answer": 0,
+  "solution": "Elements of one group form compounds with the same type of formula. Silicon forms $\\ce{SiO2}$ and $\\ce{SiCl4}$, so E should form $\\ce{EO2}$ and $\\ce{ECl4}$. Germanium was found later and fits. $\\ce{E2O3}$ and $\\ce{ECl3}$ were the predictions for eka-aluminium (gallium)."
+ },
+ {
+  "id": "chem-11-03-q013",
+  "section": "chem-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Moseley found that $\\sqrt\\nu=a(Z-b)$ for the characteristic X-rays of the elements, where $\\nu$ is the frequency and $a$ and $b$ are constants. If $b=1$, how many times larger is $\\nu$ for gallium ($Z=31$) than for scandium ($Z=21$)?",
+  "options": [
+   "2.25",
+   "1.50",
+   "2.18",
+   "1.22"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{\\sqrt{\\nu_1}}{\\sqrt{\\nu_2}}=\\dfrac{31-1}{21-1}=1.5$, so $\\dfrac{\\nu_1}{\\nu_2}=1.5^2=2.25$. The straight line of $\\sqrt\\nu$ against $Z$ (and not against atomic mass) showed that the atomic number is the more basic property."
+ },
+ {
+  "id": "chem-11-03-q014",
+  "section": "chem-11-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Argon (atomic mass 39.9) comes before potassium (atomic mass 39.1) in the periodic table. Why is this correct according to the modern periodic law?",
+  "options": [
+   "Argon has fewer protons in its nucleus than potassium",
+   "Argon has fewer neutrons in its nucleus than potassium",
+   "Gases are placed before metals in every period",
+   "The two atomic masses were measured wrongly"
+  ],
+  "answer": 0,
+  "solution": "The modern law arranges elements by atomic number, not by atomic mass: Ar is 18 and K is 19. The masses are correct. Argon is heavier because its most common isotope has 22 neutrons, while potassium has mostly 20."
+ },
+ {
+  "id": "chem-11-03-q015",
+  "section": "chem-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The seven periods contain 2, 8, 8, 18, 18, 32 and 32 elements. Which atomic number belongs to the element directly below tin ($Z=50$) in the same group?",
+  "options": [
+   "82",
+   "68",
+   "100",
+   "114"
+  ],
+  "answer": 0,
+  "solution": "Tin is in the fifth period. The noble gas that ends this period has $Z=54$, so tin is 4 places before it. The sixth period ends at $54+32=86$, and 4 places before that is 82 (lead). Adding 18 is wrong here, because the sixth period also contains the 14 lanthanoids. 114 is two places down."
+ },
+ {
+  "id": "chem-11-03-q016",
+  "section": "chem-11-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The sixth period begins with caesium and ends with radon. In which order are the subshells filled in this period?",
+  "options": [
+   "6s, 4f, 5d, 6p",
+   "6s, 6p, 6d, 6f",
+   "6s, 5d, 4f, 6p",
+   "6s, 4d, 5f, 6p"
+  ],
+  "answer": 0,
+  "solution": "Subshells fill in order of $n+l$, and for equal values the lower $n$ comes first: 6s ($6+0$), 4f ($4+3$), 5d ($5+2$), 6p ($6+1$). They hold $2+14+10+6=32$ electrons, which is why this period has 32 elements."
+ },
+ {
+  "id": "chem-11-03-q017",
+  "section": "chem-11-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The atomic numbers of four pairs of elements are given. Which pair belongs to the same group?",
+  "options": [
+   "12 and 38",
+   "12 and 30",
+   "19 and 29",
+   "9 and 18"
+  ],
+  "answer": 0,
+  "solution": "Elements of a group have the same arrangement of all outer electrons. 12 is $[\\ce{Ne}]\\,3s^2$ and 38 is $[\\ce{Kr}]\\,5s^2$: group 2. 30 is $3d^{10}4s^2$ and 29 is $3d^{10}4s^1$. They have the same number of s electrons as 12 and 19, but the filled d subshell puts them in groups 12 and 11. 9 is a halogen and 18 a noble gas."
+ },
+ {
+  "id": "chem-11-03-q018",
+  "section": "chem-11-03.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The electronic configuration of an element is $[\\ce{Xe}]\\,4f^{14}\\,5d^{10}\\,6s^2\\,6p^1$. Which type of element is it?",
+  "options": [
+   "A p-block element",
+   "A d-block element",
+   "An f-block element",
+   "An s-block element"
+  ],
+  "answer": 0,
+  "solution": "The block is named after the subshell that receives the last electron. The 4f, 5d and 6s subshells are already full, and the last electron is in 6p. The element is thallium, in group 13."
+ },
+ {
+  "id": "chem-11-03-q019",
+  "section": "chem-11-03.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Zinc, cadmium and mercury are in the d-block, but they do not show most of the typical properties of transition elements. Why?",
+  "options": [
+   "Their d subshell is completely filled",
+   "They have no electrons in d orbitals",
+   "Their last electron enters a p orbital",
+   "They have only one electron in the outer s orbital"
+  ],
+  "answer": 0,
+  "solution": "Their configuration is $(n-1)d^{10}ns^2$. Variable oxidation states, coloured ions and paramagnetism need a partly filled d subshell, but these metals keep all ten d electrons in their $\\ce{M^2+}$ ions too."
+ },
+ {
+  "id": "chem-11-03-q020",
+  "section": "chem-11-03.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Helium has the configuration $1s^2$, as if it were an s-block element. Why is it placed in group 18 with the noble gases?",
+  "options": [
+   "Its valence shell is completely filled",
+   "Its last electron enters a p orbital",
+   "It has eight electrons in its valence shell",
+   "It loses two electrons easily to form an ion"
+  ],
+  "answer": 0,
+  "solution": "The first shell has only a 1s orbital, so two electrons fill it completely. This makes helium very unreactive, like neon and argon. The elements of group 2 also end in $ns^2$, but their shell still has empty p orbitals and they are reactive metals."
  }
 ]

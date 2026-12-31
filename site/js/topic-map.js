@@ -3,6 +3,9 @@
 //   chapter "phy-11-07"  (subject-class-chapter)
 //   section "phy-11-07.8" (NCERT section 7.8)
 
+// Opening sections that teach nothing testable. tools/question_bank.py has the same rule.
+const PREAMBLE = /^((General )?Introduction|What do we Know\?)$/;
+
 export function createTopicMap(data) {
   const subjectNames = new Map(data.subjects.map((s) => [s.id, s.name]));
   const chapters = new Map();
@@ -38,6 +41,11 @@ export function createTopicMap(data) {
     subjects: data.subjects,
     getChapter,
     getSection,
+
+    allChapters: () => data.chapters,
+
+    /** The sections that count towards readiness: in the IAT syllabus, and not just an introduction. */
+    topicsOf: (chapterId) => getChapter(chapterId).sections.filter((s) => s.inSyllabus && !PREAMBLE.test(s.title)),
 
     chaptersOf(subject, classNumber) {
       return data.chapters.filter(

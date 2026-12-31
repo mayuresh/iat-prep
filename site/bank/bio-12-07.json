@@ -133,5 +133,125 @@
   ],
   "answer": 0,
   "solution": "Cells of a malignant tumour invade neighbouring tissue and travel through blood to distant sites: metastasis. A benign tumour stays where it began. Cancer cells have lost contact inhibition, and they compete with normal cells for nutrients."
+ },
+ {
+  "id": "bio-12-07-q010",
+  "section": "bio-12-07.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A town releases Gambusia fish into its ponds and tells people to empty their coolers every week. Which pair of diseases should become less common?",
+  "options": [
+   "Malaria and filariasis",
+   "Typhoid and amoebiasis",
+   "Pneumonia and common cold",
+   "Ascariasis and ringworm"
+  ],
+  "answer": 0,
+  "solution": "Gambusia eat mosquito larvae, and mosquitoes breed in standing water. Malaria and filariasis are both spread by female mosquitoes. Typhoid, amoebiasis and ascariasis spread through food and water, pneumonia and common cold through droplets, and ringworm through soil or shared towels."
+ },
+ {
+  "id": "bio-12-07-q011",
+  "section": "bio-12-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Patients with AIDS often die of infections, for example by Mycobacterium or Toxoplasma, that a healthy body can usually overcome. Why?",
+  "options": [
+   "HIV destroys helper T-lymphocytes, so immune responses fail",
+   "HIV destroys red blood cells, so tissues lack oxygen",
+   "HIV carries these other microbes into the body",
+   "HIV makes the antibodies attack the person's own nerves"
+  ],
+  "answer": 0,
+  "solution": "HIV multiplies in helper T-lymphocytes, and their number falls steadily. These cells help B-cells to make antibodies and support other immune cells, so the whole defence becomes weak. The other microbes enter on their own; HIV does not carry them."
+ },
+ {
+  "id": "bio-12-07-q012",
+  "section": "bio-12-07.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which situation can HIV pass from an infected person to another person?",
+  "options": [
+   "Sharing a needle for injections",
+   "Shaking hands",
+   "Eating at the same table",
+   "Sitting side by side in class"
+  ],
+  "answer": 0,
+  "solution": "HIV spreads only through body fluids: by sexual contact, infected blood, shared needles, and from an infected mother to her child. Touch and ordinary company do not spread it, so there is no reason to keep infected people away from family and society."
+ },
+ {
+  "id": "bio-12-07-q013",
+  "section": "bio-12-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Cells of normal tissue contain proto-oncogenes, yet most people never get cancer. How can X-rays or UV light increase the risk?",
+  "options": [
+   "They can activate one by damaging DNA",
+   "They bring viral oncogenes into the cells",
+   "They make contact inhibition stronger",
+   "They change a benign tumour into a virus"
+  ],
+  "answer": 0,
+  "solution": "Proto-oncogenes are genes present in normal cells. When they are activated, for example after DNA damage by radiation, the cell can lose control of its division. Viral oncogenes come from cancer-causing viruses, not from radiation. Contact inhibition is lost in cancer, not made stronger."
+ },
+ {
+  "id": "bio-12-07-q014",
+  "section": "bio-12-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A doctor wants a detailed picture of a suspected tumour inside the body of a patient who should not be exposed to ionising radiation. Which method is suitable?",
+  "options": [
+   "MRI",
+   "CT",
+   "Radiography",
+   "Radiotherapy"
+  ],
+  "answer": 0,
+  "solution": "MRI (magnetic resonance imaging) uses strong magnetic fields and non-ionising radiation. Radiography and CT (computed tomography) both use X-rays, which are ionising; CT builds a three-dimensional image from them. Radiotherapy is a treatment that kills tumour cells, not a method of making images."
+ },
+ {
+  "id": "bio-12-07-q015",
+  "section": "bio-12-07.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each drug (P to R) with its source or action (i to iii).\nP. Heroin\nQ. Cocaine\nR. Hashish\n(i) From Cannabis sativa; acts on cannabinoid receptors\n(ii) Made by acetylation of morphine; slows down body functions\n(iii) From a South American plant; stimulates the nervous system",
+  "options": [
+   "P-(ii), Q-(iii), R-(i)",
+   "P-(iii), Q-(ii), R-(i)",
+   "P-(ii), Q-(i), R-(iii)",
+   "P-(i), Q-(iii), R-(ii)"
+  ],
+  "answer": 0,
+  "solution": "Morphine comes from the latex of the opium poppy, and its acetylation gives heroin, a depressant. Cocaine from the coca plant interferes with the transport of dopamine and is a stimulant. Hashish, charas, ganja and marijuana all come from the cannabis plant."
+ },
+ {
+  "id": "bio-12-07-q016",
+  "section": "bio-12-07.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A person who has used a drug for months needs a much larger dose than at first to feel the same effect. What explains this?",
+  "options": [
+   "The receptors now respond only to higher doses",
+   "The body now makes the drug itself",
+   "The liver has stopped breaking down the drug",
+   "Antibodies have made the receptors more sensitive"
+  ],
+  "answer": 0,
+  "solution": "Repeated use raises the tolerance level of the receptors, so the same dose has less effect and the person takes more. This leads to addiction. If the liver broke down less drug, or if the receptors were more sensitive, a smaller dose would be enough."
+ },
+ {
+  "id": "bio-12-07-q017",
+  "section": "bio-12-07.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What happens in the body of a person who smokes a cigarette?",
+  "options": [
+   "Heart rate rises, and blood carries less oxygen",
+   "Heart rate falls, and blood carries less oxygen",
+   "Heart rate rises, and blood carries more oxygen",
+   "Heart rate falls, and blood carries more oxygen"
+  ],
+  "answer": 0,
+  "solution": "Nicotine makes the adrenal glands release adrenaline and nor-adrenaline, which raise the heart rate and blood pressure. Carbon monoxide in the smoke binds to haemoglobin and takes the place of oxygen. So the heart works harder while the tissues get less oxygen."
  }
 ]

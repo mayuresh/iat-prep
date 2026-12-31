@@ -103,5 +103,125 @@
   ],
   "answer": 0,
   "solution": "The third orbit has radius $9a_0$, and its circumference holds exactly 3 de Broglie wavelengths: $3\\lambda=2\\pi(9a_0)$, so $\\lambda=6\\pi a_0$."
+ },
+ {
+  "id": "phy-12-12-q008",
+  "section": "phy-12-12.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Alpha particles with the same energy move towards a gold nucleus. How does the scattering angle depend on the impact parameter?",
+  "options": [
+   "It is close to $180^\\circ$ for a very small impact parameter and gets smaller as the impact parameter grows",
+   "It is close to $0^\\circ$ for a very small impact parameter and gets larger as the impact parameter grows",
+   "It is the same for all impact parameters",
+   "It is $90^\\circ$ for a very small impact parameter and gets larger as the impact parameter grows"
+  ],
+  "answer": 0,
+  "solution": "The impact parameter is the distance by which the particle would miss the centre of the nucleus if it went straight on. A particle aimed almost at the centre comes very close, feels a huge repulsion and bounces back. One that would pass far away is hardly turned."
+ },
+ {
+  "id": "phy-12-12-q009",
+  "section": "phy-12-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the nuclear model of the hydrogen atom, an electron moves round the proton in a circle with kinetic energy $3.4\\ \\text{eV}$. What is the electrostatic potential energy of the atom? (Take it as zero when the two are far apart.)",
+  "options": [
+   "$-6.8\\ \\text{eV}$",
+   "$-3.4\\ \\text{eV}$",
+   "$6.8\\ \\text{eV}$",
+   "$-1.7\\ \\text{eV}$"
+  ],
+  "answer": 0,
+  "solution": "The attraction provides the centripetal force: $\\dfrac{ke^2}{r^2}=\\dfrac{mv^2}r$, so $mv^2=\\dfrac{ke^2}r$. The potential energy is $-\\dfrac{ke^2}r=-mv^2=-2K=-6.8\\ \\text{eV}$. The total energy is $3.4-6.8=-3.4\\ \\text{eV}$. It is negative because the electron is bound."
+ },
+ {
+  "id": "phy-12-12-q010",
+  "section": "phy-12-12.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "White light passes through a cool gas and is then studied with a spectrometer. The spectrum has dark lines on a bright background. How are these dark lines related to the light that the same gas gives out when it glows in a discharge tube?",
+  "options": [
+   "They are at the same wavelengths as bright lines of the glowing gas",
+   "They are at all wavelengths that are missing from the light of the glowing gas",
+   "They are at half the wavelengths of the bright lines of the glowing gas",
+   "They have no relation to the light of the glowing gas"
+  ],
+  "answer": 0,
+  "solution": "An atom absorbs only photons whose energy fits a jump between two of its energy levels. When it jumps back it gives out a photon of the same energy. So the gas takes out of white light wavelengths that it can also give out."
+ },
+ {
+  "id": "phy-12-12-q011",
+  "section": "phy-12-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The emission spectra of four gases have lines at these wavelengths, in nm. P: 420, 500, 610. Q: 450, 500, 680. R: 470, 560, 610. S: 420, 560, 680. A glowing mixture shows lines at 420, 450, 500, 610 and 680 nm only. Which gases are in the mixture?",
+  "options": [
+   "P and Q",
+   "P and S",
+   "Q and R",
+   "P, Q and S"
+  ],
+  "answer": 0,
+  "solution": "Every line of a gas that is present must appear. R would give 470 nm and 560 nm, and S would give 560 nm. These lines are missing, so R and S are absent. The lines of P and Q together are exactly the five observed. Line spectra act like fingerprints of the elements."
+ },
+ {
+  "id": "phy-12-12-q012",
+  "section": "phy-12-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The light of a hot lamp filament contains all visible wavelengths, but a glowing gas at low pressure gives only certain wavelengths. What is the reason for this difference?",
+  "options": [
+   "In the gas the atoms are far apart, so the light comes from single atoms with their own energy levels",
+   "The gas is always colder than the filament",
+   "The filament contains atoms of every element",
+   "The gas absorbs most of the wavelengths that it gives out"
+  ],
+  "answer": 0,
+  "solution": "In a solid the atoms are packed closely and affect one another strongly, so light of all wavelengths can be given out. In a gas at low pressure the atoms are far apart. Each atom emits on its own, and only at the wavelengths fixed by its energy levels."
+ },
+ {
+  "id": "phy-12-12-q013",
+  "section": "phy-12-12.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The energy levels of a one-electron ion of atomic number $Z$ are $Z^2$ times those of hydrogen. Which transition in the helium ion $\\ce{He+}$ gives light of the same wavelength as the $n=2$ to $n=1$ transition in hydrogen?",
+  "options": [
+   "$n=4$ to $n=2$",
+   "$n=2$ to $n=1$",
+   "$n=3$ to $n=2$",
+   "$n=4$ to $n=1$"
+  ],
+  "answer": 0,
+  "solution": "For $\\ce{He+}$ the photon energy is $13.6\\times4\\left(\\dfrac1{n_f^2}-\\dfrac1{n_i^2}\\right)$. We need this to equal $13.6\\left(1-\\dfrac14\\right)$. With $n_f=2$ and $n_i=4$: $4\\left(\\dfrac14-\\dfrac1{16}\\right)=1-\\dfrac14$. Doubling both quantum numbers cancels the factor $Z^2=4$."
+ },
+ {
+  "id": "phy-12-12-q014",
+  "section": "phy-12-12.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Imagine a circular orbit of an electron whose circumference is $2.5$ times the de Broglie wavelength of the electron. What does de Broglie's picture say about this orbit?",
+  "options": [
+   "It is not allowed, because the wave cancels itself after going round again and again",
+   "It is allowed, because any orbit is possible for a wave",
+   "It is allowed, with angular momentum $\\dfrac{2.5h}{2\\pi}$",
+   "It is not allowed, because the circumference must equal exactly one wavelength"
+  ],
+  "answer": 0,
+  "solution": "The electron wave must fit into the orbit a whole number of times: $2\\pi r=n\\lambda$. Then it forms a standing wave. With $2.5$ wavelengths the wave comes back out of step after each turn, and the parts cancel. Any whole number is allowed, not only 1."
+ },
+ {
+  "id": "phy-12-12-q015",
+  "section": "phy-12-12.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In the Bohr model of hydrogen, the electron in a certain orbit has angular momentum $\\dfrac{2h}\\pi$, where $h$ is Planck's constant. How many de Broglie wavelengths fit into the circumference of this orbit?",
+  "options": [
+   "$4$",
+   "$2$",
+   "$1$",
+   "$8$"
+  ],
+  "answer": 0,
+  "solution": "Bohr's condition is $L=\\dfrac{nh}{2\\pi}$. $\\dfrac{2h}\\pi=\\dfrac{4h}{2\\pi}$, so $n=4$. The same number follows from $\\lambda=\\dfrac h{mv}$: $\\dfrac{2\\pi r}\\lambda=\\dfrac{2\\pi mvr}h=\\dfrac{2\\pi L}h=4$."
  }
 ]

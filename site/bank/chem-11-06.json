@@ -193,5 +193,410 @@
   ],
   "answer": 0,
   "solution": "The two gases form in equal amounts, so each has a partial pressure of 0.33 bar. The solid does not appear in $K_p$: $K_p=0.33\\times0.33=0.11\\ \\text{bar}^2$."
+ },
+ {
+  "id": "chem-11-06-q014",
+  "section": "chem-11-06.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A crystal of sodium chloride that contains some radioactive sodium is added to a saturated solution of ordinary sodium chloride. The temperature is kept constant. What is found after a long time?",
+  "options": [
+   "Radioactivity in the solution and in the solid, with the mass of solid unchanged",
+   "Radioactivity in the solid only, because a saturated solution cannot dissolve more salt",
+   "Radioactivity in the solution only, because the added crystal dissolves completely",
+   "Radioactivity in the solution and in the solid, with the mass of solid much smaller"
+  ],
+  "answer": 0,
+  "solution": "In a saturated solution, dissolving and crystallising have not stopped. They go on at equal rates. Radioactive ions leave the crystal while other ions take their places. The amounts of solid and of dissolved salt stay the same, but the ions are exchanged: this is a dynamic equilibrium."
+ },
+ {
+  "id": "chem-11-06-q015",
+  "section": "chem-11-06.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Water is in equilibrium with its vapour in a closed vessel at 300 K. The volume of the vessel is doubled at the same temperature, and some liquid water still remains. What is true when equilibrium is reached again?",
+  "options": [
+   "The vapour pressure is the same, and there is more water vapour",
+   "The vapour pressure is half as large, and there is the same amount of water vapour",
+   "The vapour pressure is the same, and there is the same amount of water vapour",
+   "The vapour pressure is twice as large, and there is more water vapour"
+  ],
+  "answer": 0,
+  "solution": "The vapour pressure of a liquid depends only on the temperature, as long as some liquid is present. When the volume is doubled the pressure falls for a moment, evaporation is faster than condensation, and more water evaporates until the old pressure is reached. The larger space then holds twice as much vapour."
+ },
+ {
+  "id": "chem-11-06-q016",
+  "section": "chem-11-06.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Water in a sealed bottle is in equilibrium with $\\ce{CO2}$ at 4.0 bar and contains $0.136\\ \\text{mol L}^{-1}$ of dissolved $\\ce{CO2}$. The bottle is opened and left for a long time at the same temperature in air, where the partial pressure of $\\ce{CO2}$ is $4.0\\times10^{-4}$ bar. What is the final concentration of dissolved $\\ce{CO2}$?",
+  "options": [
+   "$1.4\\times10^{-5}\\ \\text{mol L}^{-1}$",
+   "$1.4\\times10^{-4}\\ \\text{mol L}^{-1}$",
+   "$3.4\\times10^{-2}\\ \\text{mol L}^{-1}$",
+   "Zero"
+  ],
+  "answer": 0,
+  "solution": "The dissolved amount of a gas is proportional to its pressure above the liquid (Henry's law). The pressure of $\\ce{CO2}$ falls by a factor of $\\dfrac{4.0}{4.0\\times10^{-4}}=10^4$, so the concentration does too: $1.4\\times10^{-5}\\ \\text{mol L}^{-1}$. It is not zero, because air contains a little $\\ce{CO2}$. The drink goes flat."
+ },
+ {
+  "id": "chem-11-06-q017",
+  "section": "chem-11-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One vessel contains $\\ce{N2}$, $\\ce{H2}$ and $\\ce{NH3}$ at equilibrium. Another contains $\\ce{N2}$, $\\ce{D2}$ and $\\ce{ND3}$ at equilibrium under the same conditions. The two mixtures are combined. Later, molecules such as $\\ce{NH2D}$ and $\\ce{HD}$ are found. What does this show?",
+  "options": [
+   "The forward and reverse reactions continue at equilibrium",
+   "The reaction stops when equilibrium is reached",
+   "Deuterium moves the equilibrium towards the products",
+   "Ammonia is no longer in equilibrium with nitrogen and hydrogen"
+  ],
+  "answer": 0,
+  "solution": "H and D atoms can change places only if molecules are being broken and formed all the time. If the reactions had stopped at equilibrium, each kind of molecule would have stayed as it was. The total concentration of ammonia (with H or D) does not change, because the two rates are equal."
+ },
+ {
+  "id": "chem-11-06-q018",
+  "section": "chem-11-06.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A and B are mixed in a closed vessel, and $\\ce{A + B <=> C + D}$ goes to equilibrium. How do the rates of the forward and the reverse reaction change with time?",
+  "options": [
+   "The forward rate falls and the reverse rate rises, until they are equal",
+   "The forward rate falls and the reverse rate rises, until both are zero",
+   "Both rates fall, until they are equal",
+   "The forward rate stays constant and the reverse rate rises, until they are equal"
+  ],
+  "answer": 0,
+  "solution": "At the start there is a lot of A and B and no C and D, so the forward reaction is fast and the reverse rate is zero. As A and B are used up the forward rate falls, and as C and D form the reverse rate rises. When the two are equal, but not zero, the concentrations stop changing."
+ },
+ {
+  "id": "chem-11-06-q019",
+  "section": "chem-11-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Vessel P (1 L) is filled with 1 mol of $\\ce{H2}$ and 1 mol of $\\ce{I2}$. Vessel Q (1 L) is filled with 2 mol of $\\ce{HI}$. Both are kept at the same temperature until $\\ce{H2 + I2 <=> 2HI}$ is at equilibrium. How do the amounts of HI compare?",
+  "options": [
+   "They are equal in P and Q, whatever the value of $K$",
+   "There is more HI in P, because the reaction starts from the elements",
+   "There is more HI in Q, because it was filled with HI",
+   "They are equal in P and Q only if $K=1$"
+  ],
+  "answer": 0,
+  "solution": "Both vessels contain the same numbers of H atoms (2 mol) and I atoms (2 mol) in the same volume at the same temperature. Equilibrium can be reached from either side, and the final mixture is the same. In P some HI forms, and in Q some HI breaks up."
+ },
+ {
+  "id": "chem-11-06-q020",
+  "section": "chem-11-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$K_c=400\\ \\text{L mol}^{-1}$ for $\\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$ at a certain temperature. What is the numerical value of $K_c$ for $\\ce{SO3(g) <=> SO2(g) + \\frac{1}{2}O2(g)}$ at the same temperature?",
+  "options": [
+   "0.050",
+   "0.0025",
+   "20",
+   "200"
+  ],
+  "answer": 0,
+  "solution": "Turning the equation round gives $\\dfrac1K$, and halving all coefficients gives the square root. $K'=\\dfrac{1}{\\sqrt{400}}=\\dfrac1{20}=0.050$. The value 0.0025 is for the reversed equation without the halving."
+ },
+ {
+  "id": "chem-11-06-q021",
+  "section": "chem-11-06.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The equilibrium constant is $K_1$ for $\\ce{N2 + O2 <=> 2NO}$ and $K_2$ for $\\ce{2NO + O2 <=> 2NO2}$. What is it for $\\ce{\\frac{1}{2}N2 + O2 <=> NO2}$?",
+  "options": [
+   "$\\sqrt{K_1K_2}$",
+   "$K_1K_2$",
+   "$\\dfrac{K_1+K_2}{2}$",
+   "$\\sqrt{\\dfrac{K_1}{K_2}}$"
+  ],
+  "answer": 0,
+  "solution": "Adding the two equations gives $\\ce{N2 + 2O2 <=> 2NO2}$, and the constants multiply: $K_1K_2$. Halving this equation gives the one we want, so the constant is $(K_1K_2)^{1/2}$."
+ },
+ {
+  "id": "chem-11-06-q022",
+  "section": "chem-11-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For $\\ce{A(g) + 2B(g) <=> 2C(g)}$ an equilibrium mixture has $[\\text{A}]=0.20$ M, $[\\text{B}]=0.10$ M and $[\\text{C}]=0.20$ M. In another equilibrium mixture at the same temperature, $[\\text{A}]=0.050$ M and $[\\text{B}]=0.20$ M. What is $[\\text{C}]$ in it?",
+  "options": [
+   "0.20 M",
+   "0.040 M",
+   "0.10 M",
+   "0.40 M"
+  ],
+  "answer": 0,
+  "solution": "From the first mixture $K_c=\\dfrac{0.20^2}{0.20\\times0.10^2}=20$. It is the same for every equilibrium mixture at this temperature. $[\\text{C}]^2=20\\times0.050\\times0.20^2=0.040$, so $[\\text{C}]=0.20$ M. Remember to take the square root."
+ },
+ {
+  "id": "chem-11-06-q023",
+  "section": "chem-11-06.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "For which reaction is $K_p$ greater than $K_c$ at 500 K? (Pressures in bar, concentrations in $\\text{mol L}^{-1}$, $R=0.0831\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+  "options": [
+   "$\\ce{PCl5(g) <=> PCl3(g) + Cl2(g)}$",
+   "$\\ce{H2(g) + I2(g) <=> 2HI(g)}$",
+   "$\\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$",
+   "$\\ce{2NO(g) + O2(g) <=> 2NO2(g)}$"
+  ],
+  "answer": 0,
+  "solution": "$K_p=K_c(RT)^{\\Delta n}$, and $RT=0.0831\\times500=41.6$ is greater than 1. So $K_p>K_c$ needs $\\Delta n>0$, that is, more moles of gas on the right. $\\Delta n$ is $+1$ for $\\ce{PCl5}$, 0 for HI and $-1$ for the other two."
+ },
+ {
+  "id": "chem-11-06-q024",
+  "section": "chem-11-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For $\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}$, $K_p=0.25$ bar at 1100 K. 0.100 mol of $\\ce{CaCO3}$ is heated to 1100 K in an empty closed 10 L vessel. What percentage of it has decomposed at equilibrium? ($R=0.0831\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+  "options": [
+   "27%",
+   "73%",
+   "25%",
+   "100%"
+  ],
+  "answer": 0,
+  "solution": "Solids do not appear in $K_p$, so $p_{\\ce{CO2}}=0.25$ bar. $n=\\dfrac{pV}{RT}=\\dfrac{0.25\\times10}{0.0831\\times1100}=0.027$ mol of $\\ce{CO2}$. The same amount of $\\ce{CaCO3}$ has decomposed: $\\dfrac{0.027}{0.100}=27\\%$. Solid remains, so equilibrium is really reached."
+ },
+ {
+  "id": "chem-11-06-q025",
+  "section": "chem-11-06.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "For $\\ce{3Fe(s) + 4H2O(g) <=> Fe3O4(s) + 4H2(g)}$, $K_p=16$ at a certain temperature. At equilibrium the total pressure of the gas is 3.0 bar. What is the partial pressure of hydrogen?",
+  "options": [
+   "2.0 bar",
+   "2.8 bar",
+   "1.5 bar",
+   "1.0 bar"
+  ],
+  "answer": 0,
+  "solution": "Fe and $\\ce{Fe3O4}$ are solids and do not appear: $K_p=\\left(\\dfrac{p_{\\ce{H2}}}{p_{\\ce{H2O}}}\\right)^4=16$, so $\\dfrac{p_{\\ce{H2}}}{p_{\\ce{H2O}}}=2$. With a total of 3.0 bar, hydrogen has 2.0 bar and steam 1.0 bar."
+ },
+ {
+  "id": "chem-11-06-q026",
+  "section": "chem-11-06.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$K_c=2.4\\times10^{47}$ for the reaction of $\\ce{H2}$ with $\\ce{O2}$ to form water at 500 K. Yet a mixture of the two gases can be kept for a long time without any change. Why?",
+  "options": [
+   "The value of $K_c$ says nothing about how fast equilibrium is reached",
+   "The value of $K_c$ shows that the reactants are favoured at equilibrium",
+   "The mixture is already at equilibrium",
+   "$K_c$ becomes very small when no water is present at the start"
+  ],
+  "answer": 0,
+  "solution": "A large $K_c$ tells us how far the reaction will go: almost to completion. It does not tell us how long this takes. The reaction has a high activation energy, so it is extremely slow without a spark or a catalyst. $K_c$ does not depend on the starting amounts."
+ },
+ {
+  "id": "chem-11-06-q027",
+  "section": "chem-11-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "1.0 mol of $\\ce{H2}$ and 1.0 mol of $\\ce{CO2}$ are heated in a closed vessel until $\\ce{H2(g) + CO2(g) <=> H2O(g) + CO(g)}$ is at equilibrium, with $K_c=0.64$. How many moles of CO are present?",
+  "options": [
+   "0.44",
+   "0.80",
+   "0.64",
+   "0.39"
+  ],
+  "answer": 0,
+  "solution": "If $x$ mol of each reacts, $\\dfrac{x^2}{(1-x)^2}=0.64$ (the volume cancels). So $\\dfrac{x}{1-x}=0.80$ and $x=\\dfrac{0.80}{1.80}=0.44$. As $K_c$ lies between $10^{-3}$ and $10^3$, there are appreciable amounts of both reactants and products."
+ },
+ {
+  "id": "chem-11-06-q028",
+  "section": "chem-11-06.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "$K_c=5.0$ for $\\ce{A(g) <=> B(g)}$ at a certain temperature. In which of these mixtures will B change into A?",
+  "options": [
+   "$[\\text{A}]=0.10$ M, $[\\text{B}]=0.80$ M",
+   "$[\\text{A}]=0.20$ M, $[\\text{B}]=1.00$ M",
+   "$[\\text{A}]=0.50$ M, $[\\text{B}]=1.00$ M",
+   "$[\\text{A}]=0.30$ M, $[\\text{B}]=1.20$ M"
+  ],
+  "answer": 0,
+  "solution": "Compare $Q_c=\\dfrac{[\\text{B}]}{[\\text{A}]}$ with 5.0. The four values are 8.0, 5.0, 2.0 and 4.0. The net reaction goes backwards only if $Q_c>K_c$, which is true for 8.0. At $Q_c=5.0$ there is equilibrium, and for the smaller values more B forms."
+ },
+ {
+  "id": "chem-11-06-q029",
+  "section": "chem-11-06.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "For $\\ce{A(g) <=> B(g)}$, $\\Delta_rG^\\circ=+5.7\\ \\text{kJ mol}^{-1}$ at 298 K. A mixture contains B and A at partial pressures of 0.010 bar and 1.0 bar. What are $\\Delta_rG$ and the direction of the net reaction? ($2.303\\,RT=5.7\\ \\text{kJ mol}^{-1}$)",
+  "options": [
+   "$-5.7\\ \\text{kJ mol}^{-1}$; A changes into B",
+   "$+5.7\\ \\text{kJ mol}^{-1}$; B changes into A",
+   "$-11.4\\ \\text{kJ mol}^{-1}$; A changes into B",
+   "$+17.1\\ \\text{kJ mol}^{-1}$; B changes into A"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta_rG=\\Delta_rG^\\circ+2.303\\,RT\\log Q=5.7+5.7\\times\\log0.010=5.7-11.4=-5.7\\ \\text{kJ mol}^{-1}$. It is negative, so A changes into B until $Q=K=0.10$. A positive $\\Delta_rG^\\circ$ means only that $K<1$, not that no reaction can happen."
+ },
+ {
+  "id": "chem-11-06-q030",
+  "section": "chem-11-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For $\\ce{A(g) + 2B(g) <=> C(g)}$ the equilibrium constant is smaller at 550 K than at 450 K. Which conditions give the highest percentage of C at equilibrium?",
+  "options": [
+   "450 K and high pressure",
+   "450 K and low pressure",
+   "550 K and high pressure",
+   "550 K and low pressure"
+  ],
+  "answer": 0,
+  "solution": "If $K$ falls as the temperature rises, the forward reaction is exothermic, and a lower temperature gives more C. Three moles of gas become one, so a higher pressure also moves the equilibrium towards C."
+ },
+ {
+  "id": "chem-11-06-q031",
+  "section": "chem-11-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The ions $\\ce{Fe^3+}$ (yellow) and $\\ce{SCN-}$ (colourless) form the deep red ion $\\ce{[Fe(SCN)]^2+}$ in an equilibrium. What makes the red colour of the solution deeper?",
+  "options": [
+   "Adding a few drops of concentrated KSCN solution",
+   "Adding oxalic acid, which binds $\\ce{Fe^3+}$ ions",
+   "Adding $\\ce{HgCl2}$ solution, in which $\\ce{Hg^2+}$ binds $\\ce{SCN-}$ ions",
+   "Adding an equal volume of water"
+  ],
+  "answer": 0,
+  "solution": "More $\\ce{SCN-}$ makes $Q_c<K_c$, so more of the red ion forms. Oxalic acid takes away $\\ce{Fe^3+}$ and $\\ce{Hg^2+}$ takes away $\\ce{SCN-}$. In both cases the red ion breaks up to replace what was removed. Water makes the solution paler: all concentrations fall, and the equilibrium also moves to the side with more ions."
+ },
+ {
+  "id": "chem-11-06-q032",
+  "section": "chem-11-06.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Acetic acid is 1.3% ionised in a 0.100 M solution. What is the total concentration of dissolved particles (molecules and ions) that come from the acid?",
+  "options": [
+   "0.1013 M",
+   "0.2000 M",
+   "0.1000 M",
+   "0.0013 M"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{CH3COOH <=> CH3COO- + H+}$. The ionised part is 0.0013 M: this many molecules disappear, and 0.0013 M of each ion forms. Total: $0.0987+0.0013+0.0013=0.1013$ M. A strong acid such as HCl would give 0.200 M."
+ },
+ {
+  "id": "chem-11-06-q033",
+  "section": "chem-11-06.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Three 0.1 M aqueous solutions are tested in the same way with a lamp and a battery. The lamp glows brightly with HCl, dimly with X and not at all with Y. What can X and Y be?",
+  "options": [
+   "X is ammonia, Y is urea",
+   "X is urea, Y is ammonia",
+   "X is sodium chloride, Y is acetic acid",
+   "X is sodium hydroxide, Y is glucose"
+  ],
+  "answer": 0,
+  "solution": "The lamp needs ions. HCl is a strong electrolyte and is fully ionised. X must be a weak electrolyte, such as ammonia or acetic acid, which has only a few ions. Y must be a non-electrolyte, such as urea or glucose, which dissolves as molecules. NaCl and NaOH are strong electrolytes."
+ },
+ {
+  "id": "chem-11-06-q034",
+  "section": "chem-11-06.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Compare 0.001 M HCl, which is fully ionised, with 1.0 M acetic acid, of which 0.42% is ionised. Which statement is correct?",
+  "options": [
+   "The acetic acid contains more $\\ce{H+}$ ions per litre, although it is a weak electrolyte",
+   "The HCl contains more $\\ce{H+}$ ions per litre, because it is a strong electrolyte",
+   "Both contain the same number of $\\ce{H+}$ ions per litre",
+   "A larger fraction of the acetic acid is ionised, because its solution is more concentrated"
+  ],
+  "answer": 0,
+  "solution": "Weak and dilute are different ideas. HCl is fully ionised, but its solution is dilute: $[\\ce{H+}]=0.001$ M. Only 0.42% of the acetic acid is ionised, but there is much more of it: $[\\ce{H+}]=0.0042\\times1.0=0.0042$ M."
+ },
+ {
+  "id": "chem-11-06-q035",
+  "section": "chem-11-06.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these ions can act both as a Brönsted acid and as a Brönsted base in water?",
+  "options": [
+   "$\\ce{HS-}$",
+   "$\\ce{SO4^2-}$",
+   "$\\ce{H3O+}$",
+   "$\\ce{NH4+}$"
+  ],
+  "answer": 0,
+  "solution": "It must be able to give a proton and also to accept one. $\\ce{HS-}$ can form $\\ce{S^2-}$ or $\\ce{H2S}$. $\\ce{SO4^2-}$ has no hydrogen to give. $\\ce{H3O+}$ and $\\ce{NH4+}$ can only give a proton: their central atom has all its hydrogen, and a positive ion does not take up another proton in water."
+ },
+ {
+  "id": "chem-11-06-q036",
+  "section": "chem-11-06.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which substance is a Lewis acid but not a Brönsted acid?",
+  "options": [
+   "$\\ce{AlCl3}$",
+   "$\\ce{NH4+}$",
+   "$\\ce{HCl}$",
+   "$\\ce{NH3}$"
+  ],
+  "answer": 0,
+  "solution": "A Lewis acid accepts an electron pair. Al in $\\ce{AlCl3}$ has only six valence electrons, so it can accept a pair, for example from $\\ce{Cl-}$ or $\\ce{NH3}$. It has no hydrogen, so it cannot give a proton. $\\ce{NH4+}$ and HCl are Brönsted acids. $\\ce{NH3}$ is a base in both senses."
+ },
+ {
+  "id": "chem-11-06-q037",
+  "section": "chem-11-06.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "0.10 M ammonia solution and 0.10 M HCl are mixed. Which mixture is a buffer solution?",
+  "options": [
+   "50 mL of ammonia and 25 mL of HCl",
+   "50 mL of ammonia and 50 mL of HCl",
+   "50 mL of ammonia and 100 mL of HCl",
+   "25 mL of ammonia and 50 mL of HCl"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{NH3 + HCl -> NH4Cl}$. A buffer needs both the weak base and its salt. With 50 mL and 25 mL, half of the ammonia is left and the other half has become $\\ce{NH4Cl}$. In equal volumes only $\\ce{NH4Cl}$ is left. With more HCl than ammonia, a strong acid is left over."
+ },
+ {
+  "id": "chem-11-06-q038",
+  "section": "chem-11-06.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "1.0 L of a buffer contains 0.10 mol of acetic acid and 0.10 mol of sodium acetate. 0.010 mol of HCl is added, and the volume does not change. What is the new pH? (p$K_a=4.74$, $\\log\\dfrac{9}{11}=-0.09$)",
+  "options": [
+   "4.65",
+   "4.74",
+   "4.83",
+   "2.00"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{H+}$ turns 0.010 mol of acetate into acetic acid, so there are 0.09 mol of acetate and 0.11 mol of acid. pH $=4.74+\\log\\dfrac{0.09}{0.11}=4.65$. In pure water the same amount of HCl would give pH 2.00. The buffer absorbs nearly all of the added acid."
+ },
+ {
+  "id": "chem-11-06-q039",
+  "section": "chem-11-06.13",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Equal volumes of $\\ce{AgNO3}$ and NaCl solutions, both of concentration $c$, are mixed. What is the smallest $c$ at which AgCl begins to precipitate? ($K_{sp}=1.8\\times10^{-10}$, $\\sqrt{1.8}=1.34$)",
+  "options": [
+   "$2.7\\times10^{-5}$ M",
+   "$1.3\\times10^{-5}$ M",
+   "$6.7\\times10^{-6}$ M",
+   "$3.6\\times10^{-10}$ M"
+  ],
+  "answer": 0,
+  "solution": "Mixing equal volumes halves both concentrations. Precipitation begins when $\\dfrac c2\\times\\dfrac c2=1.8\\times10^{-10}$, so $\\dfrac c2=1.34\\times10^{-5}$ M and $c=2.7\\times10^{-5}$ M. Forgetting the dilution gives $1.3\\times10^{-5}$ M."
+ },
+ {
+  "id": "chem-11-06-q040",
+  "section": "chem-11-06.13",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$K_{sp}$ is $1.1\\times10^{-12}$ for $\\ce{Ag2CrO4}$ and $1.8\\times10^{-10}$ for $\\ce{AgCl}$. Which salt has the greater molar solubility in pure water? ($\\sqrt[3]{0.275}=0.65$)",
+  "options": [
+   "$\\ce{Ag2CrO4}$, with $6.5\\times10^{-5}$ M",
+   "$\\ce{AgCl}$, with $1.3\\times10^{-5}$ M",
+   "$\\ce{Ag2CrO4}$, with $1.0\\times10^{-4}$ M",
+   "$\\ce{AgCl}$, with $1.8\\times10^{-10}$ M"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{Ag2CrO4}$ gives $2s$ of $\\ce{Ag+}$ and $s$ of $\\ce{CrO4^2-}$: $K_{sp}=(2s)^2s=4s^3$, so $s=\\sqrt[3]{0.275\\times10^{-12}}=6.5\\times10^{-5}$ M. For AgCl, $s=\\sqrt{1.8\\times10^{-10}}=1.3\\times10^{-5}$ M. $K_{sp}$ values can be compared directly only for salts with the same type of formula."
  }
 ]

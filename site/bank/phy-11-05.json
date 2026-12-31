@@ -133,5 +133,335 @@
   ],
   "answer": 0,
   "solution": "The energy stored is $\\dfrac12kx^2$. At $10\\ \\text{cm}$ it is $4W$, so the extra work is $4W-W=3W$."
+ },
+ {
+  "id": "phy-11-05-q010",
+  "section": "phy-11-05.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A car moving at $v$ is stopped by a constant braking force in a distance $d$. What distance does the same car need to stop from a speed $2v$ with the same braking force?",
+  "options": [
+   "$4d$",
+   "$2d$",
+   "$\\sqrt2\\,d$",
+   "$8d$"
+  ],
+  "answer": 0,
+  "solution": "By the work-energy theorem, the work done by the brakes equals the loss of kinetic energy: $Fd=\\dfrac12mv^2$. At twice the speed the kinetic energy is 4 times as large, so the distance is $4d$."
+ },
+ {
+  "id": "phy-11-05-q011",
+  "section": "phy-11-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $0.5\\ \\text{kg}$ ball is dropped from rest and hits the ground $10\\ \\text{m}$ below at $12\\ \\text{m s}^{-1}$. How much work does air resistance do on the ball? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$-14\\ \\text{J}$",
+   "$-50\\ \\text{J}$",
+   "$-36\\ \\text{J}$",
+   "$14\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "The net work equals the change in kinetic energy: $W_g+W_{air}=\\dfrac12(0.5)(12)^2=36\\ \\text{J}$. Gravity does $mgh=50\\ \\text{J}$, so $W_{air}=36-50=-14\\ \\text{J}$. It is negative because the force is opposite to the motion. We do not need to know how the force changes during the fall."
+ },
+ {
+  "id": "phy-11-05-q012",
+  "section": "phy-11-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $4\\ \\text{kg}$ box is pulled from rest along a level floor by a horizontal force of $20\\ \\text{N}$. A constant friction force of $12\\ \\text{N}$ acts on it. What is its speed after it has moved $4\\ \\text{m}$?",
+  "options": [
+   "$4\\ \\text{m s}^{-1}$",
+   "$6.3\\ \\text{m s}^{-1}$",
+   "$5.7\\ \\text{m s}^{-1}$",
+   "$16\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The change in kinetic energy equals the work of the net force: $(20-12)\\times4=32\\ \\text{J}$. $\\dfrac12\\times4v^2=32$ gives $v=4\\ \\text{m s}^{-1}$. Leaving out friction would give $6.3\\ \\text{m s}^{-1}$."
+ },
+ {
+  "id": "phy-11-05-q013",
+  "section": "phy-11-05.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A constant force $\\vec F=(3\\hat i+4\\hat j-2\\hat k)\\ \\text{N}$ acts on a body while it moves through $\\vec d=(2\\hat i-\\hat j+5\\hat k)\\ \\text{m}$. How much work does the force do?",
+  "options": [
+   "$-8\\ \\text{J}$",
+   "$20\\ \\text{J}$",
+   "$0\\ \\text{J}$",
+   "$8\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "$W=\\vec F\\cdot\\vec d=3\\times2+4\\times(-1)+(-2)\\times5=6-4-10=-8\\ \\text{J}$. The negative sign means that the angle between force and displacement is more than $90^\\circ$."
+ },
+ {
+  "id": "phy-11-05-q014",
+  "section": "phy-11-05.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A porter carries a $20\\ \\text{kg}$ box on his head and walks $10\\ \\text{m}$ along a level platform at constant velocity. How much work does he do on the box during this walk? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$0\\ \\text{J}$",
+   "$2000\\ \\text{J}$",
+   "$200\\ \\text{J}$",
+   "$-2000\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "At constant velocity the only force he exerts on the box is $200\\ \\text{N}$ upwards. The displacement is horizontal, so the angle between them is $90^\\circ$ and $W=Fd\\cos90^\\circ=0$. He gets tired because his muscles use energy, but the box gains none."
+ },
+ {
+  "id": "phy-11-05-q015",
+  "section": "phy-11-05.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A child pulls a sledge $5\\ \\text{m}$ along level snow with a rope. The rope makes $60^\\circ$ with the ground, and the tension in it is $40\\ \\text{N}$. How much work does the tension do on the sledge?",
+  "options": [
+   "$100\\ \\text{J}$",
+   "$200\\ \\text{J}$",
+   "$173\\ \\text{J}$",
+   "$80\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "Only the component of the force along the displacement does work: $W=Fd\\cos\\theta=40\\times5\\times\\cos60^\\circ=100\\ \\text{J}$."
+ },
+ {
+  "id": "phy-11-05-q016",
+  "section": "phy-11-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two bodies of masses $m$ and $4m$ have equal kinetic energies. What is the ratio of the magnitudes of their momenta?",
+  "options": [
+   "$1:2$",
+   "$1:4$",
+   "$2:1$",
+   "$1:1$"
+  ],
+  "answer": 0,
+  "solution": "$K=\\dfrac{p^2}{2m}$, so $p=\\sqrt{2mK}$. For equal $K$, $p\\propto\\sqrt m$ and the ratio is $\\sqrt1:\\sqrt4=1:2$. The heavier body has more momentum although it moves more slowly."
+ },
+ {
+  "id": "phy-11-05-q017",
+  "section": "phy-11-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The momentum of a body increases by $50\\%$. Its mass does not change. By what percentage does its kinetic energy increase?",
+  "options": [
+   "$125\\ \\%$",
+   "$50\\ \\%$",
+   "$100\\ \\%$",
+   "$225\\ \\%$"
+  ],
+  "answer": 0,
+  "solution": "$K=\\dfrac{p^2}{2m}$. With momentum $1.5p$, the kinetic energy is $1.5^2=2.25$ times the old value. The increase is $125\\%$."
+ },
+ {
+  "id": "phy-11-05-q018",
+  "section": "phy-11-05.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A bullet loses $36\\%$ of its kinetic energy while passing through a board. What is its speed after the board, if its speed before was $v$?",
+  "options": [
+   "$0.8v$",
+   "$0.64v$",
+   "$0.6v$",
+   "$0.36v$"
+  ],
+  "answer": 0,
+  "solution": "It keeps $64\\%$ of its kinetic energy. $K\\propto v^2$, so the speed becomes $\\sqrt{0.64}\\,v=0.8v$. A loss of $36\\%$ in energy is a loss of only $20\\%$ in speed."
+ },
+ {
+  "id": "phy-11-05-q019",
+  "section": "phy-11-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A force along the x-axis acts on a body. It falls uniformly with distance, from $+10\\ \\text{N}$ at $x=0$ through zero at $x=4\\ \\text{m}$ to $-5\\ \\text{N}$ at $x=6\\ \\text{m}$. How much work does it do as the body moves from $x=0$ to $x=6\\ \\text{m}$?",
+  "options": [
+   "$15\\ \\text{J}$",
+   "$25\\ \\text{J}$",
+   "$20\\ \\text{J}$",
+   "$30\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "Work is the area between the force-displacement graph and the x-axis, counted as negative below the axis. From 0 to $4\\ \\text{m}$ it is $\\dfrac12\\times4\\times10=20\\ \\text{J}$. From 4 to $6\\ \\text{m}$ it is $-\\dfrac12\\times2\\times5=-5\\ \\text{J}$. The total is $15\\ \\text{J}$."
+ },
+ {
+  "id": "phy-11-05-q020",
+  "section": "phy-11-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A leaking bucket is raised slowly from a well $12\\ \\text{m}$ deep. The total weight of the bucket and its water is $100\\ \\text{N}$ at the bottom and falls uniformly with height to $60\\ \\text{N}$ at the top. How much work is done in raising it?",
+  "options": [
+   "$960\\ \\text{J}$",
+   "$1200\\ \\text{J}$",
+   "$720\\ \\text{J}$",
+   "$480\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "The upward force changes uniformly with height, so the work is the area of a trapezium: the average force times the distance, $\\dfrac{100+60}{2}\\times12=960\\ \\text{J}$."
+ },
+ {
+  "id": "phy-11-05-q021",
+  "section": "phy-11-05.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $1\\ \\text{kg}$ block sliding at $4\\ \\text{m s}^{-1}$ on a smooth floor enters a rough region at $x=0$. There the retarding force is $3x^2$ newtons, with $x$ in metres. How far does the block go into the region before it stops?",
+  "options": [
+   "$2.0\\ \\text{m}$",
+   "$1.6\\ \\text{m}$",
+   "$2.8\\ \\text{m}$",
+   "$4.0\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The force is not constant, so use the work-energy theorem. All the kinetic energy, $\\dfrac12\\times1\\times4^2=8\\ \\text{J}$, is removed: $\\displaystyle\\int_0^d3x^2\\,dx=d^3=8$, so $d=2.0\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-05-q022",
+  "section": "phy-11-05.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $6\\ \\text{kg}$ body starts from rest at $x=0$. The net force on it is $F=6x$ newtons along the x-axis, with $x$ in metres. What is its speed at $x=3\\ \\text{m}$?",
+  "options": [
+   "$3\\ \\text{m s}^{-1}$",
+   "$4.2\\ \\text{m s}^{-1}$",
+   "$9\\ \\text{m s}^{-1}$",
+   "$2.1\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta K=\\displaystyle\\int_0^36x\\,dx=27\\ \\text{J}$. $\\dfrac12\\times6v^2=27$ gives $v=3\\ \\text{m s}^{-1}$. Using the final force of $18\\ \\text{N}$ over the whole distance would give twice the energy and $4.2\\ \\text{m s}^{-1}$."
+ },
+ {
+  "id": "phy-11-05-q023",
+  "section": "phy-11-05.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The kinetic energy of a body moving along the x-axis changes with position as $K=5+4x^2$, with $K$ in joules and $x$ in metres. What is the net force on the body at $x=2\\ \\text{m}$?",
+  "options": [
+   "$16\\ \\text{N}$",
+   "$21\\ \\text{N}$",
+   "$8\\ \\text{N}$",
+   "$10.5\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "The work-energy theorem for a small displacement is $dK=F\\,dx$. So $F=\\dfrac{dK}{dx}=8x=16\\ \\text{N}$ at $x=2\\ \\text{m}$. The force depends on how fast $K$ changes, not on the value of $K$, which is $21\\ \\text{J}$ there."
+ },
+ {
+  "id": "phy-11-05-q024",
+  "section": "phy-11-05.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The potential energy of a particle on the x-axis is $V=x^3-12x$, in SI units. At which position is the force on it zero and the particle in stable equilibrium?",
+  "options": [
+   "$x=2\\ \\text{m}$",
+   "$x=-2\\ \\text{m}$",
+   "$x=0$",
+   "$x=\\sqrt{12}\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "$F=-\\dfrac{dV}{dx}=-(3x^2-12)$, which is zero at $x=\\pm2\\ \\text{m}$. At $x=2\\ \\text{m}$ the potential energy is a minimum. On either side of it the force points back to $x=2\\ \\text{m}$, so the equilibrium is stable. At $x=-2\\ \\text{m}$ it is a maximum: unstable. At $x=\\sqrt{12}\\ \\text{m}$, $V=0$ but the force is not."
+ },
+ {
+  "id": "phy-11-05-q025",
+  "section": "phy-11-05.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A $2\\ \\text{kg}$ toy goes down a curved slide $8\\ \\text{m}$ long, from a point $3\\ \\text{m}$ above the ground to the ground. How much work does gravity do on it? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$60\\ \\text{J}$",
+   "$160\\ \\text{J}$",
+   "$-60\\ \\text{J}$",
+   "$220\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "Gravity is a conservative force, so its work depends only on the starting and end points, not on the path. The potential energy falls by $mgh=2\\times10\\times3=60\\ \\text{J}$, and this is the work done by gravity. The length of the slide does not matter."
+ },
+ {
+  "id": "phy-11-05-q026",
+  "section": "phy-11-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A box is pushed slowly $2\\ \\text{m}$ across a rough level floor and then back to where it started. The friction force has a constant size of $5\\ \\text{N}$. What is the total work done by friction on the box?",
+  "options": [
+   "$-20\\ \\text{J}$",
+   "$0\\ \\text{J}$",
+   "$-10\\ \\text{J}$",
+   "$20\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "Friction always acts against the motion, so it does $-5\\times2=-10\\ \\text{J}$ on each part of the trip, $-20\\ \\text{J}$ in all. A conservative force would do zero work over a closed path. Friction does not, so no potential energy can be defined for it."
+ },
+ {
+  "id": "phy-11-05-q027",
+  "section": "phy-11-05.9",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A light spring with force constant $400\\ \\text{N m}^{-1}$ stands upright on the floor. A $2\\ \\text{kg}$ block is dropped from rest $2.0\\ \\text{m}$ above its upper end. What is the greatest compression of the spring? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$0.50\\ \\text{m}$",
+   "$0.45\\ \\text{m}$",
+   "$0.40\\ \\text{m}$",
+   "$0.05\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The block falls $2.0+x$ in all, so $mg(2.0+x)=\\dfrac12kx^2$: $20(2.0+x)=200x^2$, or $x^2-0.1x-0.2=0$. This gives $x=0.50\\ \\text{m}$. Leaving out the extra fall $x$ gives $0.45\\ \\text{m}$, and $0.05\\ \\text{m}$ is only where the net force is zero."
+ },
+ {
+  "id": "phy-11-05-q028",
+  "section": "phy-11-05.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A pump raises $600\\ \\text{kg}$ of water per minute from a well to a height of $15\\ \\text{m}$. Its efficiency is $60\\%$. The kinetic energy of the water is negligible. What power does the pump take in? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$2.5\\ \\text{kW}$",
+   "$1.5\\ \\text{kW}$",
+   "$0.9\\ \\text{kW}$",
+   "$150\\ \\text{kW}$"
+  ],
+  "answer": 0,
+  "solution": "Each second it raises $10\\ \\text{kg}$, which needs $10\\times10\\times15=1500\\ \\text{J}$. The useful power is $1.5\\ \\text{kW}$. This is $60\\%$ of the input, so the input is $\\dfrac{1.5}{0.6}=2.5\\ \\text{kW}$."
+ },
+ {
+  "id": "phy-11-05-q029",
+  "section": "phy-11-05.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $1000\\ \\text{kg}$ car climbs a hill that rises $1\\ \\text{m}$ for every $20\\ \\text{m}$ along the road, at a steady $20\\ \\text{m s}^{-1}$. Air resistance and friction total $600\\ \\text{N}$. What power must reach the wheels? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$22\\ \\text{kW}$",
+   "$12\\ \\text{kW}$",
+   "$10\\ \\text{kW}$",
+   "$212\\ \\text{kW}$"
+  ],
+  "answer": 0,
+  "solution": "The component of the weight along the road is $\\dfrac{1000\\times10}{20}=500\\ \\text{N}$. The driving force is $600+500=1100\\ \\text{N}$, and $P=Fv=1100\\times20=22\\ \\text{kW}$."
+ },
+ {
+  "id": "phy-11-05-q030",
+  "section": "phy-11-05.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A lump of clay of mass $m$ hits a block of mass $4m$ that is at rest on a frictionless floor, and sticks to it. What fraction of the initial kinetic energy is lost?",
+  "options": [
+   "$\\dfrac45$",
+   "$\\dfrac15$",
+   "$\\dfrac{24}{25}$",
+   "$\\dfrac34$"
+  ],
+  "answer": 0,
+  "solution": "Momentum is conserved: $mu=5mV$, so $V=\\dfrac u5$. The final kinetic energy is $\\dfrac12(5m)\\dfrac{u^2}{25}=\\dfrac15\\cdot\\dfrac12mu^2$. The fraction lost is $\\dfrac45$."
+ },
+ {
+  "id": "phy-11-05-q031",
+  "section": "phy-11-05.11",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A particle of mass $m$ makes a head-on elastic collision with a particle of mass $3m$ that is at rest. What fraction of its kinetic energy does the first particle lose?",
+  "options": [
+   "$\\dfrac34$",
+   "$\\dfrac14$",
+   "$\\dfrac12$",
+   "$\\dfrac13$"
+  ],
+  "answer": 0,
+  "solution": "In a head-on elastic collision $v_1=\\dfrac{m_1-m_2}{m_1+m_2}u=\\dfrac{m-3m}{4m}u=-\\dfrac u2$. The particle bounces back at half speed and keeps $\\dfrac14$ of its kinetic energy. The fraction lost, $\\dfrac34$, goes to the heavier particle."
  }
 ]

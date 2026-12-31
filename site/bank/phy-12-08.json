@@ -88,5 +88,65 @@
   ],
   "answer": 0,
   "solution": "NCERT says the microwave frequency is chosen to match the resonant frequency of water molecules. Energy then passes well from the waves to the molecules, and their kinetic energy rises. Microwaves have a much lower frequency than visible light."
+ },
+ {
+  "id": "phy-12-08-q007",
+  "section": "phy-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A capacitor is being charged, and at a certain moment the current in its connecting wires is $2\\ \\text{A}$. What are the conduction current $i_c$ and the displacement current $i_d$ in the space between the plates at this moment?",
+  "options": [
+   "$i_c=0$ and $i_d=2\\ \\text{A}$",
+   "$i_c=2\\ \\text{A}$ and $i_d=0$",
+   "$i_c=1\\ \\text{A}$ and $i_d=1\\ \\text{A}$",
+   "$i_c=0$ and $i_d=0$"
+  ],
+  "answer": 0,
+  "solution": "No charge crosses the gap, so $i_c=0$. The charge on the plates grows at $2\\ \\text{C s}^{-1}$, so the electric flux grows and $\\epsilon_0\\dfrac{d\\Phi_E}{dt}=\\dfrac{dQ}{dt}=2\\ \\text{A}$. In the wires it is the other way round. The total current is the same everywhere in the circuit."
+ },
+ {
+  "id": "phy-12-08-q008",
+  "section": "phy-12-08.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A capacitor with circular plates of radius $10\\ \\text{cm}$ is being charged by a current of $2\\ \\text{A}$. The electric field between the plates is uniform. What is the magnetic field between the plates at a distance of $5\\ \\text{cm}$ from the axis? (Take $\\mu_0=4\\pi\\times10^{-7}\\ \\text{T m A}^{-1}$.)",
+  "options": [
+   "$2.0\\times10^{-6}\\ \\text{T}$",
+   "$8.0\\times10^{-6}\\ \\text{T}$",
+   "$4.0\\times10^{-6}\\ \\text{T}$",
+   "$0\\ \\text{T}$"
+  ],
+  "answer": 0,
+  "solution": "The displacement current through the whole gap is $2\\ \\text{A}$. A circle of radius $5\\ \\text{cm}$ holds one quarter of the plate area, so $0.5\\ \\text{A}$ passes through it. $B=\\dfrac{\\mu_0\\times0.5}{2\\pi\\times0.05}=2.0\\times10^{-6}\\ \\text{T}$."
+ },
+ {
+  "id": "phy-12-08-q009",
+  "section": "phy-12-08.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which list gives electromagnetic waves in order of increasing wavelength?",
+  "options": [
+   "Gamma rays, ultraviolet, infrared, microwaves",
+   "Microwaves, infrared, ultraviolet, gamma rays",
+   "Gamma rays, infrared, ultraviolet, microwaves",
+   "Ultraviolet, gamma rays, microwaves, infrared"
+  ],
+  "answer": 0,
+  "solution": "In order of increasing wavelength the spectrum is gamma rays, X-rays, ultraviolet, visible light, infrared, microwaves, radio waves. In vacuum all of them have the same speed, so the frequency falls along this list."
+ },
+ {
+  "id": "phy-12-08-q010",
+  "section": "phy-12-08.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A person sits in bright sunlight behind a closed window of ordinary glass. The person feels warm but does not get a sun tan. Why?",
+  "options": [
+   "Ordinary glass absorbs ultraviolet rays, which cause tanning",
+   "Ordinary glass absorbs all visible light",
+   "Ordinary glass turns infrared rays into ultraviolet rays",
+   "Ultraviolet rays are absorbed only by the ozone layer, so none reach the ground"
+  ],
+  "answer": 0,
+  "solution": "Tanning is caused by ultraviolet rays, which make the skin produce more melanin. Ordinary glass absorbs these rays but lets visible light through, so the person sees the light and is warmed by it but is not tanned."
  }
 ]

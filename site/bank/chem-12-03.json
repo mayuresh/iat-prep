@@ -197,5 +197,95 @@
   ],
   "answer": 0,
   "solution": "$\\dfrac{k_{cat}}{k}=e^{\\Delta E_a/RT}$ with $\\dfrac{20000}{8.314\\times300}=8.0$. $e^{8.0}\\approx3000$: a small change in the barrier has a very large effect."
+ },
+ {
+  "id": "chem-12-03-q014",
+  "section": "chem-12-03.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which relation is correct for the reaction $\\ce{N2 + 3H2 -> 2NH3}$?",
+  "options": [
+   "$-\\dfrac13\\dfrac{\\Delta[\\ce{H2}]}{\\Delta t}=\\dfrac12\\dfrac{\\Delta[\\ce{NH3}]}{\\Delta t}$",
+   "$-3\\,\\dfrac{\\Delta[\\ce{H2}]}{\\Delta t}=2\\,\\dfrac{\\Delta[\\ce{NH3}]}{\\Delta t}$",
+   "$-\\dfrac{\\Delta[\\ce{N2}]}{\\Delta t}=\\dfrac{\\Delta[\\ce{NH3}]}{\\Delta t}$",
+   "$-\\dfrac12\\dfrac{\\Delta[\\ce{H2}]}{\\Delta t}=\\dfrac13\\dfrac{\\Delta[\\ce{NH3}]}{\\Delta t}$"
+  ],
+  "answer": 0,
+  "solution": "While 3 mol of $\\ce{H2}$ disappear, 2 mol of $\\ce{NH3}$ form. Dividing each change by its coefficient gives the same number for every substance: this is the rate of the reaction. The minus sign makes the rate positive for a reactant."
+ },
+ {
+  "id": "chem-12-03-q015",
+  "section": "chem-12-03.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the reaction $\\ce{2A -> B}$ the concentration of A is $0.80\\ \\text{mol L}^{-1}$ at the start, $0.50\\ \\text{mol L}^{-1}$ after 20 s and $0.32\\ \\text{mol L}^{-1}$ after 40 s. What is the average rate of the reaction between 20 s and 40 s?",
+  "options": [
+   "$4.5\\times10^{-3}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$",
+   "$9.0\\times10^{-3}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$",
+   "$6.0\\times10^{-3}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$",
+   "$1.2\\times10^{-2}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$\\text{Rate}=-\\dfrac12\\dfrac{\\Delta[\\text{A}]}{\\Delta t}=\\dfrac12\\times\\dfrac{0.50-0.32}{20}=4.5\\times10^{-3}$. Use only the interval asked for. The factor ½ is there because two A react each time. The rate in the first 20 s was larger, because more A was present."
+ },
+ {
+  "id": "chem-12-03-q016",
+  "section": "chem-12-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For $\\ce{2NO(g) + O2(g) -> 2NO2(g)}$ the rate law is: rate $=k[\\ce{NO}]^2[\\ce{O2}]$. The mixture of NO and $\\ce{O2}$ is suddenly compressed to half its volume at the same temperature. How does the initial rate change?",
+  "options": [
+   "It becomes 8 times as large",
+   "It becomes 2 times as large",
+   "It becomes 4 times as large",
+   "It becomes 6 times as large"
+  ],
+  "answer": 0,
+  "solution": "Halving the volume doubles both concentrations. The rate changes by $2^2\\times2=8$. The overall order is 3, and $2^3=8$. The rate constant $k$ stays the same because the temperature does."
+ },
+ {
+  "id": "chem-12-03-q017",
+  "section": "chem-12-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For reactions between large, complicated molecules, the rate is often far smaller than the value $Z_{AB}\\,e^{-E_a/RT}$ calculated from the number of collisions and the activation energy. Why?",
+  "options": [
+   "In most collisions the molecules do not have the proper orientation",
+   "Large molecules never reach the activation energy",
+   "Large molecules do not collide with each other",
+   "The activation energy becomes larger during the reaction"
+  ],
+  "answer": 0,
+  "solution": "The factor $e^{-E_a/RT}$ already accounts for the energy. A collision also has to bring the reacting groups together, and in a large molecule these are only a small part of the surface. The steric factor $P$, smaller than 1, corrects for this: rate $=PZ_{AB}\\,e^{-E_a/RT}$."
+ },
+ {
+  "id": "chem-12-03-q018",
+  "section": "chem-12-03.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a gas mixture there are $2.0\\times10^{30}$ collisions between A and B in each litre every second. A fraction $1.0\\times10^{-10}$ of them have at least the activation energy, and the steric factor is 0.05. How many effective collisions take place in each litre every second?",
+  "options": [
+   "$1.0\\times10^{19}$",
+   "$2.0\\times10^{20}$",
+   "$4.0\\times10^{21}$",
+   "$1.0\\times10^{29}$"
+  ],
+  "answer": 0,
+  "solution": "An effective collision needs enough energy and the proper orientation, so multiply by both fractions: $2.0\\times10^{30}\\times1.0\\times10^{-10}\\times0.05=1.0\\times10^{19}$. Without the steric factor the result would be $2.0\\times10^{20}$."
+ },
+ {
+  "id": "chem-12-03-q019",
+  "section": "chem-12-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A reaction with an activation energy of $54\\ \\text{kJ mol}^{-1}$ goes about twice as fast when the temperature rises from 300 K to 310 K. What is the main reason?",
+  "options": [
+   "About twice as many of the collisions have at least the activation energy",
+   "The molecules collide about twice as often",
+   "The activation energy falls to about half its value",
+   "About twice as many of the collisions have the proper orientation"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{e^{-E_a/(310R)}}{e^{-E_a/(300R)}}\\approx2$, so the fraction of energetic collisions doubles. The speed of the molecules goes up only as $\\sqrt{T}$, so the number of collisions grows by less than 2%. The activation energy and the steric factor hardly depend on temperature."
  }
 ]

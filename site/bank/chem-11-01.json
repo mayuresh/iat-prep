@@ -178,5 +178,170 @@
   ],
   "answer": 0,
   "solution": "$\\ce{CaCO3 + 2HCl -> CaCl2 + H2O + CO2}$. $\\dfrac{1.76}{44}=0.040$ mol of $\\ce{CO2}$ came from 0.040 mol of $\\ce{CaCO3}$, which is 4.0 g. $\\dfrac{4.0}{5.0}=80\\%$."
+ },
+ {
+  "id": "chem-11-01-q013",
+  "section": "chem-11-01.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A clear liquid has the same composition in every part. When it is distilled, it separates into two liquids with different boiling points, and no chemical reaction takes place. What is the original liquid?",
+  "options": [
+   "A homogeneous mixture",
+   "A heterogeneous mixture",
+   "A compound",
+   "An element"
+  ],
+  "answer": 0,
+  "solution": "The same composition throughout means homogeneous. Distillation is a physical method, and it separates the parts of a mixture. A compound can be split into simpler substances only by a chemical change, and an element cannot be split by either."
+ },
+ {
+  "id": "chem-11-01-q014",
+  "section": "chem-11-01.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which list names an element, a compound and a homogeneous mixture, in that order? (Assume that the air is clean.)",
+  "options": [
+   "Ozone, dry ice, air",
+   "Carbon monoxide, ozone, sea water",
+   "Diamond, air, glucose",
+   "Brass, water, sugar solution"
+  ],
+  "answer": 0,
+  "solution": "Ozone, $\\ce{O3}$, contains only oxygen atoms, so it is an element although its particles are molecules. Dry ice is solid $\\ce{CO2}$, a compound. Air is a uniform mixture of gases. Carbon monoxide is a compound, and brass is a mixture (an alloy)."
+ },
+ {
+  "id": "chem-11-01-q015",
+  "section": "chem-11-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "20 mL of nitrogen and 75 mL of hydrogen react as completely as possible to form ammonia gas. All volumes are measured at the same temperature and pressure. What is the total volume of gas at the end?",
+  "options": [
+   "55 mL",
+   "40 mL",
+   "95 mL",
+   "50 mL"
+  ],
+  "answer": 0,
+  "solution": "By Gay Lussac's law the volumes react in the ratio of the equation $\\ce{N2 + 3H2 -> 2NH3}$. 20 mL of $\\ce{N2}$ uses 60 mL of $\\ce{H2}$ and gives 40 mL of $\\ce{NH3}$. 15 mL of $\\ce{H2}$ is left over. Total: $40+15=55$ mL."
+ },
+ {
+  "id": "chem-11-01-q016",
+  "section": "chem-11-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "6.0 g of magnesium burns completely and gives 10.0 g of magnesium oxide. In another experiment, 9.0 g of magnesium is heated with 5.0 g of oxygen in a closed vessel until the reaction stops. What does the vessel contain at the end?",
+  "options": [
+   "12.5 g of magnesium oxide and 1.5 g of magnesium",
+   "14.0 g of magnesium oxide only",
+   "12.5 g of magnesium oxide and 1.5 g of oxygen",
+   "10.0 g of magnesium oxide and 4.0 g of magnesium"
+  ],
+  "answer": 0,
+  "solution": "The first experiment shows that 6.0 g of magnesium combines with 4.0 g of oxygen. The oxide always has this ratio of masses, 3 : 2 (law of definite proportions). So 5.0 g of oxygen takes 7.5 g of magnesium and makes 12.5 g of oxide, and 1.5 g of magnesium is left. The total is still 14.0 g (conservation of mass)."
+ },
+ {
+  "id": "chem-11-01-q017",
+  "section": "chem-11-01.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which later discovery does NOT agree with a statement of Dalton's atomic theory?",
+  "options": [
+   "Some chlorine atoms are heavier than others",
+   "Carbon forms two different oxides",
+   "The mass of a sealed flask does not change during a reaction",
+   "Pure water from any source contains 11.1% hydrogen by mass"
+  ],
+  "answer": 0,
+  "solution": "Dalton said that all atoms of an element are identical, including their mass. Isotopes such as chlorine-35 and chlorine-37 show that this is not so. The other three facts are laws of chemical combination, and Dalton's theory explains them well."
+ },
+ {
+  "id": "chem-11-01-q018",
+  "section": "chem-11-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Dalton's theory, as he first gave it, could explain most of the laws of chemical combination. Which one could it not explain?",
+  "options": [
+   "The law of gaseous volumes",
+   "The law of conservation of mass",
+   "The law of definite proportions",
+   "The law of multiple proportions"
+  ],
+  "answer": 0,
+  "solution": "The other three laws follow directly if atoms are never created or destroyed and combine in fixed whole-number ratios. To explain why 1 volume of oxygen gives 2 volumes of steam, one must accept that an oxygen molecule can split into two atoms. Dalton did not believe that atoms of the same kind could join together."
+ },
+ {
+  "id": "chem-11-01-q019",
+  "section": "chem-11-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In water, 1.0 g of hydrogen is combined with 8.0 g of oxygen. Dalton assumed that a particle of water contains one atom of each element. What atomic mass of oxygen (with H = 1) follows from his assumption?",
+  "options": [
+   "8",
+   "16",
+   "4",
+   "32"
+  ],
+  "answer": 0,
+  "solution": "If the numbers of atoms are equal, the ratio of the masses of the atoms is the same as the ratio of the total masses, $8:1$. This gives 8. The correct formula $\\ce{H2O}$ has two H atoms for each O atom, and so the oxygen atom has 16 times the mass of a hydrogen atom."
+ },
+ {
+  "id": "chem-11-01-q020",
+  "section": "chem-11-01.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Suppose chemists had chosen to give the carbon-12 atom a mass of exactly 24 units instead of 12. What would the molecular mass of water be on this scale, and what would happen to the real mass (in grams) of one water molecule?",
+  "options": [
+   "36, and the real mass would be the same as now",
+   "18, and the real mass would be the same as now",
+   "36, and the real mass would be twice as large",
+   "9, and the real mass would be half as large"
+  ],
+  "answer": 0,
+  "solution": "Atomic masses are relative: they compare an atom with carbon-12. If the number for carbon is doubled, the numbers for all other atoms and molecules are doubled as well, so water is 36. The choice of a scale does not change the molecule itself."
+ },
+ {
+  "id": "chem-11-01-q021",
+  "section": "chem-11-01.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Assume that natural bromine is an equal mixture of $\\ce{^{79}Br}$ and $\\ce{^{81}Br}$. What fraction of the $\\ce{Br2}$ molecules has a molecular mass of 160 u?",
+  "options": [
+   "$\\dfrac12$",
+   "$\\dfrac13$",
+   "$\\dfrac14$",
+   "$1$"
+  ],
+  "answer": 0,
+  "solution": "A mass of 160 u needs one atom of each kind. Each atom of the molecule is equally likely to be 79 or 81, so there are four equal cases: 79+79, 79+81, 81+79 and 81+81. Two of the four give 160, which is $\\frac12$. (158 and 162 have $\\frac14$ each.) The average molecular mass is 160 u, but half of the molecules do not have this mass."
+ },
+ {
+  "id": "chem-11-01-q022",
+  "section": "chem-11-01.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many oxygen atoms are there in 2.46 g of $\\ce{MgSO4.7H2O}$? (Mg = 24, S = 32, O = 16, H = 1, $N_A=6.02\\times10^{23}\\ \\text{mol}^{-1}$)",
+  "options": [
+   "$6.6\\times10^{22}$",
+   "$4.2\\times10^{22}$",
+   "$2.4\\times10^{22}$",
+   "$6.0\\times10^{21}$"
+  ],
+  "answer": 0,
+  "solution": "The molar mass is $120+7\\times18=246\\ \\text{g mol}^{-1}$, so 2.46 g is 0.0100 mol. Each formula unit has $4+7=11$ oxygen atoms. $0.0100\\times11\\times6.02\\times10^{23}=6.6\\times10^{22}$. Do not forget the oxygen of the sulphate or that of the water."
+ },
+ {
+  "id": "chem-11-01-q023",
+  "section": "chem-11-01.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. 0.50 mol of it has a mass of 45 g. What is its molecular formula? (C = 12, H = 1, O = 16)",
+  "options": [
+   "$\\ce{C3H6O3}$",
+   "$\\ce{CH2O}$",
+   "$\\ce{C2H4O2}$",
+   "$\\ce{C6H12O6}$"
+  ],
+  "answer": 0,
+  "solution": "In 100 g there are $\\frac{40.0}{12}=3.33$ mol of C, 6.7 mol of H and $\\frac{53.3}{16}=3.33$ mol of O, so the empirical formula is $\\ce{CH2O}$ (30 g). The molar mass is $\\frac{45}{0.50}=90\\ \\text{g mol}^{-1}$, which is three times as much: $\\ce{C3H6O3}$."
  }
 ]

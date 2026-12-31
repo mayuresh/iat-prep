@@ -163,5 +163,245 @@
   ],
   "answer": 0,
   "solution": "The $\\ce{C4}$ pathway works as a pump that concentrates $\\ce{CO2}$ where RuBisCO is found, so RuBisCO acts mainly as a carboxylase. This costs extra ATP, not less, and sugar is still made by RuBisCO in the Calvin cycle."
+ },
+ {
+  "id": "bio-11-11-q012",
+  "section": "bio-11-11.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A strand of a green alga is lit by a spectrum running from violet to red. Bacteria that need oxygen are spread evenly in the water around it. Where will most of them gather after some time?",
+  "options": [
+   "In the blue and the red regions",
+   "In the green region only",
+   "In the green and the yellow regions",
+   "Evenly along the whole strand"
+  ],
+  "answer": 0,
+  "solution": "The bacteria move to where oxygen is most plentiful, that is, where photosynthesis is fastest. Chlorophyll absorbs mostly blue and red light, so these parts release most oxygen. Engelmann used this idea to describe the first action spectrum."
+ },
+ {
+  "id": "bio-11-11-q013",
+  "section": "bio-11-11.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Green sulphur bacteria use $\\ce{H2S}$ in photosynthesis in the way that plants use $\\ce{H2O}$. What do they give out in place of the oxygen given out by plants?",
+  "options": [
+   "Sulphur",
+   "Oxygen from $\\ce{CO2}$",
+   "Hydrogen gas",
+   "Methane"
+  ],
+  "answer": 0,
+  "solution": "The hydrogen donor is oxidised in photosynthesis. Water gives oxygen, and $\\ce{H2S}$ gives sulphur (or sulphate). As these bacteria use $\\ce{CO2}$ but release no oxygen, van Niel reasoned that the oxygen from plants comes from water."
+ },
+ {
+  "id": "bio-11-11-q014",
+  "section": "bio-11-11.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The stroma of chloroplasts is separated from all membranes and kept in the dark with $\\ce{CO2}$, ATP and NADPH. What is expected?",
+  "options": [
+   "Sugar is formed until the ATP and NADPH run out",
+   "Sugar is not formed, because its synthesis needs light directly",
+   "Oxygen is released as the NADPH is used up",
+   "More ATP is formed as $\\ce{CO2}$ is fixed"
+  ],
+  "answer": 0,
+  "solution": "The enzymes that build sugar are in the stroma. They need the products of the light reactions, ATP and NADPH, and not light itself. Oxygen release and ATP synthesis are the work of the membranes, which are absent here."
+ },
+ {
+  "id": "bio-11-11-q015",
+  "section": "bio-11-11.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In dim light the chloroplasts of a mesophyll cell turn so that their flat faces meet the light. In very strong light they turn their edges to it. What is the advantage?",
+  "options": [
+   "They catch dim light well and avoid damage from strong light",
+   "They lose less water through the stomata when it is strong",
+   "They let more $\\ce{CO2}$ into the cell when it is dim",
+   "They move closer to the nucleus when light is needed there"
+  ],
+  "answer": 0,
+  "solution": "Flat faces towards the light catch the most light, which helps when light is limiting. Too much light can break down chlorophyll, so turning the edges reduces the light absorbed. Stomata lie in the epidermis and are not controlled by this movement."
+ },
+ {
+  "id": "bio-11-11-q016",
+  "section": "bio-11-11.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The leaves of a cactus are reduced to spines. Where does most of its photosynthesis take place?",
+  "options": [
+   "In the green stem",
+   "In the spines",
+   "In the roots",
+   "In the dead tissue of the wood"
+  ],
+  "answer": 0,
+  "solution": "Photosynthesis can take place in any green part that has chloroplasts, not only in leaves. The thick stem of a cactus is green and does this work. Roots, spines and wood lack working chloroplasts."
+ },
+ {
+  "id": "bio-11-11-q017",
+  "section": "bio-11-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Chlorophyll a absorbs little light of wavelength 500 nm, yet a leaf still photosynthesises noticeably in this light. What is the best explanation?",
+  "options": [
+   "Other pigments absorb it and pass the energy to chlorophyll a",
+   "The enzymes of the stroma absorb it and make sugar directly",
+   "Water absorbs it and splits without any pigment",
+   "Chlorophyll a changes it to $\\ce{CO2}$"
+  ],
+  "answer": 0,
+  "solution": "Chlorophyll b, xanthophylls and carotenoids are accessory pigments. They absorb wavelengths that chlorophyll a uses poorly and hand on the energy. This is why the action spectrum is broader than the absorption spectrum of chlorophyll a."
+ },
+ {
+  "id": "bio-11-11-q018",
+  "section": "bio-11-11.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Leaf pigments are separated by paper chromatography. One band is yellow-green, another is bright blue-green and the others are yellow to yellow-orange. Which pigment is the blue-green band, and what is its role?",
+  "options": [
+   "Chlorophyll a, the chief pigment of photosynthesis",
+   "Chlorophyll b, the chief pigment of photosynthesis",
+   "Chlorophyll a, only an accessory pigment",
+   "Xanthophyll, only an accessory pigment"
+  ],
+  "answer": 0,
+  "solution": "Chlorophyll a gives the bright or blue-green band and chlorophyll b the yellow-green one. Xanthophylls and carotenoids are yellow to orange. Chlorophyll a forms the reaction centres; the other pigments collect light for it."
+ },
+ {
+  "id": "bio-11-11-q019",
+  "section": "bio-11-11.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In non-cyclic electron flow PS II works before PS I. Why, then, is it called PS II?",
+  "options": [
+   "The photosystems were numbered in the order of their discovery",
+   "PS II has two reaction centres and PS I has one",
+   "PS II absorbs twice as much light as PS I",
+   "PS II needs two electrons and PS I needs one"
+  ],
+  "answer": 0,
+  "solution": "The numbers tell only which photosystem was discovered first. Electrons from water enter at PS II (P680) and later reach PS I (P700). Each photosystem has its own chlorophyll a reaction centre."
+ },
+ {
+  "id": "bio-11-11-q020",
+  "section": "bio-11-11.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A photosystem has hundreds of pigment molecules but only its reaction centre gives up electrons. What is the use of the other pigment molecules?",
+  "options": [
+   "They catch light and pass its energy to the reaction centre",
+   "They store the ATP that the reaction centre will use",
+   "They split $\\ce{CO2}$ and pass its electrons to the reaction centre",
+   "They block light so that the reaction centre stays cool"
+  ],
+  "answer": 0,
+  "solution": "The other pigments form an antenna, or light-harvesting complex. One chlorophyll a molecule alone would rarely be hit by light it can absorb; many different molecules around it catch far more light and funnel the energy to it."
+ },
+ {
+  "id": "bio-11-11-q021",
+  "section": "bio-11-11.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "While one glucose molecule is made, 6 molecules of $\\ce{O2}$ are released from water. How many electrons does the water supply, and how many NADPH can they form?",
+  "options": [
+   "24 electrons and 12 NADPH",
+   "12 electrons and 12 NADPH",
+   "24 electrons and 24 NADPH",
+   "12 electrons and 6 NADPH"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{2H2O -> 4H+ + O2 + 4e-}$, so 6 $\\ce{O2}$ come with $6\\times4=24$ electrons. Each $\\ce{NADP+}$ takes up 2 electrons to form NADPH, which gives 12 NADPH, just the number needed in the Calvin cycle for one glucose."
+ },
+ {
+  "id": "bio-11-11-q022",
+  "section": "bio-11-11.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A green alga is photosynthesising steadily. The light is suddenly switched off, while $\\ce{CO2}$ is still supplied. What happens in the first few seconds?",
+  "options": [
+   "PGA rises and RuBP falls",
+   "PGA falls and RuBP rises",
+   "Both PGA and RuBP rise",
+   "Neither PGA nor RuBP changes"
+  ],
+  "answer": 0,
+  "solution": "Fixing $\\ce{CO2}$ onto RuBP needs no ATP or NADPH, so PGA is still formed for a while. Turning PGA to sugar and making RuBP again need ATP and NADPH, which are no longer supplied. So PGA piles up and RuBP is used up."
+ },
+ {
+  "id": "bio-11-11-q023",
+  "section": "bio-11-11.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the Calvin cycle 6 molecules of $\\ce{CO2}$ are fixed. How many PGA molecules form, and how many of their carbon atoms must go to make RuBP again so that the cycle continues?",
+  "options": [
+   "12 PGA; 30 carbon atoms",
+   "6 PGA; 12 carbon atoms",
+   "12 PGA; 6 carbon atoms",
+   "12 PGA; 36 carbon atoms"
+  ],
+  "answer": 0,
+  "solution": "Six RuBP ($6\\times5=30$ carbons) join with 6 $\\ce{CO2}$, giving 36 carbons in 12 PGA. To restore the 6 RuBP, 30 carbons must be kept in the cycle. The other 6 are the net gain, enough for one glucose."
+ },
+ {
+  "id": "bio-11-11-q024",
+  "section": "bio-11-11.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A maize leaf in light is given $\\ce{^{14}CO2}$ for a moment and then ordinary $\\ce{CO2}$. In which order will the label appear in these compounds?",
+  "options": [
+   "Malic acid, PGA, sucrose",
+   "PGA, malic acid, sucrose",
+   "Sucrose, PGA, malic acid",
+   "Malic acid, sucrose, PGA"
+  ],
+  "answer": 0,
+  "solution": "In mesophyll cells $\\ce{CO2}$ is first fixed into the 4-carbon OAA, which is changed to malic or aspartic acid. In bundle sheath cells this acid releases $\\ce{CO2}$, which RuBisCO fixes into PGA. The Calvin cycle then makes sugars."
+ },
+ {
+  "id": "bio-11-11-q025",
+  "section": "bio-11-11.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a $\\ce{C3}$ leaf, out of every 100 RuBP molecules used by RuBisCO, 80 react with $\\ce{CO2}$ and 20 react with $\\ce{O2}$. How many molecules of PGA (phosphoglycerate) are formed directly?",
+  "options": [
+   "180",
+   "200",
+   "160",
+   "100"
+  ],
+  "answer": 0,
+  "solution": "Each reaction with $\\ce{CO2}$ gives 2 PGA: $80\\times2=160$. Each reaction with $\\ce{O2}$ gives one PGA and one 2-carbon phosphoglycolate: 20 more PGA. The total is 180, against 200 without photorespiration."
+ },
+ {
+  "id": "bio-11-11-q026",
+  "section": "bio-11-11.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Wheat ($\\ce{C3}$) and maize ($\\ce{C4}$) are moved from normal air to air with twice as much oxygen but the same $\\ce{CO2}$, in bright light. What happens to their rates of photosynthesis?",
+  "options": [
+   "Falls clearly in wheat, but hardly changes in maize",
+   "Falls clearly in maize, but hardly changes in wheat",
+   "Rises in both, because more oxygen is available",
+   "Falls equally in both, because both have RuBisCO"
+  ],
+  "answer": 0,
+  "solution": "Oxygen competes with $\\ce{CO2}$ for the active site of RuBisCO, so photorespiration rises in wheat. In maize $\\ce{CO2}$ is concentrated in the bundle sheath cells around RuBisCO, so extra oxygen has little effect."
+ },
+ {
+  "id": "bio-11-11-q027",
+  "section": "bio-11-11.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A plant that is short of water photosynthesises much more slowly, although photosynthesis uses less than $1\\%$ of the water it takes up. What is the main reason?",
+  "options": [
+   "The stomata close, so less $\\ce{CO2}$ enters the leaf",
+   "There is no water left in the chloroplasts to split",
+   "The stomata open wide, so $\\ce{O2}$ escapes from the leaf",
+   "Chlorophyll dissolves only when much water is present"
+  ],
+  "answer": 0,
+  "solution": "Water acts mostly through its effect on the whole plant. Under water stress the stomata close to save water, and this also cuts the supply of $\\ce{CO2}$. Wilting further reduces the leaf surface that receives light."
  }
 ]

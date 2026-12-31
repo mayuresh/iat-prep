@@ -118,5 +118,155 @@
   ],
   "answer": 0,
   "solution": "Each loop is half a wavelength long: $\\dfrac\\lambda2=\\dfrac{1.5}3=0.5\\ \\text{m}$, so $\\lambda=1.0\\ \\text{m}$. $v=f\\lambda=120\\ \\text{m s}^{-1}$."
+ },
+ {
+  "id": "phy-11-14-q009",
+  "section": "phy-11-14.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Why can transverse mechanical waves not travel through the inside of a gas?",
+  "options": [
+   "A gas has no resistance to a change of shape, so there is no force to bring a sideways-displaced layer back",
+   "The density of a gas is too low to carry any mechanical wave",
+   "The molecules of a gas move at random, so a gas cannot carry a regular wave",
+   "A gas cannot be compressed, and a transverse wave needs compression"
+  ],
+  "answer": 0,
+  "solution": "In a transverse wave, neighbouring layers move sideways relative to each other, which is a shearing strain. Solids resist shearing, but gases and liquids do not, so there is no restoring force. A gas does resist compression, so it can carry longitudinal waves such as sound."
+ },
+ {
+  "id": "phy-11-14-q010",
+  "section": "phy-11-14.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An earthquake sends out longitudinal waves at $8\\ \\text{km s}^{-1}$ and transverse waves at $5\\ \\text{km s}^{-1}$ through rock. A station records the transverse waves $60\\ \\text{s}$ after the longitudinal waves. How far from the station did the earthquake occur?",
+  "options": [
+   "$800\\ \\text{km}$",
+   "$180\\ \\text{km}$",
+   "$300\\ \\text{km}$",
+   "$480\\ \\text{km}$"
+  ],
+  "answer": 0,
+  "solution": "In a solid the two kinds of wave travel at different speeds. $\\dfrac d5-\\dfrac d8=60$, so $\\dfrac{3d}{40}=60$ and $d=800\\ \\text{km}$."
+ },
+ {
+  "id": "phy-11-14-q011",
+  "section": "phy-11-14.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A steady sound wave travels to the right through the air in a long pipe. How does a small volume of air in the pipe move?",
+  "options": [
+   "It oscillates to the left and to the right about a fixed position",
+   "It travels to the right at the speed of sound",
+   "It oscillates at right angles to the length of the pipe",
+   "It moves slowly to the right without oscillating"
+  ],
+  "answer": 0,
+  "solution": "Sound in air is a longitudinal wave. Each part of the air moves to and fro along the direction of travel, about its own mean position. The disturbance and its energy travel along the pipe, but the air as a whole does not."
+ },
+ {
+  "id": "phy-11-14-q012",
+  "section": "phy-11-14.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A wave on a string is $y=0.05\\sin(10\\pi x-40\\pi t)$ in SI units. What are its wavelength and its period?",
+  "options": [
+   "$0.20\\ \\text{m}$ and $0.050\\ \\text{s}$",
+   "$0.20\\ \\text{m}$ and $0.025\\ \\text{s}$",
+   "$0.10\\ \\text{m}$ and $0.050\\ \\text{s}$",
+   "$5.0\\ \\text{m}$ and $20\\ \\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "Compare with $y=a\\sin(kx-\\omega t)$. $\\lambda=\\dfrac{2\\pi}k=\\dfrac{2\\pi}{10\\pi}=0.20\\ \\text{m}$ and $T=\\dfrac{2\\pi}\\omega=\\dfrac{2\\pi}{40\\pi}=0.050\\ \\text{s}$."
+ },
+ {
+  "id": "phy-11-14-q013",
+  "section": "phy-11-14.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A sinusoidal wave of wavelength $0.80\\ \\text{m}$ travels along a rope. What is the phase difference, at any one moment, between two points of the rope that are $0.20\\ \\text{m}$ apart along the direction of travel?",
+  "options": [
+   "$\\dfrac\\pi2$",
+   "$\\dfrac\\pi4$",
+   "$\\pi$",
+   "$\\dfrac\\pi8$"
+  ],
+  "answer": 0,
+  "solution": "A distance of one wavelength corresponds to a phase difference of $2\\pi$. So $\\Delta\\phi=\\dfrac{2\\pi}\\lambda\\Delta x=2\\pi\\times\\dfrac{0.20}{0.80}=\\dfrac\\pi2$. When one point is at a crest, the other passes through its mean position."
+ },
+ {
+  "id": "phy-11-14-q014",
+  "section": "phy-11-14.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A wave of amplitude $a$, wavelength $2\\ \\text{m}$ and frequency $5\\ \\text{Hz}$ travels in the negative x-direction. Which equation can describe it, with $x$ in metres and $t$ in seconds?",
+  "options": [
+   "$y=a\\sin(\\pi x+10\\pi t)$",
+   "$y=a\\sin(\\pi x-10\\pi t)$",
+   "$y=a\\sin(2x+5t)$",
+   "$y=a\\sin(2\\pi x+5\\pi t)$"
+  ],
+  "answer": 0,
+  "solution": "$k=\\dfrac{2\\pi}\\lambda=\\pi\\ \\text{rad m}^{-1}$ and $\\omega=2\\pi\\nu=10\\pi\\ \\text{rad s}^{-1}$. For a wave that moves towards negative $x$, $x$ must decrease as $t$ increases to keep the phase constant, so the two terms have the same sign: $\\sin(kx+\\omega t)$."
+ },
+ {
+  "id": "phy-11-14-q015",
+  "section": "phy-11-14.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two pulses of equal size and shape travel towards each other along a stretched string. One is a crest and the other is a trough. What is seen when they completely overlap, and afterwards?",
+  "options": [
+   "The string is straight for an instant, and then the two pulses move on unchanged",
+   "The string is straight, and the pulses have disappeared for good",
+   "The two pulses bounce back from each other",
+   "There is one pulse of double height, and then the two pulses move on unchanged"
+  ],
+  "answer": 0,
+  "solution": "By the principle of superposition, the displacement at each point is the sum of the displacements due to the two pulses. For equal and opposite pulses this is zero when they overlap completely. The energy is then in the motion of the string, which is not at rest. Each pulse moves on as if the other were not there."
+ },
+ {
+  "id": "phy-11-14-q016",
+  "section": "phy-11-14.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two waves of the same frequency travel in the same direction. Their amplitudes are $3\\ \\text{mm}$ and $4\\ \\text{mm}$, and the phase difference between them is $\\dfrac\\pi2$. What is the amplitude of the resultant wave?",
+  "options": [
+   "$5\\ \\text{mm}$",
+   "$7\\ \\text{mm}$",
+   "$1\\ \\text{mm}$",
+   "$3.5\\ \\text{mm}$"
+  ],
+  "answer": 0,
+  "solution": "The displacements add at each point, but the two waves do not reach their greatest values together. For a phase difference of $\\dfrac\\pi2$, $A=\\sqrt{3^2+4^2}=5\\ \\text{mm}$. The amplitude would be $7\\ \\text{mm}$ for waves in phase and $1\\ \\text{mm}$ for waves in opposite phase."
+ },
+ {
+  "id": "phy-11-14-q017",
+  "section": "phy-11-14.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The displacements at a point due to two sound waves are $y_1=a\\cos(500\\pi t)$ and $y_2=a\\cos(504\\pi t)$, with $t$ in seconds. How many beats per second are heard at this point?",
+  "options": [
+   "$2$",
+   "$4$",
+   "$1$",
+   "$251$"
+  ],
+  "answer": 0,
+  "solution": "$\\omega=2\\pi\\nu$, so the frequencies are $250\\ \\text{Hz}$ and $252\\ \\text{Hz}$. The beat frequency is the difference, 2 per second. The value 4 comes from forgetting the factor $2\\pi$. The tone itself is heard at about $251\\ \\text{Hz}$."
+ },
+ {
+  "id": "phy-11-14-q018",
+  "section": "phy-11-14.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two identical wires under equal tension both have a fundamental frequency of $300\\ \\text{Hz}$. The tension in one wire is increased by $2\\%$. How many beats per second are heard when they sound together?",
+  "options": [
+   "$3$",
+   "$6$",
+   "$12$",
+   "$2$"
+  ],
+  "answer": 0,
+  "solution": "$\\nu\\propto\\sqrt T$, so for a small change $\\dfrac{\\Delta\\nu}\\nu=\\dfrac12\\dfrac{\\Delta T}T=1\\%$. The frequency becomes about $303\\ \\text{Hz}$, and 3 beats per second are heard."
  }
 ]

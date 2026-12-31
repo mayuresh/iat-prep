@@ -1,13 +1,21 @@
 // Copy of the rules to publish in the Firebase console (Firestore > Rules).
 // Editing this file alone changes nothing. Tested against the Firebase emulator.
 //
-// Everyone who signs in can read and add only their own results. Results cannot be deleted
+// Everyone who signs in can read and add only their own results and incomplete-topic marks. Results cannot be deleted
 // from the app, so the record stays complete. Anyone signed in can read the past papers; only the
 // owner, whose user id is in settings/owner (made by hand in the console), can change them.
 // Everything else is refused.
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    match /users/{userId}/state/readiness {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow create, update: if request.auth != null
+                            && request.auth.uid == userId
+                            && request.resource.data.keys().hasOnly(['incomplete'])
+                            && request.resource.data.incomplete is map
+                            && request.resource.data.incomplete.size() <= 1000;
+    }
     function isOwner() {
       return request.auth != null
              && get(/databases/$(database)/documents/settings/owner).data.uid == request.auth.uid;

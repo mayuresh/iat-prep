@@ -119,5 +119,125 @@
   ],
   "answer": 0,
   "solution": "The terms after $a$ add up to $\\dfrac{ar}{1-r}$. So $a=\\dfrac{2ar}{1-r}$, which gives $1-r=2r$ and $r=\\dfrac13$. The sum is $\\dfrac6{1-\\frac13}=9$. (Quicker: the rest is half of 6, so $6+3=9$.)"
+ },
+ {
+  "id": "math-11-08-q009",
+  "section": "math-11-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A sequence has $a_1=3$, $a_2=5$ and $a_n=a_{n-1}-a_{n-2}$ for $n>2$. What is $a_{100}$?",
+  "options": [
+   "$-3$",
+   "$3$",
+   "$-5$",
+   "$2$"
+  ],
+  "answer": 0,
+  "solution": "Write a few terms: $3,5,2,-3,-5,-2,3,5,\\ldots$. The sequence repeats every 6 terms. As $100=6\\times16+4$, $a_{100}=a_4=-3$."
+ },
+ {
+  "id": "math-11-08-q010",
+  "section": "math-11-08.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The $n$th term of a sequence is $a_n=n^2-12n+20$. How many terms of the sequence are negative?",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "5"
+  ],
+  "answer": 0,
+  "solution": "$a_n=(n-2)(n-10)$, which is negative for $2<n<10$. So $n=3,4,\\ldots,9$: 7 terms. $a_2$ and $a_{10}$ are zero, so they are not negative."
+ },
+ {
+  "id": "math-11-08-q011",
+  "section": "math-11-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the sum of the series $\\displaystyle\\sum_{k=1}^{99}\\frac1{\\sqrt k+\\sqrt{k+1}}$?",
+  "options": [
+   "9",
+   "10",
+   "99",
+   "$\\sqrt{99}-1$"
+  ],
+  "answer": 0,
+  "solution": "Multiply the top and bottom of each term by $\\sqrt{k+1}-\\sqrt k$: the term becomes $\\sqrt{k+1}-\\sqrt k$. In the sum $(\\sqrt2-\\sqrt1)+(\\sqrt3-\\sqrt2)+\\cdots+(\\sqrt{100}-\\sqrt{99})$ everything cancels except $\\sqrt{100}-\\sqrt1=9$."
+ },
+ {
+  "id": "math-11-08-q012",
+  "section": "math-11-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the sum of the series $-1^2+2^2-3^2+4^2-\\cdots-19^2+20^2$?",
+  "options": [
+   "210",
+   "$-210$",
+   "190",
+   "2870"
+  ],
+  "answer": 0,
+  "solution": "Take the terms in pairs: $(2^2-1^2)+(4^2-3^2)+\\cdots+(20^2-19^2)$. Since $a^2-b^2=(a-b)(a+b)$ and $a-b=1$ in each pair, this is $(2+1)+(4+3)+\\cdots+(20+19)=1+2+\\cdots+20=210$."
+ },
+ {
+  "id": "math-11-08-q013",
+  "section": "math-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three numbers in G.P. have sum 26 and product 216. What is the largest of them?",
+  "options": [
+   "18",
+   "12",
+   "6",
+   "54"
+  ],
+  "answer": 0,
+  "solution": "Call them $\\dfrac ar,\\,a,\\,ar$. The product is $a^3=216$, so $a=6$. Then $\\dfrac6r+6r=20$, or $3r^2-10r+3=0$, so $r=3$ or $\\dfrac13$. The numbers are 2, 6 and 18."
+ },
+ {
+  "id": "math-11-08-q014",
+  "section": "math-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$a$ and $b$ are positive numbers with $ab=36$. What is the smallest possible value of $4a+b$?",
+  "options": [
+   "24",
+   "30",
+   "12",
+   "20"
+  ],
+  "answer": 0,
+  "solution": "The arithmetic mean is at least the geometric mean, so $\\dfrac{4a+b}2\\ge\\sqrt{4a\\cdot b}=\\sqrt{144}=12$ and $4a+b\\ge24$. Equality holds when $4a=b$, that is $a=3$, $b=12$. Taking $a=b=6$ gives only 30."
+ },
+ {
+  "id": "math-11-08-q015",
+  "section": "math-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One positive number is 9 times another. Their arithmetic mean is 6 more than their geometric mean. What is the larger number?",
+  "options": [
+   "27",
+   "15",
+   "9",
+   "18"
+  ],
+  "answer": 0,
+  "solution": "Let the numbers be $x$ and $9x$. The A.M. is $5x$ and the G.M. is $\\sqrt{9x^2}=3x$. So $5x-3x=6$, $x=3$, and the larger number is 27. (15 is the A.M. and 9 is the G.M.)"
+ },
+ {
+  "id": "math-11-08-q016",
+  "section": "math-11-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A ball is dropped from a height of 10 m. After each bounce it rises to $\\dfrac35$ of the height it fell from. What is the total distance it travels before coming to rest?",
+  "options": [
+   "40 m",
+   "25 m",
+   "50 m",
+   "30 m"
+  ],
+  "answer": 0,
+  "solution": "It first falls 10 m. Then it goes up and down 6 m, up and down 3.6 m, and so on: $10+2(6+3.6+2.16+\\cdots)$. The infinite G.P. has sum $\\dfrac6{1-\\frac35}=15$, so the total is $10+30=40$ m. ($25$ counts each height once, and $50$ counts the first drop twice.)"
  }
 ]
