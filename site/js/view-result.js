@@ -1,6 +1,6 @@
 import { h, content, formatTime } from './dom.js';
 
-const VERDICTS = { correct: 'Correct', wrong: 'Wrong', unattempted: 'Left blank' };
+const VERDICTS = { correct: 'Correct', wrong: 'Wrong', unattempted: 'Left blank', dropped: 'Not counted' };
 
 function studyNote(answer, question, map) {
   const source = map.studySource(answer.section);
@@ -9,7 +9,8 @@ function studyNote(answer, question, map) {
     h('p', {}, source.chapter),
     h('p', { class: 'muted' }, source.book),
   ];
-  const heading = h('h3', {}, answer.outcome === 'correct' ? 'Source' : 'Study this again');
+  const heading = h('h3', {}, question?.source === 'past' ? 'Closest NCERT topic'
+    : answer.outcome === 'correct' ? 'Source' : 'Study this again');
   if (!question?.extraTopic) return h('div', { class: 'study' }, heading, ncert);
   // Only Maths has syllabus topics that NCERT no longer teaches.
   const { chapter } = map.getSection(answer.section);
@@ -23,18 +24,23 @@ function studyNote(answer, question, map) {
 function reviewCard(answer, number, question, map) {
   const heading = h('header', {},
     h('h2', {}, `Question ${number}`),
+    question?.source === 'past' && h('span', { class: 'muted' }, `IAT ${question.year}, Q${question.number}`),
     h('span', { class: `verdict ${answer.outcome}` }, VERDICTS[answer.outcome]),
     h('span', { class: 'muted' }, `Time: ${formatTime(answer.seconds)}`));
+  const missing = answer.questionId.startsWith('past-')
+    ? 'This question is from a past paper. Add the past papers file on the first screen to see it.'
+    : 'This question is no longer in the question bank.';
   const study = studyNote(answer, question, map);
   if (!question) {
     return h('article', { class: 'panel review' }, heading,
-      h('p', { class: 'muted' }, 'This question is no longer in the question bank.'), study);
+      h('p', { class: 'muted' }, missing), study);
   }
   // Attempts saved before the review existed have no option order.
   const order = answer.order ?? [0, 1, 2, 3];
   return h('article', { class: 'panel review' },
     heading,
-    h('div', { class: 'stem' }, content(question.stem)),
+    answer.outcome === 'dropped' && h('p', { class: 'muted' }, 'None of the four options is correct, so this question is not marked.'),
+    h('div', { class: 'stem' }, content(question.stem, question)),
     question.figure && h('img', { src: question.figure.src, alt: question.figure.alt }),
     h('ol', {}, order.map((optionIndex, i) => {
       const right = optionIndex === question.answer;
@@ -42,11 +48,11 @@ function reviewCard(answer, number, question, map) {
       const note = right ? (chosen ? '✓ Your answer, correct' : '✓ Right answer') : chosen && '✗ Your answer';
       return h('li', { class: right ? 'right' : chosen ? 'chosen-wrong' : null },
         h('strong', {}, 'ABCD'[i]),
-        h('span', { class: 'text' }, content(question.options[optionIndex])),
+        h('span', { class: 'text' }, content(question.options[optionIndex], question)),
         note && h('span', { class: 'note' }, note));
     })),
     h('h3', {}, 'Solution'),
-    h('div', { class: 'solution' }, content(question.solution)),
+    h('div', { class: 'solution' }, content(question.solution, question)),
     study);
 }
 
@@ -61,6 +67,7 @@ export function showResult(show, { attempt, map, byId, saved, home }) {
   const filters = [
     ['All', null, attempt.answers.length], ['Wrong', 'wrong', score.wrong],
     ['Left blank', 'unattempted', score.unattempted], ['Correct', 'correct', score.correct],
+    ...(score.dropped ? [['Not counted', 'dropped', score.dropped]] : []),
   ].map(([label, outcome, count]) => {
     const button = h('button', { disabled: count === 0, onclick: () => filter(outcome, button) }, `${label} (${count})`);
     return button;

@@ -44,19 +44,53 @@ export function fullMockShortfall(counts) {
     .map((subject) => ({ subject, have: have[subject], need: FULL_PER_SUBJECT }));
 }
 
+// Faulty past questions appear only in the exact paper.
+const usable = (questions) => questions.filter((q) => q.answer !== null);
+
 export function buildFullMock(questions, { seen = {}, random = Math.random } = {}) {
+  const pool = usable(questions);
   const chosen = SUBJECT_ORDER.flatMap((subject) => {
-    const picked = pick(questions.filter((q) => subjectOf(q) === subject), FULL_PER_SUBJECT, seen, random);
+    const picked = pick(pool.filter((q) => subjectOf(q) === subject), FULL_PER_SUBJECT, seen, random);
     if (picked.length < FULL_PER_SUBJECT) throw new Error(`Not enough ${subject} questions for a full mock`);
-    return picked;
+    return shuffled(picked, random);
   });
-  return { title: 'Full mock test', questions: chosen, durationSeconds: FULL_SECONDS };
+  return { title: 'Mock paper', questions: chosen, durationSeconds: FULL_SECONDS };
 }
 
-export function buildCustomTest(questions, { chapters, count, title = 'Custom test', seen = {}, random = Math.random }) {
-  const wanted = new Set(chapters);
-  const picked = pick(questions.filter((q) => wanted.has(chapterOf(q))), count, seen, random);
-  if (!picked.length) throw new Error('No questions for the selected chapters');
-  picked.sort((a, b) => SUBJECT_ORDER.indexOf(subjectOf(a)) - SUBJECT_ORDER.indexOf(subjectOf(b)));
-  return { title, questions: picked, durationSeconds: picked.length * SECONDS_PER_QUESTION };
+/** The real paper of one year: its own questions, question order and option order. */
+export function buildPastPaper(questions, year) {
+  const paper = questions.filter((q) => q.year === year).sort((a, b) => a.number - b.number);
+  if (!paper.length) throw new Error(`The ${year} paper is not on this device`);
+  return { title: `IAT ${year} paper`, questions: paper.map((q) => ({ ...q, fixedOrder: true })), durationSeconds: FULL_SECONDS };
+}
+
+/** plan: { chapterId: how many questions } */
+export function buildChosenPaper(questions, plan, { title = 'My paper', seen = {}, random = Math.random } = {}) {
+  const pool = usable(questions);
+  const chosen = SUBJECT_ORDER.flatMap((subject) => shuffled(
+    Object.entries(plan).filter(([chapter, count]) => count > 0 && chapter.startsWith(`${subject}-`)).flatMap(([chapter, count]) => {
+      const picked = pick(pool.filter((q) => chapterOf(q) === chapter), count, seen, random);
+      if (picked.length < count) throw new Error(`Chapter ${chapter} has only ${picked.length} questions`);
+      return picked;
+    }), random));
+  if (!chosen.length) throw new Error('No questions chosen');
+  return { title, questions: chosen, durationSeconds: chosen.length * SECONDS_PER_QUESTION };
+}
+
+/**
+ * Shares `total` questions evenly over chapters, never above what a chapter has.
+ * chapters: [{ id, available, start? }]; start is a number the chapter already has and keeps.
+ * If there are more chapters than questions, the ones left out are random.
+ */
+export function shareOut(total, chapters, random = Math.random) {
+  const plan = Object.fromEntries(chapters.map((c) => [c.id, c.start ?? 0]));
+  let left = total - Object.values(plan).reduce((a, b) => a + b, 0);
+  const order = shuffled(chapters, random);
+  while (left > 0) {
+    const open = order.filter((c) => plan[c.id] < c.available);
+    if (!open.length) break;
+    const least = Math.min(...open.map((c) => plan[c.id]));
+    for (const c of open) if (left > 0 && plan[c.id] === least) { plan[c.id] += 1; left -= 1; }
+  }
+  return plan;
 }

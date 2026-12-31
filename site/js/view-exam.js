@@ -86,7 +86,7 @@ export function showExam(show, { session, byId, map, save, finish }) {
     const q = byId.get(item.questionId);
     question.replaceChildren(
       h('h2', {}, `Question ${session.current + 1} of ${items.length}`),
-      h('div', { class: 'stem' }, content(q.stem)),
+      h('div', { class: 'stem' }, content(q.stem, q)),
       ...(q.figure ? [h('img', { src: q.figure.src, alt: q.figure.alt })] : []),
       h('fieldset', { class: 'options', 'aria-label': 'Options' }, item.order.map((optionIndex, i) =>
         h('label', {},
@@ -94,7 +94,7 @@ export function showExam(show, { session, byId, map, save, finish }) {
             type: 'radio', name: 'option', checked: item.chosen === optionIndex, onchange: () => pick(optionIndex),
           }),
           h('strong', {}, 'ABCD'[i]),
-          h('span', { class: 'text' }, content(q.options[optionIndex]))))));
+          h('span', { class: 'text' }, content(q.options[optionIndex], q))))));
     markButton.textContent = item.marked ? 'Remove review mark' : 'Mark for review & next';
   }
 
