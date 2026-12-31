@@ -18,6 +18,9 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 :focus-visible { outline: 3px solid #e0a020; outline-offset: 2px; }
 .row { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
 
+.top h1 { margin-right: auto; }
+.sign-in { max-width: 520px; }
+
 .subject { border-top: 1px solid var(--line); padding: .6rem 0; }
 .subject summary { cursor: pointer; padding: .3rem 0; color: var(--accent); }
 .chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: .15rem 1rem; padding: .5rem 0 0; }

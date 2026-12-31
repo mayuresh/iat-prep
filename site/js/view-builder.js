@@ -7,7 +7,7 @@ import { paperYears, countByChapter } from './past-papers.js';
 const PAPER = 60;
 const sum = (numbers) => numbers.reduce((a, b) => a + b, 0);
 
-export function showBuilder(show, { map, counts, attempts, past, addPast, begin, review }) {
+export function showBuilder(show, { user, synced, signOut, map, counts, attempts, past, addPast, begin, review }) {
   const message = h('p', { class: 'error', role: 'alert' });
 
   /** Runs an action from a button, showing any failure at the top of the page. */
@@ -25,15 +25,25 @@ export function showBuilder(show, { map, counts, attempts, past, addPast, begin,
   }
 
   show(h('div', { class: 'page' },
-    h('h1', {}, 'IAT Prep'),
+    h('header', { class: 'row top' }, h('h1', {}, 'IAT Prep'),
+      h('span', { class: 'muted' }, user.name || user.email),
+      h('button', { onclick: signOut }, 'Sign out')),
     h('p', { class: 'muted' }, '+4 for a correct answer, −1 for a wrong one, 0 if left blank.'),
+    !synced && h('p', { class: 'error' }, 'Your account cannot be reached, so tests taken on other devices may be missing. New results are kept on this device until it can.'),
     message,
     pastPapers(),
     mock(),
     ownPaper(),
     attempts.length > 0 && h('section', { class: 'panel' },
       h('h2', {}, 'Tests taken'),
-      h('ul', { class: 'past' }, [...attempts].sort((a, b) => b.submittedAt - a.submittedAt).map(takenTest)))));
+      h('ul', { class: 'past' }, [...attempts].sort((a, b) => b.submittedAt - a.submittedAt).map(takenTest)),
+      h('p', {}, h('button', { onclick: download }, 'Download my results')))));
+
+  function download() {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(attempts, null, 1)], { type: 'application/json' }));
+    h('a', { href: url, download: 'iat-results.json' }).click();
+    setTimeout(() => URL.revokeObjectURL(url), 10_000);
+  }
 
   function pastPapers() {
     const file = h('input', {

@@ -53,24 +53,45 @@ untested and studied.
 ## Key commands
 - **Run tests:** `npm test`
 - **Rebuild the topic map:** `python tools/build_topic_map.py` (needs the local NCERT PDFs)
+- **Rebuild a subject's questions:** `python tools/questions_maths.py` (or physics, chemistry, biology)
+- **Rebuild the private past-papers file:** `python -X utf8 tools/build_past_papers.py D:/AI-Projects/IAT-Reference`
 - **Run locally:** `npx serve site` (or any static server) then open http://localhost:3000
 - **Deploy:** merge to `main` — `.github/workflows/pages.yml` runs the tests, then publishes `/site`
   (needs Settings > Pages > Source set to "GitHub Actions", once)
 
 ## Exam app (site/js)
 - Logic without any page code, unit-tested: `scoring`, `test-builder`, `exam-session`, `content`.
-  Screens: `view-builder`, `view-exam`, `view-result`, started from `app`.
+  Screens: `view-sign-in`, `view-builder`, `view-exam`, `view-result`, started from `app`.
 - Question files: `site/bank/<chapter id>.json`, an array of `{ id, section, difficulty (1-3),
   source, stem, figure?, options[4], answer (0-3), solution, fixedOrder? }`. Update the count in
   `site/bank/index.json` too; `npm test` checks both.
-- Maths questions are written in `tools/questions_maths.py`, which checks every answer by an
-  independent calculation and generates the JSON. Do not edit `site/bank/math-*.json` by hand.
+- Questions are written in `tools/questions_<subject>.py`, which check every answer (calculation or an
+  NCERT quote) and generate the JSON; `--check` only reports. Do not edit `site/bank/*.json` by hand.
+  Rules for new questions are at the top of `tools/question_bank.py`. New questions also get a blind
+  review: a second solver who has not seen the key must agree.
+- Test modes (`test-builder.js`): exact previous year paper; mock (15 per subject at random, unseen
+  first); own paper (a number per chapter, up to 60 in total).
 - `extraTopic` marks a syllabus topic NCERT no longer teaches; the review points to R.D. Sharma.
 - Saved results refer to question ids: only add questions at the end, never reorder or delete.
 - Text markup: `$maths$` (KaTeX, `\ce{}` for formulae), `[[smiles:CCO]]` for structures.
 - Options are shuffled for each test. Set `fixedOrder: true` when their order matters.
 - Answers marked for review are scored (assumed; the IAT brochure does not say).
 - KaTeX and SmilesDrawer are copied into `site/vendor` so tests do not depend on another site.
+
+## Sign-in and results
+- Google sign-in is required (`cloud.js`, Firebase SDK from gstatic.com). Results live in Firestore at
+  `users/{uid}/attempts/{attemptId}`, with a copy in localStorage per person that is uploaded later
+  if the connection fails. A test in progress is only on the device.
+- `firestore.rules` is a copy; publish changes in the Firebase console. Users can add and read only
+  their own results and cannot delete them.
+- The question files are public whether or not someone signs in.
+
+## Past papers in the app
+- `iat-past-papers.json` (built locally, git-ignored) is added once per browser through a file picker and
+  kept in IndexedDB. Its HTML goes through an allow-list (`safeHtml` in `dom.js`).
+- 2023 Chemistry Q14 is marked by the official key. The 3 questions with no valid option appear in the
+  exact paper but are not marked, and never appear in other tests.
+- NCERT sections of past questions are borrowed from the variation written on them, so are approximate.
 
 ## Topic map (site/data/topic-map.json)
 - Ids: chapter `phy-11-07`, section `phy-11-07.8` = Class 11 Physics section 7.8.

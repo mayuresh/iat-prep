@@ -1,15 +1,35 @@
-// Starts the app and moves between its screens: test builder, exam, result.
+// Starts the app and moves between its screens: sign-in, test builder, exam, result.
 import { loadTopicMap, loadBankIndex, loadQuestions } from './bank.js';
 import { createTopicMap } from './topic-map.js';
 import { loadPastPapers, addPastPapers } from './past-papers.js';
 import { createSession, submit } from './exam-session.js';
 import * as storage from './storage.js';
+import * as cloud from './cloud.js';
 import { h } from './dom.js';
+import { showSignIn } from './view-sign-in.js';
 import { showBuilder } from './view-builder.js';
 import { showExam } from './view-exam.js';
 import { showResult } from './view-result.js';
 
 const root = document.getElementById('app');
+const SYNC_WAIT_MS = 8000;
+let user = null;
+
+/** Copies results between this browser and the account. Returns false when the account is out of reach. */
+async function sync() {
+  const { id } = user;
+  try {
+    const work = storage.syncAttempts({
+      fetch: () => cloud.fetchAttempts(id),
+      upload: (attempt) => cloud.uploadAttempt(id, attempt),
+    });
+    await Promise.race([work, new Promise((_, reject) => setTimeout(reject, SYNC_WAIT_MS, new Error('The account took too long to answer')))]);
+    return true;
+  } catch (error) {
+    console.error(error);
+    return false;
+  }
+}
 
 function show(node) {
   root.replaceChildren(node);
@@ -32,6 +52,7 @@ function runExam(session, questions, map) {
         map,
         byId,
         saved,
+        uploaded: cloud.uploadAttempt(user.id, attempt).then(() => true, (error) => { console.error(error); return false; }),
         // Clearing here too stops a submitted test reopening when the result could not be saved.
         home: () => {
           storage.clearSession();
@@ -46,7 +67,9 @@ const chaptersIn = (items, counts) =>
   [...new Set(items.map((i) => i.section.split('.')[0]))].filter((c) => counts[c]);
 
 async function home() {
-  const [topicData, counts, past] = await Promise.all([loadTopicMap(), loadBankIndex(), loadPastPapers()]);
+  const owner = user;
+  const [topicData, counts, past, synced] = await Promise.all([loadTopicMap(), loadBankIndex(), loadPastPapers(), sync()]);
+  if (user !== owner) return; // signed out while loading
   const map = createTopicMap(topicData);
   const session = storage.loadSession();
 
@@ -60,13 +83,16 @@ async function home() {
   }
 
   showBuilder(show, {
+    user,
+    synced,
+    signOut: cloud.leave,
     map,
     counts,
     attempts: storage.loadAttempts(),
     review: async (attempt) => {
       const questions = [...await loadQuestions(chaptersIn(attempt.answers, counts)), ...past];
       const byId = new Map(questions.map((q) => [q.id, q]));
-      showResult(show, { attempt, map, byId, saved: true, home: () => home().catch(showFailure) });
+      showResult(show, { attempt, map, byId, home: () => home().catch(showFailure) });
     },
     past,
     addPast: async (file) => {
@@ -92,4 +118,11 @@ function showFailure(error) {
     h('button', { onclick: () => location.reload() }, 'Try again')));
 }
 
-home().catch(showFailure);
+cloud.watchUser((next) => {
+  if (user && next?.id === user.id) return; // same person: do not disturb a test in progress
+  if (user) return location.reload(); // signed out or switched: stop everything of the last person
+  user = next;
+  storage.useAccount(user?.id ?? null);
+  if (user) home().catch(showFailure);
+  else showSignIn(show, { signIn: cloud.signIn });
+});

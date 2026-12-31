@@ -56,12 +56,21 @@ function reviewCard(answer, number, question, map) {
     study);
 }
 
-export function showResult(show, { attempt, map, byId, saved, home }) {
+export function showResult(show, { attempt, map, byId, saved = true, uploaded, home }) {
   const { score } = attempt;
   const row = (label, t) => h('tr', {},
     h('td', {}, label), h('td', {}, `${t.marks} / ${t.max}`), h('td', {}, t.correct),
     h('td', {}, t.wrong), h('td', {}, t.unattempted), h('td', {}, formatTime(t.seconds)));
   const subjects = map.subjects.filter((s) => score.bySubject[s.id]);
+
+  // `uploaded` is given only for a test that has just been submitted.
+  const status = h('p', { class: 'muted', role: 'status' }, uploaded ? 'Saving to your account…' : 'Saved in your account.');
+  uploaded?.then((ok) => {
+    status.className = ok || saved ? 'muted' : 'error';
+    status.textContent = ok ? 'Saved in your account.'
+      : saved ? 'Saved on this device. It will be added to your account the next time you open the app online.'
+        : 'This result could not be saved. Review your answers before leaving this page.';
+  });
 
   const list = h('div');
   const filters = [
@@ -90,9 +99,7 @@ export function showResult(show, { attempt, map, byId, saved, home }) {
         h('thead', {}, h('tr', {}, ['Subject', 'Marks', 'Correct', 'Wrong', 'Blank', 'Time'].map((t) => h('th', { scope: 'col' }, t)))),
         h('tbody', {}, subjects.map((s) => row(s.name, score.bySubject[s.id])),
           subjects.length > 1 && row('Total', score))))),
-    h('p', { class: saved ? 'muted' : 'error' }, saved
-      ? 'This result is saved in this browser on this device only.'
-      : 'This browser could not save the result. Review your answers before leaving this page.'),
+    status,
     h('button', { onclick: home }, 'Back to tests'),
     h('div', { class: 'row filters', role: 'group', 'aria-label': 'Show questions' }, filters),
     list,

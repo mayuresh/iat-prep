@@ -1,0 +1,22 @@
+// Copy of the rules to publish in the Firebase console (Firestore > Rules).
+// Editing this file alone changes nothing. Tested against the Firebase emulator.
+//
+// Everyone who signs in can read and add only their own results. Results cannot be deleted
+// from the app, so the record stays complete. Everything else is refused.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/attempts/{attemptId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow create, update: if request.auth != null
+                            && request.auth.uid == userId
+                            && attemptId.matches('t[0-9]{1,20}')
+                            && request.resource.data.id == attemptId
+                            && request.resource.data.title is string
+                            && request.resource.data.title.size() <= 200
+                            && request.resource.data.score is map
+                            && request.resource.data.answers is list
+                            && request.resource.data.answers.size() <= 60;
+    }
+  }
+}
