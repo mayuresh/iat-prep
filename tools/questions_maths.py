@@ -1,48 +1,16 @@
-"""Maths question bank: questions, solutions and an independent check of every answer.
+"""Maths questions. Format and rules: tools/question_bank.py.
 
-Run `python tools/questions_maths.py` to check everything and write site/bank/math-*.json.
-Nothing is written if a check fails.
-
-q(section, difficulty, stem, options, solution, check, extra)
-  The first option is the right answer (the app shuffles them).
-  check  num(value, a, b, c, d): `value` is computed separately from the solution and must
-         equal a and none of b, c, d.  only(p, q, r, s): p is true and the others are false.
-  extra  a topic from the chapter's syllabusExtras, for topics NCERT no longer teaches.
-Ids come from the position within a chapter, and saved results refer to them:
-add new questions at the end of a chapter, and never reorder or delete.
+Run `python tools/questions_maths.py` to check every answer and write site/bank/math-*.json.
 """
-import json
-import random
 import sys
-from cmath import exp as cexp
 from fractions import Fraction as F
 from itertools import combinations, permutations, product
 from math import acos, asin, atan, comb, cos, degrees, e, gcd, isclose, log, pi, prod, sin, sqrt, tan
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-BANK, PROBLEMS = {}, []
+from question_bank import Bank, num, only
 
-
-def num(value, *options):
-    same = [isclose(value, o, rel_tol=1e-5, abs_tol=1e-5) for o in options]
-    return same == [True, False, False, False], f"computed {value}, options {options}"
-
-
-def only(*truths):
-    return [bool(t) for t in truths] == [True, False, False, False], f"truth of options {truths}"
-
-
-def q(section, difficulty, stem, options, solution, check, extra=None):
-    chapter = "math-" + section.split(".")[0]
-    items = BANK.setdefault(chapter, [])
-    item = {"id": f"{chapter}-q{len(items) + 1:03d}", "section": "math-" + section,
-            "difficulty": difficulty, "source": "authored", "stem": stem}
-    if extra:
-        item["extraTopic"] = extra
-    items.append({**item, "options": options, "answer": 0, "solution": solution})
-    if not check[0]:
-        PROBLEMS.append(f"{item['id']}: {check[1]}")
+bank = Bank("math")
+q = bank.q
 
 
 def integral(f, a, b, n=20000):
@@ -522,19 +490,5 @@ q("12-13.4", 2, r"Three students solve a problem independently with probabilitie
   num(chance(list(product(range(2), range(3), range(4))), lambda o: 0 in o), 3 / 4, 1 / 4, 1 / 24, 23 / 24))
 
 
-def main():
-    if PROBLEMS:
-        print(f"{len(PROBLEMS)} answer check(s) failed, nothing written:", *PROBLEMS, sep="\n  ")
-        return 1
-    folder = ROOT / "site" / "bank"
-    index = json.loads((folder / "index.json").read_text(encoding="utf-8"))
-    for chapter, items in BANK.items():
-        (folder / f"{chapter}.json").write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-        index[chapter] = len(items)
-    (folder / "index.json").write_text(json.dumps(dict(sorted(index.items())), indent=1) + "\n", encoding="utf-8", newline="\n")
-    print(f"{sum(map(len, BANK.values()))} questions in {len(BANK)} chapters checked and written")
-    return 0
-
-
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(bank.main())
