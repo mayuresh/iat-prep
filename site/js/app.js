@@ -1,7 +1,7 @@
 // Starts the app and moves between its screens: sign-in, test builder, exam, result.
 import { loadTopicMap, loadBankIndex, loadQuestions } from './bank.js';
 import { createTopicMap } from './topic-map.js';
-import { loadPastPapers, addPastPapers } from './past-papers.js';
+import { loadPastPapers, readPastPapers } from './past-papers.js';
 import { createSession, submit } from './exam-session.js';
 import * as storage from './storage.js';
 import * as cloud from './cloud.js';
@@ -67,9 +67,12 @@ const chaptersIn = (items, counts) =>
   [...new Set(items.map((i) => i.section.split('.')[0]))].filter((c) => counts[c]);
 
 async function home() {
-  const owner = user;
-  const [topicData, counts, past, synced] = await Promise.all([loadTopicMap(), loadBankIndex(), loadPastPapers(), sync()]);
-  if (user !== owner) return; // signed out while loading
+  const visitor = user;
+  const [topicData, counts, past, synced, owner] = await Promise.all([
+    loadTopicMap(), loadBankIndex(), loadPastPapers({ version: cloud.pastVersion, papers: cloud.fetchPastPapers }),
+    sync(), cloud.isOwner(user.id),
+  ]);
+  if (user !== visitor) return; // signed out while loading
   const map = createTopicMap(topicData);
   const session = storage.loadSession();
 
@@ -95,11 +98,12 @@ async function home() {
       showResult(show, { attempt, map, byId, home: () => home().catch(showFailure) });
     },
     past,
-    addPast: async (file) => {
-      await addPastPapers(file);
+    owner,
+    storePast: async (file) => {
+      await cloud.storePastPapers(readPastPapers(await file.text()));
       await home();
     },
-    // build receives the questions of these chapters plus every past question on this device.
+    // build receives the questions of these chapters plus every past question.
     begin: async (chapterIds, build) => {
       const questions = [...await loadQuestions(chapterIds), ...past];
       const session = createSession(build(questions, storage.seenCounts()), Date.now());

@@ -5,7 +5,7 @@ import { buildFullMock, buildPastPaper, buildChosenPaper, shareOut, fullMockShor
 import {
   createSession, goTo, choose, setMarked, statusOf, submit, remainingMs, isExpired,
 } from '../site/js/exam-session.js';
-import { readPastPapers, paperYears, countByChapter } from '../site/js/past-papers.js';
+import { readPastPapers, paperYears, countByChapter, loadPastPapers } from '../site/js/past-papers.js';
 import { parseContent } from '../site/js/content.js';
 
 const makeBank = (chapters, each) => chapters.flatMap((c) =>
@@ -121,6 +121,22 @@ test('past papers file: read, listed by year, and refused when wrong', () => {
   assert.throws(() => readPastPapers('hello'), /not the past papers file/);
   assert.throws(() => readPastPapers('{"questions":[]}'), /not the past papers file/);
   assert.throws(() => readPastPapers(file({ questions: [{ id: 'x' }] })), /damaged/);
+});
+
+test('past papers: downloaded once, refreshed on a new version, and usable offline', async () => {
+  let saved;
+  let downloads = 0;
+  const copy = { load: async () => saved, save: async (v) => { saved = v; } };
+  const cloud = (version) => ({ version: async () => version, papers: async () => { downloads += 1; return [version]; } });
+  const offline = { version: async () => { throw new Error('offline'); } };
+  assert.deepEqual(await loadPastPapers(cloud(null), copy), []);
+  assert.deepEqual(await loadPastPapers(cloud('1'), copy), ['1']);
+  assert.deepEqual(await loadPastPapers(cloud('1'), copy), ['1']);
+  assert.equal(downloads, 1);
+  assert.deepEqual(await loadPastPapers(cloud('2'), copy), ['2']);
+  assert.deepEqual(await loadPastPapers(offline, copy), ['2']);
+  const blocked = { load: async () => { throw new Error('no storage'); }, save: async () => { throw new Error('no storage'); } };
+  assert.deepEqual(await loadPastPapers(cloud('3'), blocked), ['3']);
 });
 
 function start(count = 3) {

@@ -28,7 +28,7 @@ function reviewCard(answer, number, question, map) {
     h('span', { class: `verdict ${answer.outcome}` }, VERDICTS[answer.outcome]),
     h('span', { class: 'muted' }, `Time: ${formatTime(answer.seconds)}`));
   const missing = answer.questionId.startsWith('past-')
-    ? 'This question is from a past paper. Add the past papers file on the first screen to see it.'
+    ? 'This question is from a past paper. It cannot be loaded right now.'
     : 'This question is no longer in the question bank.';
   const study = studyNote(answer, question, map);
   if (!question) {

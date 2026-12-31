@@ -87,8 +87,12 @@ untested and studied.
 - The question files are public whether or not someone signs in.
 
 ## Past papers in the app
-- `iat-past-papers.json` (built locally, git-ignored) is added once per browser through a file picker and
-  kept in IndexedDB. Its HTML goes through an allow-list (`safeHtml` in `dom.js`).
+- The student picks a year from a dropdown. The questions are in Firestore (`pastPapers/{year}` and
+  `pastPapers/index`), readable by anyone signed in (owner's decision 2026-12-31, for 1-2 users;
+  revisit before sharing widely). Each browser keeps a copy in IndexedDB until the version changes.
+- The owner stores them once in the app from `iat-past-papers.json` (built locally, git-ignored). The
+  owner is the user id in the `uid` field of `settings/owner`, made by hand in the Firebase console.
+- Their HTML goes through an allow-list (`safeHtml` in `dom.js`).
 - 2023 Chemistry Q14 is marked by the official key. The 3 questions with no valid option appear in the
   exact paper but are not marked, and never appear in other tests.
 - NCERT sections of past questions are borrowed from the variation written on them, so are approximate.

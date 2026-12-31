@@ -1,5 +1,6 @@
-// The real IAT papers are IISER copyright, so they are not on this site. The student adds a
-// private file (made by tools/build_past_papers.py), which is kept in this browser's IndexedDB.
+// Questions from the real IAT papers. They are IISER copyright, so they are not among this site's
+// files: they are in Firestore, for signed-in people only, with a copy in this browser's IndexedDB.
+// The site owner puts them there once, from the file made by tools/build_past_papers.py.
 const FORMAT = 'iat-past-papers';
 const PAPER_SIZE = 60;
 
@@ -53,20 +54,30 @@ function database(mode, action) {
   });
 }
 
-/** Questions saved in this browser, or [] if the file was never added or storage is blocked. */
-export async function loadPastPapers() {
+const isList = (value) => Array.isArray(value) && value.length > 0;
+
+/**
+ * Uses this browser's copy unless the account has a newer version.
+ * cloud: { version(): string or null, papers(): question list }
+ * copy: { load(): { version, questions } or undefined, save(value) }
+ */
+export async function loadPastPapers(cloud, copy = browserCopy) {
+  let saved = await copy.load().catch((error) => { console.error(error); });
+  if (isList(saved)) saved = { version: null, questions: saved }; // saved by an earlier release
   try {
-    return (await database('readonly', (store) => store.get('past-papers'))) ?? [];
+    const version = await cloud.version();
+    if (version && version !== saved?.version) {
+      const questions = await cloud.papers();
+      saved = { version, questions };
+      await copy.save(saved).catch((error) => { console.error(error); }); // works without a copy, only slower
+    }
   } catch (error) {
     console.error(error);
-    return [];
   }
+  return saved?.questions ?? [];
 }
 
-export async function addPastPapers(file) {
-  const questions = readPastPapers(await file.text());
-  await database('readwrite', (store) => store.put(questions, 'past-papers'));
-  // Asks the browser not to clear the file when disk space is short.
-  await navigator.storage?.persist?.();
-  return questions;
-}
+const browserCopy = {
+  load: () => database('readonly', (store) => store.get('past-papers')),
+  save: (value) => database('readwrite', (store) => store.put(value, 'past-papers')),
+};

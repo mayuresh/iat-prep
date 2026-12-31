@@ -1,11 +1,12 @@
 // Google sign-in, and each person's results in Firestore under users/{their id}/attempts.
+// The past papers are in pastPapers/{year}; only the owner can change them.
 // firestore.rules decides who can read what; nothing here is a security check.
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js';
 import {
   getAuth, onAuthStateChanged, signInWithPopup, signOut, GoogleAuthProvider,
 } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js';
 import {
-  getFirestore, collection, doc, getDocs, setDoc,
+  getFirestore, collection, doc, getDoc, getDocs, setDoc,
 } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore-lite.js';
 import { firebaseConfig } from './firebase-config.js';
 
@@ -32,3 +33,33 @@ export async function fetchAttempts(userId) {
 }
 
 export const uploadAttempt = (userId, attempt) => setDoc(doc(attemptsOf(userId), attempt.id), attempt);
+
+const pastIndex = doc(db, 'pastPapers', 'index');
+
+/** { version, years } of the stored papers, or null when there are none. */
+const readIndex = async () => (await getDoc(pastIndex)).data() ?? null;
+
+export const pastVersion = async () => (await readIndex())?.version ?? null;
+
+export async function fetchPastPapers() {
+  const { years } = await readIndex();
+  const papers = await Promise.all(years.map((year) => getDoc(doc(db, 'pastPapers', String(year)))));
+  return papers.flatMap((paper) => JSON.parse(paper.data().questions));
+}
+
+/** Stores one document per year, and the index last so that nobody sees half an update. */
+export async function storePastPapers(questions) {
+  const years = [...new Set(questions.map((q) => q.year))];
+  await Promise.all(years.map((year) => setDoc(doc(db, 'pastPapers', String(year)),
+    { questions: JSON.stringify(questions.filter((q) => q.year === year)) })));
+  await setDoc(pastIndex, { version: String(Date.now()), years });
+}
+
+/** The owner is named in settings/owner, which is created by hand in the Firebase console. */
+export async function isOwner(userId) {
+  try {
+    return (await getDoc(doc(db, 'settings', 'owner'))).data()?.uid === userId;
+  } catch {
+    return false; // everyone else is refused
+  }
+}
