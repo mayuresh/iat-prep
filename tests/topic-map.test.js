@@ -61,14 +61,20 @@ test('records where the IAT syllabus and NCERT differ', () => {
   assert.equal(map.getSection('math-11-08.6').section.supplementary, true); // infinite G.P.
 });
 
-test('studyPointer tells the student exactly what to open', () => {
-  assert.equal(
-    map.studyPointer('phy-11-07.8'),
-    'Physics Class 11, Ch 7 Gravitation, 7.8 Escape Speed (p. 135)',
-  );
+test('studySource tells the student exactly which book and page to open', () => {
+  assert.deepEqual(map.studySource('phy-11-07.8'), {
+    book: 'NCERT Physics, Class 11, Part I',
+    chapter: 'Chapter 7: Gravitation',
+    section: 'Section 7.8: Escape Speed',
+    page: 135,
+  });
+  assert.equal(map.studySource('phy-11-08.1').book, 'NCERT Physics, Class 11, Part II');
+  // Biology and Class 11 Maths are single volumes.
+  assert.equal(map.studySource('bio-12-07.3').book, 'NCERT Biology, Class 12');
+  assert.equal(map.studySource('math-11-10.5').book, 'NCERT Mathematics, Class 11');
 });
 
 test('unknown ids are rejected', () => {
   assert.throws(() => map.getChapter('phy-11-99'), /Unknown chapter id/);
-  assert.throws(() => map.studyPointer('phy-11-07.99'), /Unknown section id/);
+  assert.throws(() => map.studySource('phy-11-07.99'), /Unknown section id/);
 });

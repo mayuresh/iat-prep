@@ -74,6 +74,7 @@ export function submit(session, questionsById, now) {
       section: item.section,
       subject: item.subject,
       chosen: item.chosen,
+      order: item.order, // so the review shows the same A-D letters as the exam
       outcome,
       seconds: Math.round(item.ms / 1000),
       marked: item.marked,

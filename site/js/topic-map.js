@@ -26,6 +26,14 @@ export function createTopicMap(data) {
     return entry;
   }
 
+  // File codes look like "keph203": the digit after the letters is the volume.
+  const volumeOf = (chapter) => chapter.ncertFile[4];
+  const twoVolumes = new Set(
+    data.chapters.filter((c) => volumeOf(c) === '2').map((c) => c.ncertFile.slice(0, 4)),
+  );
+  const partOf = (chapter) =>
+    (twoVolumes.has(chapter.ncertFile.slice(0, 4)) ? { 1: 'I', 2: 'II' }[volumeOf(chapter)] : null);
+
   return {
     subjects: data.subjects,
     getChapter,
@@ -37,12 +45,16 @@ export function createTopicMap(data) {
       );
     },
 
-    /** What to study, e.g. "Physics Class 11, Ch 7 Gravitation, 7.8 Escape Speed (p. 135)" */
-    studyPointer(sectionId) {
+    /** Where to find a section in the printed NCERT books. */
+    studySource(sectionId) {
       const { chapter, section } = getSection(sectionId);
-      return `${subjectNames.get(chapter.subject)} Class ${chapter.class}, ` +
-        `Ch ${chapter.number} ${chapter.title}, ` +
-        `${section.number} ${section.title} (p. ${section.page})`;
+      const part = partOf(chapter);
+      return {
+        book: `NCERT ${subjectNames.get(chapter.subject)}, Class ${chapter.class}${part ? `, Part ${part}` : ''}`,
+        chapter: `Chapter ${chapter.number}: ${chapter.title}`,
+        section: `Section ${section.number}: ${section.title}`,
+        page: section.page,
+      };
     },
   };
 }

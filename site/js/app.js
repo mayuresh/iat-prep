@@ -26,7 +26,11 @@ function runExam(session, questions, map) {
       const attempt = submit(session, byId, Date.now());
       const saved = storage.saveAttempt(attempt);
       if (saved) storage.clearSession();
-      showResult(show, { attempt, map, saved,
+      showResult(show, {
+        attempt,
+        map,
+        byId,
+        saved,
         // Clearing here too stops a submitted test reopening when the result could not be saved.
         home: () => {
           storage.clearSession();
@@ -37,6 +41,9 @@ function runExam(session, questions, map) {
   });
 }
 
+const chaptersIn = (items, counts) =>
+  [...new Set(items.map((i) => i.section.split('.')[0]))].filter((c) => counts[c]);
+
 async function home() {
   const [topicData, counts] = await Promise.all([loadTopicMap(), loadBankIndex()]);
   const map = createTopicMap(topicData);
@@ -44,7 +51,7 @@ async function home() {
 
   // An unfinished test reopens where it was; if time ran out meanwhile, it is submitted.
   if (session) {
-    const chapters = [...new Set(session.items.map((i) => i.section.split('.')[0]))].filter((c) => counts[c]);
+    const chapters = chaptersIn(session.items, counts);
     const questions = await loadQuestions(chapters);
     const known = new Set(questions.map((q) => q.id));
     if (session.items.every((i) => known.has(i.questionId))) return runExam(session, questions, map);
@@ -54,6 +61,12 @@ async function home() {
   showBuilder(show, {
     map,
     counts,
+    attempts: storage.loadAttempts(),
+    review: async (attempt) => {
+      const questions = await loadQuestions(chaptersIn(attempt.answers, counts));
+      const byId = new Map(questions.map((q) => [q.id, q]));
+      showResult(show, { attempt, map, byId, saved: true, home: () => home().catch(showFailure) });
+    },
     begin: async (chapterIds, build) => {
       const questions = await loadQuestions(chapterIds);
       const session = createSession(build(questions, storage.seenCounts()), Date.now());

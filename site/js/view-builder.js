@@ -1,7 +1,7 @@
 import { h } from './dom.js';
 import { buildFullMock, buildCustomTest, fullMockShortfall, SECONDS_PER_QUESTION } from './test-builder.js';
 
-export function showBuilder(show, { map, counts, begin }) {
+export function showBuilder(show, { map, counts, attempts, begin, review }) {
   const chosen = new Set();
   const message = h('p', { class: 'error', role: 'alert' });
   const shortfall = fullMockShortfall(counts);
@@ -98,6 +98,27 @@ export function showBuilder(show, { map, counts, begin }) {
       list);
   }
 
+  function pastTest(attempt) {
+    const button = h('button', {
+      onclick: async () => {
+        button.disabled = true;
+        message.textContent = '';
+        try {
+          await review(attempt);
+        } catch (error) {
+          console.error(error);
+          message.textContent = `The review could not open: ${error.message}`;
+          button.disabled = false;
+        }
+      },
+    }, 'Review answers');
+    const when = new Date(attempt.submittedAt).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' });
+    return h('li', {},
+      h('span', {}, h('strong', {}, attempt.title), h('br'), h('span', { class: 'muted' }, when)),
+      h('span', { class: 'score' }, `${attempt.score.marks} / ${attempt.score.max}`),
+      button);
+  }
+
   show(h('div', { class: 'page' },
     h('h1', {}, 'IAT Prep'),
     h('p', { class: 'muted' }, '+4 for a correct answer, −1 for a wrong one, 0 if left blank.'),
@@ -113,6 +134,9 @@ export function showBuilder(show, { map, counts, begin }) {
       h('p', {}, 'Pick chapters from any subjects. You get 3 minutes per question, the same pace as the real exam.'),
       ...map.subjects.map(subjectBlock),
       h('div', { class: 'row subject' },
-        h('label', { for: 'how-many' }, 'Questions'), howMany, summary, customButton))));
+        h('label', { for: 'how-many' }, 'Questions'), howMany, summary, customButton)),
+    attempts.length > 0 && h('section', { class: 'panel' },
+      h('h2', {}, 'Past tests'),
+      h('ul', { class: 'past' }, [...attempts].sort((a, b) => b.submittedAt - a.submittedAt).map(pastTest)))));
   refreshChoices();
 }
