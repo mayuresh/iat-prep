@@ -88,5 +88,35 @@
   ],
   "answer": 0,
   "solution": "Categories are nested: every order lies inside one class and one phylum, so sharing an order means sharing all higher categories. A shared genus or species would need a shared family, which they do not have."
+ },
+ {
+  "id": "bio-11-01-q007",
+  "section": "bio-11-01.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In the name Mangifera indica Linn., what does the part 'Linn.' tell us?",
+  "options": [
+   "Linnaeus first described this species",
+   "Linnaeus is the genus of the plant",
+   "The plant was first found in Linnaeus's garden",
+   "The name is still waiting for approval"
+  ],
+  "answer": 0,
+  "solution": "The author's name, usually shortened, is written after the specific epithet. It credits the person who first described the species. The genus is Mangifera and the specific epithet is indica."
+ },
+ {
+  "id": "bio-11-01-q008",
+  "section": "bio-11-01.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two students study a set of beetles. Student P only names them and sorts them into groups. Student Q also works out which beetles share a recent common ancestor. Which statement is correct?",
+  "options": [
+   "Q's extra work is part of systematics",
+   "Q's extra work is part of nomenclature",
+   "P's work has no place in taxonomy",
+   "P's work is systematics but Q's is not"
+  ],
+  "answer": 0,
+  "solution": "Naming and grouping are basic parts of taxonomy. Systematics includes these too, and also takes into account how the organisms are related by evolution. Nomenclature deals only with names."
  }
 ]

@@ -103,5 +103,20 @@
   ],
   "answer": 0,
   "solution": "Rivets are species. Those on the wings are key species that drive major functions, so losing one is a more serious threat than losing a rivet on a seat. The hypothesis does not treat all species as equally important. The death of one animal is not the loss of a species."
+ },
+ {
+  "id": "bio-12-13-q008",
+  "section": "bio-12-13.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three people give reasons for saving a forest.\nP: It gives us timber, fruits and medicines.\nQ: Its insects pollinate crops, and its trees release oxygen.\nR: Every species has a right to live, whether or not it is useful to us.\nWhich kinds of argument are these?",
+  "options": [
+   "P narrowly utilitarian, Q broadly utilitarian, R ethical",
+   "P broadly utilitarian, Q narrowly utilitarian, R ethical",
+   "P narrowly utilitarian, Q ethical, R broadly utilitarian",
+   "P ethical, Q broadly utilitarian, R narrowly utilitarian"
+  ],
+  "answer": 0,
+  "solution": "Direct products that people use or sell are the narrowly utilitarian reason. Services of the ecosystem, such as pollination and oxygen, are the broadly utilitarian reason. The intrinsic value of each species, apart from any use, is the ethical reason."
  }
 ]

@@ -103,5 +103,80 @@
   ],
   "answer": 0,
   "solution": "The hypothalamus, at the base of the thalamus, has centres for body temperature and the urge to eat and drink, and neurosecretory cells that make hypothalamic hormones. The thalamus is a relay centre for sensory and motor signals."
+ },
+ {
+  "id": "bio-11-18-q008",
+  "section": "bio-11-18.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "If one tentacle of a Hydra is touched, the whole body may shrink. Which feature of its neural system fits this?",
+  "options": [
+   "A network of neurons without a brain",
+   "A brain that sends signals to each tentacle",
+   "A spinal cord with many pairs of nerves",
+   "A chain of ganglia, one in each segment"
+  ],
+  "answer": 0,
+  "solution": "Hydra has a simple net of connected neurons spread through its body, so a signal started at one point can spread in all directions. A brain and ganglia are found in better organised animals such as insects, and a spinal cord only in vertebrates."
+ },
+ {
+  "id": "bio-11-18-q009",
+  "section": "bio-11-18.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cockroach that has lost its head can still move its legs for some time. Which feature of the neural system of insects best explains this?",
+  "options": [
+   "Ganglia in the body can control nearby parts",
+   "The brain of an insect lies in its abdomen",
+   "The legs of an insect work without neurons",
+   "Hormones alone make the legs move"
+  ],
+  "answer": 0,
+  "solution": "Insects have a brain and also a number of ganglia, which are groups of neurons in different parts of the body. The ganglia in the thorax can produce leg movements without the brain. In vertebrates control is centred more in the brain."
+ },
+ {
+  "id": "bio-11-18-q010",
+  "section": "bio-11-18.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "You jerk your hand away from a hot pan in a fraction of a second, but you grow taller over years. Which systems mainly coordinate these two processes?",
+  "options": [
+   "Neural system for the hand; endocrine system for growth",
+   "Endocrine system for the hand; neural system for growth",
+   "Neural system for both",
+   "Endocrine system for both"
+  ],
+  "answer": 0,
+  "solution": "Neurons give fast, point-to-point signals that act at once and do not last. Hormones travel in the blood and act more slowly but for longer, which suits growth. The two systems work together to coordinate the body."
+ },
+ {
+  "id": "bio-11-18-q011",
+  "section": "bio-11-18.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "After an injury a person can move one hand normally but feels nothing when it is pricked. Which nerve fibres from the hand are damaged?",
+  "options": [
+   "Afferent fibres",
+   "Efferent fibres",
+   "Autonomic motor fibres",
+   "Both afferent and efferent fibres"
+  ],
+  "answer": 0,
+  "solution": "Afferent fibres carry impulses from the skin to the CNS, so without them nothing is felt. The hand still moves, so the efferent fibres, which carry orders from the CNS to the muscles, are working."
+ },
+ {
+  "id": "bio-11-18-q012",
+  "section": "bio-11-18.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Your foot touches a sharp stone and is pulled back at once. In which order do the impulses pass through these parts?",
+  "options": [
+   "Receptor in the skin, afferent fibre, spinal cord, efferent fibre, leg muscle",
+   "Receptor in the skin, efferent fibre, spinal cord, afferent fibre, leg muscle",
+   "Spinal cord, afferent fibre, receptor in the skin, efferent fibre, leg muscle",
+   "Receptor in the skin, afferent fibre, efferent fibre, spinal cord, leg muscle"
+  ],
+  "answer": 0,
+  "solution": "The receptor starts the impulse, and afferent fibres carry it to the CNS. In a quick reflex the spinal cord processes it. Efferent fibres then carry the order to the muscle. The brain is informed too, but the foot moves before the pain is felt."
  }
 ]

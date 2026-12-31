@@ -1351,5 +1351,7 @@ q("12-13.1", 2, "In the rivet popper hypothesis an airplane stands for an ecosys
   "NCERT 12-13.1: (key species that drive major ecosystem functions) is obviously a more")
 
 
+bank.load_more("biology")
+
 if __name__ == "__main__":
     sys.exit(bank.main())

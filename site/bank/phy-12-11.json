@@ -122,5 +122,200 @@
   ],
   "answer": 0,
   "solution": "The photons bring momentum $\\dfrac Pc$ each second. Only the component along the normal is reversed, so the momentum given to the mirror each second is $\\dfrac{2P}c\\cos60^\\circ=\\dfrac Pc$."
+ },
+ {
+  "id": "phy-12-11-q009",
+  "section": "phy-12-11.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A very strong electric field pulls electrons out of a cold metal, as happens in a spark plug. What is this kind of electron emission called?",
+  "options": [
+   "Field emission",
+   "Thermionic emission",
+   "Photoelectric emission",
+   "Beta emission"
+  ],
+  "answer": 0,
+  "solution": "Electrons need energy to leave a metal. A field of about $10^8\\ \\text{V m}^{-1}$ at the surface can pull them out: this is field emission. In thermionic emission the energy comes from heat, and in photoelectric emission it comes from light. Beta emission comes from the nucleus."
+ },
+ {
+  "id": "phy-12-11-q010",
+  "section": "phy-12-11.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Free electrons move about easily inside a metal. Why do they not leave its surface at room temperature?",
+  "options": [
+   "An electron that starts to leave is pulled back by the metal, which is left with a positive charge",
+   "The electrons are at rest at room temperature",
+   "The air pressure pushes the electrons back into the metal",
+   "Each free electron is bound to one particular ion"
+  ],
+  "answer": 0,
+  "solution": "If an electron starts to come out, the metal is left with a positive charge and attracts it back. To escape, the electron needs at least a certain extra energy, the work function. At room temperature almost no electrons have this much. The explanation holds in a vacuum too, so air pressure is not the reason."
+ },
+ {
+  "id": "phy-12-11-q011",
+  "section": "phy-12-11.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The work functions of caesium, sodium, aluminium and platinum are $2.14$, $2.75$, $4.28$ and $5.65\\ \\text{eV}$. An electron at the surface of each metal is given an energy of $4.8\\times10^{-19}\\ \\text{J}$. From which metals can it escape? (Take $1\\ \\text{eV}=1.6\\times10^{-19}\\ \\text{J}$.)",
+  "options": [
+   "Caesium and sodium only",
+   "Caesium only",
+   "Caesium, sodium and aluminium only",
+   "Platinum only"
+  ],
+  "answer": 0,
+  "solution": "The energy is $\\dfrac{4.8\\times10^{-19}}{1.6\\times10^{-19}}=3.0\\ \\text{eV}$. The electron can escape if this is at least equal to the work function. That is so for caesium and sodium, but not for aluminium and platinum."
+ },
+ {
+  "id": "phy-12-11-q012",
+  "section": "phy-12-11.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An uncharged zinc plate stands on an insulating support in a vacuum. Ultraviolet light falls on it. What happens to its charge?",
+  "options": [
+   "It becomes positive, because the plate loses electrons",
+   "It becomes negative, because light carries negative charge to the plate",
+   "It stays zero, because light has no charge",
+   "It becomes positive, because the plate gains protons"
+  ],
+  "answer": 0,
+  "solution": "The ultraviolet light frees electrons from the zinc. They carry negative charge away, so the plate is left positive. As it becomes more positive it holds its electrons more strongly, and in the end the emission stops."
+ },
+ {
+  "id": "phy-12-11-q013",
+  "section": "phy-12-11.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Visible light can free electrons from sodium and potassium, but for zinc and cadmium ultraviolet light is needed. What does this show?",
+  "options": [
+   "Zinc and cadmium have higher threshold frequencies than sodium and potassium",
+   "Zinc and cadmium have longer threshold wavelengths than sodium and potassium",
+   "Zinc and cadmium have no free electrons",
+   "Visible light has a higher frequency than ultraviolet light"
+  ],
+  "answer": 0,
+  "solution": "Each metal has a lowest frequency, the threshold frequency, below which light frees no electrons. Ultraviolet light has a higher frequency than visible light. Zinc and cadmium need it, so their threshold frequencies are higher, and their threshold wavelengths are shorter."
+ },
+ {
+  "id": "phy-12-11-q014",
+  "section": "phy-12-11.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Light with a frequency below the threshold frequency falls on a metal plate, and no electrons come out. The light is now made 100 times as intense, with the same frequency. What happens?",
+  "options": [
+   "Still no electrons come out",
+   "A few electrons come out, with very little energy",
+   "100 times as many electrons come out",
+   "Electrons come out, but only after a long delay"
+  ],
+  "answer": 0,
+  "solution": "Below the threshold frequency no single photon has enough energy to free an electron. A more intense beam has more photons, but each still has too little energy. So no electrons come out, however strong the light is or however long it shines."
+ },
+ {
+  "id": "phy-12-11-q015",
+  "section": "phy-12-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A small lamp shines on the emitter plate of a photocell from a distance of 1 m. It is moved back to 2 m from the plate. What happens to the stopping potential and to the saturation current?",
+  "options": [
+   "The stopping potential stays the same and the saturation current falls to one quarter",
+   "Both fall to one quarter",
+   "The stopping potential falls to one half and the saturation current stays the same",
+   "The stopping potential stays the same and the saturation current falls to one half"
+  ],
+  "answer": 0,
+  "solution": "The intensity of light from a small lamp falls as $\\dfrac1{r^2}$, so it becomes one quarter. The number of electrons freed each second, and so the saturation current, is proportional to the intensity. The stopping potential depends only on the frequency and on the metal."
+ },
+ {
+  "id": "phy-12-11-q016",
+  "section": "phy-12-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a photoelectric experiment the current just becomes zero when the collector is at $-1.5\\ \\text{V}$ with respect to the emitter. What is the speed of the fastest photoelectrons? (Take $e=1.6\\times10^{-19}\\ \\text{C}$ and electron mass $9.1\\times10^{-31}\\ \\text{kg}$.)",
+  "options": [
+   "$7.3\\times10^{5}\\ \\text{m s}^{-1}$",
+   "$5.1\\times10^{5}\\ \\text{m s}^{-1}$",
+   "$5.3\\times10^{11}\\ \\text{m s}^{-1}$",
+   "$1.8\\times10^{15}\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The retarding voltage just stops the fastest electrons: $\\dfrac12mv^2=eV_0=2.4\\times10^{-19}\\ \\text{J}$. $v=\\sqrt{\\dfrac{2\\times2.4\\times10^{-19}}{9.1\\times10^{-31}}}=7.3\\times10^5\\ \\text{m s}^{-1}$."
+ },
+ {
+  "id": "phy-12-11-q017",
+  "section": "phy-12-11.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "According to the wave picture of light, what should happen to the greatest kinetic energy of photoelectrons when light of the same frequency is made more intense? What is actually observed?",
+  "options": [
+   "It should increase, but it is observed to stay the same",
+   "It should stay the same, but it is observed to increase",
+   "It should increase, and this is what is observed",
+   "It should decrease, but it is observed to stay the same"
+  ],
+  "answer": 0,
+  "solution": "In the wave picture a more intense wave has larger fields and gives more energy to each electron. Experiments show that more electrons come out, but their greatest kinetic energy does not change. This is one of the facts that the wave picture cannot explain."
+ },
+ {
+  "id": "phy-12-11-q018",
+  "section": "phy-12-11.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Suppose that light behaves as a continuous wave. Light of intensity $0.010\\ \\text{W m}^{-2}$ falls on a metal, and one electron collects all the energy that falls on an area of $1.0\\times10^{-20}\\ \\text{m}^2$. How long would the electron need to collect $2.0\\ \\text{eV}$? (Take $1\\ \\text{eV}=1.6\\times10^{-19}\\ \\text{J}$.)",
+  "options": [
+   "$3.2\\times10^{3}\\ \\text{s}$",
+   "$3.2\\times10^{-3}\\ \\text{s}$",
+   "$1.0\\times10^{-9}\\ \\text{s}$",
+   "$2.0\\times10^{22}\\ \\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "The energy arrives at $0.010\\times1.0\\times10^{-20}=1.0\\times10^{-22}\\ \\text{W}$. The time is $\\dfrac{3.2\\times10^{-19}}{1.0\\times10^{-22}}=3200\\ \\text{s}$, almost an hour. In fact electrons appear within about $10^{-9}\\ \\text{s}$, so the wave picture fails here."
+ },
+ {
+  "id": "phy-12-11-q019",
+  "section": "phy-12-11.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A weak beam of violet light frees electrons from a metal, but a very strong beam of red light does not. Why does this contradict the wave picture of light?",
+  "options": [
+   "In the wave picture, any light should free electrons if it is strong enough and shines long enough",
+   "In the wave picture, light can never free electrons from a metal",
+   "In the wave picture, red light carries no energy",
+   "In the wave picture, only the frequency of the light decides the energy given to an electron"
+  ],
+  "answer": 0,
+  "solution": "In the wave picture electrons absorb energy continuously, and the rate depends on the intensity. Strong red light should succeed sooner or later, so there should be no threshold frequency. The fact that there is one shows that energy arrives in packets whose size depends on the frequency."
+ },
+ {
+  "id": "phy-12-11-q020",
+  "section": "phy-12-11.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For a certain metal the stopping potential is $0.50\\ \\text{V}$ for light of frequency $7.0\\times10^{14}\\ \\text{Hz}$ and $2.15\\ \\text{V}$ for $1.1\\times10^{15}\\ \\text{Hz}$. What value of Planck's constant do these results give? (Take $e=1.6\\times10^{-19}\\ \\text{C}$.)",
+  "options": [
+   "$6.6\\times10^{-34}\\ \\text{J s}$",
+   "$4.1\\times10^{-15}\\ \\text{J s}$",
+   "$3.1\\times10^{-34}\\ \\text{J s}$",
+   "$1.1\\times10^{-34}\\ \\text{J s}$"
+  ],
+  "answer": 0,
+  "solution": "$eV_0=h\\nu-\\phi_0$, so the graph of $V_0$ against $\\nu$ has slope $\\dfrac he$. $h=e\\,\\dfrac{2.15-0.50}{(11-7)\\times10^{14}}=1.6\\times10^{-19}\\times4.125\\times10^{-15}=6.6\\times10^{-34}\\ \\text{J s}$. One reading alone is not enough, because $\\phi_0$ is not known."
+ },
+ {
+  "id": "phy-12-11-q021",
+  "section": "phy-12-11.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A laser gives out light of wavelength $660\\ \\text{nm}$ with a power of $6.0\\ \\text{mW}$. How many photons does it give out each second? (Take $h=6.6\\times10^{-34}\\ \\text{J s}$ and $c=3\\times10^8\\ \\text{m s}^{-1}$.)",
+  "options": [
+   "$2.0\\times10^{16}$",
+   "$2.0\\times10^{19}$",
+   "$1.8\\times10^{-21}$",
+   "$6.0\\times10^{16}$"
+  ],
+  "answer": 0,
+  "solution": "One photon has energy $\\dfrac{hc}\\lambda=\\dfrac{6.6\\times10^{-34}\\times3\\times10^8}{660\\times10^{-9}}=3.0\\times10^{-19}\\ \\text{J}$. The number per second is $\\dfrac{6.0\\times10^{-3}}{3.0\\times10^{-19}}=2.0\\times10^{16}$."
  }
 ]

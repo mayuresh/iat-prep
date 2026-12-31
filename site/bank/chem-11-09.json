@@ -193,5 +193,125 @@
   ],
   "answer": 0,
   "solution": "Each carbon atom of the double bond must carry two different groups. In 3-methylpent-2-ene one has H and methyl, and the other has methyl and ethyl. In each of the other alkenes at least one of the doubly bonded carbon atoms carries two identical groups."
+ },
+ {
+  "id": "chem-11-09-q014",
+  "section": "chem-11-09.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which hydrocarbon is saturated, although its formula does not fit $\\text{C}_n\\text{H}_{2n+2}$?",
+  "options": [
+   "Cyclohexane",
+   "Hexane",
+   "Cyclohexene",
+   "Hex-1-ene"
+  ],
+  "answer": 0,
+  "solution": "Saturated means that all carbon–carbon bonds are single bonds. Closing a chain to a ring needs one more C–C bond, so two hydrogen atoms are lost: cyclohexane is $\\ce{C6H12}$. Hex-1-ene has the same formula, but it contains a double bond and is unsaturated."
+ },
+ {
+  "id": "chem-11-09-q015",
+  "section": "chem-11-09.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which list names a saturated, an unsaturated and an aromatic hydrocarbon, in that order?",
+  "options": [
+   "Cyclopentane, propyne, naphthalene",
+   "Propene, propane, benzene",
+   "Cyclopentane, toluene, cyclohexene",
+   "Cyclohexene, hexane, toluene"
+  ],
+  "answer": 0,
+  "solution": "Cyclopentane has only single bonds, so it is saturated, even though it is a ring. Propyne has a triple bond. Naphthalene contains two fused benzene rings. Cyclohexene has one double bond in a ring: it is unsaturated but not aromatic. Toluene is aromatic because it contains a benzene ring."
+ },
+ {
+  "id": "chem-11-09-q016",
+  "section": "chem-11-09.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A hydrocarbon molecule has 10 carbon atoms, one ring and two C=C double bonds. What is its molecular formula?",
+  "options": [
+   "$\\ce{C10H16}$",
+   "$\\ce{C10H18}$",
+   "$\\ce{C10H20}$",
+   "$\\ce{C10H14}$"
+  ],
+  "answer": 0,
+  "solution": "An open-chain alkane with 10 carbon atoms is $\\ce{C10H22}$. The ring takes away 2 H atoms and each double bond takes away 2 more: $22-6=16$. Limonene, which gives oranges their smell, is an example."
+ },
+ {
+  "id": "chem-11-09-q017",
+  "section": "chem-11-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the product when but-1-yne is warmed with dilute sulphuric acid and mercuric sulphate at 333 K?",
+  "options": [
+   "Butan-2-one",
+   "Butanal",
+   "Butan-2-ol",
+   "Butan-1-ol"
+  ],
+  "answer": 0,
+  "solution": "One molecule of water adds to the triple bond. By Markovnikov's rule, OH goes to the carbon with fewer hydrogen atoms: $\\ce{CH3CH2C(OH)=CH2}$. This enol is not stable. A hydrogen atom moves from oxygen to carbon and butan-2-one, $\\ce{CH3CH2COCH3}$, forms. Only ethyne gives an aldehyde."
+ },
+ {
+  "id": "chem-11-09-q018",
+  "section": "chem-11-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Ethyne made from 12.8 g of calcium carbide, $\\ce{CaC2}$, is passed through a red-hot iron tube, where it changes into benzene. What is the greatest mass of benzene that can form? (Ca = 40, C = 12, H = 1)",
+  "options": [
+   "5.2 g",
+   "15.6 g",
+   "2.6 g",
+   "7.8 g"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{CaC2 + 2H2O -> C2H2 + Ca(OH)2}$: $\\dfrac{12.8}{64}=0.20$ mol of $\\ce{CaC2}$ gives 0.20 mol of ethyne. Three molecules of ethyne join to make one of benzene: $\\dfrac{0.20}{3}=0.0667$ mol, and $0.0667\\times78=5.2$ g. This is cyclic polymerisation."
+ },
+ {
+  "id": "chem-11-09-q019",
+  "section": "chem-11-09.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these hydrocarbons belongs to the group of polynuclear hydrocarbons that contain more than two benzene rings fused together, and are known to cause cancer?",
+  "options": [
+   "[[smiles:c1ccc2c(c1)ccc1cc3ccccc3cc12]]",
+   "[[smiles:c1ccc2ccccc2c1]]",
+   "[[smiles:c1ccc(cc1)c1ccccc1]]",
+   "[[smiles:c1ccc(cc1)C(c1ccccc1)c1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "Fused rings share a side, that is, two carbon atoms. 1,2-Benzanthracene has four fused rings. Naphthalene has only two. In biphenyl and in triphenylmethane the rings are not fused: they are only linked by single bonds."
+ },
+ {
+  "id": "chem-11-09-q020",
+  "section": "chem-11-09.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Tobacco smoke and the smoke of burning coal contain cancer-causing polynuclear hydrocarbons. How do these compounds form?",
+  "options": [
+   "The organic material does not burn completely",
+   "The organic material burns completely to $\\ce{CO2}$ and water",
+   "Nitrogen of the air reacts with the hot carbon",
+   "Carbon dioxide and water vapour react with each other in the cool smoke"
+  ],
+  "answer": 0,
+  "solution": "With enough oxygen all the carbon becomes $\\ce{CO2}$ and all the hydrogen becomes water. When there is too little oxygen, or the temperature is too low, fragments of the molecules remain. They join to form soot and hydrocarbons with several fused benzene rings."
+ },
+ {
+  "id": "chem-11-09-q021",
+  "section": "chem-11-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How do carcinogenic polynuclear hydrocarbons cause cancer after they enter the body?",
+  "options": [
+   "Reactions in the body change them, and in the end DNA is damaged",
+   "They bind to haemoglobin, so that the blood cannot carry oxygen",
+   "They dissolve in the blood and make it strongly acidic",
+   "They are broken down completely, and the heat released kills the cells"
+  ],
+  "answer": 0,
+  "solution": "The hydrocarbons themselves are not very reactive. The body changes them in several biochemical steps, and the products can react with DNA. Damaged DNA can make cells divide without control, which is cancer. Binding to haemoglobin is how carbon monoxide acts as a poison."
  }
 ]

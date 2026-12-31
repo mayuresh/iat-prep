@@ -118,5 +118,200 @@
   ],
   "answer": 0,
   "solution": "Each effect strengthens its own cause, so it is positive feedback: contractions become stronger and stronger until the baby is born. In negative feedback the rise in oxytocin would weaken the contractions."
+ },
+ {
+  "id": "bio-12-02-q009",
+  "section": "bio-12-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a boy both testes remained inside the abdomen and were not treated. As an adult he has a normal level of testosterone but almost no sperms. What is the most likely reason?",
+  "options": [
+   "The abdomen is too warm for sperm formation",
+   "The abdomen has no blood supply for the testes",
+   "Sperms are formed but cannot swim up to the urethra",
+   "The pituitary cannot act on organs in the abdomen"
+  ],
+  "answer": 0,
+  "solution": "Spermatogenesis needs a temperature about 2 to 2.5 $^\\circ$C below that of the body, and the scrotum provides it. Leydig cells can still make testosterone in the warm abdomen. The normal testosterone also shows that blood and pituitary hormones do reach the testes."
+ },
+ {
+  "id": "bio-12-02-q010",
+  "section": "bio-12-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Through which parts does a sperm pass, in the right order, after it leaves the seminiferous tubule?",
+  "options": [
+   "Rete testis, vasa efferentia, epididymis, vas deferens",
+   "Vasa efferentia, rete testis, vas deferens, epididymis",
+   "Epididymis, rete testis, vasa efferentia, vas deferens",
+   "Rete testis, epididymis, vasa efferentia, vas deferens"
+  ],
+  "answer": 0,
+  "solution": "The tubules open into the rete testis, from which the vasa efferentia leave the testis and enter the epididymis on its surface. The vas deferens then carries the sperms up into the abdomen, and it joins the urethra through the ejaculatory duct."
+ },
+ {
+  "id": "bio-12-02-q011",
+  "section": "bio-12-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A poison destroys only the Sertoli cells of an animal's testes. Which effect is expected first?",
+  "options": [
+   "Germ cells lose their nourishment",
+   "Secretion of androgens stops completely",
+   "Seminal plasma has no fructose",
+   "Sperms already in the vas deferens cannot leave"
+  ],
+  "answer": 0,
+  "solution": "Sertoli cells line the seminiferous tubules and nourish the germ cells, so sperm formation fails. Androgens come from Leydig cells, which lie between the tubules. Fructose is added by accessory glands such as the seminal vesicles."
+ },
+ {
+  "id": "bio-12-02-q012",
+  "section": "bio-12-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two drugs act on the uterus. Drug P stops its smooth muscle from contracting. Drug Q stops the monthly growth of its inner lining. Which layers do they act on?",
+  "options": [
+   "P on the myometrium, Q on the endometrium",
+   "P on the endometrium, Q on the myometrium",
+   "P on the perimetrium, Q on the endometrium",
+   "P on the myometrium, Q on the perimetrium"
+  ],
+  "answer": 0,
+  "solution": "The wall of the uterus has three layers. The middle myometrium is thick smooth muscle and contracts strongly at birth. The inner endometrium is glandular and changes during each menstrual cycle. The perimetrium is only a thin outer covering."
+ },
+ {
+  "id": "bio-12-02-q013",
+  "section": "bio-12-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An ovum released from the ovary is not fertilised and moves down to the uterus. Through which parts of the fallopian tube does it pass, in order?",
+  "options": [
+   "Infundibulum, ampulla, isthmus",
+   "Isthmus, ampulla, infundibulum",
+   "Ampulla, infundibulum, isthmus",
+   "Infundibulum, isthmus, ampulla"
+  ],
+  "answer": 0,
+  "solution": "The funnel-shaped infundibulum lies next to the ovary and collects the ovum with its fimbriae. It leads to the wide ampulla, where a sperm could have met the ovum. The narrow isthmus joins the uterus."
+ },
+ {
+  "id": "bio-12-02-q014",
+  "section": "bio-12-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a man the pituitary makes no LH, but it still makes FSH. Which cells of his testes will directly lack their stimulus, and what will fall as a result?",
+  "options": [
+   "Leydig cells; secretion of androgens",
+   "Sertoli cells; secretion of androgens",
+   "Leydig cells; secretion of GnRH",
+   "Spermatogonia; secretion of LH"
+  ],
+  "answer": 0,
+  "solution": "LH acts on the Leydig cells, which make androgens. Androgens then stimulate spermatogenesis, so sperm formation will suffer too. FSH acts on the Sertoli cells. GnRH is made by the hypothalamus, not by the testes."
+ },
+ {
+  "id": "bio-12-02-q015",
+  "section": "bio-12-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a woman the follicles grow and estrogen rises normally, but the mid-cycle surge of LH does not occur. What happens in this cycle?",
+  "options": [
+   "No ovum is released from the follicle",
+   "The ovum is released but has 46 chromosomes",
+   "Two ova are released, one from each ovary",
+   "The corpus luteum forms earlier than usual"
+  ],
+  "answer": 0,
+  "solution": "The LH surge near the middle of the cycle makes the Graafian follicle rupture. Without it there is no ovulation. The corpus luteum forms from the ruptured follicle, so it does not form either."
+ },
+ {
+  "id": "bio-12-02-q016",
+  "section": "bio-12-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A blood test of a woman with a regular 28-day cycle, who is not pregnant, shows high progesterone and low LH and FSH. The endometrium is thick. On which day of the cycle was the sample most likely taken?",
+  "options": [
+   "Day 21",
+   "Day 2",
+   "Day 8",
+   "Day 14"
+  ],
+  "answer": 0,
+  "solution": "High progesterone comes from the corpus luteum, which is present only after ovulation (about day 14), so this is the luteal phase. On day 2 the endometrium is being shed. On day 8 follicles are growing and progesterone is low. On day 14 LH and FSH are at their peak."
+ },
+ {
+  "id": "bio-12-02-q017",
+  "section": "bio-12-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A human zygote completes four rounds of cleavage. How many blastomeres are there, and how many chromosomes does each have?",
+  "options": [
+   "16 cells with 46 chromosomes each",
+   "16 cells with 23 chromosomes each",
+   "8 cells with 46 chromosomes each",
+   "4 cells with 46 chromosomes each"
+  ],
+  "answer": 0,
+  "solution": "Cleavage is mitosis, so each round doubles the number of cells and keeps the number of chromosomes: $2^4=16$ cells with 46 chromosomes. An embryo of 8 to 16 blastomeres is called a morula. A cell with 23 chromosomes would need meiosis."
+ },
+ {
+  "id": "bio-12-02-q018",
+  "section": "bio-12-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which substances move across the placenta mainly from the foetus to the mother?",
+  "options": [
+   "Carbon dioxide and urea",
+   "Oxygen and glucose",
+   "Oxygen and carbon dioxide",
+   "Glucose and urea"
+  ],
+  "answer": 0,
+  "solution": "The foetus uses oxygen and nutrients such as glucose from the mother's blood. It gives back carbon dioxide and its waste, such as urea, which the mother's lungs and kidneys remove. The chorionic villi provide a large surface for this exchange."
+ },
+ {
+  "id": "bio-12-02-q019",
+  "section": "bio-12-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which order do these events of human development normally take place?\n(i) Limbs and digits develop\n(ii) The heart is formed\n(iii) Eyelids separate and eyelashes form\n(iv) Hair appears on the head and first movements are felt",
+  "options": [
+   "(ii), (i), (iv), (iii)",
+   "(i), (ii), (iii), (iv)",
+   "(ii), (iv), (i), (iii)",
+   "(i), (iv), (ii), (iii)"
+  ],
+  "answer": 0,
+  "solution": "The heart is formed after about one month, because the growing embryo soon needs a circulation. Limbs and digits develop by the end of the second month. First movements and hair on the head are usually seen in the fifth month, and the eyelids separate by about 24 weeks."
+ },
+ {
+  "id": "bio-12-02-q020",
+  "section": "bio-12-02.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why do doctors advise that a baby be given the first milk, colostrum, in the days after birth?",
+  "options": [
+   "It contains antibodies that protect the baby at once",
+   "It contains antigens that act like a vaccine",
+   "It contains oxytocin that makes the baby grow",
+   "It contains red blood cells that prevent anaemia"
+  ],
+  "answer": 0,
+  "solution": "Colostrum has many antibodies made by the mother. They protect the new-born, whose own immune system is still weak. This is passive immunity, because the baby receives the antibodies ready-made. A vaccine, in contrast, contains antigens."
+ },
+ {
+  "id": "bio-12-02-q021",
+  "section": "bio-12-02.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the correct sequence of events at the start of childbirth?\n(i) The mother's pituitary releases oxytocin\n(ii) The fully developed foetus and the placenta send signals\n(iii) The uterus contracts strongly\n(iv) The uterus contracts mildly",
+  "options": [
+   "(ii), (iv), (i), (iii)",
+   "(i), (iv), (iii), (ii)",
+   "(iv), (ii), (iii), (i)",
+   "(ii), (i), (iii), (iv)"
+  ],
+  "answer": 0,
+  "solution": "Signals come first from the foetus and the placenta and cause mild contractions, the foetal ejection reflex. These trigger the release of oxytocin from the mother's pituitary, and oxytocin makes the contractions stronger."
  }
 ]

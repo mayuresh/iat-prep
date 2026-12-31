@@ -118,5 +118,140 @@
   ],
   "answer": 0,
   "solution": "Emasculation stops a bisexual flower from pollinating itself. A female flower has no anthers, so there is nothing to remove. Bagging is still needed, both before and after pollination, to keep out unwanted pollen."
+ },
+ {
+  "id": "bio-12-01-q009",
+  "section": "bio-12-01.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "From a bisexual flower bud one whorl is removed. When the flower opens, suitable pollen is available from other plants and is dusted by hand where possible. The loss of which whorl makes seed formation impossible?",
+  "options": [
+   "Gynoecium",
+   "Androecium",
+   "Corolla",
+   "Calyx"
+  ],
+  "answer": 0,
+  "solution": "Seeds develop from ovules, and the ovules lie in the ovary of the gynoecium. Without the androecium the flower makes no pollen of its own, but pollen from another plant can take its place. Sepals and petals protect and attract; they do not form gametes."
+ },
+ {
+  "id": "bio-12-01-q010",
+  "section": "bio-12-01.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which parts of a flower do the male and the female gametophytes develop?",
+  "options": [
+   "Male in the anther, female in the ovule",
+   "Male in the filament, female in the style",
+   "Male in the anther, female in the stigma",
+   "Male in the pollen tube, female in the thalamus"
+  ],
+  "answer": 0,
+  "solution": "The pollen grain is the male gametophyte and forms inside the anther. The embryo sac is the female gametophyte and forms inside the ovule. The filament and the style only hold up the anther and the stigma, and the stigma only receives pollen."
+ },
+ {
+  "id": "bio-12-01-q011",
+  "section": "bio-12-01.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A gardener always multiplies a rose by cuttings and removes every flower bud. A friend lets the same rose flower and grows new plants from its seeds, after pollen has come from other roses. What does the friend get that the gardener does not?",
+  "options": [
+   "Plants with new combinations of characters",
+   "Plants exactly like the parent",
+   "Plants with double the number of chromosomes",
+   "Plants that can no longer flower"
+  ],
+  "answer": 0,
+  "solution": "Flowers are the site of sexual reproduction. Meiosis and the fusion of gametes from two plants give new combinations of genes, so the seedlings differ. Cuttings are pieces of one plant and are genetically identical to it. The chromosome number stays the same in both ways."
+ },
+ {
+  "id": "bio-12-01-q012",
+  "section": "bio-12-01.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many haploid nuclei in all are used up when double fertilisation is completed in one typical embryo sac?",
+  "options": [
+   "5",
+   "3",
+   "4",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "One male gamete fuses with the egg: 2 haploid nuclei. The other fuses with two polar nuclei: 3 haploid nuclei. The total is 5. The answer 3 counts only triple fusion, and 4 forgets that there are two polar nuclei."
+ },
+ {
+  "id": "bio-12-01-q013",
+  "section": "bio-12-01.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A plant of genotype Aa is self-pollinated. The endosperm of one of its seeds is AAa. What is the genotype of the embryo in this seed? (The embryo sac is of the usual type, formed from one megaspore.)",
+  "options": [
+   "Aa",
+   "AA",
+   "aa",
+   "AA or Aa, with equal chances"
+  ],
+  "answer": 0,
+  "solution": "All nuclei of an embryo sac come from one megaspore by mitosis, so the egg and both polar nuclei carry the same allele. In AAa the two equal alleles, A and A, are from the polar nuclei, so the egg is A. The male gamete gave a. The second male gamete, its sister, is also a, so the embryo is Aa."
+ },
+ {
+  "id": "bio-12-01-q014",
+  "section": "bio-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A plant has $2n=24$. How many chromosomes are expected in a cell of (i) its seed coat, (ii) the endosperm and (iii) the radicle of the embryo?",
+  "options": [
+   "(i) 24, (ii) 36, (iii) 24",
+   "(i) 12, (ii) 24, (iii) 24",
+   "(i) 36, (ii) 36, (iii) 24",
+   "(i) 24, (ii) 24, (iii) 12"
+  ],
+  "answer": 0,
+  "solution": "The seed coat develops from the integuments, which are diploid tissue of the mother plant: 24. The endosperm starts from the fusion of three haploid nuclei: $3\\times12=36$. The radicle is part of the embryo, which grows from the zygote: 24."
+ },
+ {
+  "id": "bio-12-01-q015",
+  "section": "bio-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A mature pea seed has no endosperm, while a mature castor seed has plenty of it. What happened to the endosperm of the pea?",
+  "options": [
+   "The embryo used it up while the seed was ripening",
+   "It never formed, as the pea has no triple fusion",
+   "It hardened to form the seed coat",
+   "It is used up only after the seed is sown"
+  ],
+  "answer": 0,
+  "solution": "Endosperm forms in both plants after triple fusion and feeds the embryo. In pea, beans and groundnut the embryo uses all of it before the seed is ripe, so these seeds are non-albuminous and have thick cotyledons full of food. In castor some endosperm persists and is used during germination. The seed coat comes from the integuments."
+ },
+ {
+  "id": "bio-12-01-q016",
+  "section": "bio-12-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A farmer has to buy fresh seeds of a high-yielding hybrid every year, because the crop grown from its own seeds is uneven. Why would an apomictic form of this hybrid solve the problem?",
+  "options": [
+   "Its seeds form without meiosis, so the characters do not segregate",
+   "Its flowers accept pollen only from the original parent varieties",
+   "It produces fruits without seeds, so all its plants are equal",
+   "Its genes become homozygous in the first generation of seeds"
+  ],
+  "answer": 0,
+  "solution": "In a normal hybrid, meiosis separates the alleles, and the next generation shows many combinations. Apomictic seeds have embryos made from the mother's own cells without reduction division, so every plant is a copy of the hybrid. The hybrid stays heterozygous; it is not made homozygous."
+ },
+ {
+  "id": "bio-12-01-q017",
+  "section": "bio-12-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a banana the fruit develops though no ovule is fertilised. In some grasses seeds with living embryos develop though no egg is fertilised. What are these two processes called?",
+  "options": [
+   "Banana: parthenocarpy; grass: apomixis",
+   "Banana: apomixis; grass: parthenocarpy",
+   "Banana: parthenocarpy; grass: polyembryony",
+   "Banana: polyembryony; grass: apomixis"
+  ],
+  "answer": 0,
+  "solution": "Parthenocarpy is the formation of a fruit without fertilisation; such fruits have no seeds. Apomixis is the formation of seeds without fertilisation. Polyembryony means more than one embryo in a seed, whatever their origin."
  }
 ]

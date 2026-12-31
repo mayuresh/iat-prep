@@ -118,5 +118,290 @@
   ],
   "answer": 0,
   "solution": "$r=\\dfrac{mv}{qB}=\\dfrac{\\sqrt{2mK}}{qB}\\propto\\dfrac{\\sqrt m}q$. For the deuteron this is $\\dfrac{\\sqrt2}1$ and for the alpha particle $\\dfrac{\\sqrt4}2=1$. The ratio is $\\sqrt2$."
+ },
+ {
+  "id": "phy-12-04-q009",
+  "section": "phy-12-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A wire is bent into a semicircle of radius $R$ and carries a current $I$. It lies in a plane at right angles to a uniform magnetic field $B$. What is the magnitude of the magnetic force on the semicircular wire?",
+  "options": [
+   "$2BIR$",
+   "$\\pi BIR$",
+   "$BIR$",
+   "$0$"
+  ],
+  "answer": 0,
+  "solution": "In a uniform field the force on a wire of any shape is $I\\vec L\\times\\vec B$, where $\\vec L$ joins its ends directly. Here $L=2R$, so $F=2BIR$. The forces on the pieces are not all parallel, so the full length $\\pi R$ cannot be used."
+ },
+ {
+  "id": "phy-12-04-q010",
+  "section": "phy-12-04.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A straight horizontal rod of mass $50\\ \\text{g}$ and length $0.5\\ \\text{m}$ is held up in the air by a horizontal magnetic field of $0.25\\ \\text{T}$ at right angles to it. What current does the rod carry? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$4\\ \\text{A}$",
+   "$0.4\\ \\text{A}$",
+   "$2\\ \\text{A}$",
+   "$40\\ \\text{A}$"
+  ],
+  "answer": 0,
+  "solution": "The magnetic force balances the weight: $BIl=mg$. $I=\\dfrac{0.05\\times10}{0.25\\times0.5}=4\\ \\text{A}$."
+ },
+ {
+  "id": "phy-12-04-q011",
+  "section": "phy-12-04.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two protons enter a uniform magnetic field together, at the same point and at right angles to the field. Their speeds are $v$ and $2v$. Which one comes back to the starting point first? (Ignore the force between the protons.)",
+  "options": [
+   "Both come back at the same time",
+   "The one with speed $2v$, in half the time of the other",
+   "The one with speed $v$, in half the time of the other",
+   "The one with speed $2v$, in one quarter of the time of the other"
+  ],
+  "answer": 0,
+  "solution": "The radius is $r=\\dfrac{mv}{qB}$, so the faster proton has a circle twice as large. The time for one turn is $\\dfrac{2\\pi r}v=\\dfrac{2\\pi m}{qB}$, which does not contain the speed. Both take the same time. The cyclotron is based on this fact."
+ },
+ {
+  "id": "phy-12-04-q012",
+  "section": "phy-12-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A piece of wire $2\\ \\text{cm}$ long carries a current of $5\\ \\text{A}$. What is the magnetic field due to this piece alone at a point $20\\ \\text{cm}$ from it, on a line that makes $30^\\circ$ with the current? (Take $\\dfrac{\\mu_0}{4\\pi}=10^{-7}\\ \\text{T m A}^{-1}$ and treat the piece as very short.)",
+  "options": [
+   "$1.25\\times10^{-7}\\ \\text{T}$",
+   "$2.2\\times10^{-7}\\ \\text{T}$",
+   "$2.5\\times10^{-7}\\ \\text{T}$",
+   "$2.5\\times10^{-8}\\ \\text{T}$"
+  ],
+  "answer": 0,
+  "solution": "By the Biot-Savart law $dB=\\dfrac{\\mu_0}{4\\pi}\\dfrac{I\\,dl\\sin\\theta}{r^2}=10^{-7}\\times\\dfrac{5\\times0.02\\times0.5}{0.04}=1.25\\times10^{-7}\\ \\text{T}$."
+ },
+ {
+  "id": "phy-12-04-q013",
+  "section": "phy-12-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A short piece of wire at the origin carries a current in the $+x$ direction. In which direction is its magnetic field at a point on the positive z-axis?",
+  "options": [
+   "$-y$",
+   "$+y$",
+   "$+x$",
+   "$-z$"
+  ],
+  "answer": 0,
+  "solution": "By the Biot-Savart law $d\\vec B$ is along $d\\vec l\\times\\vec r$. Here this is $\\hat i\\times\\hat k=-\\hat j$. The right-hand rule gives the same result: with the thumb along $+x$, the fingers above the wire point along $-y$."
+ },
+ {
+  "id": "phy-12-04-q014",
+  "section": "phy-12-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A circular loop of radius $R$ carries a steady current. What is the ratio of the magnetic field at its centre to the field at a point on its axis at a distance $\\sqrt3R$ from the centre?",
+  "options": [
+   "$8:1$",
+   "$4:1$",
+   "$2:1$",
+   "$3\\sqrt3:1$"
+  ],
+  "answer": 0,
+  "solution": "On the axis $B=\\dfrac{\\mu_0IR^2}{2(x^2+R^2)^{3/2}}$. At the centre $(x^2+R^2)^{3/2}=R^3$. At $x=\\sqrt3R$ it is $(4R^2)^{3/2}=8R^3$. The ratio is $8:1$."
+ },
+ {
+  "id": "phy-12-04-q015",
+  "section": "phy-12-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A wire of fixed length is bent into a single circular loop. With a current $I$, the magnetic field at its centre is $B$. The same wire is now wound into a flat circular coil of 3 turns and carries the same current. What is the field at the centre of the coil?",
+  "options": [
+   "$9B$",
+   "$3B$",
+   "$B$",
+   "$\\dfrac B3$"
+  ],
+  "answer": 0,
+  "solution": "The radius of the 3-turn coil is one third of that of the single loop. $B=\\dfrac{\\mu_0NI}{2R}$: $N$ is 3 times as large and $R$ is 3 times as small, so the field is 9 times as large."
+ },
+ {
+  "id": "phy-12-04-q016",
+  "section": "phy-12-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two circular loops have the same centre, and their planes are at right angles to each other. One has radius $R$ and carries $3\\ \\text{A}$. The other has radius $2R$ and carries $8\\ \\text{A}$. What is the magnitude of the magnetic field at the centre, in SI units?",
+  "options": [
+   "$\\dfrac{5\\mu_0}{2R}$",
+   "$\\dfrac{7\\mu_0}{2R}$",
+   "$\\dfrac{\\mu_0}{2R}$",
+   "$\\dfrac{11\\mu_0}{2R}$"
+  ],
+  "answer": 0,
+  "solution": "The fields are $\\dfrac{3\\mu_0}{2R}$ and $\\dfrac{8\\mu_0}{2(2R)}=\\dfrac{4\\mu_0}{2R}$. Each is along the axis of its own loop, so they are at right angles to each other. The resultant is $\\sqrt{3^2+4^2}\\,\\dfrac{\\mu_0}{2R}=\\dfrac{5\\mu_0}{2R}$."
+ },
+ {
+  "id": "phy-12-04-q017",
+  "section": "phy-12-04.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A closed loop is drawn in the plane of the page. A wire carrying $3\\ \\text{A}$ out of the page and a wire carrying $5\\ \\text{A}$ into the page pass through the area inside the loop. A wire carrying $4\\ \\text{A}$ out of the page passes outside the loop. What is the magnitude of $\\displaystyle\\oint\\vec B\\cdot d\\vec l$ round the loop?",
+  "options": [
+   "$\\mu_0\\times2\\ \\text{A}$",
+   "$\\mu_0\\times8\\ \\text{A}$",
+   "$\\mu_0\\times6\\ \\text{A}$",
+   "$\\mu_0\\times12\\ \\text{A}$"
+  ],
+  "answer": 0,
+  "solution": "Ampere's law counts only the currents that pass through the loop, with their signs: $3-5=-2\\ \\text{A}$. The magnitude is $\\mu_0\\times2\\ \\text{A}$. The outside wire changes $\\vec B$ at points on the loop, but it adds nothing to the closed line integral."
+ },
+ {
+  "id": "phy-12-04-q018",
+  "section": "phy-12-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A long thin-walled metal pipe of radius $a$ carries a steady current $I$ spread evenly round its wall. What is the magnetic field at a distance $\\dfrac a2$ from the axis, and at a distance $2a$ from the axis?",
+  "options": [
+   "$0$ and $\\dfrac{\\mu_0I}{4\\pi a}$",
+   "$\\dfrac{\\mu_0I}{4\\pi a}$ and $\\dfrac{\\mu_0I}{4\\pi a}$",
+   "$\\dfrac{\\mu_0I}{\\pi a}$ and $\\dfrac{\\mu_0I}{4\\pi a}$",
+   "$0$ and $\\dfrac{\\mu_0I}{2\\pi a}$"
+  ],
+  "answer": 0,
+  "solution": "A circle of radius $\\dfrac a2$ encloses no current, so $B=0$ inside the pipe. A circle of radius $2a$ encloses the whole current: $B(2\\pi\\cdot2a)=\\mu_0I$, so $B=\\dfrac{\\mu_0I}{4\\pi a}$, as if the current were along the axis."
+ },
+ {
+  "id": "phy-12-04-q019",
+  "section": "phy-12-04.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A solenoid $40\\ \\text{cm}$ long has $800$ turns wound evenly on a tube of radius $1\\ \\text{cm}$. It carries a current of $2.5\\ \\text{A}$. What is the magnetic field near its middle? (Take $\\mu_0=4\\pi\\times10^{-7}\\ \\text{T m A}^{-1}$.)",
+  "options": [
+   "$6.3\\times10^{-3}\\ \\text{T}$",
+   "$2.5\\times10^{-3}\\ \\text{T}$",
+   "$6.3\\times10^{-5}\\ \\text{T}$",
+   "$1.0\\times10^{-3}\\ \\text{T}$"
+  ],
+  "answer": 0,
+  "solution": "$n=\\dfrac{800}{0.40}=2000$ turns per metre. $B=\\mu_0nI=4\\pi\\times10^{-7}\\times2000\\times2.5=6.3\\times10^{-3}\\ \\text{T}$. The formula needs the turns per metre, not the total number of turns."
+ },
+ {
+  "id": "phy-12-04-q020",
+  "section": "phy-12-04.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An electron is fired along the axis of a long solenoid that carries a steady current. What path does it follow well inside the solenoid?",
+  "options": [
+   "It moves straight along the axis at constant speed",
+   "It moves along the axis and speeds up",
+   "It moves in a circle round the axis",
+   "It moves in a helix round the axis"
+  ],
+  "answer": 0,
+  "solution": "Inside a long solenoid the field is parallel to the axis, and so is the velocity. $\\vec F=q\\vec v\\times\\vec B=0$ when $\\vec v$ is parallel to $\\vec B$. A helix needs a component of velocity at right angles to the axis."
+ },
+ {
+  "id": "phy-12-04-q021",
+  "section": "phy-12-04.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two long solenoids have the same axis. The inner one has $1000$ turns per metre and carries $2\\ \\text{A}$. The outer one has $1500$ turns per metre and carries $1\\ \\text{A}$ in the opposite sense. What is the magnetic field at a point outside the inner solenoid but inside the outer one? (Take $\\mu_0=4\\pi\\times10^{-7}\\ \\text{T m A}^{-1}$.)",
+  "options": [
+   "$1.9\\ \\text{mT}$",
+   "$0.63\\ \\text{mT}$",
+   "$4.4\\ \\text{mT}$",
+   "$2.5\\ \\text{mT}$"
+  ],
+  "answer": 0,
+  "solution": "A long solenoid has almost no field outside it, so the inner one does not matter at this point. The outer one gives $\\mu_0nI=4\\pi\\times10^{-7}\\times1500\\times1=1.9\\times10^{-3}\\ \\text{T}$. Inside the inner solenoid the net field would be $0.63\\ \\text{mT}$."
+ },
+ {
+  "id": "phy-12-04-q022",
+  "section": "phy-12-04.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three long straight parallel wires lie in one plane, each a distance $d$ from the next. All three carry the same current $I$ in the same direction. What is the magnitude of the magnetic force per unit length on one of the outer wires?",
+  "options": [
+   "$\\dfrac{3\\mu_0I^2}{4\\pi d}$",
+   "$\\dfrac{\\mu_0I^2}{2\\pi d}$",
+   "$\\dfrac{\\mu_0I^2}{\\pi d}$",
+   "$\\dfrac{\\mu_0I^2}{4\\pi d}$"
+  ],
+  "answer": 0,
+  "solution": "Parallel currents attract, so both other wires pull the outer wire the same way. The wire at $d$ gives $\\dfrac{\\mu_0I^2}{2\\pi d}$ and the wire at $2d$ gives half as much. The total is $\\dfrac32\\times\\dfrac{\\mu_0I^2}{2\\pi d}=\\dfrac{3\\mu_0I^2}{4\\pi d}$. The force on the middle wire is zero."
+ },
+ {
+  "id": "phy-12-04-q023",
+  "section": "phy-12-04.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A long straight wire carries $20\\ \\text{A}$. A rectangular loop carrying $10\\ \\text{A}$ lies in the same plane, with its two $30\\ \\text{cm}$ sides parallel to the wire, at distances of $2\\ \\text{cm}$ and $8\\ \\text{cm}$ from it. What is the net magnetic force on the loop? (Take $\\dfrac{\\mu_0}{2\\pi}=2\\times10^{-7}\\ \\text{T m A}^{-1}$.)",
+  "options": [
+   "$4.5\\times10^{-4}\\ \\text{N}$",
+   "$6.0\\times10^{-4}\\ \\text{N}$",
+   "$7.5\\times10^{-4}\\ \\text{N}$",
+   "$1.5\\times10^{-4}\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "The near side feels $2\\times10^{-7}\\times\\dfrac{20\\times10}{0.02}\\times0.3=6.0\\times10^{-4}\\ \\text{N}$. The far side feels $1.5\\times10^{-4}\\ \\text{N}$ in the opposite direction, because its current is reversed. The forces on the two short sides cancel. The net force is $4.5\\times10^{-4}\\ \\text{N}$."
+ },
+ {
+  "id": "phy-12-04-q024",
+  "section": "phy-12-04.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A particle of mass $m$ and charge $q$ moves at constant speed in a circle. What is the ratio of its magnetic moment to its angular momentum about the centre?",
+  "options": [
+   "$\\dfrac q{2m}$",
+   "$\\dfrac qm$",
+   "$\\dfrac{2q}m$",
+   "It depends on the speed and the radius"
+  ],
+  "answer": 0,
+  "solution": "The moving charge is a current $\\dfrac{qv}{2\\pi r}$ round an area $\\pi r^2$, so its magnetic moment is $\\dfrac{qvr}2$. Its angular momentum is $mvr$. The ratio is $\\dfrac q{2m}$: both $v$ and $r$ cancel."
+ },
+ {
+  "id": "phy-12-04-q025",
+  "section": "phy-12-04.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A rectangular coil of 50 turns measures $4\\ \\text{cm}\\times5\\ \\text{cm}$ and carries $2\\ \\text{A}$. It is in a uniform magnetic field of $0.3\\ \\text{T}$, and the plane of the coil makes $60^\\circ$ with the field. What is the torque on the coil?",
+  "options": [
+   "$0.030\\ \\text{N m}$",
+   "$0.052\\ \\text{N m}$",
+   "$0.060\\ \\text{N m}$",
+   "$6.0\\times10^{-4}\\ \\text{N m}$"
+  ],
+  "answer": 0,
+  "solution": "$\\tau=NIAB\\sin\\theta$, where $\\theta$ is the angle between the field and the normal to the coil: $\\theta=90^\\circ-60^\\circ=30^\\circ$. $\\tau=50\\times2\\times20\\times10^{-4}\\times0.3\\times0.5=0.030\\ \\text{N m}$. Using $60^\\circ$ itself gives the wrong value $0.052$."
+ },
+ {
+  "id": "phy-12-04-q026",
+  "section": "phy-12-04.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A galvanometer of resistance $99\\ \\Omega$ gives full-scale deflection for $1\\ \\text{mA}$. What shunt resistance turns it into an ammeter that reads up to $100\\ \\text{mA}$?",
+  "options": [
+   "$1.0\\ \\Omega$",
+   "$0.99\\ \\Omega$",
+   "$9.9\\ \\Omega$",
+   "$0.010\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "At full scale $1\\ \\text{mA}$ goes through the galvanometer and the other $99\\ \\text{mA}$ through the shunt, which is in parallel. The voltages are equal: $99\\,S=1\\times99$, so $S=1.0\\ \\Omega$."
+ },
+ {
+  "id": "phy-12-04-q027",
+  "section": "phy-12-04.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The number of turns in the coil of a galvanometer is doubled, using the same kind of wire and the same size of coil, so that the resistance of the coil also doubles. What happens to its current sensitivity and its voltage sensitivity?",
+  "options": [
+   "The current sensitivity doubles and the voltage sensitivity stays the same",
+   "Both double",
+   "The current sensitivity stays the same and the voltage sensitivity doubles",
+   "The current sensitivity doubles and the voltage sensitivity halves"
+  ],
+  "answer": 0,
+  "solution": "The deflection per unit current is $\\dfrac{NAB}k$, which doubles with $N$. The deflection per unit voltage is $\\dfrac{NAB}{kR}$. Both $N$ and $R$ double, so it does not change."
  }
 ]

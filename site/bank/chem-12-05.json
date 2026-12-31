@@ -193,5 +193,200 @@
   ],
   "answer": 0,
   "solution": "Both contain $\\ce{Ni^2+}$, $3d^8$. The weak ligand $\\ce{Cl-}$ leaves two electrons unpaired ($sp^3$). The strong ligand $\\ce{CN-}$ makes them pair up, which frees one 3d orbital for $dsp^2$ hybridisation."
+ },
+ {
+  "id": "chem-12-05-q014",
+  "section": "chem-12-05.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "One mole of $\\ce{CoCl3.4NH3}$ gives one mole of $\\ce{AgCl}$ with excess $\\ce{AgNO3}$ solution. In Werner's theory, what are the primary and the secondary valence of cobalt in it?",
+  "options": [
+   "Primary 3, secondary 6",
+   "Primary 1, secondary 6",
+   "Primary 3, secondary 4",
+   "Primary 1, secondary 4"
+  ],
+  "answer": 0,
+  "solution": "The primary valence is the oxidation state: three $\\ce{Cl-}$ make it 3. Only one chloride can be precipitated, so the other two are bonded directly to cobalt together with the four $\\ce{NH3}$: secondary valence $4+2=6$. The compound is $\\ce{[CoCl2(NH3)4]Cl}$. The two bonded chlorides satisfy both kinds of valence."
+ },
+ {
+  "id": "chem-12-05-q015",
+  "section": "chem-12-05.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Equal volumes of 0.01 M solutions of these cobalt(III) compounds are compared. Which one conducts electricity best?",
+  "options": [
+   "$\\ce{CoCl3.6NH3}$",
+   "$\\ce{CoCl3.5NH3}$",
+   "$\\ce{CoCl3.4NH3}$",
+   "$\\ce{CoCl3.3NH3}$"
+  ],
+  "answer": 0,
+  "solution": "Cobalt(III) always holds six groups. With six $\\ce{NH3}$ all three chlorides are free: $\\ce{[Co(NH3)6]Cl3}$ gives 4 ions, and the cation has the largest charge (3+). The others are $\\ce{[CoCl(NH3)5]Cl2}$ (3 ions), $\\ce{[CoCl2(NH3)4]Cl}$ (2 ions) and $\\ce{[CoCl3(NH3)3]}$, which gives no ions."
+ },
+ {
+  "id": "chem-12-05-q016",
+  "section": "chem-12-05.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Mohr's salt, $\\ce{FeSO4.(NH4)2SO4.6H2O}$, and potassium hexacyanidoferrate(II), $\\ce{K4[Fe(CN)6]}$, both contain iron(II). Which solution gives the ordinary tests for $\\ce{Fe^2+}$ ions?",
+  "options": [
+   "Only the solution of Mohr's salt",
+   "Only the solution of $\\ce{K4[Fe(CN)6]}$",
+   "Both solutions",
+   "Neither solution"
+  ],
+  "answer": 0,
+  "solution": "Mohr's salt is a double salt: in water it breaks up completely into simple ions, including $\\ce{Fe^2+}$. $\\ce{K4[Fe(CN)6]}$ is a complex: it gives $\\ce{K+}$ and $\\ce{[Fe(CN)6]^4-}$, and the iron stays bonded to the six $\\ce{CN-}$ ligands."
+ },
+ {
+  "id": "chem-12-05-q017",
+  "section": "chem-12-05.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these is an ambidentate ligand?",
+  "options": [
+   "$\\ce{SCN-}$",
+   "$\\ce{C2O4^2-}$",
+   "$\\ce{NH3}$",
+   "$\\ce{H2NCH2CH2NH2}$"
+  ],
+  "answer": 0,
+  "solution": "An ambidentate ligand has two different donor atoms but uses only one of them at a time. $\\ce{SCN-}$ can bond through S or through N. Oxalate and ethane-1,2-diamine use two donor atoms at the same time (didentate), and $\\ce{NH3}$ has only one donor atom."
+ },
+ {
+  "id": "chem-12-05-q018",
+  "section": "chem-12-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these nickel(II) complexes is the most stable? (en = ethane-1,2-diamine)",
+  "options": [
+   "$\\ce{[Ni(en)3]^2+}$",
+   "$\\ce{[Ni(NH3)6]^2+}$",
+   "$\\ce{[Ni(H2O)6]^2+}$",
+   "$\\ce{[NiCl4]^2-}$"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{en}$ and $\\ce{NH3}$ both bond through nitrogen, but each en holds the metal with two nitrogen atoms and forms a ring (chelate). Such complexes are more stable than similar ones with unidentate ligands. $\\ce{H2O}$ and $\\ce{Cl-}$ are unidentate too, and they bond to nickel more weakly than $\\ce{NH3}$ does."
+ },
+ {
+  "id": "chem-12-05-q019",
+  "section": "chem-12-05.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the IUPAC name of $\\ce{K3[CoF6]}$?",
+  "options": [
+   "Potassium hexafluoridocobaltate(III)",
+   "Potassium hexafluoridocobalt(III)",
+   "Potassium hexafluoridocobaltate(VI)",
+   "Tripotassium hexafluoridocobaltate(II)"
+  ],
+  "answer": 0,
+  "solution": "Three $\\ce{K+}$ mean the complex ion is $\\ce{[CoF6]^3-}$. $x-6=-3$, so cobalt is +3. In a negative complex ion the name of the metal ends in -ate. The number of potassium ions is not given in the name, because it follows from the charges."
+ },
+ {
+  "id": "chem-12-05-q020",
+  "section": "chem-12-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the formula of pentaamminechloridochromium(III) sulphate?",
+  "options": [
+   "$\\ce{[Cr(NH3)5Cl]SO4}$",
+   "$\\ce{[Cr(NH3)5(SO4)]Cl}$",
+   "$\\ce{[Cr(NH3)5Cl]2SO4}$",
+   "$\\ce{[Cr(NH3)5Cl]2(SO4)3}$"
+  ],
+  "answer": 0,
+  "solution": "Five $\\ce{NH3}$ and one $\\ce{Cl-}$ are bonded to $\\ce{Cr^3+}$, so the charge of the complex ion is $3-1=+2$. One $\\ce{SO4^2-}$ outside the bracket balances it. In $\\ce{[Cr(NH3)5(SO4)]Cl}$ the sulphate is a ligand: that is a different compound."
+ },
+ {
+  "id": "chem-12-05-q021",
+  "section": "chem-12-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the IUPAC name of $\\ce{[Ni(H2O)2(en)2]Cl2}$? (en = ethane-1,2-diamine)",
+  "options": [
+   "Diaquabis(ethane-1,2-diamine)nickel(II) chloride",
+   "Diaquadi(ethane-1,2-diamine)nickel(II) chloride",
+   "Diaquabis(ethane-1,2-diamine)nickelate(II) chloride",
+   "Diaquabis(ethane-1,2-diamine)nickel(II) dichloride"
+  ],
+  "answer": 0,
+  "solution": "The name ethane-1,2-diamine already contains the prefix di, so two of them are written as bis, with the ligand in brackets. The complex ion is positive, so the metal keeps its ordinary name. The number of chloride ions outside the bracket is not stated."
+ },
+ {
+  "id": "chem-12-05-q022",
+  "section": "chem-12-05.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In which of these species is the C–O bond the weakest? (Atomic numbers: V 23, Cr 24, Mn 25)",
+  "options": [
+   "$\\ce{[V(CO)6]-}$",
+   "$\\ce{[Cr(CO)6]}$",
+   "$\\ce{[Mn(CO)6]+}$",
+   "Free CO"
+  ],
+  "answer": 0,
+  "solution": "The three complexes have the same number of electrons ($3d^6$ metal, six CO). The lower the nuclear charge of the metal, the more easily it gives d electrons back to the empty $\\pi^*$ orbitals of CO. $\\ce{V-}$ gives the most, and electrons in $\\pi^*$ weaken the C–O bond. Free CO receives none."
+ },
+ {
+  "id": "chem-12-05-q023",
+  "section": "chem-12-05.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What are the oxidation state of nickel and the shape of the molecule in $\\ce{[Ni(CO)4]}$?",
+  "options": [
+   "0, tetrahedral",
+   "0, square planar",
+   "+2, tetrahedral",
+   "+2, square planar"
+  ],
+  "answer": 0,
+  "solution": "CO is a neutral ligand and the molecule has no charge, so nickel is in the zero oxidation state. With $3d^{10}$ the d subshell is full, so nickel uses $sp^3$ orbitals and the shape is tetrahedral. Square planar needs an empty $3d$ orbital, as in $\\ce{[Ni(CN)4]^2-}$ with $\\ce{Ni^2+}$."
+ },
+ {
+  "id": "chem-12-05-q024",
+  "section": "chem-12-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The hardness of water is measured by titration with $\\ce{Na2EDTA}$, which reacts 1 : 1 with $\\ce{Ca^2+}$ and $\\ce{Mg^2+}$. A 50.0 mL sample needs 10.0 mL of 0.0100 M solution. What is the hardness, expressed as mg of $\\ce{CaCO3}$ per litre? ($\\ce{CaCO3}=100\\ \\text{g mol}^{-1}$)",
+  "options": [
+   "200",
+   "100",
+   "400",
+   "20"
+  ],
+  "answer": 0,
+  "solution": "EDTA used: $0.0100\\times10.0=0.100$ mmol, so the sample contains 0.100 mmol of $\\ce{Ca^2+}$ and $\\ce{Mg^2+}$ together. In one litre this is $0.100\\times20=2.00$ mmol, equal to $2.00\\times100=200$ mg of $\\ce{CaCO3}$. One hexadentate EDTA ion takes up all six places round a metal ion, which is why the ratio is 1 : 1."
+ },
+ {
+  "id": "chem-12-05-q025",
+  "section": "chem-12-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the extraction of gold, the ore is treated with cyanide solution and air, which gives $\\ce{[Au(CN)2]-}$. Zinc is then added. What does the zinc do?",
+  "options": [
+   "It reduces gold(I) to gold metal",
+   "It oxidises the cyanide ions",
+   "It takes oxygen out of the solution",
+   "It forms an insoluble cyanide with gold"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{2[Au(CN)2]- + Zn -> [Zn(CN)4]^2- + 2Au}$. Gold goes from +1 to 0, so it is reduced, and zinc is oxidised to +2. Zinc is the more reactive metal, so it takes the place of gold in the complex."
+ },
+ {
+  "id": "chem-12-05-q026",
+  "section": "chem-12-05.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Chlorophyll, haemoglobin and vitamin $\\text{B}_{12}$ are coordination compounds. Which metals are at their centres, in that order?",
+  "options": [
+   "Magnesium, iron, cobalt",
+   "Iron, magnesium, cobalt",
+   "Magnesium, cobalt, iron",
+   "Copper, iron, zinc"
+  ],
+  "answer": 0,
+  "solution": "Chlorophyll (photosynthesis) contains magnesium, haemoglobin (oxygen transport) contains iron, and vitamin $\\text{B}_{12}$, cyanocobalamin, contains cobalt, as its name shows."
  }
 ]

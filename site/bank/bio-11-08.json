@@ -118,5 +118,155 @@
   ],
   "answer": 0,
   "solution": "Surface area grows $3^2=9$ times but volume grows $3^3=27$ times, so the ratio becomes $\\tfrac{9}{27}=\\tfrac13$ of its old value. This is one reason why active cells stay small."
+ },
+ {
+  "id": "bio-11-08-q009",
+  "section": "bio-11-08.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A nucleus removed from an Amoeba and kept in a nutrient solution soon breaks down. A whole Amoeba in the same solution lives and divides. What does this show?",
+  "options": [
+   "A complete cell is the smallest unit that can live on its own",
+   "The nucleus has no role in the life of the cell",
+   "The nucleus can live only in salt water",
+   "Every organelle is a unit of life by itself"
+  ],
+  "answer": 0,
+  "solution": "The nucleus controls the cell, but it needs the rest of the cell for energy, raw materials and protein synthesis. Nothing less than a complete cell can live independently, so the cell is the basic unit of life."
+ },
+ {
+  "id": "bio-11-08-q010",
+  "section": "bio-11-08.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Leeuwenhoek described living cells in the 1600s, but the detailed structure of organelles was worked out only in the 20th century. What made the difference?",
+  "options": [
+   "The electron microscope, which shows much finer detail",
+   "The discovery that cells have a nucleus",
+   "The use of larger organisms with larger cells",
+   "The idea that cells come from other cells"
+  ],
+  "answer": 0,
+  "solution": "Simple lenses could show whole cells but not structures far smaller than the wavelength of light. The electron microscope resolves much smaller details, so the fine structure of organelles became visible."
+ },
+ {
+  "id": "bio-11-08-q011",
+  "section": "bio-11-08.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why is a bacterium called a unicellular organism while a virus particle is not?",
+  "options": [
+   "A virus particle is not a cell and cannot live alone",
+   "A virus particle is made of many cells",
+   "A virus particle has no genetic material",
+   "A virus particle has a nucleus but no cytoplasm"
+  ],
+  "answer": 0,
+  "solution": "A unicellular organism is one complete cell that carries out all essential functions of life by itself. A virus has nucleic acid in a protein coat but no cytoplasm or metabolism, and it multiplies only inside a host cell."
+ },
+ {
+  "id": "bio-11-08-q012",
+  "section": "bio-11-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Boiled broth in a sealed flask stays clear for years, but it turns cloudy with bacteria within days when a drop of pond water is added. Which statement of the cell theory does this support?",
+  "options": [
+   "All cells arise from pre-existing cells",
+   "All cells have a nucleus",
+   "All organisms are made of many cells",
+   "Plant cells and animal cells have the same parts"
+  ],
+  "answer": 0,
+  "solution": "Boiling killed the cells in the broth, and none appeared until living cells were added. New cells therefore came from existing cells, not from the broth. Rudolf Virchow added this idea to the cell theory."
+ },
+ {
+  "id": "bio-11-08-q013",
+  "section": "bio-11-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Much of bone is hard material between the cells, and a tendon is mostly collagen fibres lying outside the cells. How does the cell theory account for such parts of the body?",
+  "options": [
+   "They are products made by cells",
+   "They are exceptions that disprove the theory",
+   "They are made of cells too small to be seen",
+   "They are formed directly from food without cells"
+  ],
+  "answer": 0,
+  "solution": "The theory says that living organisms are composed of cells and products of cells. Bone cells secrete the hard matrix around them, and the cells of a tendon secrete its fibres."
+ },
+ {
+  "id": "bio-11-08-q014",
+  "section": "bio-11-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Schwann concluded that a cell wall is a unique character of plant cells. Which later finding shows that this was too broad?",
+  "options": [
+   "Fungi and most bacteria also have cell walls",
+   "Animal cells also have a thin cell wall",
+   "Some plant cells have no nucleus when mature",
+   "Plant cells also have a plasma membrane"
+  ],
+  "answer": 0,
+  "solution": "Schwann compared plants with animals, and among these two only plants have walls. Fungal cells have walls of chitin, and almost all bacteria have walls too, so a wall is not limited to plants. Animal cells have none."
+ },
+ {
+  "id": "bio-11-08-q015",
+  "section": "bio-11-08.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which structure is present in an onion peel cell, a human cheek cell and a bacterium?",
+  "options": [
+   "Ribosome",
+   "Mitochondrion",
+   "Nuclear envelope",
+   "Endoplasmic reticulum"
+  ],
+  "answer": 0,
+  "solution": "Every cell must make proteins, so ribosomes occur in all cells, and they have no membrane around them. Mitochondria, ER and the nuclear envelope are membrane-bound structures, which prokaryotes lack."
+ },
+ {
+  "id": "bio-11-08-q016",
+  "section": "bio-11-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A Mycoplasma cell is $0.3$ micrometre across and a certain bacterium is $3$ micrometres across. If both are treated as spheres, how many times larger is the volume of the bacterium?",
+  "options": [
+   "1000 times",
+   "10 times",
+   "100 times",
+   "30 times"
+  ],
+  "answer": 0,
+  "solution": "The bacterium is $\\tfrac{3}{0.3}=10$ times wider. Volume depends on the cube of the width, so it is $10^3=1000$ times larger. The surface area is only 100 times larger."
+ },
+ {
+  "id": "bio-11-08-q017",
+  "section": "bio-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An enzyme removes the cell wall of rod-shaped bacteria kept in a solution as concentrated as their cytoplasm. The cells are then moved to pure water. What is seen at the two stages?",
+  "options": [
+   "The cells become round, and then burst in pure water",
+   "The cells stay rod-shaped, and then burst in pure water",
+   "The cells become round, and then shrink in pure water",
+   "The cells burst at once, before being moved"
+  ],
+  "answer": 0,
+  "solution": "The wall gives a bacterium its shape, so without it the cell becomes a sphere. In a solution of equal concentration no net water enters. In pure water, water rushes in by osmosis, and with no wall to resist the pressure the cell bursts."
+ },
+ {
+  "id": "bio-11-08-q018",
+  "section": "bio-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A mutant bacterium swims normally, but unlike the normal type it cannot stick to stones in a stream or to host cells. Which structure is most likely missing?",
+  "options": [
+   "Fimbriae",
+   "Flagella",
+   "Mesosomes",
+   "Gas vacuoles"
+  ],
+  "answer": 0,
+  "solution": "Fimbriae are small bristle-like fibres on the surface that help some bacteria to attach to rocks and host tissues. The mutant swims, so its flagella are working. Mesosomes are infoldings of the membrane, and gas vacuoles lie inside the cell."
  }
 ]

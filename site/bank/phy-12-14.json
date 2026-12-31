@@ -111,5 +111,185 @@
   ],
   "answer": 0,
   "solution": "In reverse bias the applied voltage acts in the same direction as the barrier potential, so the barrier becomes higher. Charge carriers are pulled away from the junction, so the depletion region becomes wider. Very little current flows."
+ },
+ {
+  "id": "phy-12-14-q008",
+  "section": "phy-12-14.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Three solids X, Y and Z have energy gaps of $5.4\\ \\text{eV}$, $1.1\\ \\text{eV}$ and zero (the bands overlap) between their valence and conduction bands. What kinds of solid are they?",
+  "options": [
+   "X is an insulator, Y a semiconductor and Z a metal",
+   "X is a metal, Y a semiconductor and Z an insulator",
+   "X is a semiconductor, Y an insulator and Z a metal",
+   "X is an insulator, Y a metal and Z a semiconductor"
+  ],
+  "answer": 0,
+  "solution": "A gap of more than about $3\\ \\text{eV}$ is too large for thermal energy to lift electrons across it, so X is an insulator. A small gap such as $1.1\\ \\text{eV}$ (silicon) can be crossed by a few electrons at room temperature. Overlapping bands have electrons free to move at once, as in a metal."
+ },
+ {
+  "id": "phy-12-14-q009",
+  "section": "phy-12-14.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A pure silicon crystal contains $N$ atoms. How many energy states are there in its valence band, and how many of them are filled at absolute zero?",
+  "options": [
+   "$4N$ states, all filled",
+   "$8N$ states, half of them filled",
+   "$4N$ states, half of them filled",
+   "$8N$ states, all filled"
+  ],
+  "answer": 0,
+  "solution": "Each silicon atom has 4 outer electrons, so there are $4N$. The outer orbits offer $8N$ states, but in the crystal these split into two bands of $4N$ states each. At absolute zero the $4N$ electrons fill the lower band, the valence band, and the upper band is empty."
+ },
+ {
+  "id": "phy-12-14-q010",
+  "section": "phy-12-14.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Four pure solids are cooled close to absolute zero. In one of them the conduction band overlaps the valence band. The other three have energy gaps of 0.3 eV, 1.1 eV and 5.4 eV. Which of the four solids still conducts electricity well?",
+  "options": [
+   "Only the one with overlapping bands",
+   "The one with overlapping bands and the one with the 0.3 eV gap",
+   "All except the one with the 5.4 eV gap",
+   "None of them"
+  ],
+  "answer": 0,
+  "solution": "Near absolute zero there is no thermal energy to lift electrons across a gap, even a small one. So every pure solid with a gap has an empty conduction band and acts as an insulator. With overlapping bands electrons can always move into empty states, as in a metal."
+ },
+ {
+  "id": "phy-12-14-q011",
+  "section": "phy-12-14.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a pure silicon crystal a hole seems to move to the right. What is really moving?",
+  "options": [
+   "Bound electrons jump one after another to the left, each filling the empty place next to it",
+   "A positive silicon ion moves to the right",
+   "A free conduction electron moves to the right",
+   "A proton jumps from atom to atom to the right"
+  ],
+  "answer": 0,
+  "solution": "A hole is an empty place in a bond. When an electron from the bond on its right jumps into it, the empty place appears on the right. So the hole moves to the right while bound electrons move to the left. The silicon ions stay where they are, and the conduction electrons are not involved."
+ },
+ {
+  "id": "phy-12-14-q012",
+  "section": "phy-12-14.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A voltage is applied to a pure semiconductor. The conduction electrons and the holes drift in opposite directions. The electron current is $5\\ \\text{mA}$ and the hole current is $2\\ \\text{mA}$ in size. What is the total current, and how do the numbers of conduction electrons and holes compare?",
+  "options": [
+   "$7\\ \\text{mA}$, and the numbers are equal",
+   "$3\\ \\text{mA}$, and the numbers are equal",
+   "$7\\ \\text{mA}$, and there are more conduction electrons",
+   "$3\\ \\text{mA}$, and there are more holes"
+  ],
+  "answer": 0,
+  "solution": "Electrons and holes have opposite charges and move in opposite directions, so both carry current in the same direction: $I=I_e+I_h=7\\ \\text{mA}$. In a pure semiconductor each freed electron leaves one hole, so the numbers are equal. The electron current is larger only because conduction electrons move more easily."
+ },
+ {
+  "id": "phy-12-14-q013",
+  "section": "phy-12-14.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Pure silicon has $1.5\\times10^{16}$ conduction electrons and the same number of holes in each cubic metre. It is doped with $3\\times10^{22}$ arsenic atoms per cubic metre, and each gives one electron. What is the number of holes per cubic metre now?",
+  "options": [
+   "$7.5\\times10^{9}\\ \\text{m}^{-3}$",
+   "$1.5\\times10^{16}\\ \\text{m}^{-3}$",
+   "$3.0\\times10^{22}\\ \\text{m}^{-3}$",
+   "$2.0\\times10^{6}\\ \\text{m}^{-3}$"
+  ],
+  "answer": 0,
+  "solution": "$n_en_h=n_i^2$, and $n_e\\approx3\\times10^{22}$. $n_h=\\dfrac{(1.5\\times10^{16})^2}{3\\times10^{22}}=7.5\\times10^9\\ \\text{m}^{-3}$. The number of holes falls far below the value in pure silicon, because holes meet electrons more often and recombine."
+ },
+ {
+  "id": "phy-12-14-q014",
+  "section": "phy-12-14.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A piece of n-type silicon has far more conduction electrons than holes. What is its total electric charge?",
+  "options": [
+   "Zero, because each donor atom that gives an electron becomes a fixed positive ion",
+   "Negative, because electrons are the majority carriers",
+   "Positive, because the donor atoms are positive ions",
+   "Negative at room temperature and zero at absolute zero"
+  ],
+  "answer": 0,
+  "solution": "Silicon atoms and donor atoms are both neutral, so the crystal is neutral. When a donor gives up its extra electron, it is left as a positive ion fixed in the lattice. The extra electrons and the positive ions balance. The letter n tells us the kind of carrier, not the charge of the crystal."
+ },
+ {
+  "id": "phy-12-14-q015",
+  "section": "phy-12-14.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What are the fixed charges in the depletion region of a p-n junction, and which way does the electric field there point?",
+  "options": [
+   "Positive ions on the n-side and negative ions on the p-side; the field points from n to p",
+   "Negative ions on the n-side and positive ions on the p-side; the field points from p to n",
+   "Electrons on the n-side and holes on the p-side; the field points from p to n",
+   "Positive ions on both sides; there is no field"
+  ],
+  "answer": 0,
+  "solution": "Electrons leave the n-side near the junction and leave positive donor ions behind. Holes leave the p-side and leave negative acceptor ions behind. The field points from positive to negative charge, that is, from n to p. It opposes any further diffusion of the majority carriers."
+ },
+ {
+  "id": "phy-12-14-q016",
+  "section": "phy-12-14.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a p-n junction with no external voltage, electrons and holes keep crossing the junction. Why is the net current zero?",
+  "options": [
+   "The diffusion current and the drift current are equal and in opposite directions",
+   "The diffusion current of electrons cancels the diffusion current of holes",
+   "The depletion region stops all charge carriers completely",
+   "The drift current stops as soon as the depletion region has formed"
+  ],
+  "answer": 0,
+  "solution": "Majority carriers diffuse across because of the difference in concentration. The field in the depletion region makes minority carriers drift the opposite way. The field grows until the two currents are equal. The diffusion currents of electrons and holes cannot cancel each other, because both are directed from p to n."
+ },
+ {
+  "id": "phy-12-14-q017",
+  "section": "phy-12-14.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two slabs, one of p-type and one of n-type silicon, are polished very flat and pressed together. Why does this not make a good p-n junction?",
+  "options": [
+   "Even very flat surfaces are rough compared with the distance between atoms, so the crystal is not continuous",
+   "The slabs repel each other, because one is positively charged and the other is negatively charged",
+   "The majority carriers in both slabs are electrons, so nothing can diffuse",
+   "The slabs become insulators when they are pressed"
+  ],
+  "answer": 0,
+  "solution": "For a p-n junction the crystal lattice must be continuous from the p-side to the n-side. The roughness of the best polished surface is much larger than the $2$ to $3$ Å between atoms, so there are gaps that carriers cannot cross freely. Junctions are made by adding impurities to parts of a single crystal."
+ },
+ {
+  "id": "phy-12-14-q018",
+  "section": "phy-12-14.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The ac input to a full-wave rectifier has a frequency of $50\\ \\text{Hz}$. There is no filter. What is the time between one peak of the output voltage and the next?",
+  "options": [
+   "$10\\ \\text{ms}$",
+   "$20\\ \\text{ms}$",
+   "$5\\ \\text{ms}$",
+   "$40\\ \\text{ms}$"
+  ],
+  "answer": 0,
+  "solution": "The input has a period of $20\\ \\text{ms}$. A full-wave rectifier turns the negative half of each cycle into a positive pulse, so the output has two equal pulses per cycle, $10\\ \\text{ms}$ apart. A half-wave rectifier would give one pulse every $20\\ \\text{ms}$."
+ },
+ {
+  "id": "phy-12-14-q019",
+  "section": "phy-12-14.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A large capacitor is connected across the load of a full-wave rectifier. What does it do, and how does the output change if a much larger capacitor is used?",
+  "options": [
+   "It charges near each peak and feeds the load in between; a larger capacitor makes the output steadier",
+   "It charges near each peak and feeds the load in between; a larger capacitor makes the output less steady",
+   "It blocks the negative half cycles; a larger capacitor makes no difference",
+   "It raises the output to twice the peak voltage; a larger capacitor raises it further"
+  ],
+  "answer": 0,
+  "solution": "The voltage of the capacitor rises with the rectified voltage up to its peak. After the peak the capacitor discharges slowly through the load and holds the voltage up until the next pulse. A larger $C$ gives a larger time constant $R_LC$, so the voltage falls less between the peaks. The diodes do the rectifying."
  }
 ]

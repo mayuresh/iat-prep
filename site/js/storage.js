@@ -2,6 +2,7 @@
 // person. The lasting record is in Firestore (cloud.js); this copy covers lost connections.
 const SESSION = 'session';
 const ATTEMPTS = 'attempts';
+const MARKS = 'marks';
 let account = null;
 
 const keyOf = (name) => {
@@ -51,6 +52,10 @@ export function saveAttempt(attempt) {
   const others = loadAttempts().filter((a) => a.id !== attempt.id);
   return write(ATTEMPTS, [...others, attempt]);
 }
+
+/** { sectionId: time } of topics marked as incomplete. */
+export const loadMarks = () => read(MARKS, {});
+export const saveMarks = (marks) => write(MARKS, marks);
 
 /**
  * Brings this browser and the account level: afterwards both hold every attempt.

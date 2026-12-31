@@ -178,5 +178,185 @@
   ],
   "answer": 0,
   "solution": "The OH group activates the ring strongly, and in water part of the phenol is present as phenoxide, which is even more reactive. All three ortho and para positions are brominated: 2,4,6-tribromophenol. In $\\ce{CS2}$ at low temperature the reaction stops at monobromophenols."
+ },
+ {
+  "id": "chem-12-07-q013",
+  "section": "chem-12-07.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which compound is both a secondary alcohol and an allylic alcohol?",
+  "options": [
+   "[[smiles:C=CC(C)O]]",
+   "[[smiles:C=CCO]]",
+   "[[smiles:C=CCC(C)O]]",
+   "[[smiles:C=CC(C)(C)O]]"
+  ],
+  "answer": 0,
+  "solution": "Allylic means that the carbon with the OH group is next to a C=C double bond. Secondary means that this carbon is joined to two other carbon atoms. Prop-2-en-1-ol is allylic but primary, 2-methylbut-3-en-2-ol is allylic but tertiary, and pent-4-en-2-ol is secondary but not allylic."
+ },
+ {
+  "id": "chem-12-07-q014",
+  "section": "chem-12-07.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these compounds is a phenol?",
+  "options": [
+   "[[smiles:Cc1ccccc1O]]",
+   "[[smiles:OCc1ccccc1]]",
+   "[[smiles:OC1CCCCC1]]",
+   "[[smiles:COc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "In a phenol the OH group is bonded directly to a carbon atom of the aromatic ring. In phenylmethanol (benzyl alcohol) there is a carbon atom between the ring and the OH group. Cyclohexanol has a ring, but it is not aromatic. Methoxybenzene is an ether: its oxygen carries no hydrogen."
+ },
+ {
+  "id": "chem-12-07-q015",
+  "section": "chem-12-07.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "How is glycerol, propane-1,2,3-triol, classified?",
+  "options": [
+   "Trihydric, with two primary and one secondary OH group",
+   "Trihydric, with three primary OH groups",
+   "Trihydric, with one primary and two secondary OH groups",
+   "Dihydric, with two primary OH groups"
+  ],
+  "answer": 0,
+  "solution": "Glycerol is $\\ce{HOCH2-CH(OH)-CH2OH}$. Three OH groups make it trihydric. The two end carbons are each joined to one other carbon (primary), and the middle carbon is joined to two (secondary)."
+ },
+ {
+  "id": "chem-12-07-q016",
+  "section": "chem-12-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the IUPAC name of this alcohol?\n[[smiles:CCC(O)C(C)C]]",
+  "options": [
+   "2-Methylpentan-3-ol",
+   "4-Methylpentan-3-ol",
+   "3-Methylpentan-2-ol",
+   "1-Ethyl-2-methylpropan-1-ol"
+  ],
+  "answer": 0,
+  "solution": "The longest chain that carries the OH group has five carbon atoms. The OH group is on C3 whichever end you start from, so the methyl group decides: it gets the lower number, 2. The last name starts from a chain that is too short."
+ },
+ {
+  "id": "chem-12-07-q017",
+  "section": "chem-12-07.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the IUPAC name of $\\ce{CH3-CH(OH)-CH2OH}$?",
+  "options": [
+   "Propane-1,2-diol",
+   "Propan-1,2-diol",
+   "Propane-2,3-diol",
+   "Propan-1,2-ol"
+  ],
+  "answer": 0,
+  "solution": "The chain has three carbon atoms, and counting from the right gives the OH groups the lowest numbers, 1 and 2. When the ending is -diol, the final e of propane is kept. It is dropped only before a vowel, as in propan-1-ol."
+ },
+ {
+  "id": "chem-12-07-q018",
+  "section": "chem-12-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the IUPAC name of the ether $\\ce{CH3-O-CH(CH3)-CH2CH3}$?",
+  "options": [
+   "2-Methoxybutane",
+   "3-Methoxybutane",
+   "1-Methoxy-1-methylpropane",
+   "Butan-2-oxymethane"
+  ],
+  "answer": 0,
+  "solution": "The larger group gives the parent chain, here butane, and the smaller group with its oxygen is named as a methoxy substituent, $\\ce{CH3O}$–. Its position gets the lowest number, 2. The longest chain has four carbon atoms, so propane is not the parent."
+ },
+ {
+  "id": "chem-12-07-q019",
+  "section": "chem-12-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The C–O bond is 136 pm long in phenol but 142 pm long in methanol. What makes it shorter in phenol?",
+  "options": [
+   "A lone pair of oxygen is shared with the ring, which gives the bond some double bond character",
+   "The oxygen atom of phenol has no lone pairs",
+   "The carbon atom that holds the OH group is $sp^3$ hybridised in phenol",
+   "Hydrogen bonds between phenol molecules pull the oxygen towards the ring"
+  ],
+  "answer": 0,
+  "solution": "The lone pair is conjugated with the $\\pi$ electrons of the ring, so the C–O bond is between a single and a double bond. The ring carbon is also $sp^2$ hybridised, and such orbitals form shorter bonds than $sp^3$ orbitals. This strong bond is why the C–O bond of phenol is hard to break."
+ },
+ {
+  "id": "chem-12-07-q020",
+  "section": "chem-12-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In methanol the C–O–H angle is slightly less than the tetrahedral angle, but in methoxymethane the C–O–C angle is slightly greater. Why is it greater in the ether?",
+  "options": [
+   "The two methyl groups repel each other",
+   "The oxygen atom of the ether has only one lone pair",
+   "The oxygen atom of the ether is $sp$ hybridised",
+   "Ether molecules form hydrogen bonds with each other"
+  ],
+  "answer": 0,
+  "solution": "In both molecules oxygen has two bond pairs and two lone pairs. The lone pairs push the bonds together, which makes the angle in methanol smaller than 109.5°. In the ether two bulky groups are close to each other, and their repulsion opens the angle to about 112°."
+ },
+ {
+  "id": "chem-12-07-q021",
+  "section": "chem-12-07.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which orbitals overlap to form the C–O bond in ethanol?",
+  "options": [
+   "An $sp^3$ orbital of carbon and an $sp^3$ orbital of oxygen",
+   "An $sp^2$ orbital of carbon and an $sp^2$ orbital of oxygen",
+   "An $sp^3$ orbital of carbon and a $2s$ orbital of oxygen",
+   "An $sp$ orbital of carbon and an $sp^3$ orbital of oxygen"
+  ],
+  "answer": 0,
+  "solution": "The carbon atom has four single bonds, so it is $sp^3$ hybridised. Oxygen has two bonds and two lone pairs, four pairs in all, so it is $sp^3$ hybridised too. The overlap along the line between the atoms is a $\\sigma$ bond."
+ },
+ {
+  "id": "chem-12-07-q022",
+  "section": "chem-12-07.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Grape juice is fermented to make wine. What happens if air gets into the mixture?",
+  "options": [
+   "Ethanol is oxidised to ethanoic acid and the wine turns sour",
+   "Ethanol is changed into poisonous methanol",
+   "The sugar burns to carbon dioxide without the help of enzymes",
+   "Nothing changes, because yeast needs a lot of air to make ethanol"
+  ],
+  "answer": 0,
+  "solution": "Fermentation takes place without air. Oxygen oxidises ethanol to ethanoic acid, the acid in vinegar, and this spoils the taste."
+ },
+ {
+  "id": "chem-12-07-q023",
+  "section": "chem-12-07.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the largest mass of ethanol that can be obtained by fermentation of 90 g of glucose? (Molar masses: glucose $180\\ \\text{g mol}^{-1}$, ethanol $46\\ \\text{g mol}^{-1}$)",
+  "options": [
+   "46 g",
+   "23 g",
+   "92 g",
+   "69 g"
+  ],
+  "answer": 0,
+  "solution": "Zymase catalyses $\\ce{C6H12O6 -> 2C2H5OH + 2CO2}$. 90 g of glucose is 0.50 mol and gives 1.0 mol of ethanol: 46 g. The rest of the mass, 44 g, leaves as carbon dioxide. Two of the six carbon atoms are lost."
+ },
+ {
+  "id": "chem-12-07-q024",
+  "section": "chem-12-07.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "How is most of the methanol used by industry made today?",
+  "options": [
+   "By the reaction of carbon monoxide with hydrogen over a catalyst",
+   "By the fermentation of molasses with yeast",
+   "By the addition of water to ethene",
+   "By the oxidation of methanoic acid"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{CO + 2H2 -> CH3OH}$ at high pressure and temperature with a $\\ce{ZnO-Cr2O3}$ catalyst. In the past methanol came from heating wood without air. Fermentation and the hydration of ethene both give ethanol. Methanoic acid is an oxidation product of methanol, not a source of it."
  }
 ]

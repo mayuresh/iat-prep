@@ -103,5 +103,80 @@
   ],
   "answer": 0,
   "solution": "Magnetic field lines have no beginning or end, so the net magnetic flux through any closed surface is zero. The sixth face must have an outward flux of $-3\\ \\text{mWb}$, which means the lines enter through it."
+ },
+ {
+  "id": "phy-12-05-q008",
+  "section": "phy-12-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A thin bar magnet of magnetic moment $m$ is cut into two equal halves, each with half the length. The two halves are then joined end to end at a right angle, with the south pole of one touching the north pole of the other. What is the magnetic moment of this arrangement?",
+  "options": [
+   "$\\dfrac m{\\sqrt2}$",
+   "$m$",
+   "$\\dfrac m2$",
+   "$\\sqrt2\\,m$"
+  ],
+  "answer": 0,
+  "solution": "Each half is a complete magnet with moment $\\dfrac m2$, because the pole strength is the same and the length is halved. The two moments are at right angles, so they add as vectors: $\\sqrt{\\left(\\dfrac m2\\right)^2+\\left(\\dfrac m2\\right)^2}=\\dfrac m{\\sqrt2}$."
+ },
+ {
+  "id": "phy-12-05-q009",
+  "section": "phy-12-05.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A closed surface is drawn so that the north pole of a bar magnet is inside it and the south pole is outside. What is the net magnetic flux through this surface?",
+  "options": [
+   "Zero, because the lines that leave outside the magnet return through its inside",
+   "Positive, because field lines start from the north pole",
+   "Negative, because the south pole is outside",
+   "It depends on how close the surface is to the north pole"
+  ],
+  "answer": 0,
+  "solution": "Magnetic field lines are closed loops. Inside the magnet they run from the south end to the north end, so they enter the surface through the magnet itself. As many lines enter as leave, and the net flux is zero. There is no isolated north pole that could act as a source."
+ },
+ {
+  "id": "phy-12-05-q010",
+  "section": "phy-12-05.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Which of these cannot be a magnetic field in any region? ($B_0$ and $a$ are constants.)",
+  "options": [
+   "$\\vec B=\\dfrac{B_0}a\\left(x\\,\\hat i+y\\,\\hat j\\right)$",
+   "$\\vec B=\\dfrac{B_0}a\\left(x\\,\\hat i-y\\,\\hat j\\right)$",
+   "$\\vec B=\\dfrac{B_0}a\\left(-y\\,\\hat i+x\\,\\hat j\\right)$",
+   "$\\vec B=B_0\\,\\hat k$"
+  ],
+  "answer": 0,
+  "solution": "The net magnetic flux out of any closed surface must be zero. The field $x\\,\\hat i+y\\,\\hat j$ points away from the z-axis everywhere, so a closed cylinder round this axis has flux only outwards. This is impossible without isolated poles. In $x\\,\\hat i-y\\,\\hat j$ the outflow along x is balanced by the inflow along y, and the other two have no net outflow."
+ },
+ {
+  "id": "phy-12-05-q011",
+  "section": "phy-12-05.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A uniformly magnetised rod has a volume of $2\\times10^{-4}\\ \\text{m}^3$ and a magnetic moment of $10\\ \\text{A m}^2$. What is its magnetisation?",
+  "options": [
+   "$5\\times10^{4}\\ \\text{A m}^{-1}$",
+   "$2\\times10^{-3}\\ \\text{A m}^{-1}$",
+   "$2\\times10^{-5}\\ \\text{A m}^{-1}$",
+   "$5\\times10^{3}\\ \\text{A m}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Magnetisation is the magnetic moment per unit volume: $M=\\dfrac{10}{2\\times10^{-4}}=5\\times10^4\\ \\text{A m}^{-1}$. The unit fits: $\\dfrac{\\text{A m}^2}{\\text{m}^3}=\\text{A m}^{-1}$."
+ },
+ {
+  "id": "phy-12-05-q012",
+  "section": "phy-12-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An iron rod fills a long solenoid. The current in the solenoid gives a magnetic intensity $H=1000\\ \\text{A m}^{-1}$, and the magnetic field in the iron is $B=1.0\\ \\text{T}$. What is the magnetisation of the iron? (Take $\\mu_0=4\\pi\\times10^{-7}\\ \\text{T m A}^{-1}$.)",
+  "options": [
+   "$7.9\\times10^{5}\\ \\text{A m}^{-1}$",
+   "$1.0\\times10^{3}\\ \\text{A m}^{-1}$",
+   "$1.0\\times10^{-3}\\ \\text{A m}^{-1}$",
+   "$8.0\\times10^{8}\\ \\text{A m}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$B=\\mu_0(H+M)$, so $M=\\dfrac B{\\mu_0}-H=7.96\\times10^5-0.01\\times10^5\\approx7.9\\times10^5\\ \\text{A m}^{-1}$. Nearly all the field comes from the iron. The current alone would give only $\\mu_0H=1.3\\ \\text{mT}$."
  }
 ]

@@ -103,5 +103,80 @@
   ],
   "answer": 0,
   "solution": "Biopiracy is the use of bio-resources without proper authorisation from the countries and people concerned and without compensatory payment. Biofortification is breeding crops for better nutrition. Bioremediation is the use of organisms to clean up pollution."
+ },
+ {
+  "id": "bio-12-10-q008",
+  "section": "bio-12-10.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Protoplasts from leaf cells of tomato ($2n=24$) and of potato ($2n=48$) are fused, and a hybrid plant is grown from the fused cell. If no chromosomes are lost, how many chromosomes does each body cell of the hybrid have?",
+  "options": [
+   "72",
+   "36",
+   "24",
+   "144"
+  ],
+  "answer": 0,
+  "solution": "Leaf cells are body cells with the full diploid number, so somatic hybridisation adds both sets: $24+48=72$. The value 36 would come from a sexual cross, in which each gamete brings only half of the parent's number: $12+24$."
+ },
+ {
+  "id": "bio-12-10-q009",
+  "section": "bio-12-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these animals is transgenic?",
+  "options": [
+   "A goat that carries and expresses a gene of a spider",
+   "A mule born to a horse and a donkey",
+   "A sheep grown from a body cell of another sheep",
+   "A cow born by artificial insemination"
+  ],
+  "answer": 0,
+  "solution": "A transgenic animal has had its DNA manipulated so that it has and expresses an extra, foreign gene. A mule is a hybrid from normal mating of two species. A sheep grown from a body cell is a clone without foreign genes. In artificial insemination only the way of bringing sperm to the ovum differs."
+ },
+ {
+  "id": "bio-12-10-q010",
+  "section": "bio-12-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "To test whether a chemical is poisonous, scientists use mice with an added gene that makes them more sensitive to toxic substances than normal mice. What is the advantage?",
+  "options": [
+   "The harmful effects show up in less time",
+   "The chemical loses its harmful effect",
+   "The mice become immune to the chemical",
+   "The results no longer depend on the dose"
+  ],
+  "answer": 0,
+  "solution": "In more sensitive animals the effects of a poison can be seen sooner, so results come faster. The mice are not protected; they are affected more easily. The effect of a substance still depends on its dose."
+ },
+ {
+  "id": "bio-12-10-q011",
+  "section": "bio-12-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A company has developed a new genetically modified brinjal and wants to grow it in open fields in India. Why must a body such as GEAC first examine the plan?",
+  "options": [
+   "The plant may affect the ecosystem in unforeseen ways",
+   "Genetically modified plants cannot form seeds without approval",
+   "The body must supply the foreign gene to the company",
+   "Every new variety must first be patented in another country"
+  ],
+  "answer": 0,
+  "solution": "Once grown in the open, a modified organism can interact with other species, for example by passing its genes to wild relatives. GEAC judges the validity of research on genetically modified organisms and the safety of releasing them for public use. It does not make the plants or grant patents."
+ },
+ {
+  "id": "bio-12-10-q012",
+  "section": "bio-12-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In 1997 an American company was granted a patent on a 'new' Basmati rice obtained by crossing Indian Basmati with a semi-dwarf variety. What was the main objection to this patent?",
+  "options": [
+   "It came from varieties long grown by Indian farmers",
+   "The rice contained a toxin gene from a bacterium",
+   "Rice plants cannot be crossed with each other",
+   "The rice had been grown only in laboratories"
+  ],
+  "answer": 0,
+  "solution": "A patent is meant for a true invention. The special qualities of Basmati came from varieties that farmers in India had bred and grown for centuries, and the patent could have restricted others from selling Basmati. The variety came from ordinary crossing, not from a bacterial gene."
  }
 ]

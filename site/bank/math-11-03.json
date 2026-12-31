@@ -120,5 +120,95 @@
   ],
   "answer": 0,
   "solution": "$\\cos^2A-\\sin^2B=\\cos(A+B)\\cos(A-B)$, so $f(x)=\\cos4x\\cos2x$. Adding $\\dfrac\\pi2$ to $x$ leaves $\\cos4x$ unchanged but changes the sign of $\\cos2x$, so $f\\left(x+\\dfrac\\pi2\\right)=-f(x)$. The other three follow directly from $\\cos4x\\cos2x$."
+ },
+ {
+  "id": "math-11-03-q009",
+  "section": "math-11-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the smaller angle, in radians, between the hour hand and the minute hand of a clock at 3:40?",
+  "options": [
+   "$\\dfrac{13\\pi}{18}$",
+   "$\\dfrac{5\\pi}6$",
+   "$\\dfrac{2\\pi}3$",
+   "$\\dfrac{11\\pi}{18}$"
+  ],
+  "answer": 0,
+  "solution": "Measured from 12, the minute hand is at $40\\times6^\\circ=240^\\circ$. The hour hand has moved $3\\frac23$ hours, so it is at $3\\frac23\\times30^\\circ=110^\\circ$. The angle is $130^\\circ=130\\times\\dfrac\\pi{180}=\\dfrac{13\\pi}{18}$. ($\\dfrac{5\\pi}6$ comes from leaving the hour hand at 3.)"
+ },
+ {
+  "id": "math-11-03-q010",
+  "section": "math-11-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A wire of length 20 cm is bent to form the complete boundary of a sector of a circle of radius 4 cm. What is the angle of the sector at the centre?",
+  "options": [
+   "3 radians",
+   "5 radians",
+   "2.5 radians",
+   "3 degrees"
+  ],
+  "answer": 0,
+  "solution": "The boundary is two radii and the arc, so the arc is $20-2\\times4=12$ cm. The angle is $\\theta=\\dfrac lr=\\dfrac{12}4=3$ radians, which is about $172^\\circ$. The formula $l=r\\theta$ gives radians, not degrees."
+ },
+ {
+  "id": "math-11-03-q011",
+  "section": "math-11-03.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An angle of $-1000^\\circ$ has the same terminal side as which angle?",
+  "options": [
+   "$\\dfrac{4\\pi}9$",
+   "$\\dfrac{5\\pi}9$",
+   "$\\dfrac{14\\pi}9$",
+   "$\\dfrac{8\\pi}9$"
+  ],
+  "answer": 0,
+  "solution": "Adding full turns does not change the terminal side: $-1000^\\circ+3\\times360^\\circ=80^\\circ$. In radians, $80\\times\\dfrac\\pi{180}=\\dfrac{4\\pi}9$. The minus sign means a clockwise turn, so $1000^\\circ-720^\\circ=280^\\circ=\\dfrac{14\\pi}9$ is not the same direction."
+ },
+ {
+  "id": "math-11-03-q012",
+  "section": "math-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\sin x=-\\dfrac35$ and $x$ lies in the third quadrant. What is $\\sec x+\\tan x$?",
+  "options": [
+   "$-\\dfrac12$",
+   "$\\dfrac12$",
+   "$2$",
+   "$-2$"
+  ],
+  "answer": 0,
+  "solution": "$\\cos^2x=1-\\dfrac9{25}=\\dfrac{16}{25}$, and cosine is negative in the third quadrant, so $\\cos x=-\\dfrac45$. Then $\\sec x=-\\dfrac54$ and $\\tan x=\\dfrac34$. The sum is $-\\dfrac12$. (Taking $\\cos x=\\dfrac45$ would wrongly give $\\dfrac12$.)"
+ },
+ {
+  "id": "math-11-03-q013",
+  "section": "math-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The angles are in radians. Which of these is the largest?",
+  "options": [
+   "$\\sin2$",
+   "$\\sin1$",
+   "$\\sin3$",
+   "$\\sin4$"
+  ],
+  "answer": 0,
+  "solution": "Sine is largest at $\\dfrac\\pi2\\approx1.57$, and equal at equal distances on both sides of it. 2 is about 0.43 away and 1 is about 0.57 away, so $\\sin2>\\sin1$. 3 is close to $\\pi$, so $\\sin3$ is small. 4 is between $\\pi$ and $\\dfrac{3\\pi}2$, so $\\sin4$ is negative."
+ },
+ {
+  "id": "math-11-03-q014",
+  "section": "math-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For how many integers $k$ is there a real number $x$ with $5\\sin x=2k-1$?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "11"
+  ],
+  "answer": 0,
+  "solution": "$\\sin x$ takes every value from $-1$ to $1$ and no others. So we need $-5\\le2k-1\\le5$, that is $-2\\le k\\le3$. The 6 integers are $-2,-1,0,1,2,3$. The end values count, because $\\sin x=1$ and $\\sin x=-1$ are possible."
  }
 ]

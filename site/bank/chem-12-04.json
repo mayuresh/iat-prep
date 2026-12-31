@@ -163,5 +163,200 @@
   ],
   "answer": 0,
   "solution": "The trapped atoms make it hard for layers of metal atoms to slide over each other, so interstitial compounds are very hard. That is why carbon turns soft iron into hard steel."
+ },
+ {
+  "id": "chem-12-04-q012",
+  "section": "chem-12-04.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The outer electronic configuration of an element is $4d^5\\,5s^2$. Where is it in the periodic table?",
+  "options": [
+   "Period 5, group 7",
+   "Period 4, group 7",
+   "Period 5, group 5",
+   "Period 5, group 2"
+  ],
+  "answer": 0,
+  "solution": "The highest principal quantum number, 5, gives the period. In the d-block the electrons being added go into the d subshell of the shell before the last one, here $4d$. The group number is the number of $(n-1)d$ and $ns$ electrons together: $5+2=7$. The element is technetium."
+ },
+ {
+  "id": "chem-12-04-q013",
+  "section": "chem-12-04.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which element belongs to the d-block but is NOT counted as a transition element?",
+  "options": [
+   "Zinc",
+   "Copper",
+   "Scandium",
+   "Silver"
+  ],
+  "answer": 0,
+  "solution": "A transition element has an incomplete d subshell in the atom or in one of its common ions. Zinc has $3d^{10}$ in the atom and in $\\ce{Zn^2+}$. Copper is $3d^9$ in $\\ce{Cu^2+}$, silver is $4d^9$ in $\\ce{Ag^2+}$, and scandium has $3d^1$ in the atom."
+ },
+ {
+  "id": "chem-12-04-q014",
+  "section": "chem-12-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which atomic number belongs to an element of the third transition series, in which the $5d$ orbitals are being filled?",
+  "options": [
+   "78",
+   "46",
+   "64",
+   "82"
+  ],
+  "answer": 0,
+  "solution": "The third series is lanthanum (57) and then hafnium (72) to mercury (80), so 78 (platinum) belongs to it. 46 is in the $4d$ series. 64 is a lanthanoid, where $4f$ is being filled. 82 (lead) is in the p-block."
+ },
+ {
+  "id": "chem-12-04-q015",
+  "section": "chem-12-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these atoms has the largest number of unpaired electrons in its ground state?",
+  "options": [
+   "Cr ($Z=24$)",
+   "Mn ($Z=25$)",
+   "Fe ($Z=26$)",
+   "V ($Z=23$)"
+  ],
+  "answer": 0,
+  "solution": "Chromium is $3d^5\\,4s^1$, not $3d^4\\,4s^2$, because $3d$ and $4s$ are close in energy and a half-filled d subshell is especially stable. It has $5+1=6$ unpaired electrons. Mn ($3d^5\\,4s^2$) has 5, Fe ($3d^6\\,4s^2$) has 4 and V ($3d^3\\,4s^2$) has 3."
+ },
+ {
+  "id": "chem-12-04-q016",
+  "section": "chem-12-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these has the electronic configuration $[\\text{Ar}]\\,3d^6$, with no electron in $4s$?",
+  "options": [
+   "$\\ce{Fe^2+}$ (Fe: $Z=26$)",
+   "Cr ($Z=24$)",
+   "$\\ce{Mn+}$ (Mn: $Z=25$)",
+   "$\\ce{Co^2+}$ (Co: $Z=27$)"
+  ],
+  "answer": 0,
+  "solution": "When a d-block atom forms an ion, it loses its $4s$ electrons first. Fe ($3d^6\\,4s^2$) becomes $\\ce{Fe^2+}$, $3d^6$. The Cr atom and $\\ce{Mn+}$ also have 24 electrons, but both are $3d^5\\,4s^1$. $\\ce{Co^2+}$ is $3d^7$."
+ },
+ {
+  "id": "chem-12-04-q017",
+  "section": "chem-12-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The outer configuration of most d-block atoms can be written as $(n-1)d^{1-10}\\,ns^{1-2}$. Which element is an exception to this formula?",
+  "options": [
+   "Palladium ($Z=46$)",
+   "Silver ($Z=47$)",
+   "Copper ($Z=29$)",
+   "Molybdenum ($Z=42$)"
+  ],
+  "answer": 0,
+  "solution": "Palladium is $4d^{10}\\,5s^0$: both electrons that would be in $5s$ are in $4d$, which completes that subshell. Silver ($4d^{10}\\,5s^1$), copper ($3d^{10}\\,4s^1$) and molybdenum ($4d^5\\,5s^1$) have only one electron in the s orbital, but this still fits the formula."
+ },
+ {
+  "id": "chem-12-04-q018",
+  "section": "chem-12-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which pair are both lanthanoid ions colourless and diamagnetic? (Atomic numbers: La 57, Ce 58, Gd 64, Yb 70, Lu 71)",
+  "options": [
+   "$\\ce{La^3+}$ and $\\ce{Lu^3+}$",
+   "$\\ce{Ce^3+}$ and $\\ce{Yb^3+}$",
+   "$\\ce{Gd^3+}$ and $\\ce{Lu^3+}$",
+   "$\\ce{La^3+}$ and $\\ce{Gd^3+}$"
+  ],
+  "answer": 0,
+  "solution": "Colour and paramagnetism come from a partly filled $4f$ subshell. $\\ce{La^3+}$ is $4f^0$ and $\\ce{Lu^3+}$ is $4f^{14}$, so neither has an unpaired electron or an f–f transition. $\\ce{Ce^3+}$ is $4f^1$, $\\ce{Gd^3+}$ is $4f^7$ and $\\ce{Yb^3+}$ is $4f^{13}$."
+ },
+ {
+  "id": "chem-12-04-q019",
+  "section": "chem-12-04.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Lanthanoids are found mostly in the +3 state, but uranium, neptunium and plutonium also show states from +4 up to +6 or +7. Why?",
+  "options": [
+   "The $5f$, $6d$ and $7s$ levels are close in energy, so electrons from all of them can be used",
+   "The $5f$ electrons lie deeper inside the atom than $4f$ electrons do",
+   "These elements are radioactive, so they lose electrons easily",
+   "Their $5f$ subshell is completely filled"
+  ],
+  "answer": 0,
+  "solution": "The $4f$ electrons of a lanthanoid are buried deep in the atom. In the early actinoids the $5f$ electrons reach further out and have about the same energy as the $6d$ and $7s$ electrons, so they can take part in bonding. Radioactivity is a change in the nucleus and does not set the oxidation state."
+ },
+ {
+  "id": "chem-12-04-q020",
+  "section": "chem-12-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The $\\ce{M^3+}$ ions become smaller along both the lanthanoid and the actinoid series. From one element to the next, the change is larger for the actinoids. Why?",
+  "options": [
+   "$5f$ electrons shield each other from the nucleus even less than $4f$ electrons do",
+   "$5f$ electrons shield each other from the nucleus better than $4f$ electrons do",
+   "The nuclear charge goes up by more than 1 from one actinoid to the next",
+   "Each actinoid has one more shell than the actinoid before it"
+  ],
+  "answer": 0,
+  "solution": "Along each series one proton and one f electron are added at every step. If the new electron shielded perfectly, the size would stay the same. Shielding by f electrons is poor, and it is poorest for $5f$, so the pull on the outer electrons grows faster."
+ },
+ {
+  "id": "chem-12-04-q021",
+  "section": "chem-12-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which actinoid ion has a half-filled $5f$ subshell? (Atomic numbers: Pu 94, Am 95, Cm 96, Bk 97. The radon core has 86 electrons.)",
+  "options": [
+   "$\\ce{Cm^3+}$",
+   "$\\ce{Am^3+}$",
+   "$\\ce{Pu^3+}$",
+   "$\\ce{Bk^3+}$"
+  ],
+  "answer": 0,
+  "solution": "The $7s$ and $6d$ electrons are lost first, so the electrons outside the radon core of an $\\ce{M^3+}$ ion are all $5f$. $\\ce{Cm^3+}$: $96-86-3=7$, half-filled. $\\ce{Am^3+}$ has 6, $\\ce{Pu^3+}$ has 5 and $\\ce{Bk^3+}$ has 8."
+ },
+ {
+  "id": "chem-12-04-q022",
+  "section": "chem-12-04.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which catalyst is paired with the correct industrial process?",
+  "options": [
+   "$\\ce{V2O5}$: oxidation of $\\ce{SO2}$ to $\\ce{SO3}$",
+   "Iron: hydrogenation of vegetable oils",
+   "$\\ce{TiCl4}$ with a trialkylaluminium: making ammonia from $\\ce{N2}$ and $\\ce{H2}$",
+   "Nickel: making polythene from ethene"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{V2O5}$ is used in the manufacture of sulphuric acid. Iron is the catalyst for ammonia (Haber process), nickel for the hydrogenation of oils and fats, and $\\ce{TiCl4}$ with a trialkylaluminium (Ziegler catalyst) for polythene."
+ },
+ {
+  "id": "chem-12-04-q023",
+  "section": "chem-12-04.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Titanium dioxide, $\\ce{TiO2}$, is a white pigment used in paint, although many compounds of transition metals are coloured. Why is it white? (Ti: $Z=22$)",
+  "options": [
+   "$\\ce{Ti^4+}$ has no d electron, so no d–d transition is possible",
+   "$\\ce{Ti^4+}$ has a full d subshell, so no d–d transition is possible",
+   "$\\ce{Ti^4+}$ has one d electron, which absorbs all visible light",
+   "Titanium is not a transition element"
+  ],
+  "answer": 0,
+  "solution": "Ti has the configuration $3d^2\\,4s^2$ and loses all four of these electrons: $3d^0$. With no d electron there is no d–d absorption, so all the visible light is reflected. $\\ce{Ti^3+}$ compounds ($3d^1$) are coloured. A substance that absorbed all visible light would be black."
+ },
+ {
+  "id": "chem-12-04-q024",
+  "section": "chem-12-04.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which property of silver bromide makes it useful in photographic film?",
+  "options": [
+   "Light breaks it down and leaves silver",
+   "It gives out light when it is heated",
+   "It dissolves easily in water",
+   "It conducts electricity as well as silver does"
+  ],
+  "answer": 0,
+  "solution": "Where light falls on the film, a little $\\ce{AgBr}$ is changed into silver, and this makes a dark image after developing. Silver bromide is almost insoluble in water, so the unchanged part has to be removed with sodium thiosulphate (hypo)."
  }
 ]

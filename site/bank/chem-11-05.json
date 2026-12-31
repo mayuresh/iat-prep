@@ -197,5 +197,95 @@
   ],
   "answer": 0,
   "solution": "0.040 mol gives out $10.0\\times3.54=35.4$ kJ at constant volume, so $\\Delta U=-885\\ \\text{kJ mol}^{-1}$. In $\\ce{CH4 + 2O2 -> CO2 + 2H2O(l)}$, $\\Delta n_g=1-3=-2$, so $\\Delta H=\\Delta U+\\Delta n_gRT=-885-5=-890\\ \\text{kJ mol}^{-1}$."
+ },
+ {
+  "id": "chem-11-05-q014",
+  "section": "chem-11-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "100 mL of 0.50 M HCl and 100 mL of 0.50 M NaOH are mixed in an insulated cup at constant pressure. The temperature rises by 3.4 K. What is the enthalpy of neutralisation per mole of water? (Take the density as $1.0\\ \\text{g mL}^{-1}$ and the specific heat as $4.18\\ \\text{J g}^{-1}\\,\\text{K}^{-1}$ for the solution. The cup takes up no heat.)",
+  "options": [
+   "$-57\\ \\text{kJ mol}^{-1}$",
+   "$-28\\ \\text{kJ mol}^{-1}$",
+   "$+57\\ \\text{kJ mol}^{-1}$",
+   "$-2.8\\ \\text{kJ mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The whole solution, 200 g, gets warmer: $q=200\\times4.18\\times3.4=2840$ J. This heat came from $0.100\\times0.50=0.050$ mol of water formed. $\\Delta H=-\\dfrac{2.84}{0.050}=-57\\ \\text{kJ mol}^{-1}$. The sign is negative because the reaction gives out heat."
+ },
+ {
+  "id": "chem-11-05-q015",
+  "section": "chem-11-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Standard enthalpies of formation in $\\text{kJ mol}^{-1}$: $\\ce{Fe2O3(s)}$ $-824$, $\\ce{CO(g)}$ $-110.5$, $\\ce{CO2(g)}$ $-393.5$. What is $\\Delta_rH^\\circ$ for $\\ce{Fe2O3(s) + 3CO(g) -> 2Fe(s) + 3CO2(g)}$?",
+  "options": [
+   "$-25\\ \\text{kJ mol}^{-1}$",
+   "$+25\\ \\text{kJ mol}^{-1}$",
+   "$+541\\ \\text{kJ mol}^{-1}$",
+   "$-1673\\ \\text{kJ mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta_rH^\\circ=$ products $-$ reactants, with each value multiplied by its coefficient: $3(-393.5)-[-824+3(-110.5)]=-1180.5+1155.5=-25\\ \\text{kJ mol}^{-1}$. Iron is an element in its standard state, so its value is zero. The value +541 comes from leaving out the coefficients."
+ },
+ {
+  "id": "chem-11-05-q016",
+  "section": "chem-11-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How much heat changes 36 g of ice at $0\\ ^\\circ$C into water at $50\\ ^\\circ$C? (Enthalpy of fusion of ice $6.00\\ \\text{kJ mol}^{-1}$, specific heat of water $4.18\\ \\text{J g}^{-1}\\,\\text{K}^{-1}$, molar mass of water $18\\ \\text{g mol}^{-1}$)",
+  "options": [
+   "19.5 kJ",
+   "12.0 kJ",
+   "7.5 kJ",
+   "13.5 kJ"
+  ],
+  "answer": 0,
+  "solution": "Melting: 36 g is 2.0 mol, so $2.0\\times6.00=12.0$ kJ. The temperature does not change during this step. Warming: $36\\times4.18\\times50=7520$ J $=7.5$ kJ. Total: 19.5 kJ."
+ },
+ {
+  "id": "chem-11-05-q017",
+  "section": "chem-11-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For an ionic solid MX, separating the solid into gaseous ions needs $701\\ \\text{kJ mol}^{-1}$, and the hydration of these ions releases $684\\ \\text{kJ mol}^{-1}$. What is the enthalpy of solution of MX, and what happens when it dissolves in water in an insulated cup?",
+  "options": [
+   "$+17\\ \\text{kJ mol}^{-1}$; the solution gets cooler",
+   "$+17\\ \\text{kJ mol}^{-1}$; the solution gets warmer",
+   "$-17\\ \\text{kJ mol}^{-1}$; the solution gets warmer",
+   "$+1385\\ \\text{kJ mol}^{-1}$; the solution gets cooler"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta_{sol}H=\\Delta_{lattice}H+\\Delta_{hyd}H=701-684=+17\\ \\text{kJ mol}^{-1}$. A positive value means that heat is taken in. In an insulated cup it comes from the water, so the temperature falls. The salt can still dissolve, because the entropy increases."
+ },
+ {
+  "id": "chem-11-05-q018",
+  "section": "chem-11-05.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A reaction at 300 K has $\\Delta H=-100\\ \\text{kJ mol}^{-1}$, and the entropy change of the system is $-150\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. What is the total entropy change of system and surroundings, and is the reaction spontaneous?",
+  "options": [
+   "$+183\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$; spontaneous",
+   "$-150\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$; not spontaneous",
+   "$-483\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$; not spontaneous",
+   "$+183\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$; not spontaneous"
+  ],
+  "answer": 0,
+  "solution": "The surroundings receive the 100 kJ: $\\Delta S_{surr}=\\dfrac{100000}{300}=+333\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. $\\Delta S_{total}=-150+333=+183\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. The total is positive, so the reaction is spontaneous, although the system itself becomes more ordered."
+ },
+ {
+  "id": "chem-11-05-q019",
+  "section": "chem-11-05.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "At 298 K, a change of $5.7\\ \\text{kJ mol}^{-1}$ in $\\Delta_rG^\\circ$ changes $K$ by a factor of 10. Reaction 1 has $\\Delta_rG^\\circ=+17.1\\ \\text{kJ mol}^{-1}$ and reaction 2 has $\\Delta_rG^\\circ=-34.2\\ \\text{kJ mol}^{-1}$. What is $K$ for the overall reaction, which is the sum of the two?",
+  "options": [
+   "$10^{3}$",
+   "$10^{-3}$",
+   "$10^{9}$",
+   "$10^{6}$"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta_rG^\\circ$ values add up: $17.1-34.2=-17.1\\ \\text{kJ mol}^{-1}$, which is $-3\\times5.7$. $\\Delta_rG^\\circ=-RT\\ln K$, so a negative value means $K>1$: $K=10^3$. The equilibrium constants multiply: $10^{-3}\\times10^{6}=10^{3}$. A favourable reaction can drive an unfavourable one."
  }
 ]

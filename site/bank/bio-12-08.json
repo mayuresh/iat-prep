@@ -103,5 +103,170 @@
   ],
   "answer": 0,
   "solution": "The added curd is an inoculum with millions of lactic acid bacteria. At a suitable temperature they multiply and make acid that coagulates the milk proteins. Boiling heat kills them. Milk that has been boiled and cooled does form curd, so its protein is not destroyed."
+ },
+ {
+  "id": "bio-12-08-q008",
+  "section": "bio-12-08.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Batter for idli is left overnight in a warm kitchen. In the morning it has risen and is full of small bubbles. What are the bubbles, and how did they form?",
+  "options": [
+   "Carbon dioxide, from fermentation by microbes",
+   "Oxygen, from photosynthesis by microbes",
+   "Air, let in by enzymes that dissolve starch",
+   "Water vapour, from the warmth of the kitchen"
+  ],
+  "answer": 0,
+  "solution": "Bacteria in the batter break down sugars by fermentation and give off carbon dioxide. The gas is trapped in the thick batter and puffs it up. A warm kitchen helps the microbes to grow, but it is not nearly hot enough to form bubbles of water vapour."
+ },
+ {
+  "id": "bio-12-08-q009",
+  "section": "bio-12-08.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Milk and curd made from the same milk are compared. Which difference is expected?",
+  "options": [
+   "Curd is more acidic and has more vitamin B12",
+   "Curd is less acidic and has more vitamin B12",
+   "Curd is more acidic and has no protein",
+   "Curd is less acidic and has more milk sugar"
+  ],
+  "answer": 0,
+  "solution": "Lactic acid bacteria turn milk sugar into lactic acid, so curd is more acidic and has less of this sugar. The acid coagulates the milk proteins and partly digests them, but they remain in the curd. Growth of the bacteria also increases vitamin B12."
+ },
+ {
+  "id": "bio-12-08-q010",
+  "section": "bio-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each microbe (P to S) with its commercial product (i to iv).\nP. Aspergillus niger\nQ. Saccharomyces cerevisiae\nR. Trichoderma polysporum\nS. Streptococcus\n(i) Ethanol\n(ii) Citric acid\n(iii) Streptokinase, which removes blood clots\n(iv) Cyclosporin A, which suppresses the immune system",
+  "options": [
+   "P-(ii), Q-(i), R-(iv), S-(iii)",
+   "P-(i), Q-(ii), R-(iv), S-(iii)",
+   "P-(ii), Q-(i), R-(iii), S-(iv)",
+   "P-(iv), Q-(i), R-(ii), S-(iii)"
+  ],
+  "answer": 0,
+  "solution": "The fungus Aspergillus niger makes citric acid, and yeast ferments sugar to ethanol. The fungus Trichoderma polysporum gives cyclosporin A, used after organ transplants. The bacterium Streptococcus gives streptokinase, used after a heart attack."
+ },
+ {
+  "id": "bio-12-08-q011",
+  "section": "bio-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A plate is covered evenly with Staphylococcus bacteria. A colony of a mould then grows on it, and a clear ring without bacteria appears around the mould, even where the mould does not touch them. What is the best explanation?",
+  "options": [
+   "The mould releases a substance that stops growth",
+   "The mould eats the bacteria that it touches",
+   "The bacteria move towards the edge to find light",
+   "The mould has used up all the oxygen in the dish"
+  ],
+  "answer": 0,
+  "solution": "The ring extends beyond the mould, so something must diffuse from it through the medium. Alexander Fleming made such an observation with Penicillium and named the substance penicillin. An antibiotic is a chemical from one microbe that kills other microbes or slows their growth. If oxygen were used up, bacteria would fail everywhere on the plate."
+ },
+ {
+  "id": "bio-12-08-q012",
+  "section": "bio-12-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a sewage treatment plant the air pumps of the aeration tank stop working for several days, while sewage keeps flowing through. What change is expected in the water leaving the tank?",
+  "options": [
+   "Its BOD rises, because aerobic microbes break down less organic matter",
+   "Its BOD falls, because fewer microbes use oxygen",
+   "Its BOD is unchanged, because primary treatment removes all organic matter",
+   "Its BOD falls, because methane escapes from the tank"
+  ],
+  "answer": 0,
+  "solution": "The flocs of aerobic bacteria and fungi need oxygen to use up the organic matter. Without air they work poorly, so more organic matter stays in the water, and that is what a high BOD means. Primary treatment removes only what can be filtered or can settle."
+ },
+ {
+  "id": "bio-12-08-q013",
+  "section": "bio-12-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In sewage treatment most of the activated sludge goes to the anaerobic digester, but a small part is pumped back into the aeration tank. Why?",
+  "options": [
+   "It supplies active microbes for the new sewage",
+   "It raises the BOD, which is needed for release into a river",
+   "It supplies oxygen to the aeration tank",
+   "It makes sand and pebbles settle"
+  ],
+  "answer": 0,
+  "solution": "Activated sludge consists of settled flocs, which are masses of living microbes. A part of it acts as an inoculum and starts the breakdown of the new sewage at once, just as a spoon of curd starts new curd. Sand and pebbles are already removed in the primary treatment."
+ },
+ {
+  "id": "bio-12-08-q014",
+  "section": "bio-12-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why does fresh cattle dung work well for starting the production of biogas from plant waste?",
+  "options": [
+   "It contains methanogens that live in the rumen of cattle",
+   "It contains yeast that turns cellulose into ethanol",
+   "It contains cellulose-digesting enzymes made by the cow's own cells",
+   "It contains algae that supply oxygen"
+  ],
+  "answer": 0,
+  "solution": "Methanogens such as Methanobacterium live without oxygen in the rumen of cattle and help in the breakdown of cellulose. They pass out with the dung, which also still holds cellulose for them to use. The cow, like us, cannot make enzymes that digest cellulose, and oxygen would harm the methanogens."
+ },
+ {
+  "id": "bio-12-08-q015",
+  "section": "bio-12-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A biogas plant is fed with dung slurry. Besides the gas, what useful product does it give, and why is it useful?",
+  "options": [
+   "Spent slurry, a fertiliser, because minerals stay behind when the gas forms",
+   "Spent slurry, a fuel, because most of the methane stays dissolved in it",
+   "Clean drinking water, because methanogens kill all other microbes",
+   "Pure oxygen, because methanogens split water"
+  ],
+  "answer": 0,
+  "solution": "The gas carries away mainly carbon, hydrogen and oxygen as $\\ce{CH4}$ and $\\ce{CO2}$. Nitrogen, phosphorus and other minerals of the dung mostly remain in the slurry, so it can go to the fields. So the plant gives both fuel and manure, while burning dry dung gives only fuel and ash."
+ },
+ {
+  "id": "bio-12-08-q016",
+  "section": "bio-12-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each organism (P to S) with the target against which it is used (i to iv).\nP. Ladybird beetle\nQ. Dragonfly\nR. Trichoderma\nS. Bacillus thuringiensis\n(i) Mosquitoes\n(ii) Butterfly caterpillars\n(iii) Aphids\n(iv) Microbes that cause disease in plant roots",
+  "options": [
+   "P-(iii), Q-(i), R-(iv), S-(ii)",
+   "P-(i), Q-(iii), R-(iv), S-(ii)",
+   "P-(iii), Q-(i), R-(ii), S-(iv)",
+   "P-(iv), Q-(i), R-(iii), S-(ii)"
+  ],
+  "answer": 0,
+  "solution": "Ladybirds eat aphids and dragonflies eat mosquitoes. Trichoderma is a free-living fungus common around roots, and it acts against several plant pathogens. Spores of Bacillus thuringiensis are sprayed on leaves and release a toxin in the gut of the caterpillars that eat them."
+ },
+ {
+  "id": "bio-12-08-q017",
+  "section": "bio-12-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An organic farmer wants to keep insect pests at a low level but not to wipe them out completely. What is the biological reason?",
+  "options": [
+   "Without pests, the useful insects that eat them would die out",
+   "Without pests, the crop plants could not form fruits",
+   "Pests supply the soil with nitrogen from the air",
+   "Pests that are left become harmless to the crop"
+  ],
+  "answer": 0,
+  "solution": "Predatory and parasitic insects need the pests as food or hosts. If the pests disappear, these helpers disappear too, and the next pest to arrive meets no enemies. So the farmer aims at a balance. Pollination is done by other insects, and nitrogen is fixed by certain bacteria."
+ },
+ {
+  "id": "bio-12-08-q018",
+  "section": "bio-12-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A rice farmer lets the cyanobacterium Anabaena grow in his flooded field and uses less urea than before. Which two abilities of Anabaena make it useful here?",
+  "options": [
+   "It fixes nitrogen from the air, and it makes its own food by photosynthesis",
+   "It fixes nitrogen from the air, and it takes sugar from nodules on rice roots",
+   "It dissolves phosphate rock, and it lives inside the root cells of rice",
+   "It kills insect pests, and it makes its own food by photosynthesis"
+  ],
+  "answer": 0,
+  "solution": "Cyanobacteria are autotrophs, so they grow in the flooded field with light, and many of them fix atmospheric nitrogen. Their dead cells also add organic matter to the soil. Rice has no root nodules; these are formed by Rhizobium in legumes. Phosphorus is supplied to plants by mycorrhizal fungi."
  }
 ]

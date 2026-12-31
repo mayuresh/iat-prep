@@ -208,5 +208,260 @@
   ],
   "answer": 0,
   "solution": "DNA polymerase adds nucleotides only in the $5'$ to $3'$ direction. One new strand therefore grows continuously, but the other is made in pieces, which ligase normally joins. Without ligase the pieces stay separate. Separating the strands is not the job of ligase."
+ },
+ {
+  "id": "bio-12-05-q015",
+  "section": "bio-12-05.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A double-stranded DNA molecule is $3.4\\ \\mu\\text{m}$ long, and $20\\%$ of its bases are adenine. The distance between neighbouring base pairs is 0.34 nm. How many hydrogen bonds hold the two strands together?",
+  "options": [
+   "26,000",
+   "24,000",
+   "25,000",
+   "13,000"
+  ],
+  "answer": 0,
+  "solution": "The number of base pairs is $\\dfrac{3.4\\times10^{-6}}{0.34\\times10^{-9}}=10^4$, that is 20,000 bases. Adenine makes up 4000 of them, so there are 4000 A-T pairs and 6000 G-C pairs. A-T has 2 hydrogen bonds and G-C has 3: $4000\\times2+6000\\times3=26000$."
+ },
+ {
+  "id": "bio-12-05-q016",
+  "section": "bio-12-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Bacteriophages are grown with both radioactive phosphorus $\\ce{^{32}P}$ and radioactive sulphur $\\ce{^{35}S}$. They infect ordinary E. coli for a few minutes. The mixture is then shaken in a blender and spun in a centrifuge, so that the bacteria settle. Where is most of each label found?",
+  "options": [
+   "$\\ce{^{32}P}$ in the settled bacteria, $\\ce{^{35}S}$ in the liquid above",
+   "$\\ce{^{35}S}$ in the settled bacteria, $\\ce{^{32}P}$ in the liquid above",
+   "Both labels in the settled bacteria",
+   "Both labels in the liquid above"
+  ],
+  "answer": 0,
+  "solution": "DNA contains phosphorus but no sulphur, and the phage's protein contains sulphur but almost no phosphorus. The phage injects its DNA into the cell, so the phosphorus label settles with the bacteria. The protein coats stay outside, are shaken off and remain in the liquid."
+ },
+ {
+  "id": "bio-12-05-q017",
+  "section": "bio-12-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Proteins are stable and very varied, yet they cannot serve as genetic material. Which requirement do they fail to meet?",
+  "options": [
+   "They cannot direct the making of their own copies",
+   "They cannot differ between two organisms",
+   "They cannot be stored inside a cell",
+   "They cannot influence the characters of an organism"
+  ],
+  "answer": 0,
+  "solution": "A genetic material must be able to replicate. In DNA and RNA each base pairs with a partner, so a strand is a template for a new one. Amino acids have no such pairing. Proteins do differ between organisms, they do stay in cells, and they do produce characters."
+ },
+ {
+  "id": "bio-12-05-q018",
+  "section": "bio-12-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why is RNA, rather than DNA or protein, thought to have been the basis of the first living systems?",
+  "options": [
+   "RNA can both store information and speed up reactions",
+   "RNA is chemically more stable than DNA",
+   "RNA can be made of twenty kinds of units, like protein",
+   "RNA is always double-stranded and can be repaired"
+  ],
+  "answer": 0,
+  "solution": "An early system needed information that could be copied and also catalysts. RNA can do both jobs, since some RNAs act as enzymes (ribozymes). DNA stores information but needs enzymes, and proteins cannot be copied directly. RNA is in fact less stable than DNA and is usually single-stranded."
+ },
+ {
+  "id": "bio-12-05-q019",
+  "section": "bio-12-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Ribosomes are treated so that nearly all their protein is removed, and the large RNA of the large subunit remains. This preparation can still join amino acids by peptide bonds. Which idea does this support?",
+  "options": [
+   "RNA could have been an enzyme before proteins",
+   "Proteins were the first genetic material",
+   "DNA is needed directly for making peptide bonds",
+   "Ribosomes store the genetic information of the cell"
+  ],
+  "answer": 0,
+  "solution": "If the RNA alone forms peptide bonds, it is the catalyst: a ribozyme. So RNA enzymes could have made the first proteins, which fits the idea of an RNA world. No DNA is present in the preparation, and the information for proteins comes from mRNA."
+ },
+ {
+  "id": "bio-12-05-q020",
+  "section": "bio-12-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the course of evolution DNA took over the storage of genetic information from RNA. Which two features made DNA better for this job?",
+  "options": [
+   "No $\\ce{OH}$ group at the $2'$ position, and a second strand that allows repair",
+   "An $\\ce{OH}$ group at the $2'$ position, and a second strand that allows repair",
+   "Uracil instead of thymine, and a single strand that is easily read",
+   "Power to catalyse reactions, and a faster rate of mutation"
+  ],
+  "answer": 0,
+  "solution": "The $2'$-$\\ce{OH}$ group of RNA is reactive and makes RNA easy to break. DNA lacks it. DNA is also double-stranded, so damage in one strand can be corrected by using the other as a guide. A catalyst must be reactive, which is a drawback in a store of information, and fast mutation is one too."
+ },
+ {
+  "id": "bio-12-05-q021",
+  "section": "bio-12-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A circular bacterial chromosome has $4.8\\times10^6$ base pairs and one origin of replication. Two replication forks start there and move in opposite directions, each at 1000 base pairs per second. How long does one round of replication take?",
+  "options": [
+   "40 minutes",
+   "80 minutes",
+   "20 minutes",
+   "160 minutes"
+  ],
+  "answer": 0,
+  "solution": "Each fork has to copy only half of the circle: $2.4\\times10^6$ base pairs. At 1000 per second this takes 2400 s, or 40 minutes. The answer 80 minutes would be right for a single fork."
+ },
+ {
+  "id": "bio-12-05-q022",
+  "section": "bio-12-05.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Imagine a form of life whose nucleic acid has only two kinds of bases. Its proteins are made of 20 kinds of amino acids, and at least one codon must mean stop. All codons have the same length. What is the smallest possible number of bases in a codon?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "10"
+  ],
+  "answer": 0,
+  "solution": "With 2 bases, codons of length $n$ give $2^n$ different words, and at least 21 are needed. $2^4=16$ is too few and $2^5=32$ is enough. By the same reasoning Gamow found that four bases need a triplet code: $4^2=16$ is too few, $4^3=64$ is enough."
+ },
+ {
+  "id": "bio-12-05-q023",
+  "section": "bio-12-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A mature mRNA has 90 nucleotides before the start codon and 160 after the stop codon. The polypeptide made on it has 200 amino acids, counting the first methionine. How many nucleotides does this mRNA have?",
+  "options": [
+   "853",
+   "850",
+   "603",
+   "856"
+  ],
+  "answer": 0,
+  "solution": "200 amino acids need 200 codons, including AUG: 600 nucleotides. The stop codon adds 3, although it codes for no amino acid. The untranslated regions add $90+160=250$. The total is 853. The value 850 forgets the stop codon, and 856 counts the start codon twice."
+ },
+ {
+  "id": "bio-12-05-q024",
+  "section": "bio-12-05.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In a cell-free system a tRNA that has the anticodon for cysteine and carries cysteine is treated chemically, so that the cysteine on it becomes alanine. It is then used in translation. What will the polypeptide have at the places where the mRNA has a codon for cysteine?",
+  "options": [
+   "Alanine",
+   "Cysteine",
+   "No amino acid, because translation stops there",
+   "Either amino acid, depending on the ribosome"
+  ],
+  "answer": 0,
+  "solution": "On the ribosome, only the anticodon is matched with the codon. The amino acid itself is not checked, so whatever the tRNA carries is built in: alanine. That is why the charging of each tRNA with its right amino acid is so important for correct translation."
+ },
+ {
+  "id": "bio-12-05-q025",
+  "section": "bio-12-05.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "E. coli without glucose is given a small amount of lactose. The lac operon is switched on, and some time later it is switched off again. Why does it switch off?",
+  "options": [
+   "The lactose is used up, so the repressor binds again",
+   "The i gene starts to work only after lactose has been used",
+   "The galactose formed is a stronger inducer than lactose",
+   "Beta-galactosidase destroys the z, y and a genes"
+  ],
+  "answer": 0,
+  "solution": "The enzyme breaks lactose into glucose and galactose, so the inducer disappears. The repressor is then no longer inactivated and binds the operator again. The i gene works all the time. Galactose and glucose cannot act as inducers."
+ },
+ {
+  "id": "bio-12-05-q026",
+  "section": "bio-12-05.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A mutant of E. coli makes no permease at all, but its i and z genes are normal. It is grown with lactose as the only sugar. What is expected?",
+  "options": [
+   "Lactose stays outside, and the operon is not induced",
+   "Lactose enters, but it cannot be broken down",
+   "The operon stays switched on all the time",
+   "The repressor is no longer made"
+  ],
+  "answer": 0,
+  "solution": "Permease, the product of the y gene, lets lactose into the cell. In a normal cell a few molecules of it are always present, and the first lactose that enters starts induction. Without permease the inducer does not reach the repressor, so the operon stays off. Lack of the z product would give the second result."
+ },
+ {
+  "id": "bio-12-05-q027",
+  "section": "bio-12-05.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In genome sequencing, long DNA is broken at random into overlapping pieces, and a computer puts their sequences in order. Three pieces of one strand, all read $5'$ to $3'$, are\nTACCGA, CGATGG and GATTAC.\nEach overlaps the next by three bases. What is the full sequence?",
+  "options": [
+   "GATTACCGATGG",
+   "TACCGATGGATTAC",
+   "CGATGGATTACCGA",
+   "GATTACTACCGACGATGG"
+  ],
+  "answer": 0,
+  "solution": "Look for the end of one piece that equals the start of another: GATTAC ends in TAC, with which TACCGA begins; TACCGA ends in CGA, with which CGATGG begins. Joining them and writing each overlap once gives GATTACCGATGG. In the second and third choices one join overlaps by a single base, the last G of CGATGG with the first G of GATTAC. The last choice writes the overlaps twice."
+ },
+ {
+  "id": "bio-12-05-q028",
+  "section": "bio-12-05.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "To find human genes, a group sequences only the DNA copies of RNA taken from liver cells (expressed sequence tags). Which part of the genome will this approach miss, though sequencing the whole genome would show it?",
+  "options": [
+   "Genes that are not active in the liver",
+   "Genes that are active in both liver and brain",
+   "Exons of the genes for liver enzymes",
+   "Genes that liver cells share with bacteria"
+  ],
+  "answer": 0,
+  "solution": "Expressed sequence tags show only genes that are being transcribed in the cells used. Genes switched off in the liver, as well as most non-coding DNA, give no RNA there and are missed. The other approach sequences everything first and assigns functions later (sequence annotation)."
+ },
+ {
+  "id": "bio-12-05-q029",
+  "section": "bio-12-05.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A genome of $3\\times10^9$ base pairs is printed as one letter per base pair. Each page holds 2000 letters and each book has 500 pages. How many books are needed?",
+  "options": [
+   "3000",
+   "1500",
+   "300",
+   "6000"
+  ],
+  "answer": 0,
+  "solution": "One book holds $2000\\times500=10^6$ letters, so $\\dfrac{3\\times10^9}{10^6}=3000$ books are needed. Such amounts of data are why the Human Genome Project depended on computers and led to the growth of bioinformatics."
+ },
+ {
+  "id": "bio-12-05-q030",
+  "section": "bio-12-05.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At one place on a chromosome a sequence of 20 base pairs is repeated in tandem. A person has 6 repeats on one chromosome and 11 on its partner. A restriction enzyme cuts outside the repeats and leaves 100 base pairs in all on the two sides. What bands does the VNTR probe show for this person?",
+  "options": [
+   "220 and 320 base pairs",
+   "120 and 220 base pairs",
+   "440 base pairs only",
+   "220 base pairs only"
+  ],
+  "answer": 0,
+  "solution": "Each chromosome gives one fragment: $6\\times20+100=220$ and $11\\times20+100=320$ base pairs. The number of repeats decides the length, so people with different numbers of repeats show different bands. The two chromosomes are separate molecules, so their lengths are not added."
+ },
+ {
+  "id": "bio-12-05-q031",
+  "section": "bio-12-05.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why does DNA fingerprinting use repeated sequences that code for no protein, rather than the coding sequence of an essential enzyme?",
+  "options": [
+   "The repeats differ much more from person to person",
+   "The repeats are identical in all people",
+   "Coding sequences are absent from blood and hair cells",
+   "Coding sequences cannot be cut by restriction enzymes"
+  ],
+  "answer": 0,
+  "solution": "A mutation in an essential gene often harms its owner and is lost, so such genes are nearly the same in everyone. Mutations in non-coding DNA usually do no harm, so they collect over the generations. High polymorphism is what makes a sequence useful for telling people apart. Every cell with a nucleus has the full set of genes."
  }
 ]

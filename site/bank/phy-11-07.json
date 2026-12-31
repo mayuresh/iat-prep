@@ -103,5 +103,305 @@
   ],
   "answer": 0,
   "solution": "The starting kinetic energy is $\\dfrac14$ of the escape energy: $\\dfrac{GMm}{4R}$. At the top, $-\\dfrac{GMm}{R+h}=-\\dfrac{GMm}R+\\dfrac{GMm}{4R}=-\\dfrac{3GMm}{4R}$. So $R+h=\\dfrac{4R}3$ and $h=\\dfrac R3$."
+ },
+ {
+  "id": "phy-11-07-q008",
+  "section": "phy-11-07.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The distance of a planet from the Sun is $2r$ when it is nearest and $3r$ when it is farthest. Its speed at the nearest point is $45\\ \\text{km s}^{-1}$. What is its speed at the farthest point?",
+  "options": [
+   "$30\\ \\text{km s}^{-1}$",
+   "$67.5\\ \\text{km s}^{-1}$",
+   "$20\\ \\text{km s}^{-1}$",
+   "$45\\ \\text{km s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The line from the Sun to the planet sweeps out equal areas in equal times. At the nearest and farthest points the velocity is at right angles to this line, so $r_1v_1=r_2v_2$. $v=\\dfrac{2r\\times45}{3r}=30\\ \\text{km s}^{-1}$."
+ },
+ {
+  "id": "phy-11-07-q009",
+  "section": "phy-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Kepler's law of areas follows from the conservation of a quantity for the planet. Which quantity is it, and why is it conserved?",
+  "options": [
+   "Angular momentum about the Sun, because the Sun's pull on the planet acts along the line joining them",
+   "Linear momentum, because no external force acts on the planet",
+   "Kinetic energy, because the Sun's pull is always at right angles to the planet's velocity",
+   "Angular momentum about the Sun, because the Sun's pull on the planet has a constant size"
+  ],
+  "answer": 0,
+  "solution": "The gravitational force points along the line to the Sun, so its torque about the Sun is zero and the angular momentum $\\vec L$ is constant. The area swept per unit time is $\\dfrac{L}{2m}$, so it is constant too. On an ellipse the planet's momentum and its kinetic energy do change, and so does the size of the force."
+ },
+ {
+  "id": "phy-11-07-q010",
+  "section": "phy-11-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two particles of masses $m$ and $4m$ are fixed at a distance $d$ from each other. At what distance from the mass $m$, on the line between them, is the net gravitational force on a third particle zero?",
+  "options": [
+   "$\\dfrac d3$",
+   "$\\dfrac{2d}3$",
+   "$\\dfrac d5$",
+   "$\\dfrac d2$"
+  ],
+  "answer": 0,
+  "solution": "The two pulls are opposite and must be equal: $\\dfrac{Gm}{x^2}=\\dfrac{4Gm}{(d-x)^2}$. Taking square roots, $d-x=2x$, so $x=\\dfrac d3$. The point is closer to the lighter mass."
+ },
+ {
+  "id": "phy-11-07-q011",
+  "section": "phy-11-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A thin uniform spherical shell has mass $M$ and radius $R$. A particle of mass $M$ is fixed at its centre. What is the gravitational force on a particle of mass $m$ placed inside, at distance $\\dfrac R2$ from the centre?",
+  "options": [
+   "$\\dfrac{4GMm}{R^2}$",
+   "$\\dfrac{8GMm}{R^2}$",
+   "$\\dfrac{GMm}{4R^2}$",
+   "Zero"
+  ],
+  "answer": 0,
+  "solution": "A uniform shell exerts no force on a particle inside it. Only the central mass acts: $\\dfrac{GMm}{(R/2)^2}=\\dfrac{4GMm}{R^2}$. Counting the shell as well would give the wrong value $\\dfrac{8GMm}{R^2}$, which treats the shell as if the point were outside it."
+ },
+ {
+  "id": "phy-11-07-q012",
+  "section": "phy-11-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three particles, each of mass $m$, are at the corners of an equilateral triangle of side $a$. What is the magnitude of the gravitational force on one of them due to the other two?",
+  "options": [
+   "$\\dfrac{\\sqrt3Gm^2}{a^2}$",
+   "$\\dfrac{2Gm^2}{a^2}$",
+   "$\\dfrac{Gm^2}{a^2}$",
+   "$\\dfrac{\\sqrt2Gm^2}{a^2}$"
+  ],
+  "answer": 0,
+  "solution": "Each of the other two pulls with $F=\\dfrac{Gm^2}{a^2}$, and the angle between these pulls is $60^\\circ$. The resultant is $2F\\cos30^\\circ=\\sqrt3F$, pointing to the middle of the opposite side."
+ },
+ {
+  "id": "phy-11-07-q013",
+  "section": "phy-11-07.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In an experiment to measure $G$, a large lead ball of mass $100\\ \\text{kg}$ is placed with its centre $0.20\\ \\text{m}$ from the centre of a small ball of mass $0.50\\ \\text{kg}$. What is the gravitational force between them? ($G=6.67\\times10^{-11}\\ \\text{N m}^2\\,\\text{kg}^{-2}$.)",
+  "options": [
+   "$8.3\\times10^{-8}\\ \\text{N}$",
+   "$1.7\\times10^{-8}\\ \\text{N}$",
+   "$3.3\\times10^{-9}\\ \\text{N}$",
+   "$8.3\\times10^{-6}\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "$F=\\dfrac{GMm}{d^2}=\\dfrac{6.67\\times10^{-11}\\times100\\times0.50}{0.20^2}=8.3\\times10^{-8}\\ \\text{N}$. The force is tiny, which is why a very sensitive method, the twist of a thin wire, is needed to measure $G$."
+ },
+ {
+  "id": "phy-11-07-q014",
+  "section": "phy-11-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In Cavendish's experiment, two large spheres attract two small spheres fixed at the ends of a light bar that hangs from a thin wire. The bar settles at a small angle of twist $\\theta$. If the masses of all four spheres are doubled and nothing else is changed, what will the angle of twist be? (Treat the distance between each large and small sphere as unchanged.)",
+  "options": [
+   "$4\\theta$",
+   "$2\\theta$",
+   "$\\theta$",
+   "$\\dfrac\\theta4$"
+  ],
+  "answer": 0,
+  "solution": "In equilibrium the restoring torque of the wire, proportional to $\\theta$, balances the gravitational torque $\\dfrac{GMm}{d^2}L$, where $L$ is the length of the bar. Doubling both $M$ and $m$ makes the gravitational torque 4 times as large, and so the twist."
+ },
+ {
+  "id": "phy-11-07-q015",
+  "section": "phy-11-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A student obtains $G=6.67\\times10^{-11}$ in SI units. In terms of base units, what is the unit of this number?",
+  "options": [
+   "$\\text{m}^3\\,\\text{kg}^{-1}\\,\\text{s}^{-2}$",
+   "$\\text{m}^2\\,\\text{kg}^{-1}\\,\\text{s}^{-2}$",
+   "$\\text{m}^3\\,\\text{kg}^{-2}\\,\\text{s}^{-2}$",
+   "$\\text{m}\\,\\text{s}^{-2}$"
+  ],
+  "answer": 0,
+  "solution": "From $F=\\dfrac{Gm_1m_2}{r^2}$, the unit of $G$ is $\\text{N m}^2\\,\\text{kg}^{-2}$. Put $1\\ \\text{N}=1\\ \\text{kg m s}^{-2}$ to get $\\text{m}^3\\,\\text{kg}^{-1}\\,\\text{s}^{-2}$. The unit $\\text{m s}^{-2}$ belongs to $g$, which is a different quantity."
+ },
+ {
+  "id": "phy-11-07-q016",
+  "section": "phy-11-07.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A planet has 8 times the mass of Earth and twice its radius. What is the acceleration due to gravity on its surface, if $g$ is the value on Earth?",
+  "options": [
+   "$2g$",
+   "$4g$",
+   "$g$",
+   "$32g$"
+  ],
+  "answer": 0,
+  "solution": "$g=\\dfrac{GM}{R^2}$, so the new value is $\\dfrac{8}{2^2}g=2g$."
+ },
+ {
+  "id": "phy-11-07-q017",
+  "section": "phy-11-07.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The radius of Earth is $6.4\\times10^6\\ \\text{m}$, $g=9.8\\ \\text{m s}^{-2}$ at its surface and $G=6.67\\times10^{-11}\\ \\text{N m}^2\\,\\text{kg}^{-2}$. What mass of Earth do these values give?",
+  "options": [
+   "$6.0\\times10^{24}\\ \\text{kg}$",
+   "$9.4\\times10^{17}\\ \\text{kg}$",
+   "$3.9\\times10^{31}\\ \\text{kg}$",
+   "$6.0\\times10^{21}\\ \\text{kg}$"
+  ],
+  "answer": 0,
+  "solution": "$g=\\dfrac{GM}{R^2}$, so $M=\\dfrac{gR^2}{G}=\\dfrac{9.8\\times(6.4\\times10^6)^2}{6.67\\times10^{-11}}=6.0\\times10^{24}\\ \\text{kg}$. This is why the measurement of $G$ is often called weighing the Earth."
+ },
+ {
+  "id": "phy-11-07-q018",
+  "section": "phy-11-07.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two uniform planets are made of the same material. The radius of the second is 3 times the radius of the first. What is the ratio of the acceleration due to gravity at the surface of the second to that of the first?",
+  "options": [
+   "3",
+   "9",
+   "$\\dfrac19$",
+   "27"
+  ],
+  "answer": 0,
+  "solution": "For equal density, $M=\\dfrac43\\pi R^3\\rho$, so $g=\\dfrac{GM}{R^2}=\\dfrac43\\pi G\\rho R$, which is proportional to $R$. The ratio is 3. Although $R^2$ is in the denominator, the mass grows as $R^3$."
+ },
+ {
+  "id": "phy-11-07-q019",
+  "section": "phy-11-07.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "By about what percentage is the acceleration due to gravity at a height of $32\\ \\text{km}$ smaller than at the surface of Earth? (Radius of Earth $=6400\\ \\text{km}$.)",
+  "options": [
+   "$1.0\\ \\%$",
+   "$0.5\\ \\%$",
+   "$2.0\\ \\%$",
+   "$0.1\\ \\%$"
+  ],
+  "answer": 0,
+  "solution": "For $h\\ll R$, $g(h)\\approx g\\left(1-\\dfrac{2h}R\\right)$. The decrease is $\\dfrac{2\\times32}{6400}=0.01$, about $1.0\\%$. At a depth of $32\\ \\text{km}$ the decrease would be half as much, $0.5\\%$."
+ },
+ {
+  "id": "phy-11-07-q020",
+  "section": "phy-11-07.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A body weighs $800\\ \\text{N}$ at the surface of Earth. What would it weigh at the bottom of a shaft whose depth is one quarter of the radius of Earth? (Treat Earth as a sphere of uniform density.)",
+  "options": [
+   "$600\\ \\text{N}$",
+   "$200\\ \\text{N}$",
+   "$450\\ \\text{N}$",
+   "$512\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "Only the sphere of radius $r$ below the body pulls it, and its mass is proportional to $r^3$. So $g\\propto\\dfrac{r^3}{r^2}=r$. At $r=\\dfrac34R$ the weight is $\\dfrac34\\times800=600\\ \\text{N}$."
+ },
+ {
+  "id": "phy-11-07-q021",
+  "section": "phy-11-07.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the least energy needed to raise a body of mass $m$ from the surface of Earth to a height equal to the radius $R$ of Earth? ($g$ is the acceleration due to gravity at the surface.)",
+  "options": [
+   "$\\dfrac{mgR}2$",
+   "$mgR$",
+   "$\\dfrac{mgR}4$",
+   "$2mgR$"
+  ],
+  "answer": 0,
+  "solution": "The change in potential energy is $-\\dfrac{GMm}{2R}+\\dfrac{GMm}{R}=\\dfrac{GMm}{2R}=\\dfrac{mgR}2$, using $GM=gR^2$. The formula $mgh$ is not valid here, because the force becomes weaker as the body rises."
+ },
+ {
+  "id": "phy-11-07-q022",
+  "section": "phy-11-07.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three particles, each of mass $m$, are at the corners of an equilateral triangle of side $a$. How much work must an external agent do to move them very far from each other?",
+  "options": [
+   "$\\dfrac{3Gm^2}{a}$",
+   "$\\dfrac{6Gm^2}{a}$",
+   "$\\dfrac{2Gm^2}{a}$",
+   "$-\\dfrac{3Gm^2}{a}$"
+  ],
+  "answer": 0,
+  "solution": "There are three pairs, each with potential energy $-\\dfrac{Gm^2}a$, so the system has $-\\dfrac{3Gm^2}a$. Very far apart it is zero. The work needed is the increase, $+\\dfrac{3Gm^2}a$. Each pair must be counted only once."
+ },
+ {
+  "id": "phy-11-07-q023",
+  "section": "phy-11-07.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A planet has the same acceleration due to gravity at its surface as Earth, but twice the radius. The escape speed from Earth is $11.2\\ \\text{km s}^{-1}$. What is the escape speed from the planet?",
+  "options": [
+   "$15.8\\ \\text{km s}^{-1}$",
+   "$22.4\\ \\text{km s}^{-1}$",
+   "$11.2\\ \\text{km s}^{-1}$",
+   "$7.9\\ \\text{km s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$v_e=\\sqrt{\\dfrac{2GM}R}=\\sqrt{2gR}$. With the same $g$ and twice the radius, $v_e=\\sqrt2\\times11.2=15.8\\ \\text{km s}^{-1}$."
+ },
+ {
+  "id": "phy-11-07-q024",
+  "section": "phy-11-07.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A satellite moves in a circular orbit at a height $3R$ above the surface of a planet of radius $R$. A second satellite moves in a circular orbit just above the surface. What is the ratio of the speed of the first to the speed of the second?",
+  "options": [
+   "$\\dfrac12$",
+   "$\\dfrac1{\\sqrt3}$",
+   "$\\dfrac14$",
+   "$2$"
+  ],
+  "answer": 0,
+  "solution": "Gravity supplies the centripetal force: $\\dfrac{GMm}{r^2}=\\dfrac{mv^2}r$, so $v=\\sqrt{\\dfrac{GM}r}$. The distance from the centre is $R+3R=4R$, so the ratio is $\\sqrt{\\dfrac14}=\\dfrac12$. Using the height $3R$ in place of $r$ gives the wrong answer $\\dfrac1{\\sqrt3}$."
+ },
+ {
+  "id": "phy-11-07-q025",
+  "section": "phy-11-07.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A small moon moves round a planet in a circle of radius $1.0\\times10^7\\ \\text{m}$ with a period of $1.0\\times10^4\\ \\text{s}$. What is the mass of the planet? ($G=6.67\\times10^{-11}\\ \\text{N m}^2\\,\\text{kg}^{-2}$.)",
+  "options": [
+   "$5.9\\times10^{24}\\ \\text{kg}$",
+   "$1.5\\times10^{23}\\ \\text{kg}$",
+   "$5.9\\times10^{17}\\ \\text{kg}$",
+   "$9.4\\times10^{23}\\ \\text{kg}$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{GMm}{r^2}=m\\left(\\dfrac{2\\pi}T\\right)^2r$ gives $M=\\dfrac{4\\pi^2r^3}{GT^2}=\\dfrac{39.5\\times10^{21}}{6.67\\times10^{-11}\\times10^8}=5.9\\times10^{24}\\ \\text{kg}$. The mass of the moon cancels, so it cannot be found in this way."
+ },
+ {
+  "id": "phy-11-07-q026",
+  "section": "phy-11-07.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A satellite in a circular orbit has kinetic energy $4\\times10^9\\ \\text{J}$. What are its potential energy and its total energy? (The potential energy is zero at infinity.)",
+  "options": [
+   "$-8\\times10^9\\ \\text{J}$ and $-4\\times10^9\\ \\text{J}$",
+   "$-4\\times10^9\\ \\text{J}$ and $0$",
+   "$8\\times10^9\\ \\text{J}$ and $12\\times10^9\\ \\text{J}$",
+   "$-2\\times10^9\\ \\text{J}$ and $2\\times10^9\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "$K=\\dfrac{GMm}{2r}$ and $U=-\\dfrac{GMm}r=-2K=-8\\times10^9\\ \\text{J}$. The total is $K+U=-K=-4\\times10^9\\ \\text{J}$. It is negative because the satellite is bound to Earth."
+ },
+ {
+  "id": "phy-11-07-q027",
+  "section": "phy-11-07.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Thin air slowly removes energy from a satellite in a nearly circular low orbit, and the satellite moves gradually to smaller orbits. How do its speed and its potential energy change?",
+  "options": [
+   "The speed increases and the potential energy decreases",
+   "The speed decreases and the potential energy decreases",
+   "The speed decreases and the potential energy increases",
+   "The speed increases and the potential energy increases"
+  ],
+  "answer": 0,
+  "solution": "The total energy $-\\dfrac{GMm}{2r}$ falls, so $r$ becomes smaller. Then $K=\\dfrac{GMm}{2r}$ increases, and the satellite moves faster. The potential energy $-\\dfrac{GMm}r$ falls by twice the rise in kinetic energy. The difference is the energy lost to the air."
  }
 ]

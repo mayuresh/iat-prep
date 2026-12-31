@@ -193,5 +193,185 @@
   ],
   "answer": 0,
   "solution": "In a pair of metals in contact, the one with the lower potential is the anode and corrodes. Zinc is lower than iron, so zinc is used up and iron is saved. Iron is lower than tin, so iron is the anode and rusts."
+ },
+ {
+  "id": "chem-12-02-q014",
+  "section": "chem-12-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A Daniell cell (zinc and copper, emf 1.10 V) and a zinc–silver cell (emf 1.56 V) are joined with their positive poles together and their negative poles together. What happens inside the Daniell cell?",
+  "options": [
+   "Copper dissolves and zinc is deposited",
+   "Zinc dissolves and copper is deposited",
+   "Nothing, because the two cells oppose each other",
+   "Zinc and copper both dissolve"
+  ],
+  "answer": 0,
+  "solution": "The two emfs oppose each other and the larger one wins: 1.56 V is more than 1.10 V. Current is pushed through the Daniell cell in the reverse direction, so its reaction runs backwards. It now works as an electrolytic cell. The reaction would stop only if the opposing voltage were exactly 1.10 V."
+ },
+ {
+  "id": "chem-12-02-q015",
+  "section": "chem-12-02.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which statement is true both for a galvanic cell and for an electrolytic cell?",
+  "options": [
+   "Oxidation takes place at the anode",
+   "The anode is the negative electrode",
+   "The cell reaction is spontaneous",
+   "Electrical energy is taken in from outside"
+  ],
+  "answer": 0,
+  "solution": "Anode always means the electrode where oxidation takes place. Its sign is different: negative in a galvanic cell, positive in an electrolytic cell. A galvanic cell uses a spontaneous reaction to give electrical energy, and an electrolytic cell uses electrical energy to drive a reaction that is not spontaneous."
+ },
+ {
+  "id": "chem-12-02-q016",
+  "section": "chem-12-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A variable voltage is connected so that it opposes a Daniell cell of emf 1.1 V. It is raised slowly from 0 to 1.5 V. What happens to the current in the circuit?",
+  "options": [
+   "It falls to zero at 1.1 V and then flows in the opposite direction",
+   "It falls to zero at 1.1 V and then stays at zero",
+   "It rises steadily and does not change direction",
+   "It stays constant up to 1.1 V and then stops"
+  ],
+  "answer": 0,
+  "solution": "The current depends on the difference between the emf of the cell and the opposing voltage. The difference shrinks to zero at 1.1 V. Above 1.1 V the outside source is the stronger one, so the current and the cell reaction are reversed."
+ },
+ {
+  "id": "chem-12-02-q017",
+  "section": "chem-12-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which metal M deposits copper from a 1 M $\\ce{CuSO4}$ solution but does NOT give hydrogen with 1 M HCl? ($E^\\circ$ of $\\ce{Cu^2+/Cu}$ is +0.34 V)",
+  "options": [
+   "M with $E^\\circ(\\ce{M^2+/M})=+0.20$ V",
+   "M with $E^\\circ(\\ce{M^2+/M})=-0.25$ V",
+   "M with $E^\\circ(\\ce{M^2+/M})=+0.80$ V",
+   "M with $E^\\circ(\\ce{M^2+/M})=-0.76$ V"
+  ],
+  "answer": 0,
+  "solution": "To reduce $\\ce{Cu^2+}$, the metal needs a potential below +0.34 V. To be safe in 1 M acid, it needs a potential above that of $\\ce{H+/H2}$, which is 0 V. Only +0.20 V lies between them."
+ },
+ {
+  "id": "chem-12-02-q018",
+  "section": "chem-12-02.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the standard emf of the cell $\\ce{Ni}|\\ce{Ni^2+}(1\\ \\text{M})||\\ce{Ag+}(1\\ \\text{M})|\\ce{Ag}$? ($E^\\circ$: $\\ce{Ni^2+/Ni}$ −0.25 V, $\\ce{Ag+/Ag}$ +0.80 V)",
+  "options": [
+   "1.05 V",
+   "1.85 V",
+   "0.55 V",
+   "−1.05 V"
+  ],
+  "answer": 0,
+  "solution": "$E^\\circ_{cell}=E^\\circ_{right}-E^\\circ_{left}=0.80-(-0.25)=1.05$ V. The cell reaction $\\ce{Ni + 2Ag+ -> Ni^2+ + 2Ag}$ uses two $\\ce{Ag+}$ ions, but a potential is not multiplied: it does not depend on the amount of substance."
+ },
+ {
+  "id": "chem-12-02-q019",
+  "section": "chem-12-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The potential of the standard hydrogen electrode is set at 0 V by agreement. Suppose chemists had chosen $\\ce{Cu^2+/Cu}$ as the zero instead. What would the standard potential of $\\ce{Zn^2+/Zn}$ be? ($E^\\circ$ on the usual scale: $\\ce{Cu^2+/Cu}$ +0.34 V, $\\ce{Zn^2+/Zn}$ −0.76 V)",
+  "options": [
+   "−1.10 V",
+   "−0.42 V",
+   "−0.76 V",
+   "+1.10 V"
+  ],
+  "answer": 0,
+  "solution": "Only differences between electrodes can be measured, and these cannot change. Zinc lies 1.10 V below copper, so with copper at zero it would be at −1.10 V. Every potential in the table would become smaller by 0.34 V."
+ },
+ {
+  "id": "chem-12-02-q020",
+  "section": "chem-12-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A lead storage battery delivers a charge of 19300 C. What mass of $\\ce{H2SO4}$ is used up? ($\\ce{H2SO4}=98\\ \\text{g mol}^{-1}$, $F=96500\\ \\text{C mol}^{-1}$)",
+  "options": [
+   "19.6 g",
+   "9.8 g",
+   "39.2 g",
+   "4.9 g"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{Pb + PbO2 + 2H2SO4 -> 2PbSO4 + 2H2O}$ transfers 2 electrons, so one mole of $\\ce{H2SO4}$ is used for each mole of electrons. $\\dfrac{19300}{96500}=0.20$ mol, and $0.20\\times98=19.6$ g. The acid becomes more dilute, which is why its density shows how well the battery is charged."
+ },
+ {
+  "id": "chem-12-02-q021",
+  "section": "chem-12-02.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A hydrogen–oxygen fuel cell gives a steady current of 10.0 A for 19300 s. What mass of water does it produce? ($F=96500\\ \\text{C mol}^{-1}$)",
+  "options": [
+   "18 g",
+   "36 g",
+   "9 g",
+   "72 g"
+  ],
+  "answer": 0,
+  "solution": "Charge $=10.0\\times19300=193000$ C, which is 2.0 mol of electrons. In $\\ce{2H2 + O2 -> 2H2O}$ each molecule of $\\ce{H2}$ gives 2 electrons, so 2.0 mol of electrons means 1.0 mol of water: 18 g."
+ },
+ {
+  "id": "chem-12-02-q022",
+  "section": "chem-12-02.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a hydrogen–oxygen fuel cell the electrolyte is concentrated aqueous NaOH. Which reaction takes place at the cathode?",
+  "options": [
+   "$\\ce{O2 + 2H2O + 4e- -> 4OH-}$",
+   "$\\ce{2H2 + 4OH- -> 4H2O + 4e-}$",
+   "$\\ce{O2 + 4H+ + 4e- -> 2H2O}$",
+   "$\\ce{H2 -> 2H+ + 2e-}$"
+  ],
+  "answer": 0,
+  "solution": "Reduction takes place at the cathode, so oxygen gains electrons there. In a strongly alkaline solution there is almost no $\\ce{H+}$, so the equation is written with $\\ce{H2O}$ and $\\ce{OH-}$. Hydrogen is oxidised at the anode, where it uses up the same number of $\\ce{OH-}$ ions."
+ },
+ {
+  "id": "chem-12-02-q023",
+  "section": "chem-12-02.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Why can a fuel cell turn a larger part of the energy of a fuel into electricity than a thermal power plant can?",
+  "options": [
+   "It turns chemical energy into electrical energy directly, not by way of heat and steam",
+   "It burns the fuel at a much higher temperature",
+   "Its catalyst makes the reaction of the fuel release more energy",
+   "It uses no oxygen, so no energy is needed to heat air"
+  ],
+  "answer": 0,
+  "solution": "In a power plant the fuel is burnt, the heat makes steam and the steam turns a turbine. Much of the heat is lost on the way (efficiency about 40%). In a fuel cell the electrons pass from the fuel to the oxygen through a wire (about 70%). A catalyst only makes the electrode reactions faster: it does not change the energy released."
+ },
+ {
+  "id": "chem-12-02-q024",
+  "section": "chem-12-02.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "When iron rusts in moist air, some spots on its surface act as anodes and others as cathodes. Which reaction takes place at the cathodic spots?",
+  "options": [
+   "$\\ce{O2 + 4H+ + 4e- -> 2H2O}$",
+   "$\\ce{Fe -> Fe^2+ + 2e-}$",
+   "$\\ce{Fe^2+ -> Fe^3+ + e-}$",
+   "$\\ce{Fe^2+ + 2e- -> Fe}$"
+  ],
+  "answer": 0,
+  "solution": "Iron loses electrons at the anodic spots. The electrons travel through the metal to the cathodic spots, where oxygen from the air takes them up together with $\\ce{H+}$. The $\\ce{Fe^2+}$ ions are later oxidised by air to rust, $\\ce{Fe2O3.xH2O}$. Acids speed up rusting because they supply $\\ce{H+}$."
+ },
+ {
+  "id": "chem-12-02-q025",
+  "section": "chem-12-02.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A buried iron pipe is connected by a wire to a block of magnesium, which corrodes in place of the iron. The block supplies a steady current of 0.10 A. About how long does 2.4 kg of magnesium last? (Mg $=24\\ \\text{g mol}^{-1}$, $F=96500\\ \\text{C mol}^{-1}$, 1 year $=3.15\\times10^7$ s)",
+  "options": [
+   "6 years",
+   "3 years",
+   "12 years",
+   "60 years"
+  ],
+  "answer": 0,
+  "solution": "2.4 kg is 100 mol of Mg. $\\ce{Mg -> Mg^2+ + 2e-}$ gives 200 mol of electrons: $200\\times96500=1.93\\times10^7$ C. Time $=\\dfrac{1.93\\times10^7}{0.10}=1.93\\times10^8$ s, about 6 years. The iron receives electrons, so it is the cathode and does not rust."
  }
 ]

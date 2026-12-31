@@ -86,6 +86,17 @@ untested and studied.
   their own results and cannot delete them.
 - The question files are public whether or not someone signs in.
 
+## Readiness (site/js/readiness.js, view-readiness.js)
+- Score = sum over chapters of completed topics / counted topics, out of 106. Worked out from saved
+  results each time, never stored. A topic is an NCERT section in the IAT syllabus, except sections
+  titled Introduction and the like (`topicsOf` in `topic-map.js`; same rule in `tools/question_bank.py`).
+- Topic complete: 3 different questions right and at least 70% of latest answers right (owner's
+  decision). It can drop back. All tests count. Blank answers are ignored.
+- The student can mark topics incomplete, never complete. The marks are times in
+  `users/{uid}/state/readiness`; only answers after the mark count.
+- Every counted topic needs at least 3 questions (`npm test` checks). Later questions live in
+  `tools/more_<subject>_<class>.py`.
+
 ## Past papers in the app
 - The student picks a year from a dropdown. The questions are in Firestore (`pastPapers/{year}` and
   `pastPapers/index`), readable by anyone signed in (owner's decision 2026-12-31, for 1-2 users;
@@ -95,7 +106,8 @@ untested and studied.
 - Their HTML goes through an allow-list (`safeHtml` in `dom.js`).
 - 2023 Chemistry Q14 is marked by the official key. The 3 questions with no valid option appear in the
   exact paper but are not marked, and never appear in other tests.
-- NCERT sections of past questions are borrowed from the variation written on them, so are approximate.
+- NCERT sections of past questions are in `tools/past_sections.json`; after changing it, rebuild the file
+  and have the owner store it again.
 
 ## Topic map (site/data/topic-map.json)
 - Ids: chapter `phy-11-07`, section `phy-11-07.8` = Class 11 Physics section 7.8.
@@ -147,8 +159,6 @@ Copyrighted and large, so kept outside git at `D:\AI-Projects\IAT-Reference\`:
   2020 Maths Q5, 2021 Maths Q8, 2022 Physics Q3.
 - Questions authored by Claude must carry a worked solution; the app must let
   the student flag a disputed question/answer key.
-- Readiness colours: grey = untested; red < 40%; amber 40–70%;
-  green > 70% with at least 10 questions attempted.
 
 ## Known quirks
 - Development machine is Windows (PowerShell / Git Bash).

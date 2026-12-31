@@ -103,5 +103,50 @@
   ],
   "answer": 0,
   "solution": "The mixture has $4+0.25x$ litres of salt in $40+x$ litres. $4+0.25x>0.15(40+x)$ gives $0.1x>2$, so $x>20$. $4+0.25x<0.2(40+x)$ gives $0.05x<4$, so $x<80$."
+ },
+ {
+  "id": "math-11-05-q008",
+  "section": "math-11-05.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these is a strict linear inequality in two variables?",
+  "options": [
+   "$3x-5y<7$",
+   "$3x-5y\\le7$",
+   "$xy>7$",
+   "$3x-5<7$"
+  ],
+  "answer": 0,
+  "solution": "'Strict' means that equality is not allowed: the sign is $<$ or $>$. 'Linear in two variables' means the form $ax+by$ with $a$ and $b$ both non-zero. $xy>7$ is strict but has the product $xy$, so it is not linear. $3x-5<7$ has only one variable."
+ },
+ {
+  "id": "math-11-05-q009",
+  "section": "math-11-05.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Meera has ₹500. She buys $x$ notebooks at ₹35 each and $y$ pens at ₹12 each, and she must have at least ₹60 left for the bus. Which inequality describes this?",
+  "options": [
+   "$35x+12y\\le440$",
+   "$35x+12y<440$",
+   "$35x+12y\\ge440$",
+   "$35x+12y\\le560$"
+  ],
+  "answer": 0,
+  "solution": "She can spend at most $500-60=440$ rupees, so $35x+12y\\le440$. Equality is allowed: having exactly ₹60 left is fine, for example with 4 notebooks and 25 pens."
+ },
+ {
+  "id": "math-11-05-q010",
+  "section": "math-11-05.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$x$ and $y$ are real numbers with $2\\le x<5$ and $-1<y\\le3$. Which inequality describes exactly the possible values of $x-y$?",
+  "options": [
+   "$-1\\le x-y<6$",
+   "$-1<x-y\\le6$",
+   "$-1\\le x-y\\le6$",
+   "$1<x-y<8$"
+  ],
+  "answer": 0,
+  "solution": "$-1<y\\le3$ gives $-3\\le-y<1$, because multiplying by $-1$ reverses the signs. Adding $2\\le x<5$ gives $-1\\le x-y<6$. The value $-1$ is reached at $x=2$, $y=3$. The value 6 would need $x=5$ or $y=-1$, which are not allowed. ($1<x-y<8$ comes from adding instead of subtracting.)"
  }
 ]

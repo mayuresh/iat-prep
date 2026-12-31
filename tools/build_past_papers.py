@@ -4,17 +4,14 @@
 
 The papers are IISER copyright, so the file is written beside the reference material, never into
 this repo. The student adds it once in the app, which keeps it in that browser only.
-Each question borrows its NCERT section from the variation written on it (`covers=` in
-tools/questions_*.py).
+tools/past_sections.json says which NCERT section each question belongs to.
 """
 import base64
-import importlib
 import json
 import re
 import sys
 from pathlib import Path
 
-SUBJECTS = {"Biology": "biology", "Chemistry": "chemistry", "Mathematics": "maths", "Physics": "physics"}
 # Where the official key and iiser.in disagree, the official key decides.
 OFFICIAL = {(2023, "Chemistry", 14): ("D", "The official IISER key gives \"No deviation (ideal behaviour) and "
             "negative deviation\" as the answer, and this test is marked by that key. The explanation below is from "
@@ -37,7 +34,8 @@ def main(reference):
         html = re.sub(r"<annotation.*?</annotation>", "", html or "", flags=re.S)
         return re.sub(r"<img[^>]*>", picture, html).strip()
 
-    sections = {name: importlib.import_module(f"questions_{module}").bank.sections for name, module in SUBJECTS.items()}
+    # {subject: {"2023-4" (year, number within the subject): section id}}
+    sections = json.loads((Path(__file__).parent / "past_sections.json").read_text(encoding="utf-8"))
     papers = []
     for year in range(2020, 2027):
         questions = json.loads((source / "json" / f"{year}.json").read_text(encoding="utf-8"))["questions"]

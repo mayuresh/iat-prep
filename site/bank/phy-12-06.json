@@ -103,5 +103,215 @@
   ],
   "answer": 0,
   "solution": "Points on the rod move at speeds from $0$ to $\\omega l$, so the average speed is $\\dfrac{\\omega l}2$. The emf is $\\dfrac12B\\omega l^2=\\dfrac12\\times0.4\\times40\\times0.25=2\\ \\text{V}$."
+ },
+ {
+  "id": "phy-12-06-q008",
+  "section": "phy-12-06.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A coil is connected to a galvanometer, and a bar magnet points along the axis of the coil. In which of these cases does the galvanometer show no deflection?",
+  "options": [
+   "The coil and the magnet move in the same direction with the same velocity",
+   "The magnet moves towards the coil, which is at rest",
+   "The coil moves towards the magnet, which is at rest",
+   "The magnet and the coil move away from each other"
+  ],
+  "answer": 0,
+  "solution": "What matters is the motion of the magnet relative to the coil. If they move together, the field through the coil does not change and no current is induced. In the other three cases the distance between them changes."
+ },
+ {
+  "id": "phy-12-06-q009",
+  "section": "phy-12-06.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two coils are at rest next to each other. One is connected to a galvanometer. The other is connected to a battery through a key. The key is pressed, held down for some time and then released. What does the galvanometer show?",
+  "options": [
+   "A short deflection when the key is pressed and an opposite one when it is released, with none in between",
+   "A steady deflection as long as the key is held down",
+   "A short deflection only when the key is pressed",
+   "No deflection at all, because neither coil moves"
+  ],
+  "answer": 0,
+  "solution": "A current is induced only while the magnetic field through the first coil is changing. That happens when the current in the other coil starts and when it stops, and the two changes are opposite. A steady current gives a steady field and no induction. No motion is needed."
+ },
+ {
+  "id": "phy-12-06-q010",
+  "section": "phy-12-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "When the north pole of a magnet is pushed towards a coil, the galvanometer in the coil's circuit deflects to the right. Which of these actions also gives a deflection to the right?",
+  "options": [
+   "Pulling the south pole away from the same side of the coil",
+   "Pulling the north pole away from the same side of the coil",
+   "Pushing the south pole towards the same side of the coil",
+   "Holding the north pole at rest close to the coil"
+  ],
+  "answer": 0,
+  "solution": "Changing the pole reverses the deflection, and so does changing the direction of motion. Changing both reverses it twice, which gives the original direction. A magnet at rest gives no deflection."
+ },
+ {
+  "id": "phy-12-06-q011",
+  "section": "phy-12-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A long solenoid of radius $3\\ \\text{cm}$ has a uniform field of $0.02\\ \\text{T}$ inside it and practically none outside. A circular wire loop of radius $5\\ \\text{cm}$ surrounds the solenoid, with the same axis. What is the magnetic flux through the loop?",
+  "options": [
+   "$5.7\\times10^{-5}\\ \\text{Wb}$",
+   "$1.6\\times10^{-4}\\ \\text{Wb}$",
+   "$1.0\\times10^{-4}\\ \\text{Wb}$",
+   "$0\\ \\text{Wb}$"
+  ],
+  "answer": 0,
+  "solution": "There is a field only over the cross-section of the solenoid, so $\\Phi=B\\pi r^2=0.02\\times\\pi\\times(0.03)^2=5.7\\times10^{-5}\\ \\text{Wb}$. The area of the loop itself does not matter as long as it surrounds the solenoid."
+ },
+ {
+  "id": "phy-12-06-q012",
+  "section": "phy-12-06.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A flat square coil of one turn and side $0.2\\ \\text{m}$ is in a uniform magnetic field of $0.5\\ \\text{T}$. The plane of the coil makes $30^\\circ$ with the field. What is the magnetic flux through the coil?",
+  "options": [
+   "$0.010\\ \\text{Wb}$",
+   "$0.017\\ \\text{Wb}$",
+   "$0.020\\ \\text{Wb}$",
+   "$0.10\\ \\text{Wb}$"
+  ],
+  "answer": 0,
+  "solution": "$\\Phi=BA\\cos\\theta$, where $\\theta$ is measured from the normal to the coil. Here $\\theta=90^\\circ-30^\\circ=60^\\circ$. $\\Phi=0.5\\times0.04\\times\\cos60^\\circ=0.010\\ \\text{Wb}$."
+ },
+ {
+  "id": "phy-12-06-q013",
+  "section": "phy-12-06.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A flat loop of area $0.05\\ \\text{m}^2$ is at right angles to a uniform magnetic field of $0.2\\ \\text{T}$. It is turned over through $180^\\circ$ about a diameter. What is the magnitude of the change in the magnetic flux through the loop?",
+  "options": [
+   "$0.02\\ \\text{Wb}$",
+   "$0.01\\ \\text{Wb}$",
+   "$0\\ \\text{Wb}$",
+   "$0.04\\ \\text{Wb}$"
+  ],
+  "answer": 0,
+  "solution": "Flux has a sign, which depends on the direction of the field relative to the area vector of the loop. It changes from $+BA$ to $-BA$. The change is $2BA=2\\times0.2\\times0.05=0.02\\ \\text{Wb}$. The loop looks the same at the end, but the field now passes through it the other way."
+ },
+ {
+  "id": "phy-12-06-q014",
+  "section": "phy-12-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A coil of 200 turns, each of area $10\\ \\text{cm}^2$, is in a magnetic field of $0.3\\ \\text{T}$ parallel to its axis. The total resistance of its circuit is $6\\ \\Omega$. The field is reduced to zero. How much charge flows round the circuit?",
+  "options": [
+   "$0.010\\ \\text{C}$",
+   "$0.060\\ \\text{C}$",
+   "$5.0\\times10^{-5}\\ \\text{C}$",
+   "$0.36\\ \\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "$i=\\dfrac NR\\left|\\dfrac{d\\Phi}{dt}\\right|$, so the charge is $\\dfrac{N\\,\\Delta\\Phi}R=\\dfrac{200\\times0.3\\times10^{-3}}6=0.010\\ \\text{C}$. It does not depend on how fast the field falls: a quicker change gives a larger current for a shorter time."
+ },
+ {
+  "id": "phy-12-06-q015",
+  "section": "phy-12-06.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A bar magnet falls, north pole first, through a fixed horizontal copper ring that forms a closed circuit. Compared with free fall, how does the magnet accelerate as it approaches the ring and as it leaves it? (Ignore the air.)",
+  "options": [
+   "Its acceleration is less than $g$ in both cases",
+   "Its acceleration is less than $g$ as it approaches and more than $g$ as it leaves",
+   "Its acceleration is more than $g$ as it approaches and less than $g$ as it leaves",
+   "Its acceleration is $g$ in both cases, because copper is not magnetic"
+  ],
+  "answer": 0,
+  "solution": "By Lenz's law the induced current always opposes the change that causes it. As the magnet approaches, the ring repels it. As it leaves, the ring attracts it and holds it back. The force is upwards both times. The energy of the current comes from the motion of the magnet."
+ },
+ {
+  "id": "phy-12-06-q016",
+  "section": "phy-12-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A long straight wire in the plane of the page carries a current up the page. A closed wire loop lies in the same plane, to the right of the wire. The current is increasing. What is the direction of the induced current in the loop, and what is the net force on the loop?",
+  "options": [
+   "Anticlockwise, and the loop is pushed away from the wire",
+   "Clockwise, and the loop is pulled towards the wire",
+   "Anticlockwise, and the loop is pulled towards the wire",
+   "Clockwise, and the loop is pushed away from the wire"
+  ],
+  "answer": 0,
+  "solution": "To the right of the wire its field points into the page. This field is growing, so the induced current must give a field out of the page inside the loop: it is anticlockwise. In the side of the loop near the wire the current then flows down, opposite to the current in the wire. Opposite currents repel, and this side is in the strongest field, so the loop is pushed away. This also opposes the growth of the flux."
+ },
+ {
+  "id": "phy-12-06-q017",
+  "section": "phy-12-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A train runs at $72\\ \\text{km h}^{-1}$ on level rails $1.5\\ \\text{m}$ apart. The vertical component of the earth's magnetic field is $4.0\\times10^{-5}\\ \\text{T}$. What is the emf between the two ends of an axle that joins the rails?",
+  "options": [
+   "$1.2\\ \\text{mV}$",
+   "$4.3\\ \\text{mV}$",
+   "$0.80\\ \\text{mV}$",
+   "$12\\ \\text{mV}$"
+  ],
+  "answer": 0,
+  "solution": "The speed is $72\\ \\text{km h}^{-1}=20\\ \\text{m s}^{-1}$. The axle cuts the vertical field: $\\varepsilon=Blv=4.0\\times10^{-5}\\times1.5\\times20=1.2\\times10^{-3}\\ \\text{V}=1.2\\ \\text{mV}$. The horizontal component gives no emf along the axle, because the axle and the velocity are both horizontal."
+ },
+ {
+  "id": "phy-12-06-q018",
+  "section": "phy-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A very small loop of radius $r$ is at the centre of a large loop of radius $R$, in the same plane ($r\\ll R$). What is the mutual inductance of the two loops?",
+  "options": [
+   "$\\dfrac{\\mu_0\\pi r^2}{2R}$",
+   "$\\dfrac{\\mu_0\\pi R^2}{2r}$",
+   "$\\dfrac{\\mu_0r^2}{2R}$",
+   "$\\dfrac{\\mu_0\\pi r^2}R$"
+  ],
+  "answer": 0,
+  "solution": "Let the large loop carry a current $I$. The field at its centre is $\\dfrac{\\mu_0I}{2R}$, almost uniform over the small loop. The flux through the small loop is $\\dfrac{\\mu_0I}{2R}\\pi r^2$, so $M=\\dfrac{\\mu_0\\pi r^2}{2R}$. The result is the same if the small loop carries the current, but that way it is much harder to calculate."
+ },
+ {
+  "id": "phy-12-06-q019",
+  "section": "phy-12-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The coil of an ac generator has 50 turns, each of area $0.04\\ \\text{m}^2$. It turns at $300$ revolutions per minute in a uniform field of $0.5\\ \\text{T}$ at right angles to its axis of rotation. What is the greatest emf?",
+  "options": [
+   "$31\\ \\text{V}$",
+   "$5.0\\ \\text{V}$",
+   "$300\\ \\text{V}$",
+   "$1900\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "$\\omega=2\\pi\\times\\dfrac{300}{60}=10\\pi\\ \\text{rad s}^{-1}$. $\\varepsilon_0=NBA\\omega=50\\times0.5\\times0.04\\times10\\pi\\approx31\\ \\text{V}$. The speed of rotation must be changed to radians per second first."
+ },
+ {
+  "id": "phy-12-06-q020",
+  "section": "phy-12-06.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The coil of an ac generator turns in a uniform magnetic field. At the moment when the emf has its greatest size, how is the plane of the coil placed, and what is the magnetic flux through it?",
+  "options": [
+   "The plane is parallel to the field, and the flux is zero",
+   "The plane is perpendicular to the field, and the flux is greatest",
+   "The plane is parallel to the field, and the flux is greatest",
+   "The plane is perpendicular to the field, and the flux is zero"
+  ],
+  "answer": 0,
+  "solution": "The flux is $\\Phi=BA\\cos\\omega t$ and the emf is $NBA\\omega\\sin\\omega t$. The emf depends on how fast the flux is changing, not on how large it is. The flux changes fastest as it passes through zero, when the plane of the coil is parallel to the field."
+ },
+ {
+  "id": "phy-12-06-q021",
+  "section": "phy-12-06.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The coil of an ac generator is turned 2 times as fast in the same magnetic field. What happens to the peak value and the frequency of the emf?",
+  "options": [
+   "Both become 2 times as large",
+   "The peak value becomes 2 times as large and the frequency stays the same",
+   "The peak value stays the same and the frequency becomes 2 times as large",
+   "The peak value becomes 4 times as large and the frequency 2 times as large"
+  ],
+  "answer": 0,
+  "solution": "$\\varepsilon=NBA\\omega\\sin\\omega t$. The angular speed $\\omega$ appears twice: it sets the frequency, and it also multiplies the peak value $NBA\\omega$, because the flux changes faster. Both double."
  }
 ]

@@ -103,5 +103,125 @@
   ],
   "answer": 0,
   "solution": "The sum is 17.757 cm. In addition, the result keeps only as many decimal places as the least precise value. That is 12.3 cm with one decimal place, so the total is 17.8 cm."
+ },
+ {
+  "id": "phy-11-01-q008",
+  "section": "phy-11-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A small patch on the surface of a sphere of radius $10\\ \\text{cm}$ has an area of $4\\ \\text{cm}^2$. What solid angle does the patch make at the centre of the sphere?",
+  "options": [
+   "$0.04\\ \\text{sr}$",
+   "$0.4\\ \\text{sr}$",
+   "$0.16\\ \\text{sr}$",
+   "$0.0032\\ \\text{sr}$"
+  ],
+  "answer": 0,
+  "solution": "A solid angle is the area of the patch divided by the square of the radius: $\\dfrac{4}{10^2}=0.04\\ \\text{sr}$. The steradian has no dimensions, because it is an area divided by an area."
+ },
+ {
+  "id": "phy-11-01-q009",
+  "section": "phy-11-01.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which list contains only base units of the SI?",
+  "options": [
+   "ampere, kelvin, mole",
+   "coulomb, kelvin, mole",
+   "ampere, newton, candela",
+   "volt, metre, second"
+  ],
+  "answer": 0,
+  "solution": "The SI has seven base units: metre, kilogram, second, ampere, kelvin, mole and candela. The coulomb is an ampere second. The newton and the volt are also built from base units, so all three are derived units."
+ },
+ {
+  "id": "phy-11-01-q010",
+  "section": "phy-11-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which combination of SI base units is equal to one volt?",
+  "options": [
+   "$\\text{kg m}^2\\,\\text{s}^{-3}\\,\\text{A}^{-1}$",
+   "$\\text{kg m}^2\\,\\text{s}^{-2}\\,\\text{A}^{-1}$",
+   "$\\text{kg m}^2\\,\\text{s}^{-3}\\,\\text{A}^{-2}$",
+   "$\\text{kg m}\\,\\text{s}^{-3}\\,\\text{A}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "A volt is a joule per coulomb. $1\\ \\text{J}=1\\ \\text{kg m}^2\\,\\text{s}^{-2}$ and $1\\ \\text{C}=1\\ \\text{A s}$. Dividing gives $\\text{kg m}^2\\,\\text{s}^{-3}\\,\\text{A}^{-1}$."
+ },
+ {
+  "id": "phy-11-01-q011",
+  "section": "phy-11-01.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A pebble has a mass of $8.24\\ \\text{g}$ and a volume of $3.1\\ \\text{cm}^3$. How should its density be reported?",
+  "options": [
+   "$2.7\\ \\text{g cm}^{-3}$",
+   "$2.66\\ \\text{g cm}^{-3}$",
+   "$2.658\\ \\text{g cm}^{-3}$",
+   "$3\\ \\text{g cm}^{-3}$"
+  ],
+  "answer": 0,
+  "solution": "In a division, the result keeps as many significant figures as the least precise number. The volume has two, so $\\dfrac{8.24}{3.1}=2.658\\ldots$ is reported as $2.7\\ \\text{g cm}^{-3}$."
+ },
+ {
+  "id": "phy-11-01-q012",
+  "section": "phy-11-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which pair of quantities does NOT have the same dimensions?",
+  "options": [
+   "Power and torque",
+   "Impulse and momentum",
+   "Pressure and energy per unit volume",
+   "Work and torque"
+  ],
+  "answer": 0,
+  "solution": "Power is energy per unit time, $[ML^2T^{-3}]$. Torque is force times distance, $[ML^2T^{-2}]$, the same as work. Impulse equals a change of momentum. Energy per unit volume is $\\dfrac{[ML^2T^{-2}]}{[L^3]}=[ML^{-1}T^{-2}]$, the same as pressure."
+ },
+ {
+  "id": "phy-11-01-q013",
+  "section": "phy-11-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For which of these quantities is the dimension in mass equal to zero?",
+  "options": [
+   "Gravitational potential (potential energy per unit mass)",
+   "Universal gravitational constant $G$",
+   "Surface tension (force per unit length)",
+   "Moment of inertia"
+  ],
+  "answer": 0,
+  "solution": "Energy per unit mass is $\\dfrac{[ML^2T^{-2}]}{[M]}=[L^2T^{-2}]$, with no mass in it. $G$ is $[M^{-1}L^3T^{-2}]$, surface tension is $[MT^{-2}]$ and moment of inertia is $[ML^2]$."
+ },
+ {
+  "id": "phy-11-01-q014",
+  "section": "phy-11-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The drag force on a small ball of radius $r$ moving slowly at speed $v$ through a liquid is $F=6\\pi\\eta rv$. What are the dimensions of $\\eta$ in mass, length and time respectively?",
+  "options": [
+   "$1,\\ -1,\\ -1$",
+   "$1,\\ 1,\\ -1$",
+   "$1,\\ -1,\\ -2$",
+   "$1,\\ 0,\\ -1$"
+  ],
+  "answer": 0,
+  "solution": "$6\\pi$ is a pure number. $[\\eta]=\\dfrac{[MLT^{-2}]}{[L][LT^{-1}]}=[ML^{-1}T^{-1}]$, so the dimensions are $1$, $-1$ and $-1$."
+ },
+ {
+  "id": "phy-11-01-q015",
+  "section": "phy-11-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For one mole of a real gas, the pressure $P$, volume $V$ and temperature $T$ are related by $\\left(P+\\dfrac{a}{V^2}\\right)(V-b)=RT$. What is the dimensional formula of $\\dfrac ab$? (Treat the volume of one mole as a volume.)",
+  "options": [
+   "$[ML^2T^{-2}]$",
+   "$[ML^5T^{-2}]$",
+   "$[ML^{-1}T^{-2}]$",
+   "$[ML^8T^{-2}]$"
+  ],
+  "answer": 0,
+  "solution": "Only quantities with the same dimensions can be added. So $[a]=[P][V^2]=[ML^{-1}T^{-2}][L^6]=[ML^5T^{-2}]$ and $[b]=[L^3]$. Dividing gives $[ML^2T^{-2}]$, the dimensions of energy."
  }
 ]

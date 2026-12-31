@@ -220,5 +220,125 @@
   ],
   "answer": 0,
   "solution": "In birds the female is ZW and the male ZZ. All sperms carry Z, while eggs are of two kinds: female heterogamety. In humans it is the reverse, and the sperm decides. Males from unfertilised eggs are a feature of honey bees."
+ },
+ {
+  "id": "bio-12-04-q015",
+  "section": "bio-12-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Before crossing his pea plants, Mendel let each variety pollinate itself for several generations and kept only those that never changed. What was the purpose of this?",
+  "options": [
+   "To be sure that each line was true-breeding",
+   "To raise the rate of mutation in the plants",
+   "To make the plants heterozygous for the trait",
+   "To remove the anthers from the flowers"
+  ],
+  "answer": 0,
+  "solution": "Continued self-pollination gives lines that show the same trait generation after generation: true-breeding, homozygous lines. Only then does an F1 plant surely carry one factor from each parent, and the ratios in F2 can be interpreted. Removing anthers is a separate step, done at the time of crossing."
+ },
+ {
+  "id": "bio-12-04-q016",
+  "section": "bio-12-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two students cross the same kind of plants. Student 1 counts 8 offspring in F2 and finds 4 tall and 4 dwarf. Student 2 counts 800 and finds 605 tall and 195 dwarf. What lesson, which Mendel followed, does this show?",
+  "options": [
+   "A large sample is needed for a ratio to show reliably",
+   "A small sample gives the true ratio more often",
+   "The ratio depends on the person who counts",
+   "Dwarf plants become rarer as plants are counted"
+  ],
+  "answer": 0,
+  "solution": "Each offspring gets its alleles by chance. In a small sample chance can hide the true ratio; in a large one the result comes close to the expected 3:1. Mendel's large samples and his use of statistics made his conclusions credible."
+ },
+ {
+  "id": "bio-12-04-q017",
+  "section": "bio-12-04.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Mendel studied seven characters of the garden pea, each with two contrasting traits. Which pair of traits belongs to one character and could be used for such a cross?",
+  "options": [
+   "Axial flowers and terminal flowers",
+   "Tall stem and white flowers",
+   "Round seeds and yellow seeds",
+   "Green pods and green seeds"
+  ],
+  "answer": 0,
+  "solution": "Contrasting traits are two forms of the same character, here the position of the flower. Tall stem and white flowers belong to two characters, stem height and flower colour. Seed shape and seed colour are two characters, and so are pod colour and seed colour."
+ },
+ {
+  "id": "bio-12-04-q018",
+  "section": "bio-12-04.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "True-breeding tall (TT) and dwarf (tt) pea plants are crossed, and the F1 is selfed. From the F2 all dwarf plants are thrown away, and each tall plant is self-pollinated. What fraction of the next generation is expected to be dwarf, if all plants give equal numbers of seeds?",
+  "options": [
+   "$\\dfrac16$",
+   "$\\dfrac14$",
+   "$\\dfrac18$",
+   "$\\dfrac13$"
+  ],
+  "answer": 0,
+  "solution": "Among the tall F2 plants, $\\tfrac13$ are TT and $\\tfrac23$ are Tt. TT plants give no dwarf offspring, and Tt plants give $\\tfrac14$. So the fraction is $\\tfrac23\\times\\tfrac14=\\tfrac16$. The value $\\tfrac18$ takes Tt as half of the tall plants, but half is its share of the whole F2."
+ },
+ {
+  "id": "bio-12-04-q019",
+  "section": "bio-12-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a grasshopper the body cells of a female have 24 chromosomes. How many chromosomes are in a body cell of a male, and in his sperms?",
+  "options": [
+   "23 in the body cell; 11 or 12 in the sperms",
+   "24 in the body cell; 12 in all sperms",
+   "12 in the body cell; 12 in all sperms",
+   "23 in the body cell; 11 in all sperms"
+  ],
+  "answer": 0,
+  "solution": "Grasshoppers have the XO type. The female has 22 autosomes and XX, the male 22 autosomes and a single X: 23. In meiosis half of his sperms get the X (11 + 1 = 12) and half do not (11). A male with half the female number is found in honey bees."
+ },
+ {
+  "id": "bio-12-04-q020",
+  "section": "bio-12-04.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which change in a coding sequence is a point mutation?",
+  "options": [
+   "One A-T pair is replaced by a T-A pair",
+   "A long segment of a chromosome is lost",
+   "A whole extra chromosome is present",
+   "A segment of DNA is present twice in a row"
+  ],
+  "answer": 0,
+  "solution": "A point mutation is a change in a single base pair, as in sickle-cell anaemia. Loss or doubling of a segment (deletion, duplication) changes the structure of a chromosome. An extra chromosome changes their number."
+ },
+ {
+  "id": "bio-12-04-q021",
+  "section": "bio-12-04.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A man's skin gets much UV light, and a mutation arises in one of his skin cells. A second mutation arises in a cell of his testes that forms sperms. Which of the two can appear in his children?",
+  "options": [
+   "Only the mutation in the testis cell",
+   "Only the mutation in the skin cell",
+   "Both of them",
+   "Neither, because mutations are never inherited"
+  ],
+  "answer": 0,
+  "solution": "Children receive only the DNA of the gametes. A mutation in a germ cell can be copied into sperms and passed on. A mutation in a body cell affects only the cells that arise from it, though it may cause harm there, for example cancer."
+ },
+ {
+  "id": "bio-12-04-q022",
+  "section": "bio-12-04.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Besides mutation, new varieties of organisms also arise by recombination in meiosis. What can mutation do that recombination of existing alleles cannot?",
+  "options": [
+   "Produce a completely new allele",
+   "Produce new combinations of alleles on a chromosome",
+   "Bring alleles of two parents together in one offspring",
+   "Separate two linked genes"
+  ],
+  "answer": 0,
+  "solution": "Mutation alters the DNA sequence, so an allele that did not exist before can arise. Recombination by crossing over only puts existing alleles into new combinations and can separate linked genes. Alleles of two parents come together in fertilisation."
  }
 ]

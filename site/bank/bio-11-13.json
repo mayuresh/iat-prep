@@ -103,5 +103,80 @@
   ],
   "answer": 0,
   "solution": "All cells of the plant come from one zygote and have the same genes. The surroundings change how the leaf develops. This heterophylly is an example of plasticity."
+ },
+ {
+  "id": "bio-11-13-q008",
+  "section": "bio-11-13.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A single cell goes through 5 rounds of division. In case P both daughter cells keep dividing each time. In case Q only one daughter divides again and the other matures. How many cells are there at the end?",
+  "options": [
+   "P: 32, Q: 6",
+   "P: 32, Q: 5",
+   "P: 10, Q: 6",
+   "P: 25, Q: 10"
+  ],
+  "answer": 0,
+  "solution": "In P the number doubles each time: $2^5=32$. This is geometric growth. In Q each round adds just one cell: $1+5=6$. This is arithmetic growth, as in a root that lengthens at a constant rate."
+ },
+ {
+  "id": "bio-11-13-q009",
+  "section": "bio-11-13.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "While a xylem vessel element forms, the cell builds thick lignified walls and then loses its protoplasm. How do these changes suit its job?",
+  "options": [
+   "Water flows in an open tube that does not collapse",
+   "Food is stored in the space left by the protoplasm",
+   "The cell can divide faster without its protoplasm",
+   "The cell can pump water using energy stored in lignin"
+  ],
+  "answer": 0,
+  "solution": "Water in xylem is pulled up under great tension. Strong lignified walls stop the tube from collapsing, and an empty cell offers little resistance to flow. A cell without protoplasm is dead, so it can neither divide nor pump."
+ },
+ {
+  "id": "bio-11-13-q010",
+  "section": "bio-11-13.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a root tip, cells made by the same apical meristem become root cap cells on one side and epidermis at the edge. What mainly decides which kind of cell each one becomes?",
+  "options": [
+   "Its position in the organ",
+   "The set of genes it received",
+   "Its number of chromosomes",
+   "The age of the whole plant"
+  ],
+  "answer": 0,
+  "solution": "Mitosis gives all these cells the same genes and chromosome number. What differs is where each cell lies: those pushed to the tip form the cap, and those at the outer edge form the epidermis. This is why differentiation in plants is called open."
+ },
+ {
+  "id": "bio-11-13-q011",
+  "section": "bio-11-13.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A piece of stem tissue in culture forms a callus. The callus becomes ten times heavier, but it remains a mass of similar cells without roots or shoots. How should this be described?",
+  "options": [
+   "Growth without the differentiation needed for development",
+   "Differentiation without any growth",
+   "Full development, because the mass has increased",
+   "Senescence, because no organs are formed"
+  ],
+  "answer": 0,
+  "solution": "Development is growth and differentiation together. The callus has grown, since its size has increased permanently, but its cells have not become specialised to form organs. A change in the growth regulators supplied can start root or shoot formation."
+ },
+ {
+  "id": "bio-11-13-q012",
+  "section": "bio-11-13.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which list gives the usual order of stages in the life of a plant cell?",
+  "options": [
+   "Division, elongation, maturation, senescence",
+   "Elongation, division, senescence, maturation",
+   "Maturation, elongation, division, senescence",
+   "Division, maturation, elongation, senescence"
+  ],
+  "answer": 0,
+  "solution": "A meristematic cell divides, and the new cells first enlarge. They then mature into a specialised type, work for some time, and finally age (senescence) and die. A mature cell with a thick wall can no longer elongate."
  }
 ]

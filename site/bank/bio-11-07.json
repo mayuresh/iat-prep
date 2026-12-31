@@ -103,5 +103,35 @@
   ],
   "answer": 0,
   "solution": "A frog is a poikilotherm: its body temperature follows the surroundings. A mouse is a mammal and keeps a nearly constant temperature. This is also why frogs hide in burrows in extreme heat and cold."
+ },
+ {
+  "id": "bio-11-07-q008",
+  "section": "bio-11-07.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The wall of the stomach contains all four basic tissues. Match each tissue (P to S) with its main job there (i to iv).\nP. Epithelial\nQ. Muscular\nR. Neural\nS. Connective\n(i) Churns the food\n(ii) Lines the inside and secretes gastric juice\n(iii) Binds other tissues and carries blood vessels\n(iv) Controls when the wall contracts",
+  "options": [
+   "P-(ii), Q-(i), R-(iv), S-(iii)",
+   "P-(iii), Q-(i), R-(iv), S-(ii)",
+   "P-(ii), Q-(iv), R-(i), S-(iii)",
+   "P-(i), Q-(ii), R-(iv), S-(iii)"
+  ],
+  "answer": 0,
+  "solution": "Epithelium covers surfaces and forms glands, muscle contracts, nerve tissue carries control signals, and connective tissue binds and supports. An organ works only because its tissues are arranged together in a definite pattern."
+ },
+ {
+  "id": "bio-11-07-q009",
+  "section": "bio-11-07.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why are the kidneys, ureters, urinary bladder and urethra together called an organ system and not an organ?",
+  "options": [
+   "They are organs that share one common function",
+   "They are made of one tissue spread over several places",
+   "They all have the same shape and structure",
+   "They lie close together in the same part of the body"
+  ],
+  "answer": 0,
+  "solution": "Each of these is an organ made of several tissues. Together they carry out one job, excretion, so they form a system. Position does not matter: organs of the digestive or endocrine system are far apart in the body."
  }
 ]

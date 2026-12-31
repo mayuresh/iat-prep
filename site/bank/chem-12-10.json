@@ -193,5 +193,140 @@
   ],
   "answer": 0,
   "solution": "Adenine always pairs with thymine, so 22% are thymine too. The other 56% are guanine and cytosine in equal amounts: 28% each."
+ },
+ {
+  "id": "chem-12-10-q014",
+  "section": "chem-12-10.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The enzyme maltase speeds up the hydrolysis of maltose but has no effect on the hydrolysis of sucrose. Which property of enzymes does this show?",
+  "options": [
+   "An enzyme acts on a particular substrate only",
+   "An enzyme is used up in the reaction",
+   "An enzyme works only at high temperatures",
+   "An enzyme changes the position of equilibrium"
+  ],
+  "answer": 0,
+  "solution": "Enzymes are very specific, both for the substrate and for the type of reaction. The substrate has to fit the enzyme. Many enzymes are named after their substrate: maltase acts on maltose and changes it into glucose. An acid, in contrast, helps to hydrolyse both sugars."
+ },
+ {
+  "id": "chem-12-10-q015",
+  "section": "chem-12-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A solution of an enzyme is boiled for ten minutes and cooled again to body temperature. It no longer speeds up its reaction. What is the most likely reason?",
+  "options": [
+   "The enzyme is a globular protein, and heating destroyed its folded shape",
+   "Heating broke the peptide bonds and left only amino acids",
+   "Heating raised the activation energy of the reaction without changing the enzyme",
+   "The enzyme evaporated with the water"
+  ],
+  "answer": 0,
+  "solution": "Nearly all enzymes are globular proteins. The substrate fits into the folded shape, which is held together by weak forces such as hydrogen bonds. Boiling breaks these forces (denaturation), but it leaves the peptide bonds, the primary structure, unbroken. Usually the shape does not come back on cooling."
+ },
+ {
+  "id": "chem-12-10-q016",
+  "section": "chem-12-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A very small amount of the enzyme sucrase can hydrolyse a large amount of sucrose quickly under mild conditions. Which statement explains this?",
+  "options": [
+   "It gives the reaction a path with a lower activation energy and is set free again after each reaction",
+   "It gives the reaction a path with a lower activation energy and is changed into glucose",
+   "It raises the temperature of the sucrose molecules",
+   "It makes the hydrolysis of sucrose release more energy"
+  ],
+  "answer": 0,
+  "solution": "Like any catalyst, an enzyme lowers the activation energy, so many more molecules can react at body temperature. It is not used up: after one molecule of substrate has reacted, the enzyme takes the next one. The energy released by the reaction stays the same."
+ },
+ {
+  "id": "chem-12-10-q017",
+  "section": "chem-12-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Taking far too much vitamin A or D for a long time is more dangerous than taking too much vitamin C. Why?",
+  "options": [
+   "Vitamins A and D dissolve in fat and are stored in the body, but extra vitamin C leaves in the urine",
+   "Vitamins A and D dissolve in water and enter the blood faster than vitamin C",
+   "Vitamins A and D are proteins, but vitamin C is not",
+   "The body can make vitamin C but not vitamins A and D"
+  ],
+  "answer": 0,
+  "solution": "Vitamins A, D, E and K dissolve in fat but not in water. They collect in the liver and in fatty tissue and can reach harmful amounts. The B vitamins and vitamin C dissolve in water and are passed out, so they must be eaten regularly (vitamin B12 is an exception: it can be stored)."
+ },
+ {
+  "id": "chem-12-10-q018",
+  "section": "chem-12-10.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A child who seldom goes out in the sun has soft bones that bend out of shape. Which vitamin is probably missing?",
+  "options": [
+   "Vitamin D",
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin K"
+  ],
+  "answer": 0,
+  "solution": "Sunlight on the skin helps the body to make vitamin D, which is needed for hard bones. A lack of it causes rickets in children. A lack of vitamin A causes night blindness, a lack of vitamin C causes scurvy (bleeding gums), and a lack of vitamin K makes blood clot slowly."
+ },
+ {
+  "id": "chem-12-10-q019",
+  "section": "chem-12-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How are neighbouring nucleotides joined to each other within one strand of DNA?",
+  "options": [
+   "A phosphate group links the sugar of one nucleotide to the sugar of the next",
+   "Hydrogen bonds link the base of one nucleotide to the base of the next",
+   "A peptide bond links the base of one nucleotide to the sugar of the next",
+   "A glycosidic bond links the sugar of one nucleotide directly to the sugar of the next"
+  ],
+  "answer": 0,
+  "solution": "The backbone of a strand is sugar–phosphate–sugar–phosphate. Each phosphate forms ester bonds with C5′ of one sugar and C3′ of the next (phosphodiester linkage). Hydrogen bonds between bases hold the two different strands together. Peptide bonds are found in proteins, and glycosidic bonds between sugars in carbohydrates."
+ },
+ {
+  "id": "chem-12-10-q020",
+  "section": "chem-12-10.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these hormones is a polypeptide?",
+  "options": [
+   "Insulin",
+   "Testosterone",
+   "Epinephrine (adrenaline)",
+   "Estradiol"
+  ],
+  "answer": 0,
+  "solution": "Insulin is a chain of amino acids. Testosterone and estradiol, the sex hormones, are steroids. Epinephrine is a small molecule derived from an amino acid. Hormones are grouped by what they do, as messengers carried by the blood, and not by one common structure."
+ },
+ {
+  "id": "chem-12-10-q021",
+  "section": "chem-12-10.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A person has not eaten for many hours and the glucose level in the blood begins to fall. Which hormone raises it again?",
+  "options": [
+   "Glucagon",
+   "Insulin",
+   "Thyroxine",
+   "Progesterone"
+  ],
+  "answer": 0,
+  "solution": "Glucagon increases the glucose level in the blood. Insulin does the opposite: it is released when the level rises quickly, for example after a meal, and brings it down. Together the two hormones keep the level within narrow limits."
+ },
+ {
+  "id": "chem-12-10-q022",
+  "section": "chem-12-10.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why does adding a little sodium iodide to table salt prevent many cases of enlarged thyroid glands?",
+  "options": [
+   "The thyroid gland needs iodine to make the hormone thyroxine",
+   "Iodide destroys the extra thyroxine that makes the gland grow",
+   "Iodide is needed for making insulin in the thyroid gland",
+   "Iodide replaces the chloride ions, which harm the thyroid gland"
+  ],
+  "answer": 0,
+  "solution": "Thyroxine is a derivative of the amino acid tyrosine that contains iodine atoms. Without enough iodine in the diet, the body cannot make enough of it (hypothyroidism), and the gland becomes larger."
  }
 ]

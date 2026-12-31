@@ -148,5 +148,230 @@
   ],
   "answer": 0,
   "solution": "The arrangement of subunits with respect to one another is the quaternary structure. Adult haemoglobin has two alpha and two beta chains, so 4 are released. Each chain is still folded, so the tertiary structure is intact, and no peptide bond is broken."
+ },
+ {
+  "id": "bio-11-09-q011",
+  "section": "bio-11-09.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A leaf weighs 10.0 g when fresh and 2.0 g after complete drying. When the dry leaf is fully burnt, 0.3 g of ash is left. What percentage of the fresh leaf is water, and what mass of the leaf was carbon compounds?",
+  "options": [
+   "$80\\%$ and 1.7 g",
+   "$80\\%$ and 0.3 g",
+   "$20\\%$ and 1.7 g",
+   "$83\\%$ and 2.0 g"
+  ],
+  "answer": 0,
+  "solution": "Drying removes water: 8.0 g out of 10.0 g is $80\\%$. Burning turns the carbon compounds into gases, so their mass is $2.0-0.3=1.7$ g. The ash that remains contains the inorganic elements such as calcium and magnesium."
+ },
+ {
+  "id": "bio-11-09-q012",
+  "section": "bio-11-09.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which list contains only secondary metabolites?",
+  "options": [
+   "Morphine, rubber, carotenoids",
+   "Morphine, glucose, rubber",
+   "Glycine, ribose, palmitic acid",
+   "Rubber, carotenoids, alanine"
+  ],
+  "answer": 0,
+  "solution": "Secondary metabolites include alkaloids, pigments, rubber, gums, essential oils and antibiotics. Glucose, ribose, amino acids such as glycine and alanine, and fatty acids are primary metabolites, needed for the normal working of cells."
+ },
+ {
+  "id": "bio-11-09-q013",
+  "section": "bio-11-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A mutant plant cannot make one bitter alkaloid but makes all its sugars, amino acids and nucleotides as usual. What is the most likely result?",
+  "options": [
+   "It grows normally in a greenhouse but may be eaten more by insects outdoors",
+   "It dies as a seedling because it cannot release energy",
+   "It cannot make proteins because alkaloids are their building blocks",
+   "It cannot photosynthesise because alkaloids absorb light"
+  ],
+  "answer": 0,
+  "solution": "Alkaloids are secondary metabolites: they are not part of the basic processes of growth and energy release. Many have ecological value, such as keeping plant eaters away, so the loss would matter mainly where there are insects."
+ },
+ {
+  "id": "bio-11-09-q014",
+  "section": "bio-11-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each secondary metabolite (P to S) with its type (i to iv).\nP. Codeine\nQ. Ricin\nR. Concanavalin A\nS. Lemon grass oil\n(i) Lectin\n(ii) Essential oil\n(iii) Alkaloid\n(iv) Toxin",
+  "options": [
+   "P-(iii), Q-(iv), R-(i), S-(ii)",
+   "P-(iv), Q-(iii), R-(i), S-(ii)",
+   "P-(iii), Q-(i), R-(iv), S-(ii)",
+   "P-(i), Q-(iv), R-(ii), S-(iii)"
+  ],
+  "answer": 0,
+  "solution": "Codeine, like morphine, is an alkaloid. Ricin and abrin are toxins from seeds. Concanavalin A is a lectin, a protein that binds sugars. Lemon grass oil is an essential oil, which gives the plant its scent."
+ },
+ {
+  "id": "bio-11-09-q015",
+  "section": "bio-11-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Lipids have molecular weights below about 800 Da, yet they are found in the acid-insoluble fraction with the macromolecules. Why?",
+  "options": [
+   "Membranes break into vesicles that do not dissolve and are held back",
+   "Lipids join into long polymers when acid is added",
+   "Lipids are bonded to amino acids in every cell",
+   "The acid breaks lipids into heavy ions that settle down"
+  ],
+  "answer": 0,
+  "solution": "Lipids are not true macromolecules. In the cell many of them are arranged in membranes. Grinding breaks the membranes into small vesicles, which are not soluble in water and so separate along with the macromolecules."
+ },
+ {
+  "id": "bio-11-09-q016",
+  "section": "bio-11-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Liver tissue is ground in trichloroacetic acid and strained through cloth. Where will glycine, glycogen and RNA mostly be found?",
+  "options": [
+   "Glycine in the filtrate; glycogen and RNA in the retained solid",
+   "Glycine and RNA in the filtrate; glycogen in the retained solid",
+   "Glycogen in the filtrate; glycine and RNA in the retained solid",
+   "All three in the filtrate"
+  ],
+  "answer": 0,
+  "solution": "The filtrate, or acid-soluble pool, holds small molecules such as amino acids and sugars. Large polymers, namely proteins, nucleic acids and polysaccharides, stay in the acid-insoluble part. RNA and glycogen are polymers; glycine is a single amino acid."
+ },
+ {
+  "id": "bio-11-09-q017",
+  "section": "bio-11-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a certain cell $70\\%$ of the mass is water and $15\\%$ is protein. The cell is dried completely. What percentage of the dry mass is protein?",
+  "options": [
+   "$50\\%$",
+   "$15\\%$",
+   "$21\\%$",
+   "$45\\%$"
+  ],
+  "answer": 0,
+  "solution": "In 100 g of cells there are 70 g of water, so 30 g of dry matter, of which 15 g is protein: $\\tfrac{15}{30}=50\\%$. Water is the most abundant substance in cells, and proteins are the most abundant of the rest."
+ },
+ {
+  "id": "bio-11-09-q018",
+  "section": "bio-11-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many different tripeptides (chains of three amino acids) can be made from the 20 kinds of amino acids found in proteins, if the same amino acid may be used more than once?",
+  "options": [
+   "8000",
+   "60",
+   "6840",
+   "400"
+  ],
+  "answer": 0,
+  "solution": "Each of the three positions can be filled in 20 ways: $20^3=8000$. Leaving out repeats gives $20\\times19\\times18=6840$. This huge choice of sequences is why proteins can do so many jobs."
+ },
+ {
+  "id": "bio-11-09-q019",
+  "section": "bio-11-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Rats are fed a diet with enough energy and all amino acids except one, lysine. They stop growing, although their cells can still make alanine from other compounds. What does this show?",
+  "options": [
+   "Lysine is an essential amino acid for them",
+   "Lysine is a non-essential amino acid for them",
+   "Lysine is their main source of energy",
+   "Alanine is an essential amino acid for them"
+  ],
+  "answer": 0,
+  "solution": "Essential amino acids cannot be made by the body and must come from food. Without lysine, chains that need it cannot be completed and growth stops. Alanine can be made in the body, so it is non-essential."
+ },
+ {
+  "id": "bio-11-09-q020",
+  "section": "bio-11-09.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Glucose has a molecular mass of 180. What is the molecular mass of an unbranched starch chain made of 500 glucose units? (Water = 18)",
+  "options": [
+   "81018",
+   "90000",
+   "98982",
+   "8982"
+  ],
+  "answer": 0,
+  "solution": "One water molecule is lost for each glycosidic bond, and 500 units are joined by 499 bonds. So the mass is $500\\times180-499\\times18=90000-8982=81018$."
+ },
+ {
+  "id": "bio-11-09-q021",
+  "section": "bio-11-09.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The nucleotides of an RNA sample are broken down completely into the parts they are made of. What is obtained?",
+  "options": [
+   "Ribose, phosphate, adenine, guanine, cytosine and uracil",
+   "Ribose, phosphate, adenine, guanine, cytosine and thymine",
+   "Deoxyribose, phosphate, adenine, guanine, cytosine and thymine",
+   "Glucose, phosphate, adenine, guanine, cytosine and uracil"
+  ],
+  "answer": 0,
+  "solution": "Each nucleotide has a nitrogenous base, a five-carbon sugar and a phosphate. In RNA the sugar is ribose, and uracil takes the place of thymine. DNA has deoxyribose and thymine."
+ },
+ {
+  "id": "bio-11-09-q022",
+  "section": "bio-11-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Adenosine is a nucleoside. What must be added to it to make a building block of RNA?",
+  "options": [
+   "A phosphate group",
+   "A ribose sugar",
+   "A nitrogenous base",
+   "An amino acid"
+  ],
+  "answer": 0,
+  "solution": "Adenosine already has adenine joined to ribose. A nucleoside becomes a nucleotide when a phosphate is attached to its sugar; here the product is adenylic acid. Nucleotides are the building blocks of nucleic acids."
+ },
+ {
+  "id": "bio-11-09-q023",
+  "section": "bio-11-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A single strand of nucleic acid has 30 A, 20 G, 25 C and 25 U. How many of its bases are purines, and which sugar does it contain?",
+  "options": [
+   "50; ribose",
+   "55; ribose",
+   "50; deoxyribose",
+   "45; deoxyribose"
+  ],
+  "answer": 0,
+  "solution": "Adenine and guanine are purines: $30+20=50$. Cytosine, uracil and thymine are pyrimidines. Uracil shows that the strand is RNA, so the sugar is ribose."
+ },
+ {
+  "id": "bio-11-09-q024",
+  "section": "bio-11-09.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two peptides have the sequences Gly-Ala-Ser-Val and Gly-Ser-Ala-Val. Which statement is correct?",
+  "options": [
+   "They have the same composition but different primary structures",
+   "They have the same primary structure but different compositions",
+   "They have the same composition and the same primary structure",
+   "They have different N-terminal amino acids"
+  ],
+  "answer": 0,
+  "solution": "Both contain one each of glycine, alanine, serine and valine, so the composition is the same. Primary structure means the order of the amino acids, and this differs at positions 2 and 3. In both, glycine is the N-terminal and valine the C-terminal amino acid."
+ },
+ {
+  "id": "bio-11-09-q025",
+  "section": "bio-11-09.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A single-chain enzyme is warmed gently until it unfolds and loses its activity. No peptide bond is broken. Which level of structure is still intact?",
+  "options": [
+   "Primary structure only",
+   "Primary and secondary structures",
+   "Tertiary structure only",
+   "Primary and quaternary structures"
+  ],
+  "answer": 0,
+  "solution": "Primary structure is the sequence held together by peptide bonds, and these are unbroken. Helices and the overall fold are held by weaker bonds, which heat disturbs. Activity depends on the tertiary structure. A single chain has no quaternary structure."
  }
 ]

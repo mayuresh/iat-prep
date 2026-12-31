@@ -103,5 +103,320 @@
   ],
   "answer": 0,
   "solution": "$A$ has three elements: $1$, $\\{2,3\\}$ and $4$. The set $\\{2,3\\}$ is itself an element, so a set containing just that element is a subset of $A$. The numbers 2 and 3 are not elements of $A$. $\\{1,4\\}$ is a subset, not an element."
+ },
+ {
+  "id": "math-11-01-q008",
+  "section": "math-11-01.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these collections is a set?",
+  "options": [
+   "All natural numbers whose square ends in the digit 6",
+   "All interesting numbers less than 100",
+   "The ten best books in a library",
+   "All natural numbers that are very large"
+  ],
+  "answer": 0,
+  "solution": "A set must be well-defined: for any object, we can say for certain whether it belongs or not. We can check whether $n^2$ ends in 6 for every $n$ (4, 6, 14, 16, ... belong). Words like 'interesting', 'best' and 'very large' depend on opinion."
+ },
+ {
+  "id": "math-11-01-q009",
+  "section": "math-11-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The set $\\{x^2:x\\in\\mathbb{Z},\\ -3\\le x\\le4\\}$ is written in roster form. How many elements does it have?",
+  "options": [
+   "5",
+   "8",
+   "7",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "The values of $x$ are $-3,-2,\\ldots,4$, and their squares are $9,4,1,0,1,4,9,16$. An element is listed only once, so the set is $\\{0,1,4,9,16\\}$, with 5 elements."
+ },
+ {
+  "id": "math-11-01-q010",
+  "section": "math-11-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which is the set-builder form of $\\left\\{\\dfrac12,\\dfrac25,\\dfrac3{10},\\dfrac4{17}\\right\\}$?",
+  "options": [
+   "$\\left\\{x:x=\\dfrac n{n^2+1},\\ n\\in\\mathbb{N},\\ n\\le4\\right\\}$",
+   "$\\left\\{x:x=\\dfrac n{n^2+1},\\ n\\in\\mathbb{Z},\\ n\\le4\\right\\}$",
+   "$\\left\\{x:x=\\dfrac n{3n-1},\\ n\\in\\mathbb{N},\\ n\\le4\\right\\}$",
+   "$\\left\\{x:x=\\dfrac n{n^2+1},\\ n\\in\\mathbb{N}\\right\\}$"
+  ],
+  "answer": 0,
+  "solution": "The numerators are $1,2,3,4$ and each denominator is one more than the square of the numerator. We must also say which $n$ are allowed. With $n\\in\\mathbb{Z}$ we would also get 0 and negative numbers, and without $n\\le4$ the set never ends. $\\dfrac n{3n-1}$ fits only the first two elements."
+ },
+ {
+  "id": "math-11-01-q011",
+  "section": "math-11-01.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these is the empty set?",
+  "options": [
+   "$\\{x\\in\\mathbb{Z}:4<3x<6\\}$",
+   "$\\{x\\in\\mathbb{Z}:x^2=0\\}$",
+   "$\\{x\\in\\mathbb{Z}:x^3=-8\\}$",
+   "$\\{x\\in\\mathbb{Z}:x\\text{ is an even prime number}\\}$"
+  ],
+  "answer": 0,
+  "solution": "$4<3x<6$ means $\\dfrac43<x<2$, and no integer lies there. The other sets are $\\{0\\}$, $\\{-2\\}$ and $\\{2\\}$. Each has one element, so none of them is empty."
+ },
+ {
+  "id": "math-11-01-q012",
+  "section": "math-11-01.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\phi$ is the empty set. Which statement is TRUE?",
+  "options": [
+   "$\\{\\phi\\}$ has exactly one element",
+   "$\\phi=\\{0\\}$",
+   "$0\\in\\phi$",
+   "$\\phi=\\{\\phi\\}$"
+  ],
+  "answer": 0,
+  "solution": "$\\phi$ has no elements at all, so 0 is not in it and it cannot equal $\\{0\\}$. But $\\{\\phi\\}$ is a set that contains one thing, namely the empty set. It is like a box with an empty box inside: the outer box is not empty."
+ },
+ {
+  "id": "math-11-01-q013",
+  "section": "math-11-01.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For how many integers $k$ is $\\{x\\in\\mathbb{R}:x^2+kx+4=0\\}$ the empty set?",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "The set is empty when the equation has no real root, that is when $k^2-16<0$. This gives $-4<k<4$, so $k=-3,-2,\\ldots,3$: 7 integers. For $k=\\pm4$ there is one root, so the set is not empty."
+ },
+ {
+  "id": "math-11-01-q014",
+  "section": "math-11-01.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these sets is infinite?",
+  "options": [
+   "$\\{x\\in\\mathbb{Q}:0<x<1\\}$",
+   "$\\{x\\in\\mathbb{Z}:x^2<1000\\}$",
+   "$\\{x\\in\\mathbb{N}:x\\text{ divides }720\\}$",
+   "$\\{x\\in\\mathbb{R}:x^3=x\\}$"
+  ],
+  "answer": 0,
+  "solution": "There are endlessly many fractions between 0 and 1, for example $\\dfrac12,\\dfrac13,\\dfrac14,\\ldots$. A set can be infinite even if it lies in a short interval. The others are finite: $x^2<1000$ allows only $-31$ to $31$, 720 has a fixed number of divisors, and $x^3=x$ has the 3 solutions $-1,0,1$."
+ },
+ {
+  "id": "math-11-01-q015",
+  "section": "math-11-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these sets of points is finite?",
+  "options": [
+   "$\\{(x,y):x,y\\in\\mathbb{Z},\\ x^2+y^2=25\\}$",
+   "$\\{(x,y):x,y\\in\\mathbb{R},\\ x^2+y^2=25\\}$",
+   "$\\{(x,y):x,y\\in\\mathbb{Z},\\ x+y=25\\}$",
+   "$\\{(x,y):x,y\\in\\mathbb{Z},\\ x^2=y^2\\}$"
+  ],
+  "answer": 0,
+  "solution": "If $x$ and $y$ are integers with $x^2+y^2=25$, both lie between $-5$ and $5$, so there are only a few points, such as $(3,4)$ and $(0,5)$. With real numbers we get every point of a circle. $x+y=25$ and $x^2=y^2$ have integer points such as $(n,25-n)$ and $(n,n)$ for every integer $n$."
+ },
+ {
+  "id": "math-11-01-q016",
+  "section": "math-11-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$S$ is the set of all remainders we can get when the square of a natural number is divided by 8. How many elements does $S$ have?",
+  "options": [
+   "3",
+   "8",
+   "4",
+   "Infinitely many"
+  ],
+  "answer": 0,
+  "solution": "If $n$ is odd, $n^2$ leaves remainder 1. If $n=4k$, the remainder is 0, and if $n=4k+2$, it is 4. So $S=\\{0,1,4\\}$. There are infinitely many natural numbers $n$, but the set of remainders is finite, because repeated values count once."
+ },
+ {
+  "id": "math-11-01-q017",
+  "section": "math-11-01.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which set is equal to $\\{x\\in\\mathbb{Z}:|x|<2\\}$?",
+  "options": [
+   "$\\{x\\in\\mathbb{R}:x^3=x\\}$",
+   "$\\{x\\in\\mathbb{R}:-1\\le x\\le1\\}$",
+   "$\\{x\\in\\mathbb{Z}:x^2=1\\}$",
+   "$\\{x\\in\\mathbb{N}:x\\le1\\}$"
+  ],
+  "answer": 0,
+  "solution": "The given set is $\\{-1,0,1\\}$. $x^3=x$ gives $x(x-1)(x+1)=0$, so it has exactly the same elements. The interval has many other real numbers such as $\\frac12$. The other two sets are $\\{-1,1\\}$ and $\\{1\\}$."
+ },
+ {
+  "id": "math-11-01-q018",
+  "section": "math-11-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$A=\\{1,\\,2,\\,a^2\\}$ and $B=\\{4,\\,1,\\,a\\}$. For which real values of $a$ is $A=B$?",
+  "options": [
+   "$a=2$ only",
+   "$a=2$ or $a=-2$",
+   "$a=-2$ only",
+   "$a=4$ only"
+  ],
+  "answer": 0,
+  "solution": "$B$ contains 4, so $A$ must contain it too: $a^2=4$, giving $a=2$ or $a=-2$. $A$ contains 2, so $B$ must contain it: $a=2$. For $a=-2$, $B$ has $-2$, which is not in $A$. Every element of each set must be in the other."
+ },
+ {
+  "id": "math-11-01-q019",
+  "section": "math-11-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which set is equal to $\\{n\\in\\mathbb{N}:n\\text{ is divisible by both 4 and 6}\\}$?",
+  "options": [
+   "The set of all natural multiples of 12",
+   "The set of all natural multiples of 24",
+   "The set of all natural multiples of 2",
+   "The set of all natural multiples of 10"
+  ],
+  "answer": 0,
+  "solution": "A number divisible by 4 and by 6 is divisible by their L.C.M., 12, and every multiple of 12 is divisible by both. So the two sets have the same elements. The multiples of 24 miss numbers like 12 and 36, so that set is not equal, although it is contained in the given set."
+ },
+ {
+  "id": "math-11-01-q020",
+  "section": "math-11-01.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Let $A=\\{2,3,5\\}$, $B=\\{0,4,8\\}$ and $C=\\{-1,6\\}$. Which set can be taken as a universal set for $A$, $B$ and $C$ together?",
+  "options": [
+   "$\\{x\\in\\mathbb{Z}:-2\\le x\\le8\\}$",
+   "$\\mathbb{N}$",
+   "$\\{0,1,2,3,4,5,6,7,8\\}$",
+   "$\\{x\\in\\mathbb{Z}:-1<x<10\\}$"
+  ],
+  "answer": 0,
+  "solution": "A universal set must contain every element of all the sets being studied, here $-1,0,2,3,4,5,6,8$. It may contain more. $\\mathbb{N}$ misses $0$ and $-1$, and the other two sets miss $-1$."
+ },
+ {
+  "id": "math-11-01-q021",
+  "section": "math-11-01.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The universal set is $\\mathbb{Q}$, the set of rational numbers. How many elements does the solution set of $(x^2-2)(2x-1)(x+3)=0$ have?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "The real solutions are $\\sqrt2,\\,-\\sqrt2,\\,\\dfrac12$ and $-3$. Only elements of the universal set count, and $\\pm\\sqrt2$ are irrational. The solution set is $\\left\\{\\dfrac12,-3\\right\\}$. With $\\mathbb{R}$ as the universal set it would have 4 elements."
+ },
+ {
+  "id": "math-11-01-q022",
+  "section": "math-11-01.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "With which universal set does $\\{x:x^2<10\\}$ have exactly 4 elements?",
+  "options": [
+   "$\\{0,1,2,3,\\ldots\\}$",
+   "$\\{1,2,3,\\ldots\\}$",
+   "$\\{\\ldots,-2,-1,0,1,2,\\ldots\\}$",
+   "The set of all real numbers"
+  ],
+  "answer": 0,
+  "solution": "The same rule can give different sets, depending on the universal set. Among whole numbers, $x^2<10$ gives $\\{0,1,2,3\\}$: 4 elements. Among natural numbers it gives 3 elements, among integers 7 ($-3$ to $3$), and among real numbers infinitely many."
+ },
+ {
+  "id": "math-11-01-q023",
+  "section": "math-11-01.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a Venn diagram, the circle for a non-empty set $A$ is drawn completely inside the circle for a set $B$, and there are elements of $B$ outside the circle for $A$. Which statement is TRUE?",
+  "options": [
+   "Every element outside $B$ is also outside $A$",
+   "Every element outside $A$ is also outside $B$",
+   "$A$ and $B$ have no element in common",
+   "Some element of $A$ is not in $B$"
+  ],
+  "answer": 0,
+  "solution": "Since $A$ lies inside $B$, anything outside the bigger circle is certainly outside the smaller one. The reverse fails: the elements of $B$ outside the circle for $A$ are outside $A$ but inside $B$. All elements of $A$ are common to both sets."
+ },
+ {
+  "id": "math-11-01-q024",
+  "section": "math-11-01.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a Venn diagram, the circles for $A$ and $B$ do not meet, and neither lies inside another circle. The circle for $C$ partly overlaps each of them. Into how many regions is the rectangle for the universal set divided, counting the region outside all the circles?",
+  "options": [
+   "6",
+   "8",
+   "7",
+   "5"
+  ],
+  "answer": 0,
+  "solution": "The regions are: only $A$, only $B$, only $C$, $A$ and $C$, $B$ and $C$, and outside all three. That is 6. Three circles that all overlap give 8 regions, but here the two regions inside both $A$ and $B$ do not exist."
+ },
+ {
+  "id": "math-11-01-q025",
+  "section": "math-11-01.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The universal set is $\\{1,2,3,\\ldots,30\\}$. A Venn diagram has three circles, for the multiples of 2, of 3 and of 5. How many numbers lie inside exactly two of the circles?",
+  "options": [
+   "7",
+   "10",
+   "8",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "There are 5 multiples of 6, 3 multiples of 10 and 2 multiples of 15. The number 30 is in all three lists, because it lies in the central region inside all three circles, so we leave it out of each: $4+2+1=7$."
+ },
+ {
+  "id": "math-11-01-q026",
+  "section": "math-11-01.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Let $U=\\{1,2,3,\\ldots,10\\}$, $A$ be the set of prime numbers in $U$ and $B$ be the set of even numbers in $U$. What is $(A\\cup B)'$?",
+  "options": [
+   "$\\{1,9\\}$",
+   "$\\{1,4,6,8,9,10\\}$",
+   "$\\{1,3,5,7,9\\}$",
+   "$\\{1,3,4,5,6,7,8,9,10\\}$"
+  ],
+  "answer": 0,
+  "solution": "$A=\\{2,3,5,7\\}$ and $B=\\{2,4,6,8,10\\}$, so $A\\cup B=\\{2,3,4,5,6,7,8,10\\}$. The complement is what is left in $U$: $\\{1,9\\}$. The other options are $A'$, $B'$ and $(A\\cap B)'$."
+ },
+ {
+  "id": "math-11-01-q027",
+  "section": "math-11-01.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For all subsets $A$ and $B$ of a universal set, which set is equal to $(A'\\cap B)'$?",
+  "options": [
+   "$A\\cup B'$",
+   "$A\\cap B'$",
+   "$A'\\cup B$",
+   "$A\\cup B$"
+  ],
+  "answer": 0,
+  "solution": "By De Morgan's law, the complement of an intersection is the union of the complements: $(A'\\cap B)'=(A')'\\cup B'=A\\cup B'$. Both the sets and the sign $\\cap$ change."
+ },
+ {
+  "id": "math-11-01-q028",
+  "section": "math-11-01.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A universal set has 50 elements. $n(A')=28$, $n(B')=30$ and $n(A'\\cap B')=15$. What is $n(A\\cap B)$?",
+  "options": [
+   "7",
+   "35",
+   "43",
+   "13"
+  ],
+  "answer": 0,
+  "solution": "$A'\\cup B'$ has $28+30-15=43$ elements. By De Morgan's law it is $(A\\cap B)'$, so $n(A\\cap B)=50-43=7$. (35 is $n(A\\cup B)$, because $A'\\cap B'=(A\\cup B)'$.)"
  }
 ]

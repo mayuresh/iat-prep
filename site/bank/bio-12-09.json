@@ -163,5 +163,50 @@
   ],
   "answer": 0,
   "solution": "The chance that a given position starts the right sequence is $\\left(\\tfrac14\\right)^6=\\tfrac1{4096}$. So about $\\dfrac{4.1\\times10^6}{4096}\\approx1000$ sites are expected."
+ },
+ {
+  "id": "bio-12-09-q012",
+  "section": "bio-12-09.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A linear piece of DNA with a useful gene, but no origin of replication, enters a bacterium. It does not join the chromosome or a plasmid. The bacterium divides many times. What is found?",
+  "options": [
+   "The gene is lost from nearly all the descendants",
+   "Every descendant has one copy of the gene",
+   "Every descendant has many copies of the gene",
+   "The gene grows longer in each generation"
+  ],
+  "answer": 0,
+  "solution": "Replication starts only at an origin of replication. A piece without one is not copied, so at best one cell of the growing colony still has it. That is why a foreign gene is linked to a vector, such as a plasmid, or must become part of a chromosome."
+ },
+ {
+  "id": "bio-12-09-q013",
+  "section": "bio-12-09.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "To make the first recombinant DNA, an antibiotic resistance gene was put into a plasmid and copied in E. coli. Match each step (P to R) with the enzyme that did it (i to iii).\nP. Cutting out the gene at definite places\nQ. Joining the gene to the plasmid\nR. Making many copies inside E. coli\n(i) DNA ligase\n(ii) DNA polymerase of the host\n(iii) Restriction enzyme",
+  "options": [
+   "P-(iii), Q-(i), R-(ii)",
+   "P-(i), Q-(iii), R-(ii)",
+   "P-(iii), Q-(ii), R-(i)",
+   "P-(ii), Q-(i), R-(iii)"
+  ],
+  "answer": 0,
+  "solution": "Restriction enzymes are the molecular scissors that cut DNA at particular sequences. DNA ligase joins the cut ends. Once the recombinant plasmid is inside E. coli, the cell's own DNA polymerase copies it each time."
+ },
+ {
+  "id": "bio-12-09-q014",
+  "section": "bio-12-09.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A wild rice has one gene for resistance to a disease, but poor yield. A breeder wants to add only this gene to a high-yielding variety. What is the main advantage of genetic engineering over ordinary crossing here?",
+  "options": [
+   "The wanted gene can be added without other genes of the wild rice",
+   "The new plant will need no DNA polymerase",
+   "The offspring will get half of their genes from each parent",
+   "The gene will work without being transcribed"
+  ],
+  "answer": 0,
+  "solution": "In a cross, half of the hybrid's genes come from the wild rice, including those for poor yield, and it takes many generations to remove them. With genetic engineering one gene, or a few, can be isolated and introduced. The gene must still be replicated and transcribed as usual."
  }
 ]

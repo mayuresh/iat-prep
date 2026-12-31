@@ -88,5 +88,140 @@
   ],
   "answer": 0,
   "solution": "Lactational amenorrhea means no menstrual cycle, and hence no ovulation, during intense lactation after childbirth. It works only for up to about six months, and its chance of failure is high."
+ },
+ {
+  "id": "bio-12-03-q007",
+  "section": "bio-12-03.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why is the use of amniocentesis to find the sex of a foetus banned by law in India, though the technique itself is useful?",
+  "options": [
+   "It was misused to abort female foetuses",
+   "It cannot show the sex chromosomes of the foetus",
+   "It changes the sex of the foetus",
+   "It is needed only when the mother is healthy"
+  ],
+  "answer": 0,
+  "solution": "Amniocentesis examines fetal cells from the amniotic fluid and helps to find certain genetic disorders. The same cells show the sex chromosomes, and people used this to end pregnancies with female foetuses. So the ban is on sex determination, not on the detection of disorders."
+ },
+ {
+  "id": "bio-12-03-q008",
+  "section": "bio-12-03.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Data for a region are compared after ten years of a reproductive health programme. Which set of changes shows that reproductive health has improved?",
+  "options": [
+   "Maternal deaths fell, and more births took place with medical help",
+   "Maternal deaths fell, and more STIs were left untreated",
+   "Infant deaths rose, and families became larger",
+   "Infant deaths rose, and fewer mothers received care after childbirth"
+  ],
+  "answer": 0,
+  "solution": "Signs of better reproductive health are fewer deaths of mothers and infants, more births with medical help, better care after birth, and early detection and cure of STIs. Every other choice contains at least one change for the worse."
+ },
+ {
+  "id": "bio-12-03-q009",
+  "section": "bio-12-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a year 48 million medical terminations of pregnancy are carried out in the world, and they are one-fifth of all pregnancies conceived in that year. How many of the pregnancies were not ended in this way?",
+  "options": [
+   "192 million",
+   "240 million",
+   "9.6 million",
+   "38.4 million"
+  ],
+  "answer": 0,
+  "solution": "If 48 million is one-fifth, all conceived pregnancies are $48\\times5=240$ million. The rest are $240-48=192$ million, or four-fifths. The value 9.6 comes from dividing by 5 instead of multiplying."
+ },
+ {
+  "id": "bio-12-03-q010",
+  "section": "bio-12-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "During which part of pregnancy is a medical termination considered relatively safe for the woman?",
+  "options": [
+   "The first 12 weeks",
+   "Weeks 13 to 24",
+   "Weeks 25 to 36",
+   "The last month"
+  ],
+  "answer": 0,
+  "solution": "Termination is relatively safe in the first trimester, that is, up to 12 weeks. In the second trimester the foetus and the placenta are larger, and the risk to the woman is much higher."
+ },
+ {
+  "id": "bio-12-03-q011",
+  "section": "bio-12-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which situation is an accepted medical reason for the termination of a pregnancy under Indian law?",
+  "options": [
+   "Continuing it would put the life of the woman in danger",
+   "Tests show that the foetus is female",
+   "The family would prefer a child of the other sex",
+   "An untrained person offers to do it at low cost"
+  ],
+  "answer": 0,
+  "solution": "The law allows termination when continuing the pregnancy involves a risk to the woman's life or grave injury to her health, or when the child would be seriously handicapped. Choosing the sex of a child is not a legal reason. The operation must be done by qualified doctors, because it can be fatal in untrained hands."
+ },
+ {
+  "id": "bio-12-03-q012",
+  "section": "bio-12-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which method of birth control also lowers the risk of getting a sexually transmitted infection?",
+  "options": [
+   "Condom",
+   "Oral pill",
+   "Copper-T",
+   "Tubectomy"
+  ],
+  "answer": 0,
+  "solution": "A condom is a barrier: it keeps semen and body fluids from passing from one partner to the other, so it stops many microbes as well as sperms. The other three methods prevent pregnancy but do not stop contact with infected fluids."
+ },
+ {
+  "id": "bio-12-03-q013",
+  "section": "bio-12-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two persons who use the same unsterilised injection needle, but have no sexual contact, can pass on some infections that are counted as STIs. Which pair of infections can spread in this way?",
+  "options": [
+   "Hepatitis-B and HIV infection",
+   "Genital warts and gonorrhoea",
+   "Trichomoniasis and genital warts",
+   "Gonorrhoea and trichomoniasis"
+  ],
+  "answer": 0,
+  "solution": "The viruses of hepatitis-B and AIDS are present in blood, so shared needles, surgical instruments, blood transfusion and passage from mother to foetus can all spread them. The microbes of the other infections live on or in the lining and skin of the reproductive tract and spread by sexual contact."
+ },
+ {
+  "id": "bio-12-03-q014",
+  "section": "bio-12-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A woman's ovaries do not produce ova, but her fallopian tubes and uterus are healthy. Doctors want fertilisation to take place inside her body. Which technique suits her?",
+  "options": [
+   "GIFT: an ovum from a donor is placed in her fallopian tube",
+   "ZIFT: a zygote made in the laboratory is placed in her fallopian tube",
+   "ICSI: a sperm is injected into an ovum in the laboratory",
+   "AI: only semen is placed in her uterus"
+  ],
+  "answer": 0,
+  "solution": "In gamete intra fallopian transfer a donor's ovum is put into the fallopian tube, and fertilisation happens there. In ZIFT and ICSI fertilisation takes place in the laboratory. Artificial insemination alone cannot help her, because she has no ova."
+ },
+ {
+  "id": "bio-12-03-q015",
+  "section": "bio-12-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A man's semen has very few sperms, but they move normally. His wife ovulates normally and her tubes are open. Which is the simplest technique that could help this couple?",
+  "options": [
+   "Placing his concentrated semen directly in her uterus",
+   "Transferring a donor's ovum to her fallopian tube",
+   "Removing a part of her fallopian tubes",
+   "Giving her progesterone tablets every day"
+  ],
+  "answer": 0,
+  "solution": "With few sperms, hardly any reach the ovum after passing the vagina and cervix. In artificial insemination the semen is introduced into the vagina or the uterus (IUI), so more sperms get close to the ovum. She has her own ova. Cutting the tubes and taking progestogen pills both prevent pregnancy."
  }
 ]

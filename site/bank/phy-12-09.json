@@ -118,5 +118,155 @@
   ],
   "answer": 0,
   "solution": "Light escapes only if it meets the surface at less than the critical angle $C$, where $\\sin C=\\dfrac35$. Then $\\tan C=\\dfrac34$, and the radius is $8\\tan C=6\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-12-09-q009",
+  "section": "phy-12-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A concave mirror has a focal length of $15\\ \\text{cm}$. How far from the mirror must an object be placed to give an upright image 3 times its size?",
+  "options": [
+   "$10\\ \\text{cm}$",
+   "$20\\ \\text{cm}$",
+   "$30\\ \\text{cm}$",
+   "$5\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "An upright image in a concave mirror is virtual, with $m=-\\dfrac vu=+3$, so $v=-3u$. $\\dfrac1v+\\dfrac1u=\\dfrac1f$ becomes $\\dfrac2{3u}=-\\dfrac1{15}$, so $u=-10\\ \\text{cm}$. At $20\\ \\text{cm}$ the image is also 3 times as large, but there it is real and inverted."
+ },
+ {
+  "id": "phy-12-09-q010",
+  "section": "phy-12-09.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An object is $20\\ \\text{cm}$ in front of a convex mirror of focal length $20\\ \\text{cm}$. What is its image like?",
+  "options": [
+   "Virtual, $10\\ \\text{cm}$ behind the mirror and half the size of the object",
+   "Virtual, $20\\ \\text{cm}$ behind the mirror and the same size as the object",
+   "Real, $10\\ \\text{cm}$ in front of the mirror and half the size of the object",
+   "There is no image, because the object is at the focus"
+  ],
+  "answer": 0,
+  "solution": "For a convex mirror $f=+20\\ \\text{cm}$, and $u=-20\\ \\text{cm}$. $\\dfrac1v=\\dfrac1{20}+\\dfrac1{20}$ gives $v=+10\\ \\text{cm}$, behind the mirror. $m=-\\dfrac vu=+\\dfrac12$: upright and half the size. The focus of a convex mirror is behind it, so an object in front can never be at the focus."
+ },
+ {
+  "id": "phy-12-09-q011",
+  "section": "phy-12-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A layer of oil $7\\ \\text{cm}$ deep, of refractive index $1.4$, floats on water $12\\ \\text{cm}$ deep, of refractive index $\\dfrac43$. A coin lies at the bottom. At what depth below the oil surface does the coin seem to be when seen from straight above?",
+  "options": [
+   "$14\\ \\text{cm}$",
+   "$19\\ \\text{cm}$",
+   "$5\\ \\text{cm}$",
+   "$13.9\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "Each layer seems shallower by the factor $n$. The apparent depth is $\\dfrac7{1.4}+\\dfrac{12}{4/3}=5+9=14\\ \\text{cm}$. The coin seems to be raised by $5\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-12-09-q012",
+  "section": "phy-12-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A ray of light in air falls on a glass surface. The reflected ray and the refracted ray are at right angles to each other. The refractive index of the glass is $\\sqrt3$. What is the angle of incidence?",
+  "options": [
+   "$60^\\circ$",
+   "$30^\\circ$",
+   "$45^\\circ$",
+   "$35^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "The angle of reflection is $i$, and the angles on the glass side add up to a straight line: $i+90^\\circ+r=180^\\circ$, so $r=90^\\circ-i$. Snell's law gives $\\sin i=\\sqrt3\\cos i$, so $\\tan i=\\sqrt3$ and $i=60^\\circ$."
+ },
+ {
+  "id": "phy-12-09-q013",
+  "section": "phy-12-09.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Light travels at $1.5\\times10^8\\ \\text{m s}^{-1}$ in a certain transparent solid. What is the critical angle for light going from this solid into air? (Take $c=3\\times10^8\\ \\text{m s}^{-1}$.)",
+  "options": [
+   "$30\\ {}^\\circ$",
+   "$60\\ {}^\\circ$",
+   "$45\\ {}^\\circ$",
+   "$42\\ {}^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "The refractive index is $n=\\dfrac{3\\times10^8}{1.5\\times10^8}=2$. $\\sin C=\\dfrac1n=\\dfrac12$, so $C=30^\\circ$. Rays that meet the surface at more than $30^\\circ$ to the normal are totally reflected."
+ },
+ {
+  "id": "phy-12-09-q014",
+  "section": "phy-12-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two thin lenses, of power $+5\\ \\text{D}$ and $-3\\ \\text{D}$, are placed in contact. An object is $1\\ \\text{m}$ in front of the pair. How far behind the pair is the image?",
+  "options": [
+   "$100\\ \\text{cm}$",
+   "$50\\ \\text{cm}$",
+   "$33\\ \\text{cm}$",
+   "$25\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "The powers add: $P=+5-3=+2\\ \\text{D}$, so $f=0.5\\ \\text{m}$. $\\dfrac1v=\\dfrac1f+\\dfrac1u=2-1=1\\ \\text{m}^{-1}$, so $v=1\\ \\text{m}=100\\ \\text{cm}$. The object is at $2f$, so the image is at $2f$ on the other side."
+ },
+ {
+  "id": "phy-12-09-q015",
+  "section": "phy-12-09.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The refracting angle of a prism is $60^\\circ$. The smallest deviation of a ray of light that passes through it in air is $30^\\circ$. What is the refractive index of the prism?",
+  "options": [
+   "$\\sqrt2$",
+   "$1.5$",
+   "$\\sqrt3$",
+   "$\\dfrac{\\sqrt3}2$"
+  ],
+  "answer": 0,
+  "solution": "$n=\\dfrac{\\sin\\frac{A+D_m}2}{\\sin\\frac A2}=\\dfrac{\\sin45^\\circ}{\\sin30^\\circ}=\\sqrt2$. At minimum deviation the ray passes through the prism symmetrically, with $r=30^\\circ$ at each face."
+ },
+ {
+  "id": "phy-12-09-q016",
+  "section": "phy-12-09.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A thin prism has a refracting angle of $5^\\circ$ and is made of glass of refractive index $1.6$. By what angle does it turn a ray that passes through it nearly at right angles to its faces?",
+  "options": [
+   "$3\\ {}^\\circ$",
+   "$8\\ {}^\\circ$",
+   "$5\\ {}^\\circ$",
+   "$3.1\\ {}^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "For a thin prism $D=(n-1)A=0.6\\times5^\\circ=3^\\circ$. The deviation hardly depends on the angle of incidence as long as this is small."
+ },
+ {
+  "id": "phy-12-09-q017",
+  "section": "phy-12-09.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A compound microscope has an objective of focal length $1.0\\ \\text{cm}$, an eyepiece of focal length $2.5\\ \\text{cm}$ and a tube length of $16\\ \\text{cm}$. The final image is at infinity. What is its approximate magnifying power? (Take the near point as $25\\ \\text{cm}$.)",
+  "options": [
+   "$160$",
+   "$26$",
+   "$40$",
+   "$400$"
+  ],
+  "answer": 0,
+  "solution": "The objective magnifies about $\\dfrac L{f_o}=\\dfrac{16}{1.0}=16$ times. The eyepiece, used as a simple magnifier with the image at infinity, gives $\\dfrac D{f_e}=\\dfrac{25}{2.5}=10$. The two are multiplied: $160$."
+ },
+ {
+  "id": "phy-12-09-q018",
+  "section": "phy-12-09.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A convex lens of focal length $5\\ \\text{cm}$ is held close to the eye and used as a magnifying glass. The image is formed at the near point, $25\\ \\text{cm}$ from the eye. What is the magnification?",
+  "options": [
+   "$6$",
+   "$5$",
+   "$4$",
+   "$7$"
+  ],
+  "answer": 0,
+  "solution": "With the image at the near point $m=1+\\dfrac Df=1+\\dfrac{25}5=6$. If the image is at infinity, which is more restful for the eye, $m=\\dfrac Df=5$."
  }
 ]

@@ -1047,5 +1047,7 @@ q("12-14.6", 1, "A p-n junction diode is connected in reverse bias. Compared wit
   "NCERT 12-14.6: and the depletion region widens due to the change in the electric field")
 
 
+bank.load_more("physics")
+
 if __name__ == "__main__":
     sys.exit(bank.main())

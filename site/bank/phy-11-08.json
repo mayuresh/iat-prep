@@ -88,5 +88,155 @@
   ],
   "answer": 0,
   "solution": "The sag is $\\delta=\\dfrac{Wl^3}{4bd^3Y}$, so $\\delta\\propto\\dfrac1{d^3}$. Doubling $d$ divides the sag by 8. Doubling the breadth $b$ would only halve it, which is why beams are made deep."
+ },
+ {
+  "id": "phy-11-08-q007",
+  "section": "phy-11-08.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two round rods hang from a ceiling, and equal loads are attached to their lower ends. The first rod has a diameter of $2\\ \\text{mm}$ and the second $6\\ \\text{mm}$. The weights of the rods are negligible. What is the ratio of the tensile stress in the first rod to that in the second?",
+  "options": [
+   "$9$",
+   "$3$",
+   "$1$",
+   "$0.33$"
+  ],
+  "answer": 0,
+  "solution": "Stress is force divided by the area of cross-section. The force is the same, and the area is proportional to the square of the diameter. The ratio is $\\left(\\dfrac62\\right)^2=9$."
+ },
+ {
+  "id": "phy-11-08-q008",
+  "section": "phy-11-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three deformations are made: (P) a $2\\ \\text{m}$ wire becomes $1\\ \\text{mm}$ longer; (Q) a block $10\\ \\text{cm}$ high has its top face pushed $0.1\\ \\text{mm}$ sideways relative to its fixed bottom face; (R) the volume of a $500\\ \\text{cm}^3$ ball decreases by $1\\ \\text{cm}^3$. Which list gives these in order of increasing strain?",
+  "options": [
+   "P, Q, R",
+   "R, Q, P",
+   "Q, P, R",
+   "P, R, Q"
+  ],
+  "answer": 0,
+  "solution": "Every strain is a change divided by the original value. P: $\\dfrac{1\\ \\text{mm}}{2000\\ \\text{mm}}=0.5\\times10^{-3}$ (longitudinal). Q: $\\dfrac{0.1\\ \\text{mm}}{100\\ \\text{mm}}=1\\times10^{-3}$ (shearing). R: $\\dfrac{1}{500}=2\\times10^{-3}$ (volume). None of them has a unit."
+ },
+ {
+  "id": "phy-11-08-q009",
+  "section": "phy-11-08.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A wire obeys Hooke's law. A load of $40\\ \\text{N}$ stretches it by $2.0\\ \\text{mm}$. What total stretch does a load of $65\\ \\text{N}$ produce, if the limit of proportionality is not passed?",
+  "options": [
+   "$3.25\\ \\text{mm}$",
+   "$1.25\\ \\text{mm}$",
+   "$5.25\\ \\text{mm}$",
+   "$2.50\\ \\text{mm}$"
+  ],
+  "answer": 0,
+  "solution": "Within the limit, stress is proportional to strain, so for the same wire the stretch is proportional to the load: $\\dfrac{65}{40}\\times2.0=3.25\\ \\text{mm}$."
+ },
+ {
+  "id": "phy-11-08-q010",
+  "section": "phy-11-08.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Loads of 10, 20, 30, 40 and 50 N stretch a wire by 1.0, 2.0, 3.0, 4.6 and 7.5 mm respectively. Up to which of these loads do the readings follow Hooke's law?",
+  "options": [
+   "$30\\ \\text{N}$",
+   "$10\\ \\text{N}$",
+   "$40\\ \\text{N}$",
+   "$50\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "Hooke's law needs a constant ratio of stretch to load. The ratio is $0.10\\ \\text{mm N}^{-1}$ for 10, 20 and 30 N. It is $0.115$ at 40 N and $0.15$ at 50 N, so the law has failed there. An increase of stretch with load is not enough; the increase must be in proportion."
+ },
+ {
+  "id": "phy-11-08-q011",
+  "section": "phy-11-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which statement about Hooke's law is correct?",
+  "options": [
+   "It is an experimental law that holds for small deformations of many, but not all, materials",
+   "It is a universal law, like conservation of energy, and holds for every solid at every strain",
+   "It says that the stress in a body equals its strain",
+   "It holds for a solid as long as the solid returns to its original shape"
+  ],
+  "answer": 0,
+  "solution": "Hooke's law, stress $\\propto$ strain, was found by experiment and holds for small strains of most materials. The constant of proportionality, the modulus of elasticity, has the unit of stress. A body can return to its original shape and still not obey the law: rubber does this over a large range of strain."
+ },
+ {
+  "id": "phy-11-08-q012",
+  "section": "phy-11-08.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A metal wire is stretched beyond its yield point, but it does not break. The load is then removed completely. What is the state of the wire?",
+  "options": [
+   "The stress is zero, but some strain remains",
+   "Both the stress and the strain are zero",
+   "The strain is zero, but some stress remains",
+   "Both the stress and the strain keep the values they had under the load"
+  ],
+  "answer": 0,
+  "solution": "Up to the yield point (elastic limit) the wire returns to its original length. Beyond it, the deformation is partly plastic. With the load removed the stress is zero, but the wire stays a little longer than before. This is called a permanent set."
+ },
+ {
+  "id": "phy-11-08-q013",
+  "section": "phy-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The stress-strain curve of metal P has a steeper straight part than that of metal Q. The curve of P goes on for a long way after the yield point before fracture, but Q breaks soon after its yield point. Which conclusion is correct?",
+  "options": [
+   "P has the larger Young's modulus and is more ductile",
+   "P has the larger Young's modulus and is more brittle",
+   "Q has the larger Young's modulus and is more ductile",
+   "Q has the larger Young's modulus and is more brittle"
+  ],
+  "answer": 0,
+  "solution": "Young's modulus is the slope of the straight part, stress divided by strain, so P has the larger value. A long plastic region before fracture means that a material can be drawn out a lot, so P is ductile. A material that breaks soon after yielding is brittle."
+ },
+ {
+  "id": "phy-11-08-q014",
+  "section": "phy-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A rubber band can be stretched to several times its length and still returns to its original shape. What does its stress-strain curve look like, compared with that of a metal?",
+  "options": [
+   "It has a very large elastic region, most of which is not a straight line",
+   "It has a very large elastic region, which is a straight line throughout",
+   "It has a very small elastic region followed by a long plastic region",
+   "It is a straight line that is steeper than that of the metal"
+  ],
+  "answer": 0,
+  "solution": "Materials such as rubber are called elastomers. They return to their original shape even after very large strains, so their elastic region is large. In most of it, stress is not proportional to strain, so Hooke's law is not obeyed. A steeper line would mean that rubber is harder to stretch than a metal."
+ },
+ {
+  "id": "phy-11-08-q015",
+  "section": "phy-11-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A crane must lift loads of up to $6000\\ \\text{kg}$. The yield strength of the steel of its rope is $3.0\\times10^8\\ \\text{Pa}$, and for safety the stress must not be more than one tenth of this. What is the smallest area of cross-section the rope can have? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$20\\ \\text{cm}^2$",
+   "$2\\ \\text{cm}^2$",
+   "$200\\ \\text{cm}^2$",
+   "$6.7\\ \\text{cm}^2$"
+  ],
+  "answer": 0,
+  "solution": "The allowed stress is $3.0\\times10^7\\ \\text{Pa}$. The area is $\\dfrac{6000\\times10}{3.0\\times10^7}=2.0\\times10^{-3}\\ \\text{m}^2=20\\ \\text{cm}^2$. Such a rope is made of many thin wires braided together, because a single rod this thick would not bend."
+ },
+ {
+  "id": "phy-11-08-q016",
+  "section": "phy-11-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At the base of a mountain, the shearing stress in the rock is about $h\\rho g$, where $h$ is the height of the mountain. The rock begins to flow when this exceeds $3.0\\times10^8\\ \\text{Pa}$. On a planet with $g=4.0\\ \\text{m s}^{-2}$ and rock of density $3.0\\times10^3\\ \\text{kg m}^{-3}$, about how high can a mountain be?",
+  "options": [
+   "$25\\ \\text{km}$",
+   "$10\\ \\text{km}$",
+   "$100\\ \\text{km}$",
+   "$2.5\\ \\text{km}$"
+  ],
+  "answer": 0,
+  "solution": "$h=\\dfrac{3.0\\times10^8}{3.0\\times10^3\\times4.0}=2.5\\times10^4\\ \\text{m}=25\\ \\text{km}$. On Earth, with $g\\approx10\\ \\text{m s}^{-2}$, the same rock allows only about $10\\ \\text{km}$. Weaker gravity allows higher mountains."
  }
 ]

@@ -107,5 +107,35 @@
   ],
   "answer": 0,
   "solution": "$v^2=16x$. Compare with $v^2=u^2+2ax$: $u=0$ and $2a=16$, so $a=8\\ \\text{m s}^{-2}$, the same at every point."
+ },
+ {
+  "id": "phy-11-02-q008",
+  "section": "phy-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The position of a body on a straight line is $x=8t-t^2$, with $x$ in metres and $t$ in seconds. At what instant is its velocity equal to its average velocity between $t=1\\ \\text{s}$ and $t=4\\ \\text{s}$?",
+  "options": [
+   "$2.5\\ \\text{s}$",
+   "$2\\ \\text{s}$",
+   "$3\\ \\text{s}$",
+   "$4\\ \\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "The average velocity is $\\dfrac{x(4)-x(1)}{4-1}=\\dfrac{16-7}{3}=3\\ \\text{m s}^{-1}$. The velocity at an instant is $\\dfrac{dx}{dt}=8-2t$. This is 3 when $t=2.5\\ \\text{s}$."
+ },
+ {
+  "id": "phy-11-02-q009",
+  "section": "phy-11-02.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The positive x-direction points east. A car is moving west and its driver is braking, so the car is slowing down. What are the signs of its velocity and its acceleration?",
+  "options": [
+   "Velocity negative, acceleration positive",
+   "Velocity negative, acceleration negative",
+   "Velocity positive, acceleration negative",
+   "Velocity positive, acceleration positive"
+  ],
+  "answer": 0,
+  "solution": "Moving west means the velocity is negative, for example $-20\\ \\text{m s}^{-1}$. After braking it is, say, $-14\\ \\text{m s}^{-1}$. The change is $+6\\ \\text{m s}^{-1}$, so the acceleration is positive (towards the east). A body slows down when its acceleration is opposite to its velocity, whatever the signs."
  }
 ]

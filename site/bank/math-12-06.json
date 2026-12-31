@@ -150,5 +150,35 @@
   ],
   "answer": 0,
   "solution": "Differentiating, $6x-2y\\dfrac{dy}{dx}=0$, so the slope is $\\dfrac{3x}y=\\dfrac63=2$ at $(2,3)$. The tangent is $y-3=2(x-2)$, or $y=2x-1$, which meets the y-axis at $(0,-1)$. The point $(0,4)$ is on the normal instead."
+ },
+ {
+  "id": "math-12-06-q011",
+  "section": "math-12-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Gas is pumped into a spherical balloon at $100\\pi\\ \\text{cm}^3/\\text{s}$. How fast is its surface area increasing when its radius is 5 cm?",
+  "options": [
+   "$40\\pi\\ \\text{cm}^2/\\text{s}$",
+   "$20\\pi\\ \\text{cm}^2/\\text{s}$",
+   "$100\\pi\\ \\text{cm}^2/\\text{s}$",
+   "$80\\pi\\ \\text{cm}^2/\\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "$V=\\dfrac43\\pi r^3$, so $\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}$: $100\\pi=100\\pi\\,\\dfrac{dr}{dt}$ and $\\dfrac{dr}{dt}=1$ cm/s. $S=4\\pi r^2$, so $\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}=40\\pi$."
+ },
+ {
+  "id": "math-12-06-q012",
+  "section": "math-12-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A kite stays at a constant height of 30 m and moves away horizontally at 4 m/s from the boy who holds the string. The string is straight. How fast must he let out string when 50 m of it is out? (Take the string from ground level.)",
+  "options": [
+   "3.2 m/s",
+   "4 m/s",
+   "5 m/s",
+   "2.4 m/s"
+  ],
+  "answer": 0,
+  "solution": "Let $x$ be the horizontal distance and $s$ the length of the string: $s^2=x^2+30^2$. Differentiating, $2s\\dfrac{ds}{dt}=2x\\dfrac{dx}{dt}$. When $s=50$, $x=40$, so $\\dfrac{ds}{dt}=\\dfrac{40}{50}\\times4=3.2$ m/s."
  }
 ]

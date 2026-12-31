@@ -103,5 +103,110 @@
   ],
   "answer": 0,
   "solution": "Glucocorticoids such as cortisol suppress inflammation and the immune response, which is why they are used against allergies and why patients catch infections easily. They promote formation of glucose and breakdown of protein, and cortisol stimulates red cell production."
+ },
+ {
+  "id": "bio-11-19-q008",
+  "section": "bio-11-19.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Why is the thyroid called an endocrine gland, but a sweat gland is not?",
+  "options": [
+   "The thyroid has no duct and releases its product into the blood",
+   "The thyroid has a duct that opens into the trachea",
+   "The thyroid makes its product only when we are ill",
+   "The thyroid is larger than any sweat gland"
+  ],
+  "answer": 0,
+  "solution": "Endocrine glands are ductless: their hormones pass straight into the blood, which carries them to the target. A sweat gland is exocrine: it has a duct through which sweat reaches the skin."
+ },
+ {
+  "id": "bio-11-19-q009",
+  "section": "bio-11-19.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Some cells in a tissue release tiny amounts of a chemical that changes the behaviour of neighbouring cells. No gland is involved, and the chemical does not travel in the blood. Is it a hormone?",
+  "options": [
+   "Yes by the present definition, but not by the classical one",
+   "Yes by the classical definition, but not by the present one",
+   "Yes by both definitions",
+   "No by both definitions"
+  ],
+  "answer": 0,
+  "solution": "By the classical definition a hormone comes from an endocrine gland and travels in the blood to a distant organ. By the present one it is any non-nutrient chemical made in trace amounts that acts as a messenger between cells. This chemical fits only the second."
+ },
+ {
+  "id": "bio-11-19-q010",
+  "section": "bio-11-19.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Glucose and insulin both travel in the blood and both affect cells of the body. Why is only insulin called a hormone?",
+  "options": [
+   "Insulin is a messenger present in traces; glucose is a nutrient used in bulk",
+   "Insulin is a small molecule; glucose is a large protein",
+   "Insulin is made by the body; glucose can never be made by the body",
+   "Insulin enters every cell; glucose stays in the blood"
+  ],
+  "answer": 0,
+  "solution": "Hormones are non-nutrient chemicals that carry signals in very small amounts. Glucose is a fuel, used in large amounts. The liver does release glucose made in the body, so that is not the difference. Insulin is a protein that acts from outside the cell."
+ },
+ {
+  "id": "bio-11-19-q011",
+  "section": "bio-11-19.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Acid food from the stomach enters the small intestine of an animal whose nerves to the pancreas have been cut. The pancreas still pours out a fluid rich in bicarbonate. What carries the signal?",
+  "options": [
+   "Secretin, carried by the blood",
+   "Gastrin, carried by the bile duct",
+   "Insulin, carried by the blood",
+   "Erythropoietin, carried by the lymph"
+  ],
+  "answer": 0,
+  "solution": "With no nerves the signal must be chemical. Cells in the wall of the intestine release secretin into the blood, and it makes the exocrine pancreas give out water and bicarbonate ions, which neutralise the acid. Gastrin acts on the glands of the stomach."
+ },
+ {
+  "id": "bio-11-19-q012",
+  "section": "bio-11-19.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "After a fatty meal the gall bladder contracts and the pancreas releases its enzymes. A person cannot make the peptide hormone that causes both. Which hormone is missing, and what is the main effect?",
+  "options": [
+   "Cholecystokinin; fats are poorly digested",
+   "Gastrin; fats are poorly digested",
+   "Cholecystokinin; the stomach makes no acid",
+   "Atrial natriuretic factor; the blood pressure falls"
+  ],
+  "answer": 0,
+  "solution": "Cholecystokinin (CCK) acts on both the pancreas and the gall bladder. Without it, less bile and fewer pancreatic enzymes, such as lipase, reach the food, so fats are digested poorly. Acid secretion in the stomach is stimulated by gastrin."
+ },
+ {
+  "id": "bio-11-19-q013",
+  "section": "bio-11-19.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Thyroid stimulating hormone is carried by the blood to every organ, but it acts mainly on the thyroid. Why?",
+  "options": [
+   "Thyroid cells have receptors that fit this hormone",
+   "The blood flows only once through other organs",
+   "Other organs destroy the hormone as it arrives",
+   "The thyroid is nearest to the pituitary"
+  ],
+  "answer": 0,
+  "solution": "A hormone acts only on cells that have its specific receptor. Cells without the receptor are bathed in the same blood but do not respond. Distance does not matter, since blood reaches the whole body within about a minute."
+ },
+ {
+  "id": "bio-11-19-q014",
+  "section": "bio-11-19.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Cells are treated with a substance that blocks the making of mRNA. Hormone X no longer has its effect on them, but hormone Y still acts within seconds. What could X and Y be?",
+  "options": [
+   "X: cortisol, Y: epinephrine",
+   "X: epinephrine, Y: cortisol",
+   "X: glucagon, Y: testosterone",
+   "X: epinephrine, Y: glucagon"
+  ],
+  "answer": 0,
+  "solution": "Steroids such as cortisol and testosterone join intracellular receptors and act mostly by regulating gene expression, which needs new mRNA. Epinephrine and glucagon bind to membrane receptors and act quickly through second messengers on enzymes already in the cell."
  }
 ]

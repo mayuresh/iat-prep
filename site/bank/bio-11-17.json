@@ -103,5 +103,140 @@
   ],
   "answer": 0,
   "solution": "There are 12 pairs. The first 7 pairs (14 ribs) are true ribs, joined directly to the sternum. The 8th, 9th and 10th pairs join the seventh rib. The last 2 pairs (4 ribs) are floating ribs. The numbers 7 and 2 are pairs, not ribs."
+ },
+ {
+  "id": "bio-11-17-q008",
+  "section": "bio-11-17.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Cigarette smoke stops the cilia lining the trachea from beating. Which result follows most directly?",
+  "options": [
+   "Dust and mucus collect in the airways",
+   "Air cannot be drawn into the lungs",
+   "Oxygen cannot bind to haemoglobin",
+   "The larynx can no longer make sound"
+  ],
+  "answer": 0,
+  "solution": "The cilia beat together and carry mucus with trapped dust up and out of the airways. If they stop, the mucus stays, which leads to coughing and infections. Drawing in air is the work of the diaphragm and rib muscles."
+ },
+ {
+  "id": "bio-11-17-q009",
+  "section": "bio-11-17.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "White blood cells squeeze out of capillaries and creep towards bacteria in a wound. Which type of movement is this?",
+  "options": [
+   "Amoeboid, by pseudopodia formed as protoplasm streams",
+   "Ciliary, by the beating of many short hairs",
+   "Muscular, by the contraction of muscle fibres",
+   "Flagellar, by the lashing of a long tail"
+  ],
+  "answer": 0,
+  "solution": "Leucocytes and macrophages change shape and put out pseudopodia, just as Amoeba does. Microfilaments of the cytoskeleton take part. These cells have neither cilia nor flagella, and they are single cells, not muscle fibres."
+ },
+ {
+  "id": "bio-11-17-q010",
+  "section": "bio-11-17.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "All locomotion is movement, but not all movement is locomotion. Which of these is movement without locomotion?",
+  "options": [
+   "Chewing of food by a sitting cow",
+   "Swimming of a Paramoecium",
+   "Flight of a bat from a cave",
+   "Crawling of an earthworm"
+  ],
+  "answer": 0,
+  "solution": "Locomotion means movement that changes the place of the whole animal. A sitting cow moves its jaws but stays where it is. The other three animals all travel from one place to another."
+ },
+ {
+  "id": "bio-11-17-q011",
+  "section": "bio-11-17.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Each human limb has 30 bones. The pectoral girdle has 2 clavicles and 2 scapulae, and the pelvic girdle has 2 coxal bones. How many bones are there in the appendicular skeleton?",
+  "options": [
+   "126",
+   "120",
+   "66",
+   "206"
+  ],
+  "answer": 0,
+  "solution": "The appendicular skeleton consists of the limbs and their girdles: $4\\times30+4+2=126$. The whole skeleton has 206 bones, so the other 80 belong to the axial skeleton: skull, vertebral column, sternum and ribs."
+ },
+ {
+  "id": "bio-11-17-q012",
+  "section": "bio-11-17.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which bone fits into which cavity at the shoulder and at the hip?",
+  "options": [
+   "Humerus in the glenoid cavity; femur in the acetabulum",
+   "Humerus in the acetabulum; femur in the glenoid cavity",
+   "Clavicle in the glenoid cavity; tibia in the acetabulum",
+   "Radius in the glenoid cavity; femur in the acetabulum"
+  ],
+  "answer": 0,
+  "solution": "The glenoid cavity is a hollow in the scapula, and the head of the humerus fits into it. The acetabulum is a deep cup formed where the ilium, ischium and pubis meet, and the head of the femur fits into it."
+ },
+ {
+  "id": "bio-11-17-q013",
+  "section": "bio-11-17.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each place (P to S) with its type of synovial joint (i to iv).\nP. Shoulder\nQ. Knee\nR. Between the carpals of the wrist\nS. Between carpal and metacarpal of the thumb\n(i) Hinge\n(ii) Saddle\n(iii) Ball and socket\n(iv) Gliding",
+  "options": [
+   "P-(iii), Q-(i), R-(iv), S-(ii)",
+   "P-(i), Q-(iii), R-(iv), S-(ii)",
+   "P-(iii), Q-(i), R-(ii), S-(iv)",
+   "P-(iv), Q-(ii), R-(i), S-(iii)"
+  ],
+  "answer": 0,
+  "solution": "The shoulder moves in almost every direction, as a ball in a socket. The knee bends mainly in one plane, like a door hinge. The small wrist bones glide over one another. The saddle joint lets the thumb move across the palm."
+ },
+ {
+  "id": "bio-11-17-q014",
+  "section": "bio-11-17.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The flat bones of an adult's skull do not move against one another, but the thigh bone moves freely at the hip. Which difference in the joints explains this?",
+  "options": [
+   "Skull bones are joined by dense fibrous tissue; the hip has a fluid-filled cavity",
+   "Skull bones are joined by a fluid-filled cavity; the hip has dense fibrous tissue",
+   "Skull bones are joined by pads of cartilage; the hip has sutures",
+   "Skull bones have no joints; the hip bones are fused to the thigh bone"
+  ],
+  "answer": 0,
+  "solution": "Fibrous joints, such as the sutures of the skull, hold the bones firmly and allow no movement, which protects the brain. The hip is a synovial joint: fluid between the surfaces reduces friction and allows free movement."
+ },
+ {
+  "id": "bio-11-17-q015",
+  "section": "bio-11-17.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A patient has rapid, painful muscle spasms. An injection of a calcium salt stops them. Which disorder did the patient have?",
+  "options": [
+   "Tetany",
+   "Muscular dystrophy",
+   "Myasthenia gravis",
+   "Gout"
+  ],
+  "answer": 0,
+  "solution": "Low calcium in the body fluid makes nerves and muscles fire too easily, which causes the spasms of tetany. Raising the calcium level cures it. Muscular dystrophy and myasthenia gravis weaken the muscles, and gout affects the joints."
+ },
+ {
+  "id": "bio-11-17-q016",
+  "section": "bio-11-17.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A boy's leg muscles become weaker year after year as the muscle fibres break down. His nerves are healthy, and an uncle had the same disease. What is the most likely disorder?",
+  "options": [
+   "Muscular dystrophy",
+   "Osteoporosis",
+   "Tetany",
+   "Arthritis"
+  ],
+  "answer": 0,
+  "solution": "Slow, continuing breakdown of skeletal muscle that runs in a family fits muscular dystrophy, which is mostly genetic. Osteoporosis is a loss of bone mass in older people, tetany causes sudden spasms, and arthritis is inflammation of joints."
  }
 ]

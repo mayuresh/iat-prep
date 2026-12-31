@@ -103,5 +103,215 @@
   ],
   "answer": 0,
   "solution": "$f=\\dfrac1{2\\pi\\sqrt{LC}}$. $LC$ becomes 16 times as large, so the frequency becomes $\\dfrac f4$. The resistance does not affect it."
+ },
+ {
+  "id": "phy-12-07-q008",
+  "section": "phy-12-07.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The voltage across a $110\\ \\Omega$ resistor is $v=311\\sin(314t)$, in volts. What average power does the resistor use?",
+  "options": [
+   "$440\\ \\text{W}$",
+   "$880\\ \\text{W}$",
+   "$220\\ \\text{W}$",
+   "$0\\ \\text{W}$"
+  ],
+  "answer": 0,
+  "solution": "The rms voltage is $\\dfrac{311}{\\sqrt2}=220\\ \\text{V}$. $P=\\dfrac{V^2}R=\\dfrac{220^2}{110}=440\\ \\text{W}$. The average voltage over a cycle is zero, but the power $\\dfrac{v^2}R$ is never negative. With the peak voltage in the formula the result would be twice as large."
+ },
+ {
+  "id": "phy-12-07-q009",
+  "section": "phy-12-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A resistor is connected to a sinusoidal ac supply of frequency $50\\ \\text{Hz}$. How long does the current take to rise from zero to its rms value?",
+  "options": [
+   "$2.5\\ \\text{ms}$",
+   "$5.0\\ \\text{ms}$",
+   "$3.5\\ \\text{ms}$",
+   "$10\\ \\text{ms}$"
+  ],
+  "answer": 0,
+  "solution": "$i=i_m\\sin\\omega t$ and the rms value is $\\dfrac{i_m}{\\sqrt2}$. $\\sin\\omega t=\\dfrac1{\\sqrt2}$ at $\\omega t=\\dfrac\\pi4$, which is one eighth of a period. The period is $20\\ \\text{ms}$, so the time is $2.5\\ \\text{ms}$."
+ },
+ {
+  "id": "phy-12-07-q010",
+  "section": "phy-12-07.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a phasor diagram, the phasor for an ac voltage has a length of $10\\ \\text{V}$ and turns anticlockwise. At a certain moment it makes $30^\\circ$ with the horizontal axis. The voltage is represented by $v=v_m\\sin\\omega t$. What is the voltage at this moment?",
+  "options": [
+   "$5.0\\ \\text{V}$",
+   "$8.7\\ \\text{V}$",
+   "$7.1\\ \\text{V}$",
+   "$10\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "The length of the phasor is the peak value, $10\\ \\text{V}$. The value at any moment is its projection on the vertical axis: $10\\sin30^\\circ=5.0\\ \\text{V}$. The angle with the horizontal is the phase $\\omega t$."
+ },
+ {
+  "id": "phy-12-07-q011",
+  "section": "phy-12-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two ac sources of the same frequency are connected in series. Each has a peak voltage of $5\\ \\text{V}$, and the phase difference between them is $120^\\circ$. What is the peak value of the total voltage?",
+  "options": [
+   "$5.0\\ \\text{V}$",
+   "$10\\ \\text{V}$",
+   "$0\\ \\text{V}$",
+   "$8.7\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "Add the phasors as vectors. Two vectors of length 5 at $120^\\circ$ to each other have a resultant of length $\\sqrt{25+25+2\\times25\\cos120^\\circ}=5\\ \\text{V}$. The peak values can be added directly only when the phases are the same."
+ },
+ {
+  "id": "phy-12-07-q012",
+  "section": "phy-12-07.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a phasor diagram that turns anticlockwise, the current phasor is $90^\\circ$ ahead of the voltage phasor. Which statement is correct?",
+  "options": [
+   "The current reaches its peak a quarter of a cycle before the voltage",
+   "The current reaches its peak a quarter of a cycle after the voltage",
+   "The current and the voltage reach their peaks together, but the current has a larger peak",
+   "The current is zero at all times"
+  ],
+  "answer": 0,
+  "solution": "The angle between the phasors is the phase difference. The phasor that is ahead reaches the vertical first, so its quantity peaks first. An angle of $90^\\circ$ is one quarter of a turn, or a quarter of a cycle. The lengths of the phasors, not the angle, show the peak values."
+ },
+ {
+  "id": "phy-12-07-q013",
+  "section": "phy-12-07.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An ideal inductor of $0.20\\ \\text{H}$ is connected to a $220\\ \\text{V}$ (rms), $50\\ \\text{Hz}$ supply. What is the rms current?",
+  "options": [
+   "$3.5\\ \\text{A}$",
+   "$22\\ \\text{A}$",
+   "$1100\\ \\text{A}$",
+   "$5.0\\ \\text{A}$"
+  ],
+  "answer": 0,
+  "solution": "$X_L=2\\pi fL=2\\pi\\times50\\times0.20=62.8\\ \\Omega$. $I=\\dfrac V{X_L}=\\dfrac{220}{62.8}=3.5\\ \\text{A}$. The factor $2\\pi$ is needed: $\\omega$ is in radians per second."
+ },
+ {
+  "id": "phy-12-07-q014",
+  "section": "phy-12-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An ideal inductor of $0.10\\ \\text{H}$ is connected to an ac source, and the rms current is $2.0\\ \\text{A}$. What is the greatest energy stored in the inductor during a cycle?",
+  "options": [
+   "$0.40\\ \\text{J}$",
+   "$0.20\\ \\text{J}$",
+   "$0.10\\ \\text{J}$",
+   "$0\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "The energy at any moment is $\\dfrac12Li^2$. It is greatest when the current has its peak value, $\\sqrt2\\times2.0\\ \\text{A}$: $\\dfrac12\\times0.10\\times8.0=0.40\\ \\text{J}$. This energy goes back to the source in the next quarter cycle, so the average power is zero."
+ },
+ {
+  "id": "phy-12-07-q015",
+  "section": "phy-12-07.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An ideal inductor is connected to an ac source of voltage $v=v_m\\sin\\omega t$. What is the current at the moments when the voltage has its peak value?",
+  "options": [
+   "Zero",
+   "$\\dfrac{v_m}{\\omega L}$",
+   "$\\dfrac{v_m}{\\sqrt2\\,\\omega L}$",
+   "Half of its peak value"
+  ],
+  "answer": 0,
+  "solution": "In an inductor the current lags the voltage by a quarter of a cycle, so it is zero when the voltage is at its peak. This fits $v=L\\dfrac{di}{dt}$: the voltage is largest when the current is changing fastest, and that is when it passes through zero."
+ },
+ {
+  "id": "phy-12-07-q016",
+  "section": "phy-12-07.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A $50\\ \\mu\\text{F}$ capacitor is connected to an ac source of rms voltage $100\\ \\text{V}$ and angular frequency $400\\ \\text{rad s}^{-1}$. What is the rms current?",
+  "options": [
+   "$2.0\\ \\text{A}$",
+   "$0.50\\ \\text{A}$",
+   "$13\\ \\text{A}$",
+   "$2.8\\ \\text{A}$"
+  ],
+  "answer": 0,
+  "solution": "$X_C=\\dfrac1{\\omega C}=\\dfrac1{400\\times50\\times10^{-6}}=50\\ \\Omega$. $I=\\dfrac{100}{50}=2.0\\ \\text{A}$. The value given is the angular frequency, so it must not be multiplied by $2\\pi$ again."
+ },
+ {
+  "id": "phy-12-07-q017",
+  "section": "phy-12-07.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A lamp and an air capacitor are connected in series to an ac supply. A dielectric slab is slowly pushed into the capacitor. What happens to the brightness of the lamp? What would the lamp do on a steady dc supply of the same voltage, long after switching on?",
+  "options": [
+   "It gets brighter; on dc it would not glow",
+   "It gets dimmer; on dc it would not glow",
+   "It gets brighter; on dc it would glow steadily",
+   "It does not change; on dc it would glow steadily"
+  ],
+  "answer": 0,
+  "solution": "The dielectric makes $C$ larger, so $X_C=\\dfrac1{\\omega C}$ gets smaller. The total opposition to the current falls and the lamp gets brighter. On dc, no current flows once the capacitor is charged, so the lamp stays dark."
+ },
+ {
+  "id": "phy-12-07-q018",
+  "section": "phy-12-07.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A coil draws $5\\ \\text{A}$ (rms) from a $100\\ \\text{V}$ (rms) ac supply and uses $400\\ \\text{W}$. What is its inductive reactance?",
+  "options": [
+   "$12\\ \\Omega$",
+   "$20\\ \\Omega$",
+   "$16\\ \\Omega$",
+   "$4\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "The impedance is $Z=\\dfrac{100}5=20\\ \\Omega$. Only the resistance uses power: $400=5^2R$ gives $R=16\\ \\Omega$. $X_L=\\sqrt{20^2-16^2}=12\\ \\Omega$. The power factor is $\\dfrac RZ=0.8$."
+ },
+ {
+  "id": "phy-12-07-q019",
+  "section": "phy-12-07.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In an ac circuit $v=200\\sin\\omega t$ and $i=4\\sin\\left(\\omega t+\\dfrac\\pi3\\right)$, in volts and amperes. What is the average power used by the circuit?",
+  "options": [
+   "$200\\ \\text{W}$",
+   "$400\\ \\text{W}$",
+   "$800\\ \\text{W}$",
+   "$346\\ \\text{W}$"
+  ],
+  "answer": 0,
+  "solution": "The rms values are $\\dfrac{200}{\\sqrt2}$ and $\\dfrac4{\\sqrt2}$, and the phase difference is $60^\\circ$. $P=VI\\cos\\phi=\\dfrac{200\\times4}2\\times\\dfrac12=200\\ \\text{W}$. The sign of the phase difference does not matter."
+ },
+ {
+  "id": "phy-12-07-q020",
+  "section": "phy-12-07.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An ideal transformer has its primary connected to a $1100\\ \\text{V}$ ac supply. Its secondary gives $220\\ \\text{V}$ to a $22\\ \\Omega$ resistor. What is the current in the primary?",
+  "options": [
+   "$2\\ \\text{A}$",
+   "$10\\ \\text{A}$",
+   "$50\\ \\text{A}$",
+   "$0.4\\ \\text{A}$"
+  ],
+  "answer": 0,
+  "solution": "The secondary current is $\\dfrac{220}{22}=10\\ \\text{A}$, so the output power is $2200\\ \\text{W}$. An ideal transformer takes in the same power: $I_p=\\dfrac{2200}{1100}=2\\ \\text{A}$. The voltage is stepped down 5 times, so the current is stepped up 5 times."
+ },
+ {
+  "id": "phy-12-07-q021",
+  "section": "phy-12-07.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Why is the iron core of a transformer made of thin insulated sheets and not of one solid block?",
+  "options": [
+   "To reduce the heating caused by eddy currents in the core",
+   "To reduce the resistance of the windings",
+   "To make the core easier to magnetise permanently",
+   "To let the transformer work with steady direct current"
+  ],
+  "answer": 0,
+  "solution": "The changing flux induces currents inside the iron itself, and these heat it. Thin sheets with insulation between them break up the paths of these eddy currents, so less energy is lost."
  }
 ]

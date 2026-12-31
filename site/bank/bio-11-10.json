@@ -118,5 +118,110 @@
   ],
   "answer": 0,
   "solution": "Cells that leave $G_1$ and stop dividing enter the quiescent stage $G_0$. They remain metabolically active but do not proliferate unless called on to do so."
+ },
+ {
+  "id": "bio-11-10-q009",
+  "section": "bio-11-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a young coconut, one nucleus divides by mitosis 6 times in succession, along with all the nuclei formed from it, but the cytoplasm never divides. What is the result?",
+  "options": [
+   "One cell with 64 nuclei",
+   "64 cells with one nucleus each",
+   "One cell with 12 nuclei",
+   "One cell with a single nucleus of 64 chromosome sets"
+  ],
+  "answer": 0,
+  "solution": "Each round of karyokinesis doubles the nuclei: $2^6=64$. Without cytokinesis they all stay in one mass of cytoplasm, called a syncytium. The liquid endosperm of coconut forms in this way."
+ },
+ {
+  "id": "bio-11-10-q010",
+  "section": "bio-11-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "As a cell grows, its cytoplasm increases much more than its nucleus. How does this lead to the significance of mitosis?",
+  "options": [
+   "Division restores a suitable ratio of nucleus to cytoplasm",
+   "Division halves the DNA in each nucleus to match the cytoplasm",
+   "Division removes the extra cytoplasm from the body",
+   "Division stops all further growth of the organism"
+  ],
+  "answer": 0,
+  "solution": "A nucleus can control only a limited amount of cytoplasm. Growth disturbs this balance, and mitosis restores it by giving two smaller cells, each with a complete nucleus. The DNA is copied first, so it is not halved below normal."
+ },
+ {
+  "id": "bio-11-10-q011",
+  "section": "bio-11-10.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these does NOT depend on mitosis?",
+  "options": [
+   "Halving of the chromosome number in pollen mother cells",
+   "Healing of a cut in the skin",
+   "Lengthening of a root at its tip",
+   "Replacement of the cells lining the gut"
+  ],
+  "answer": 0,
+  "solution": "Growth, repair and replacement all need new cells with the same chromosome number, and these come from mitosis. Halving of the chromosome number is the work of meiosis."
+ },
+ {
+  "id": "bio-11-10-q012",
+  "section": "bio-11-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cancer drug stops all mitosis in the body for some weeks. Which normal cells will run short first?",
+  "options": [
+   "Blood cells and cells lining the gut",
+   "Nerve cells of the brain",
+   "Muscle cells of the heart",
+   "Cells of the eye lens"
+  ],
+  "answer": 0,
+  "solution": "Tissues whose cells are short-lived need constant mitosis to replace them. Blood cells and the gut lining are renewed all the time, so patients on such drugs often have anaemia and stomach trouble. Nerve and heart muscle cells hardly divide in an adult."
+ },
+ {
+  "id": "bio-11-10-q013",
+  "section": "bio-11-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An animal has $2n=4$. In a dividing cell, 2 chromosomes, each still made of two chromatids, are moving to each pole. Which stage is it?",
+  "options": [
+   "Anaphase I of meiosis",
+   "Anaphase II of meiosis",
+   "Anaphase of mitosis",
+   "Metaphase I of meiosis"
+  ],
+  "answer": 0,
+  "solution": "Chromosomes that move apart while still two-stranded are homologous chromosomes separating, which happens only in anaphase I. In mitosis 4 single-stranded chromosomes would go to each pole, and in anaphase II only 2 single-stranded ones."
+ },
+ {
+  "id": "bio-11-10-q014",
+  "section": "bio-11-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Suppose that in a species with $2n=20$ the gametes were formed by mitosis instead of meiosis. How many chromosomes would the body cells have after three generations of sexual reproduction?",
+  "options": [
+   "160",
+   "20",
+   "60",
+   "80"
+  ],
+  "answer": 0,
+  "solution": "Each gamete would carry the full number, so the number would double at every fertilisation: 40, 80, 160. Meiosis halves the number in gametes, and fertilisation restores it, so the number of a species stays constant."
+ },
+ {
+  "id": "bio-11-10-q015",
+  "section": "bio-11-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Children of the same parents differ from one another in many ways. Which two events of meiosis are the main sources of these differences?",
+  "options": [
+   "Crossing over, and the random arrangement of homologous pairs at metaphase I",
+   "DNA replication before meiosis I, and again before meiosis II",
+   "Separation of sister chromatids, and loss of the nuclear membrane",
+   "Condensation of chromosomes, and formation of the cell plate"
+  ],
+  "answer": 0,
+  "solution": "Crossing over makes chromosomes with new mixtures of genes. Each pair of homologues then lines up independently of the others, so gametes receive different sets. DNA is copied only once, and the other events occur in the same way in every division."
  }
 ]

@@ -107,5 +107,170 @@
   ],
   "answer": 0,
   "solution": "This is emphysema. Many tiny alveoli give a large surface; when their walls break, the area falls even if the air volume is the same. Narrowed, inflamed bronchi are a feature of asthma."
+ },
+ {
+  "id": "bio-11-14-q008",
+  "section": "bio-11-14.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Air is breathed in through the nose. In which order does it pass through these parts?",
+  "options": [
+   "Pharynx, larynx, trachea, bronchi, bronchioles, alveoli",
+   "Larynx, pharynx, trachea, bronchi, bronchioles, alveoli",
+   "Pharynx, trachea, larynx, bronchi, bronchioles, alveoli",
+   "Pharynx, larynx, trachea, bronchioles, bronchi, alveoli"
+  ],
+  "answer": 0,
+  "solution": "From the nasal chamber air enters the pharynx, which food also uses. It then passes through the larynx, or sound box, into the trachea. The trachea divides into bronchi, which branch into finer bronchioles that end in alveoli."
+ },
+ {
+  "id": "bio-11-14-q009",
+  "section": "bio-11-14.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At each breath a person takes in 500 mL of air, of which 150 mL stays in the nose, trachea and bronchi. At 12 breaths per minute, how much fresh air reaches the alveoli in a minute?",
+  "options": [
+   "4200 mL",
+   "6000 mL",
+   "1800 mL",
+   "7800 mL"
+  ],
+  "answer": 0,
+  "solution": "Gases are exchanged only in the alveoli, not in the conducting part. Fresh air reaching the alveoli in one breath is $500-150=350$ mL, and $350\\times12=4200$ mL per minute. The conducting part warms, moistens and cleans the air."
+ },
+ {
+  "id": "bio-11-14-q010",
+  "section": "bio-11-14.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Match each animal (P to S) with the structure it mainly uses for gas exchange (i to iv).\nP. Flatworm\nQ. Earthworm\nR. Cockroach\nS. Rohu\n(i) Moist cuticle\n(ii) Gills\n(iii) Tracheal tubes\n(iv) Whole body surface, by simple diffusion",
+  "options": [
+   "P-(iv), Q-(i), R-(iii), S-(ii)",
+   "P-(i), Q-(iv), R-(iii), S-(ii)",
+   "P-(iv), Q-(iii), R-(i), S-(ii)",
+   "P-(iv), Q-(i), R-(ii), S-(iii)"
+  ],
+  "answer": 0,
+  "solution": "A flatworm is so thin that diffusion over the whole surface is enough. An earthworm uses its moist cuticle. Insects such as the cockroach have air tubes that lead right to the tissues, and fishes have gills."
+ },
+ {
+  "id": "bio-11-14-q011",
+  "section": "bio-11-14.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A stab wound lets air enter the space between the chest wall and one lung. The diaphragm and rib muscles still work, but this lung hardly fills. Why?",
+  "options": [
+   "The lung no longer expands with the chest to draw air in",
+   "The lung muscles are cut, so they cannot pull air in",
+   "The pressure in the lung becomes too low for air to enter",
+   "Oxygen can no longer dissolve in the pleural fluid"
+  ],
+  "answer": 0,
+  "solution": "The lungs have no muscles of their own for breathing. They follow the chest wall because the thoracic chamber is air-tight. If air leaks into it, the chest expands but the lung does not, so no low pressure forms in the lung to draw air in."
+ },
+ {
+  "id": "bio-11-14-q012",
+  "section": "bio-11-14.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the lungs the difference in partial pressure between blood and alveoli is about 64 mm Hg for $\\ce{O2}$ but only 5 mm Hg for $\\ce{CO2}$. Yet the volumes of the two gases exchanged are nearly equal. Why?",
+  "options": [
+   "$\\ce{CO2}$ is far more soluble than $\\ce{O2}$",
+   "$\\ce{CO2}$ is moved by active transport",
+   "$\\ce{CO2}$ molecules are lighter than $\\ce{O2}$ molecules",
+   "$\\ce{CO2}$ passes through a thinner membrane"
+  ],
+  "answer": 0,
+  "solution": "Diffusion depends on solubility as well as on the pressure difference. $\\ce{CO2}$ is 20 to 25 times more soluble, so much more of it passes for each unit of pressure difference. Both gases cross the same membrane by simple diffusion, and $\\ce{CO2}$ is the heavier molecule."
+ },
+ {
+  "id": "bio-11-14-q013",
+  "section": "bio-11-14.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a lung infection, a layer of fluid collects inside the alveoli. The patient breathes in the usual volume of air, but the oxygen in the blood falls. What is the main reason?",
+  "options": [
+   "The gases must diffuse through a thicker layer",
+   "The partial pressure of $\\ce{O2}$ in the atmosphere has fallen",
+   "The fluid carries away the haemoglobin",
+   "The alveoli now have a larger surface area"
+  ],
+  "answer": 0,
+  "solution": "The wall between air and blood is normally much thinner than a millimetre. Extra fluid lengthens the path, so diffusion is slower and less oxygen enters the blood in the short time it spends in the lung capillaries."
+ },
+ {
+  "id": "bio-11-14-q014",
+  "section": "bio-11-14.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these would make a resting person breathe faster and deeper most strongly?",
+  "options": [
+   "Air with $5\\%$ $\\ce{CO2}$ and normal oxygen",
+   "Air with $18\\%$ oxygen and normal $\\ce{CO2}$",
+   "Air with $25\\%$ oxygen and normal $\\ce{CO2}$",
+   "Normal air with extra water vapour"
+  ],
+  "answer": 0,
+  "solution": "The chemosensitive area near the rhythm centre responds strongly to $\\ce{CO2}$ and $\\ce{H+}$. Breathing air rich in $\\ce{CO2}$ raises its level in the blood and drives breathing. Small changes in oxygen have very little effect."
+ },
+ {
+  "id": "bio-11-14-q015",
+  "section": "bio-11-14.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The pneumotaxic centre in the pons is damaged, but the rhythm centre in the medulla still works. What change in breathing is expected?",
+  "options": [
+   "Longer inspirations and fewer breaths per minute",
+   "Shorter inspirations and more breaths per minute",
+   "No change, because the pons has no role in breathing",
+   "Breathing stops at once"
+  ],
+  "answer": 0,
+  "solution": "Signals from the pneumotaxic centre cut inspiration short. Without them each inspiration lasts longer, so there are fewer breaths in a minute. The basic rhythm comes from the medulla, so breathing goes on."
+ },
+ {
+  "id": "bio-11-14-q016",
+  "section": "bio-11-14.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In a patient with untreated diabetes, acids collect in the blood and its pH falls. The patient breathes fast and deeply. How does this help?",
+  "options": [
+   "More $\\ce{CO2}$ is removed, so the $\\ce{H+}$ in the blood falls",
+   "More $\\ce{O2}$ enters, which neutralises the acids",
+   "More $\\ce{CO2}$ is kept back, so the $\\ce{H+}$ in the blood falls",
+   "More water is lost, so the acids are diluted"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{H+ + HCO3- <=> H2CO3 <=> CO2 + H2O}$. A rise in $\\ce{H+}$ stimulates the chemosensitive area, and breathing increases. As $\\ce{CO2}$ is breathed out, the reaction moves to the right and uses up $\\ce{H+}$, so the pH rises towards normal."
+ },
+ {
+  "id": "bio-11-14-q017",
+  "section": "bio-11-14.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "On some days a child wheezes and finds it hard to breathe out, but the walls of the alveoli are healthy. The airways are found to be inflamed and narrow. What is the disorder?",
+  "options": [
+   "Asthma",
+   "Emphysema",
+   "Fibrosis of the lungs",
+   "Angina"
+  ],
+  "answer": 0,
+  "solution": "In asthma the bronchi and bronchioles become inflamed, and air whistles through the narrowed tubes. In emphysema the alveolar walls are damaged. Fibrosis is the growth of fibrous tissue in the lung, and angina is a pain from the heart."
+ },
+ {
+  "id": "bio-11-14-q018",
+  "section": "bio-11-14.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Many workers at a stone-crushing unit develop stiff, damaged lungs after years of work. What has happened in their lungs, and what would have prevented it?",
+  "options": [
+   "Dust caused inflammation and growth of fibrous tissue; masks",
+   "Dust caused an infection by bacteria; antibiotics",
+   "Dust blocked the haemoglobin of the blood; extra iron",
+   "Dust made the alveoli multiply; breathing exercises"
+  ],
+  "answer": 0,
+  "solution": "The airways can clear a little dust, but not the large amounts found at such places. Long exposure leads to inflammation and then fibrosis, which makes the lungs stiff. The damage lasts, so prevention with protective masks is important."
  }
 ]

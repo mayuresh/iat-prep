@@ -122,5 +122,515 @@
   ],
   "answer": 0,
   "solution": "The charge $Q$ cannot change. $C$ halves, so $U=\\dfrac{Q^2}{2C}$ doubles. The extra energy comes from the work done in pulling the attracting plates apart."
+ },
+ {
+  "id": "phy-12-02-q009",
+  "section": "phy-12-02.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The electric potential is $20\\ \\text{V}$ at a point R and $80\\ \\text{V}$ at a point P. How much work must an external force do to move a charge of $-2\\ \\mu\\text{C}$ slowly from R to P?",
+  "options": [
+   "$-120\\ \\mu\\text{J}$",
+   "$120\\ \\mu\\text{J}$",
+   "$-200\\ \\mu\\text{J}$",
+   "$30\\ \\mu\\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "$W_{ext}=q(V_P-V_R)=(-2\\ \\mu\\text{C})(80-20)=-120\\ \\mu\\text{J}$. The minus sign means that the external force must hold the charge back: a negative charge is pulled towards higher potential by the field."
+ },
+ {
+  "id": "phy-12-02-q010",
+  "section": "phy-12-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "As a charge of $-2\\ \\mu\\text{C}$ moves from A to B, the electric field does $+6\\ \\mu\\text{J}$ of work on it. What is $V_B-V_A$?",
+  "options": [
+   "$3\\ \\text{V}$",
+   "$-3\\ \\text{V}$",
+   "$12\\ \\text{V}$",
+   "$-12\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "The work done by the field is $q(V_A-V_B)$. So $V_A-V_B=\\dfrac{+6}{-2}=-3\\ \\text{V}$ and $V_B-V_A=+3\\ \\text{V}$. The field moves negative charges to higher potential."
+ },
+ {
+  "id": "phy-12-02-q011",
+  "section": "phy-12-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The electrostatic field of some fixed charges does work $W$ on a charge as it is moved from A to B along a short path. The charge is then brought back to A along a path 3 times as long. How much work does the field do on the return trip?",
+  "options": [
+   "$-W$",
+   "$-3W$",
+   "$3W$",
+   "$W$"
+  ],
+  "answer": 0,
+  "solution": "The work done by an electrostatic field depends only on the end points, not on the path. So the work from B back to A is $-W$ along any path, and the total for the round trip is zero. This is why a potential can be defined."
+ },
+ {
+  "id": "phy-12-02-q012",
+  "section": "phy-12-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At a certain distance from a point charge the electric potential is $600\\ \\text{V}$ and the electric field has magnitude $200\\ \\text{V m}^{-1}$. What is the charge? (Take $\\dfrac1{4\\pi\\epsilon_0}=9\\times10^9\\ \\text{N m}^2\\text{C}^{-2}$.)",
+  "options": [
+   "$2.0\\times10^{-7}\\ \\text{C}$",
+   "$6.7\\times10^{-8}\\ \\text{C}$",
+   "$6.0\\times10^{-7}\\ \\text{C}$",
+   "$2.2\\times10^{-8}\\ \\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "$V=\\dfrac{kq}r$ and $E=\\dfrac{kq}{r^2}$, so $\\dfrac VE=r=3\\ \\text{m}$. Then $q=\\dfrac{Vr}k=\\dfrac{600\\times3}{9\\times10^9}=2.0\\times10^{-7}\\ \\text{C}$."
+ },
+ {
+  "id": "phy-12-02-q013",
+  "section": "phy-12-02.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The electric potential at a distance $r$ from an isolated positive point charge is $60\\ \\text{V}$. How much further from the charge must one go to reach a point where the potential is $20\\ \\text{V}$?",
+  "options": [
+   "$2r$",
+   "$3r$",
+   "$(\\sqrt3-1)r$",
+   "$\\dfrac r3$"
+  ],
+  "answer": 0,
+  "solution": "$V\\propto\\dfrac1r$. One third of the potential is found at 3 times the distance, $3r$ from the charge. That is $2r$ further on. The square root would be right for the field, which varies as $\\dfrac1{r^2}$."
+ },
+ {
+  "id": "phy-12-02-q014",
+  "section": "phy-12-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Take the potential at infinity as zero. How does the electric potential change as one moves away from an isolated negative point charge?",
+  "options": [
+   "It rises towards zero",
+   "It falls towards zero",
+   "It falls without limit",
+   "It stays the same, because the charge does not change"
+  ],
+  "answer": 0,
+  "solution": "$V=\\dfrac{kq}r$ is negative when $q$ is negative. Close to the charge it is very negative. As $r$ grows it gets closer to zero, which means that it rises. The field points towards the charge, from higher to lower potential."
+ },
+ {
+  "id": "phy-12-02-q015",
+  "section": "phy-12-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A small electric dipole has dipole moment $2\\times10^{-9}\\ \\text{C m}$. What is the potential at a point $0.3\\ \\text{m}$ from it, on a line that makes $60^\\circ$ with the dipole moment? (Take $\\dfrac1{4\\pi\\epsilon_0}=9\\times10^9\\ \\text{N m}^2\\text{C}^{-2}$.)",
+  "options": [
+   "$100\\ \\text{V}$",
+   "$200\\ \\text{V}$",
+   "$30\\ \\text{V}$",
+   "$173\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "$V=\\dfrac{kp\\cos\\theta}{r^2}=\\dfrac{9\\times10^9\\times2\\times10^{-9}\\times0.5}{0.09}=100\\ \\text{V}$. The potential of a dipole falls as $\\dfrac1{r^2}$, not as $\\dfrac1r$."
+ },
+ {
+  "id": "phy-12-02-q016",
+  "section": "phy-12-02.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A point lies on the perpendicular bisector of the line joining the two charges of an electric dipole. What are the electric potential (zero at infinity) and the electric field at this point?",
+  "options": [
+   "The potential is zero, but the field is not zero",
+   "The field is zero, but the potential is not zero",
+   "Both are zero",
+   "Neither is zero"
+  ],
+  "answer": 0,
+  "solution": "The point is equally far from $+q$ and $-q$, so their potentials cancel. The fields are vectors: they are equal in size but not opposite, and they add up to a field antiparallel to the dipole moment. Zero potential at a point does not mean zero field."
+ },
+ {
+  "id": "phy-12-02-q017",
+  "section": "phy-12-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One moves straight away from a small electric dipole to twice the original distance, along a line not at right angles to the dipole moment. By what factors do the magnitudes of the potential and the electric field fall?",
+  "options": [
+   "The potential by 4 and the field by 8",
+   "The potential by 2 and the field by 4",
+   "The potential by 4 and the field by 4",
+   "The potential by 8 and the field by 16"
+  ],
+  "answer": 0,
+  "solution": "For a dipole, $V\\propto\\dfrac1{r^2}$ and $E\\propto\\dfrac1{r^3}$ along a fixed direction. Doubling $r$ gives factors of $2^2=4$ and $2^3=8$. For a single point charge they would be 2 and 4."
+ },
+ {
+  "id": "phy-12-02-q018",
+  "section": "phy-12-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A charge $+3q$ is fixed at $x=0$ and a charge $-q$ at $x=12\\ \\text{cm}$. On the x-axis there are two points, not at infinity, where the electric potential is zero. How far apart are these two points?",
+  "options": [
+   "$9\\ \\text{cm}$",
+   "$6\\ \\text{cm}$",
+   "$12\\ \\text{cm}$",
+   "$18\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "The point must be 3 times as far from $+3q$ as from $-q$. Between the charges: $\\dfrac3x=\\dfrac1{12-x}$ gives $x=9\\ \\text{cm}$. Beyond $-q$: $\\dfrac3x=\\dfrac1{x-12}$ gives $x=18\\ \\text{cm}$. They are $9\\ \\text{cm}$ apart."
+ },
+ {
+  "id": "phy-12-02-q019",
+  "section": "phy-12-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A charge $Q$ is spread along a thin ring of radius $R$, but not evenly. What is the electric potential at the point on the axis of the ring at a distance $\\sqrt3R$ from its centre? ($k=\\dfrac1{4\\pi\\epsilon_0}$.)",
+  "options": [
+   "$\\dfrac{kQ}{2R}$",
+   "$\\dfrac{kQ}{\\sqrt3R}$",
+   "$\\dfrac{\\sqrt3kQ}{4R}$",
+   "It cannot be found unless the spread of the charge is known"
+  ],
+  "answer": 0,
+  "solution": "Every part of the ring is at the same distance $\\sqrt{R^2+3R^2}=2R$ from the point. Potential is a scalar, so the parts simply add up to $\\dfrac{kQ}{2R}$, however the charge is spread. The field would depend on the spread, because it is a vector."
+ },
+ {
+  "id": "phy-12-02-q020",
+  "section": "phy-12-02.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Equipotential surfaces for $40\\ \\text{V}$, $30\\ \\text{V}$, $20\\ \\text{V}$ and $10\\ \\text{V}$ are drawn around an isolated positive point charge. How does the spacing between neighbouring surfaces change as one goes outwards?",
+  "options": [
+   "It increases",
+   "It decreases",
+   "It stays the same",
+   "It increases at first and then decreases"
+  ],
+  "answer": 0,
+  "solution": "$r=\\dfrac{kq}V$, so the radii are in the ratio $\\dfrac14:\\dfrac13:\\dfrac12:1$ and the gaps get larger. Equal steps of potential take more distance where the field is weaker. Closely spaced equipotential surfaces mean a strong field."
+ },
+ {
+  "id": "phy-12-02-q021",
+  "section": "phy-12-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A uniform electric field of $200\\ \\text{V m}^{-1}$ points along the x-axis. Equipotential surfaces are drawn at steps of $10\\ \\text{V}$. What do they look like?",
+  "options": [
+   "Planes at right angles to the x-axis, $5\\ \\text{cm}$ apart",
+   "Planes parallel to the x-axis, $5\\ \\text{cm}$ apart",
+   "Planes at right angles to the x-axis, $20\\ \\text{cm}$ apart",
+   "Spheres whose radii differ by $5\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "No work is done in moving a charge at right angles to the field, so the equipotential surfaces are planes perpendicular to the field. Their spacing is $\\Delta x=\\dfrac{\\Delta V}E=\\dfrac{10}{200}=0.05\\ \\text{m}=5\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-12-02-q022",
+  "section": "phy-12-02.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Charges $+q$, $+q$ and $-2q$ are brought from far away to the corners of an equilateral triangle of side $a$. How much work does the external agent do, in units of $\\dfrac{q^2}{4\\pi\\epsilon_0a}$?",
+  "options": [
+   "$-3$",
+   "$3$",
+   "$5$",
+   "$-4$"
+  ],
+  "answer": 0,
+  "solution": "Add the energy of each pair: $(q)(q)=+1$, $(q)(-2q)=-2$ and $(q)(-2q)=-2$. The total is $-3$ units. It is negative because the attractions win, so the agent has to hold the charges back."
+ },
+ {
+  "id": "phy-12-02-q023",
+  "section": "phy-12-02.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two identical particles, each of mass $m$ and charge $q$, are held at rest a distance $d$ apart and then released together. What is the speed of each particle when they are very far apart? ($k=\\dfrac1{4\\pi\\epsilon_0}$; ignore gravity.)",
+  "options": [
+   "$q\\sqrt{\\dfrac k{md}}$",
+   "$q\\sqrt{\\dfrac{2k}{md}}$",
+   "$2q\\sqrt{\\dfrac k{md}}$",
+   "$q\\sqrt{\\dfrac k{2md}}$"
+  ],
+  "answer": 0,
+  "solution": "The system has one potential energy, $\\dfrac{kq^2}d$, shared equally by the two particles as kinetic energy: $\\dfrac{kq^2}d=2\\times\\dfrac12mv^2$. So $v=q\\sqrt{\\dfrac k{md}}$. Giving each particle the whole energy would count it twice."
+ },
+ {
+  "id": "phy-12-02-q024",
+  "section": "phy-12-02.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An electron leaves a plate at a potential of $-20\\ \\text{V}$ with negligible speed and reaches a plate at $+30\\ \\text{V}$. What is its kinetic energy on arrival?",
+  "options": [
+   "$50\\ \\text{eV}$",
+   "$10\\ \\text{eV}$",
+   "$30\\ \\text{eV}$",
+   "$20\\ \\text{eV}$"
+  ],
+  "answer": 0,
+  "solution": "The potential difference is $30-(-20)=50\\ \\text{V}$. An electron moving to a higher potential loses potential energy $e\\Delta V=50\\ \\text{eV}$, and this becomes kinetic energy."
+ },
+ {
+  "id": "phy-12-02-q025",
+  "section": "phy-12-02.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In an external electric field the potential is $30\\ \\text{kV}$ at a point A and $10\\ \\text{kV}$ at a point B, $0.9\\ \\text{m}$ away. Charges of $+2\\ \\mu\\text{C}$ and $-3\\ \\mu\\text{C}$ are placed at A and B. What is the electrostatic potential energy of the two charges in this field? (Take $\\dfrac1{4\\pi\\epsilon_0}=9\\times10^9\\ \\text{N m}^2\\text{C}^{-2}$.)",
+  "options": [
+   "$-0.03\\ \\text{J}$",
+   "$0.03\\ \\text{J}$",
+   "$-0.06\\ \\text{J}$",
+   "$0.15\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "$U=q_1V_A+q_2V_B+\\dfrac{kq_1q_2}r$. This is $(2\\times10^{-6})(3\\times10^4)+(-3\\times10^{-6})(10^4)+\\dfrac{9\\times10^9(2)(-3)\\times10^{-12}}{0.9}=0.06-0.03-0.06=-0.03\\ \\text{J}$. Leaving out the last term, the energy of the charges due to each other, gives $+0.03\\ \\text{J}$."
+ },
+ {
+  "id": "phy-12-02-q026",
+  "section": "phy-12-02.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An electric dipole of moment $p$ is in a uniform electric field $E$, with its dipole moment at $60^\\circ$ to the field. How much work must be done to turn it slowly until the angle is $120^\\circ$?",
+  "options": [
+   "$pE$",
+   "$\\dfrac{pE}2$",
+   "$0$",
+   "$\\sqrt3\\,pE$"
+  ],
+  "answer": 0,
+  "solution": "$U=-pE\\cos\\theta$. The work is $-pE\\cos120^\\circ+pE\\cos60^\\circ=\\dfrac{pE}2+\\dfrac{pE}2=pE$. The torque has the same size at $60^\\circ$ and $120^\\circ$, but it opposes the turning all the way, so the work is not zero."
+ },
+ {
+  "id": "phy-12-02-q027",
+  "section": "phy-12-02.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A hollow conductor stands on an insulating support and has a total charge of $+3\\ \\text{nC}$. A small body with charge $-1\\ \\text{nC}$ is held inside the cavity without touching the walls. What is the charge on the outer surface of the conductor?",
+  "options": [
+   "$2\\ \\text{nC}$",
+   "$3\\ \\text{nC}$",
+   "$4\\ \\text{nC}$",
+   "$1\\ \\text{nC}$"
+  ],
+  "answer": 0,
+  "solution": "The field inside the metal is zero, so by Gauss's law the wall of the cavity must carry $+1\\ \\text{nC}$ to cancel the $-1\\ \\text{nC}$ inside. The conductor's total is $+3\\ \\text{nC}$, so $3-1=+2\\ \\text{nC}$ is left for the outer surface."
+ },
+ {
+  "id": "phy-12-02-q028",
+  "section": "phy-12-02.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A large flat metal plate is charged so that each of its two faces has a surface charge density of $1.77\\times10^{-8}\\ \\text{C m}^{-2}$. What is the electric field just outside one face? (Take $\\epsilon_0=8.85\\times10^{-12}\\ \\text{C}^2\\text{N}^{-1}\\text{m}^{-2}$.)",
+  "options": [
+   "$2000\\ \\text{V m}^{-1}$",
+   "$1000\\ \\text{V m}^{-1}$",
+   "$4000\\ \\text{V m}^{-1}$",
+   "$0\\ \\text{V m}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Just outside a conductor $E=\\dfrac\\sigma{\\epsilon_0}=\\dfrac{1.77\\times10^{-8}}{8.85\\times10^{-12}}=2000\\ \\text{V m}^{-1}$. The formula $\\dfrac\\sigma{2\\epsilon_0}$ is for a single thin sheet of charge. Here each face gives half of the field, and the two add up."
+ },
+ {
+  "id": "phy-12-02-q029",
+  "section": "phy-12-02.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two metal spheres of radii $R$ and $3R$ are far apart and are joined by a long thin wire. The pair is given some charge. What is the ratio of the electric field at the surface of the small sphere to that at the surface of the large sphere?",
+  "options": [
+   "$3:1$",
+   "$1:3$",
+   "$1:1$",
+   "$9:1$"
+  ],
+  "answer": 0,
+  "solution": "Joined conductors have the same potential: $\\dfrac{kq_1}R=\\dfrac{kq_2}{3R}$. At the surface of a sphere $E=\\dfrac VR$. The potentials are equal, so the field is 3 times as large at the smaller sphere. The charge density is highest where the surface is most curved."
+ },
+ {
+  "id": "phy-12-02-q030",
+  "section": "phy-12-02.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Water molecules have permanent dipole moments. Why does a volume of water have no net dipole moment when there is no external electric field?",
+  "options": [
+   "Thermal motion makes the molecular dipoles point in random directions",
+   "The dipole moment of each molecule vanishes when there is no field",
+   "The free electrons in water cancel the dipole moments",
+   "All the dipoles line up in one direction, and this makes the total zero"
+  ],
+  "answer": 0,
+  "solution": "The dipoles are there all the time, but heat keeps them pointing in all directions, so their vector sum is zero. An external field lines them up partly, and then there is a net dipole moment."
+ },
+ {
+  "id": "phy-12-02-q031",
+  "section": "phy-12-02.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A slab of dielectric constant $4$ is placed in a uniform electric field of $1200\\ \\text{V m}^{-1}$, with its faces at right angles to the field. What is the magnitude of the field produced inside the slab by its own induced surface charges?",
+  "options": [
+   "$900\\ \\text{V m}^{-1}$",
+   "$300\\ \\text{V m}^{-1}$",
+   "$1200\\ \\text{V m}^{-1}$",
+   "$1600\\ \\text{V m}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The net field in the slab is $\\dfrac{1200}4=300\\ \\text{V m}^{-1}$. It is the external field minus the opposing field of the induced charges, so the induced charges give $1200-300=900\\ \\text{V m}^{-1}$. In a metal slab the opposing field would be the full $1200$."
+ },
+ {
+  "id": "phy-12-02-q032",
+  "section": "phy-12-02.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A dielectric made of polar molecules is in a steady electric field. The dielectric is warmed. What happens to its polarisation, and why?",
+  "options": [
+   "It gets smaller, because stronger thermal motion disturbs the lining up of the dipoles",
+   "It gets larger, because faster molecules line up more quickly",
+   "It does not change, because it depends only on the field",
+   "It becomes zero as soon as the temperature rises above room temperature"
+  ],
+  "answer": 0,
+  "solution": "The field tends to line up the molecular dipoles, and thermal motion tends to disturb this order. A higher temperature gives thermal motion a greater share, so the net dipole moment per unit volume falls."
+ },
+ {
+  "id": "phy-12-02-q033",
+  "section": "phy-12-02.11",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The potential difference across a $4\\ \\mu\\text{F}$ capacitor is raised from $10\\ \\text{V}$ to $25\\ \\text{V}$. How much extra charge is stored on its plates?",
+  "options": [
+   "$60\\ \\mu\\text{C}$",
+   "$100\\ \\mu\\text{C}$",
+   "$3.75\\ \\mu\\text{C}$",
+   "$140\\ \\mu\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "$Q=CV$, and $C$ does not depend on $Q$ or $V$. $\\Delta Q=C\\,\\Delta V=4\\times(25-10)=60\\ \\mu\\text{C}$."
+ },
+ {
+  "id": "phy-12-02-q034",
+  "section": "phy-12-02.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A single isolated metal sphere can be treated as a capacitor whose other plate is at infinity. What is the capacitance of a sphere of radius $9\\ \\text{cm}$ in air? (Take $\\dfrac1{4\\pi\\epsilon_0}=9\\times10^9\\ \\text{N m}^2\\text{C}^{-2}$.)",
+  "options": [
+   "$10\\ \\text{pF}$",
+   "$1\\ \\text{pF}$",
+   "$90\\ \\text{pF}$",
+   "$100\\ \\text{pF}$"
+  ],
+  "answer": 0,
+  "solution": "With charge $Q$ the potential of the sphere is $V=\\dfrac{kQ}R$, so $C=\\dfrac QV=\\dfrac Rk=\\dfrac{0.09}{9\\times10^9}=10^{-11}\\ \\text{F}=10\\ \\text{pF}$. One farad would need a sphere larger than the sun."
+ },
+ {
+  "id": "phy-12-02-q035",
+  "section": "phy-12-02.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Air breaks down and conducts when the electric field in it goes above about $3\\times10^6\\ \\text{V m}^{-1}$. Two parallel plates in air are $0.5\\ \\text{mm}$ apart. What is the greatest potential difference that can be kept between them?",
+  "options": [
+   "$1500\\ \\text{V}$",
+   "$6000\\ \\text{V}$",
+   "$3000\\ \\text{V}$",
+   "$150\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "The field between the plates is $E=\\dfrac Vd$. The greatest voltage is $V=Ed=3\\times10^6\\times0.5\\times10^{-3}=1500\\ \\text{V}$. This is why real capacitors are marked with a voltage limit as well as a capacitance."
+ },
+ {
+  "id": "phy-12-02-q036",
+  "section": "phy-12-02.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Each plate of an air capacitor has area $50\\ \\text{cm}^2$, and the plates are $0.885\\ \\text{mm}$ apart. The capacitor is connected to a $100\\ \\text{V}$ battery. What is the charge on its plates? (Take $\\epsilon_0=8.85\\times10^{-12}\\ \\text{F m}^{-1}$.)",
+  "options": [
+   "$5.0\\ \\text{nC}$",
+   "$0.50\\ \\text{nC}$",
+   "$50\\ \\text{nC}$",
+   "$2.5\\ \\text{nC}$"
+  ],
+  "answer": 0,
+  "solution": "$C=\\dfrac{\\epsilon_0A}d=\\dfrac{8.85\\times10^{-12}\\times50\\times10^{-4}}{0.885\\times10^{-3}}=5\\times10^{-11}\\ \\text{F}$. $Q=CV=5\\times10^{-11}\\times100=5\\times10^{-9}\\ \\text{C}=5.0\\ \\text{nC}$."
+ },
+ {
+  "id": "phy-12-02-q037",
+  "section": "phy-12-02.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A parallel plate capacitor stays connected to a battery while the distance between its plates is doubled. What happens to the charge on the plates and to the electric field between them?",
+  "options": [
+   "Both become half as large",
+   "The charge becomes half as large and the field stays the same",
+   "The charge stays the same and the field becomes half as large",
+   "Both become twice as large"
+  ],
+  "answer": 0,
+  "solution": "The battery keeps $V$ fixed. $C=\\dfrac{\\epsilon_0A}d$ halves, so $Q=CV$ halves. The field $E=\\dfrac Vd$ also halves. This fits $E=\\dfrac\\sigma{\\epsilon_0}$, because the charge density has halved. If the battery had been removed first, $Q$ and $E$ would have stayed the same."
+ },
+ {
+  "id": "phy-12-02-q038",
+  "section": "phy-12-02.13",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A charged air capacitor with $120\\ \\text{V}$ across it is disconnected from its battery. The gap is then completely filled with a material of dielectric constant $4$. What is the voltage across the capacitor now?",
+  "options": [
+   "$30\\ \\text{V}$",
+   "$480\\ \\text{V}$",
+   "$120\\ \\text{V}$",
+   "$60\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "The charge cannot change, because the capacitor is isolated. The capacitance becomes 4 times as large, so $V=\\dfrac QC$ falls to $\\dfrac{120}4=30\\ \\text{V}$."
+ },
+ {
+  "id": "phy-12-02-q039",
+  "section": "phy-12-02.13",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An air capacitor of $2\\ \\mu\\text{F}$ is connected to a $12\\ \\text{V}$ battery. With the battery still connected, the gap is completely filled with a material of dielectric constant $5$. How much extra charge does the battery send to the plates?",
+  "options": [
+   "$96\\ \\mu\\text{C}$",
+   "$120\\ \\mu\\text{C}$",
+   "$24\\ \\mu\\text{C}$",
+   "$0\\ \\mu\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "The voltage stays at $12\\ \\text{V}$. The charge rises from $2\\times12=24\\ \\mu\\text{C}$ to $5\\times2\\times12=120\\ \\mu\\text{C}$. The battery supplies the difference, $96\\ \\mu\\text{C}$."
+ },
+ {
+  "id": "phy-12-02-q040",
+  "section": "phy-12-02.14",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Capacitors of $1\\ \\mu\\text{F}$ and $3\\ \\mu\\text{F}$ are connected in parallel with each other. This pair is connected in series with a $4\\ \\mu\\text{F}$ capacitor across a $12\\ \\text{V}$ battery. What is the charge on the $3\\ \\mu\\text{F}$ capacitor?",
+  "options": [
+   "$18\\ \\mu\\text{C}$",
+   "$24\\ \\mu\\text{C}$",
+   "$36\\ \\mu\\text{C}$",
+   "$6\\ \\mu\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "The parallel pair is $1+3=4\\ \\mu\\text{F}$. It is in series with an equal $4\\ \\mu\\text{F}$, so each has $6\\ \\text{V}$ across it. The charge on the $3\\ \\mu\\text{F}$ capacitor is $3\\times6=18\\ \\mu\\text{C}$. The $24\\ \\mu\\text{C}$ on the pair is shared as $6$ and $18$."
+ },
+ {
+  "id": "phy-12-02-q041",
+  "section": "phy-12-02.14",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "You have many capacitors of $2\\ \\mu\\text{F}$, and none of them may have more than $400\\ \\text{V}$ across it. What is the smallest number of them that can be joined to act as a $4\\ \\mu\\text{F}$ capacitor across $1000\\ \\text{V}$?",
+  "options": [
+   "$18$",
+   "$6$",
+   "$12$",
+   "$15$"
+  ],
+  "answer": 0,
+  "solution": "To stand $1000\\ \\text{V}$, each row needs $3$ in series (2 would have $500\\ \\text{V}$ each). Such a row has capacitance $\\dfrac23\\ \\mu\\text{F}$. To get $4\\ \\mu\\text{F}$ we need $6$ such rows in parallel. The number is $3\\times6=18$."
+ },
+ {
+  "id": "phy-12-02-q042",
+  "section": "phy-12-02.15",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The electric field between the plates of an air capacitor is $2\\times10^5\\ \\text{V m}^{-1}$. How much energy is stored in each cubic metre of the space between the plates? (Take $\\epsilon_0=8.85\\times10^{-12}\\ \\text{F m}^{-1}$.)",
+  "options": [
+   "$0.177\\ \\text{J m}^{-3}$",
+   "$0.354\\ \\text{J m}^{-3}$",
+   "$8.85\\times10^{-7}\\ \\text{J m}^{-3}$",
+   "$1.77\\times10^{-6}\\ \\text{J m}^{-3}$"
+  ],
+  "answer": 0,
+  "solution": "The energy per unit volume of an electric field is $\\dfrac12\\epsilon_0E^2=\\dfrac12\\times8.85\\times10^{-12}\\times4\\times10^{10}=0.177\\ \\text{J m}^{-3}$."
  }
 ]

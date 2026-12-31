@@ -133,5 +133,185 @@
   ],
   "answer": 0,
   "solution": "Half a spring is twice as stiff: $2k$. Two of them side by side give $4k$. $T\\propto\\dfrac1{\\sqrt k}$, so the period is halved."
+ },
+ {
+  "id": "phy-11-13-q010",
+  "section": "phy-11-13.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which motion is periodic but NOT oscillatory?",
+  "options": [
+   "The motion of a satellite in a circular orbit",
+   "The motion of a swinging pendulum",
+   "The motion of a loaded spring that was pulled down and released",
+   "The motion of a ball rolling to and fro in a bowl without friction"
+  ],
+  "answer": 0,
+  "solution": "A periodic motion repeats itself after equal intervals of time. An oscillatory motion is also to and fro about an equilibrium position. The satellite repeats its motion, but it goes round and round and not to and fro. The other three are both periodic and oscillatory."
+ },
+ {
+  "id": "phy-11-13-q011",
+  "section": "phy-11-13.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The wings of a bird beat 3000 times in one minute. What is the period of this motion?",
+  "options": [
+   "$0.02\\ \\text{s}$",
+   "$50\\ \\text{s}$",
+   "$0.05\\ \\text{s}$",
+   "$0.33\\ \\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "The frequency is $\\dfrac{3000}{60}=50\\ \\text{Hz}$. The period is the time for one beat: $T=\\dfrac1\\nu=\\dfrac1{50}=0.02\\ \\text{s}$. The value 50 is the frequency."
+ },
+ {
+  "id": "phy-11-13-q012",
+  "section": "phy-11-13.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The displacement of a particle in simple harmonic motion is $x=4\\cos\\left(\\pi t+\\dfrac\\pi3\\right)$, with $x$ in cm and $t$ in seconds. What is its displacement at $t=1\\ \\text{s}$?",
+  "options": [
+   "$-2\\ \\text{cm}$",
+   "$2\\ \\text{cm}$",
+   "$-4\\ \\text{cm}$",
+   "$-3.46\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "The phase at $t=1\\ \\text{s}$ is $\\pi+\\dfrac\\pi3$. $\\cos\\left(\\pi+\\dfrac\\pi3\\right)=-\\cos\\dfrac\\pi3=-\\dfrac12$, so $x=-2\\ \\text{cm}$. The period is $2\\ \\text{s}$, and half a period after any moment the displacement has the opposite sign."
+ },
+ {
+  "id": "phy-11-13-q013",
+  "section": "phy-11-13.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A particle in simple harmonic motion has $x=A\\cos(\\omega t+\\phi)$. At $t=0$ it passes through the mean position, moving in the negative x-direction. What is $\\phi$?",
+  "options": [
+   "$\\dfrac\\pi2$",
+   "$-\\dfrac\\pi2$",
+   "$0$",
+   "$\\pi$"
+  ],
+  "answer": 0,
+  "solution": "At $t=0$, $x=A\\cos\\phi=0$, so $\\phi=\\pm\\dfrac\\pi2$. The velocity is $-\\omega A\\sin\\phi$. It is negative only when $\\sin\\phi$ is positive, so $\\phi=\\dfrac\\pi2$. The position alone does not fix the phase constant; the direction of motion is needed too."
+ },
+ {
+  "id": "phy-11-13-q014",
+  "section": "phy-11-13.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The displacement of a particle is $x=3\\sin\\omega t+4\\cos\\omega t$, in centimetres. What is the amplitude of its motion?",
+  "options": [
+   "$5\\ \\text{cm}$",
+   "$7\\ \\text{cm}$",
+   "$4\\ \\text{cm}$",
+   "$3.5\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "The sum of a sine and a cosine of the same angular frequency is again a simple harmonic motion: $x=D\\sin(\\omega t+\\phi)$ with $D=\\sqrt{3^2+4^2}=5\\ \\text{cm}$. The two parts do not reach their greatest values together, so the amplitude is less than $7\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-11-13-q015",
+  "section": "phy-11-13.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A particle in simple harmonic motion has amplitude $A$ and period $12\\ \\text{s}$. What is the shortest time it takes to move from $x=A$ to $x=\\dfrac A2$?",
+  "options": [
+   "$2.0\\ \\text{s}$",
+   "$1.5\\ \\text{s}$",
+   "$1.0\\ \\text{s}$",
+   "$3.0\\ \\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "Think of a point moving round a circle of radius $A$. Its projection moves from $A$ to $\\dfrac A2$ while the radius turns through $\\theta$ with $\\cos\\theta=\\dfrac12$, so $\\theta=60^\\circ$. This is $\\dfrac16$ of a turn: $\\dfrac{12}6=2.0\\ \\text{s}$. It is not half of the quarter period, because the particle is slow near the end of its path."
+ },
+ {
+  "id": "phy-11-13-q016",
+  "section": "phy-11-13.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A point moves anticlockwise round a circle of radius $5\\ \\text{cm}$ centred at the origin, once in $8\\ \\text{s}$. At $t=0$ its radius makes $45^\\circ$ with the positive x-axis, measured anticlockwise. Which equation gives the x-coordinate of the point, in cm?",
+  "options": [
+   "$x=5\\cos\\left(\\dfrac{\\pi t}4+\\dfrac\\pi4\\right)$",
+   "$x=5\\cos\\left(\\dfrac{\\pi t}4-\\dfrac\\pi4\\right)$",
+   "$x=5\\sin\\left(\\dfrac{\\pi t}4+\\dfrac\\pi4\\right)$",
+   "$x=5\\cos\\left(8t+\\dfrac\\pi4\\right)$"
+  ],
+  "answer": 0,
+  "solution": "$\\omega=\\dfrac{2\\pi}8=\\dfrac\\pi4\\ \\text{rad s}^{-1}$. After time $t$ the radius makes the angle $\\omega t+\\dfrac\\pi4$ with the x-axis, and its projection is $5\\cos\\left(\\dfrac{\\pi t}4+\\dfrac\\pi4\\right)$. The sine of this angle gives the y-coordinate. A minus sign would mean a start at $45^\\circ$ below the axis."
+ },
+ {
+  "id": "phy-11-13-q017",
+  "section": "phy-11-13.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Two particles move in simple harmonic motion along the same line about the same mean position, with the same amplitude $A$ and the same period. They pass each other in opposite directions at $x=\\dfrac A2$. What is the phase difference between them?",
+  "options": [
+   "$120\\ ^\\circ$",
+   "$60\\ ^\\circ$",
+   "$90\\ ^\\circ$",
+   "$180\\ ^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "On the reference circle, $x=\\dfrac A2$ corresponds to radii at $+60^\\circ$ and $-60^\\circ$. One of these projections moves inwards and the other outwards, so the particles are at these two positions. The angle between the radii is $120^\\circ$, and this is the phase difference."
+ },
+ {
+  "id": "phy-11-13-q018",
+  "section": "phy-11-13.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a simple harmonic motion the greatest speed is $0.60\\ \\text{m s}^{-1}$ and the greatest acceleration is $3.0\\ \\text{m s}^{-2}$. What is the amplitude?",
+  "options": [
+   "$0.12\\ \\text{m}$",
+   "$0.20\\ \\text{m}$",
+   "$5.0\\ \\text{m}$",
+   "$0.36\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "$v_m=\\omega A$ and $a_m=\\omega^2A$. So $\\omega=\\dfrac{a_m}{v_m}=5.0\\ \\text{rad s}^{-1}$ and $A=\\dfrac{v_m}\\omega=\\dfrac{v_m^2}{a_m}=0.12\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-13-q019",
+  "section": "phy-11-13.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A particle in simple harmonic motion has acceleration $-6\\ \\text{cm s}^{-2}$ when its displacement is $+3\\ \\text{cm}$. What is its acceleration when its displacement is $-5\\ \\text{cm}$?",
+  "options": [
+   "$10\\ \\text{cm s}^{-2}$",
+   "$-10\\ \\text{cm s}^{-2}$",
+   "$6\\ \\text{cm s}^{-2}$",
+   "$3.6\\ \\text{cm s}^{-2}$"
+  ],
+  "answer": 0,
+  "solution": "In simple harmonic motion $a=-\\omega^2x$. From the first values $\\omega^2=2\\ \\text{s}^{-2}$. At $x=-5\\ \\text{cm}$, $a=-2\\times(-5)=+10\\ \\text{cm s}^{-2}$. The acceleration always points to the mean position."
+ },
+ {
+  "id": "phy-11-13-q020",
+  "section": "phy-11-13.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A particle in simple harmonic motion is at half its amplitude from the mean position. What is the ratio of its kinetic energy to its potential energy at this point? (The potential energy is zero at the mean position.)",
+  "options": [
+   "$3:1$",
+   "$1:1$",
+   "$1:3$",
+   "$4:1$"
+  ],
+  "answer": 0,
+  "solution": "$U=\\dfrac12kx^2=\\dfrac14\\cdot\\dfrac12kA^2$, one quarter of the total energy. The other three quarters are kinetic, so $K:U=3:1$."
+ },
+ {
+  "id": "phy-11-13-q021",
+  "section": "phy-11-13.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A block on a spring oscillates with a period of $4\\ \\text{s}$. With what period does its potential energy vary?",
+  "options": [
+   "$2\\ \\text{s}$",
+   "$4\\ \\text{s}$",
+   "$8\\ \\text{s}$",
+   "$1\\ \\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "The potential energy $\\dfrac12kx^2$ is the same at $+x$ and $-x$. So it goes through its values twice in each full oscillation: it is greatest at both ends of the path. Its period is $\\dfrac42=2\\ \\text{s}$. In the same way, the kinetic energy also has a period of $2\\ \\text{s}$."
  }
 ]

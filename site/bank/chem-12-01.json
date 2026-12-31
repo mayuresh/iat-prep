@@ -148,5 +148,170 @@
   ],
   "answer": 0,
   "solution": "By normal osmosis water would flow into the sea water. A pressure above the osmotic pressure of the solution turns the flow round. The membrane lets water through but not the ions."
+ },
+ {
+  "id": "chem-12-01-q011",
+  "section": "chem-12-01.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which of these solutions is the solute a gas and the solvent a solid?",
+  "options": [
+   "Hydrogen in palladium",
+   "Camphor in nitrogen",
+   "Carbon dioxide in water",
+   "Copper in gold"
+  ],
+  "answer": 0,
+  "solution": "The solvent decides the state of the solution. Palladium metal takes up hydrogen gas and stays solid. Camphor in nitrogen is a solid in a gas, carbon dioxide in water is a gas in a liquid, and copper in gold is a solid in a solid."
+ },
+ {
+  "id": "chem-12-01-q012",
+  "section": "chem-12-01.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A jeweller melts together 30 g of gold, 10 g of silver and 5 g of copper. The liquid is stirred well and cooled to a uniform solid. How is this alloy best described?",
+  "options": [
+   "A solid solution with gold as the solvent",
+   "A liquid solution with gold as the solvent",
+   "A solid solution with copper as the solvent",
+   "Not a solution, because no liquid is present"
+  ],
+  "answer": 0,
+  "solution": "A solution is any homogeneous mixture, so it can be a solid. The component present in the largest amount, here gold, is the solvent, and the solution has the same physical state as the solvent. Melting was only a way to mix the metals."
+ },
+ {
+  "id": "chem-12-01-q013",
+  "section": "chem-12-01.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these mixtures is a solution?",
+  "options": [
+   "Brass",
+   "Milk",
+   "Smoke",
+   "Muddy water"
+  ],
+  "answer": 0,
+  "solution": "In a solution the composition and the properties are the same everywhere, down to the size of molecules or atoms. Brass is a uniform mixture of copper and zinc atoms. Milk contains droplets of fat, smoke contains specks of solid, and muddy water contains particles of soil."
+ },
+ {
+  "id": "chem-12-01-q014",
+  "section": "chem-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Concentrated hydrochloric acid contains 36.5% HCl by mass and has a density of $1.20\\ \\text{g mL}^{-1}$. What is its molarity? (HCl $=36.5\\ \\text{g mol}^{-1}$)",
+  "options": [
+   "12.0 M",
+   "10.0 M",
+   "15.7 M",
+   "8.3 M"
+  ],
+  "answer": 0,
+  "solution": "One litre of the acid has a mass of 1200 g. Of this, 36.5% is HCl: 438 g, which is 12.0 mol. If the density is forgotten, the answer comes out as 10.0. The value 15.7 is the molality (10.0 mol in 63.5 g of water)."
+ },
+ {
+  "id": "chem-12-01-q015",
+  "section": "chem-12-01.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An aqueous solution of urea is warmed from 20 °C to 60 °C in a closed bottle. No water escapes. How do its molarity and molality change?",
+  "options": [
+   "The molarity falls and the molality stays the same",
+   "The molarity stays the same and the molality falls",
+   "Both of them fall",
+   "Both of them stay the same"
+  ],
+  "answer": 0,
+  "solution": "Molarity uses the volume of the solution, and the liquid expands when it is warmed, so there are fewer moles in each litre. Molality uses the mass of the solvent, and mass does not depend on temperature."
+ },
+ {
+  "id": "chem-12-01-q016",
+  "section": "chem-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The mole fraction of glucose in an aqueous solution is 0.10. What is the molality of the solution? (Molar masses: glucose $180\\ \\text{g mol}^{-1}$, water $18\\ \\text{g mol}^{-1}$)",
+  "options": [
+   "$6.2\\ \\text{mol kg}^{-1}$",
+   "$5.6\\ \\text{mol kg}^{-1}$",
+   "$2.9\\ \\text{mol kg}^{-1}$",
+   "$0.11\\ \\text{mol kg}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Take 1 mol of solution: 0.10 mol of glucose and 0.90 mol of water. The water has a mass of $0.90\\times18=16.2$ g. Molality $=\\dfrac{0.10}{0.0162}=6.2\\ \\text{mol kg}^{-1}$. Dividing by the mass of the whole solution would give 2.9, which is wrong: molality uses the mass of the solvent only."
+ },
+ {
+  "id": "chem-12-01-q017",
+  "section": "chem-12-01.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which change makes nitrogen gas much more soluble in water but has almost no effect on the solubility of sugar in water?",
+  "options": [
+   "Increasing the pressure of the gas above the solution",
+   "Raising the temperature of the solution",
+   "Lowering the temperature of the solution",
+   "Stirring the solution faster"
+  ],
+  "answer": 0,
+  "solution": "The solubility of a gas is proportional to its partial pressure (Henry's law). Solids and liquids are almost incompressible, so pressure hardly matters for a solid solute. Cooling would help nitrogen too, but it also makes sugar less soluble. Stirring only makes dissolving faster."
+ },
+ {
+  "id": "chem-12-01-q018",
+  "section": "chem-12-01.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Henry's law constant $K_H$ of oxygen in water is 34.9 kbar at 293 K and 46.8 kbar at 303 K. A pond is saturated with oxygen from the air at 293 K. It is slowly warmed to 303 K while the partial pressure of oxygen stays the same. About what percentage of the dissolved oxygen escapes?",
+  "options": [
+   "25%",
+   "34%",
+   "75%",
+   "12%"
+  ],
+  "answer": 0,
+  "solution": "$x=\\dfrac{p}{K_H}$, so at the same $p$ the amount that stays is $\\dfrac{34.9}{46.8}=0.75$ of the original. About 25% escapes. A larger $K_H$ means a lower solubility: this is why fish find it harder to breathe in warm water."
+ },
+ {
+  "id": "chem-12-01-q019",
+  "section": "chem-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The vapour pressure of pure water at 298 K is 23.8 mm Hg. 1.0 mol of urea, which is not volatile, is dissolved in 9.0 mol of water. What is the vapour pressure of the solution at 298 K?",
+  "options": [
+   "21.4 mm Hg",
+   "2.4 mm Hg",
+   "23.8 mm Hg",
+   "26.4 mm Hg"
+  ],
+  "answer": 0,
+  "solution": "Only water is in the vapour. By Raoult's law $p=x_{\\text{water}}\\,p^0=\\dfrac{9.0}{10.0}\\times23.8=21.4$ mm Hg. The value 2.4 mm Hg is the lowering of the vapour pressure, not the vapour pressure itself."
+ },
+ {
+  "id": "chem-12-01-q020",
+  "section": "chem-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Liquids A and B form an ideal solution. At a fixed temperature the total vapour pressure (in mm Hg) is $p=120+80\\,x_B$, where $x_B$ is the mole fraction of B in the liquid. What are the vapour pressures of the pure liquids?",
+  "options": [
+   "A: 120 mm Hg, B: 200 mm Hg",
+   "A: 120 mm Hg, B: 80 mm Hg",
+   "A: 200 mm Hg, B: 120 mm Hg",
+   "A: 80 mm Hg, B: 200 mm Hg"
+  ],
+  "answer": 0,
+  "solution": "Pure A means $x_B=0$, so $p_A^0=120$. Pure B means $x_B=1$, so $p_B^0=120+80=200$. In general $p=p_A^0+(p_B^0-p_A^0)\\,x_B$, so the slope 80 is the difference between the two vapour pressures."
+ },
+ {
+  "id": "chem-12-01-q021",
+  "section": "chem-12-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "When 50 mL of liquid A is mixed with 50 mL of liquid B, the mixture becomes cooler and its volume is 101 mL. What does this show?",
+  "options": [
+   "A–B attractions are weaker than A–A and B–B attractions, so the deviation from Raoult's law is positive",
+   "A–B attractions are weaker than A–A and B–B attractions, so the deviation from Raoult's law is negative",
+   "A–B attractions are stronger than A–A and B–B attractions, so the deviation from Raoult's law is positive",
+   "A–B attractions are equal to A–A and B–B attractions, so the solution is ideal"
+  ],
+  "answer": 0,
+  "solution": "Heat is taken in ($\\Delta_{mix}H>0$) and the volume grows ($\\Delta_{mix}V>0$), so the new A–B attractions are weaker than the ones they replace. Molecules then escape more easily, and the vapour pressure is higher than Raoult's law predicts. An ideal solution has $\\Delta_{mix}H=0$ and $\\Delta_{mix}V=0$."
  }
 ]

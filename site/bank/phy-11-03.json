@@ -103,5 +103,305 @@
   ],
   "answer": 0,
   "solution": "Equal ranges at equal speeds mean the angles are $\\theta$ and $90^\\circ-\\theta$. $T_1T_2=\\dfrac{2u\\sin\\theta}g\\cdot\\dfrac{2u\\cos\\theta}g=\\dfrac{2R}g$. So $R=\\dfrac{gT_1T_2}2=\\dfrac{10\\times2\\times4}2=40\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-03-q008",
+  "section": "phy-11-03.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which list is every quantity a vector?",
+  "options": [
+   "Displacement, momentum, force",
+   "Velocity, work, force",
+   "Acceleration, speed, momentum",
+   "Displacement, temperature, velocity"
+  ],
+  "answer": 0,
+  "solution": "Displacement, momentum, force, velocity and acceleration all need a direction and add by the triangle law. Work, speed and temperature are scalars: a number with a unit describes them completely."
+ },
+ {
+  "id": "phy-11-03-q009",
+  "section": "phy-11-03.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A runner starts at a point on a circular track of radius $50\\ \\text{m}$ and runs three quarters of the way round it. What is the magnitude of her displacement, to the nearest metre?",
+  "options": [
+   "$71\\ \\text{m}$",
+   "$236\\ \\text{m}$",
+   "$100\\ \\text{m}$",
+   "$150\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "Displacement is the straight line from the start to the finish. After three quarters of a circle, the radii to these two points are at right angles, so its magnitude is $\\sqrt{50^2+50^2}\\approx71\\ \\text{m}$. The path length is $\\dfrac34\\times2\\pi\\times50\\approx236\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-03-q010",
+  "section": "phy-11-03.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A displacement vector is drawn as an arrow on a sheet of paper. Which change gives an arrow that still represents an equal vector?",
+  "options": [
+   "Sliding the arrow to another place without turning it",
+   "Turning the arrow through $90^\\circ$ about its tail",
+   "Exchanging the head and the tail",
+   "Doubling the length of the arrow in the same direction"
+  ],
+  "answer": 0,
+  "solution": "Two vectors are equal when they have the same magnitude and the same direction. Sliding an arrow parallel to itself changes neither. Turning it or exchanging its ends changes the direction, and stretching it changes the magnitude."
+ },
+ {
+  "id": "phy-11-03-q011",
+  "section": "phy-11-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A velocity $\\vec v$ is $4\\ \\text{m s}^{-1}$ towards the east. What is the vector $-1.5\\,\\vec v$?",
+  "options": [
+   "$6\\ \\text{m s}^{-1}$ towards the west",
+   "$6\\ \\text{m s}^{-1}$ towards the east",
+   "$2.5\\ \\text{m s}^{-1}$ towards the east",
+   "$5.5\\ \\text{m s}^{-1}$ towards the west"
+  ],
+  "answer": 0,
+  "solution": "Multiplying by a number multiplies the magnitude by its size: $1.5\\times4=6\\ \\text{m s}^{-1}$. The minus sign reverses the direction, so the vector points west."
+ },
+ {
+  "id": "phy-11-03-q012",
+  "section": "phy-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A constant velocity of $15\\ \\text{m s}^{-1}$ due north is multiplied by a time of $20\\ \\text{s}$. What does the product represent?",
+  "options": [
+   "A displacement of $300\\ \\text{m}$ due north",
+   "A distance of $300\\ \\text{m}$ with no direction",
+   "A velocity of $300\\ \\text{m s}^{-1}$ due north",
+   "An acceleration of $0.75\\ \\text{m s}^{-2}$ due north"
+  ],
+  "answer": 0,
+  "solution": "The multiplier of a vector may have its own dimensions. The product then has the product of the dimensions: $\\text{m s}^{-1}\\times\\text{s}=\\text{m}$. Time is a positive scalar, so the direction stays the same. The result is a displacement of $300\\ \\text{m}$ due north."
+ },
+ {
+  "id": "phy-11-03-q013",
+  "section": "phy-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\vec A=3\\hat i-4\\hat j$. Which vector has magnitude 10 and points opposite to $\\vec A$?",
+  "options": [
+   "$-6\\hat i+8\\hat j$",
+   "$6\\hat i-8\\hat j$",
+   "$-3\\hat i+4\\hat j$",
+   "$-8\\hat i+6\\hat j$"
+  ],
+  "answer": 0,
+  "solution": "$|\\vec A|=\\sqrt{3^2+4^2}=5$. To get magnitude 10 in the opposite direction, multiply $\\vec A$ by $-2$: $-6\\hat i+8\\hat j$. The vector $-8\\hat i+6\\hat j$ has magnitude 10 but a different direction."
+ },
+ {
+  "id": "phy-11-03-q014",
+  "section": "phy-11-03.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two forces of $5\\ \\text{N}$ and $9\\ \\text{N}$ act at a point. The angle between them can have any value. Which of these can NOT be the magnitude of their resultant?",
+  "options": [
+   "$3\\ \\text{N}$",
+   "$5\\ \\text{N}$",
+   "$11\\ \\text{N}$",
+   "$14\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "In the triangle law, the two vectors and their resultant are the sides of a triangle. The resultant is largest, $9+5=14\\ \\text{N}$, when the forces are parallel, and smallest, $9-5=4\\ \\text{N}$, when they are opposite. It cannot be $3\\ \\text{N}$."
+ },
+ {
+  "id": "phy-11-03-q015",
+  "section": "phy-11-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\vec A$ and $\\vec B$ are drawn from the same point $O$ as two adjacent sides of a parallelogram. Which vector is represented by the diagonal drawn from the tip of $\\vec B$ to the tip of $\\vec A$?",
+  "options": [
+   "$\\vec A-\\vec B$",
+   "$\\vec B-\\vec A$",
+   "$\\vec A+\\vec B$",
+   "$-(\\vec A+\\vec B)$"
+  ],
+  "answer": 0,
+  "solution": "Go from the tip of $\\vec B$ to the tip of $\\vec A$ through $O$: first back along $\\vec B$, which is $-\\vec B$, and then along $\\vec A$. The sum is $\\vec A-\\vec B$. The other diagonal, starting at $O$, is $\\vec A+\\vec B$."
+ },
+ {
+  "id": "phy-11-03-q016",
+  "section": "phy-11-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A car moving north at $10\\ \\text{m s}^{-1}$ turns and then moves east at $10\\ \\text{m s}^{-1}$. What is the change in its velocity?",
+  "options": [
+   "$14.1\\ \\text{m s}^{-1}$ towards the south-east",
+   "$14.1\\ \\text{m s}^{-1}$ towards the north-east",
+   "Zero",
+   "$20\\ \\text{m s}^{-1}$ towards the east"
+  ],
+  "answer": 0,
+  "solution": "The change is $\\vec v_2-\\vec v_1=\\vec v_2+(-\\vec v_1)$. Add $10\\ \\text{m s}^{-1}$ east and $10\\ \\text{m s}^{-1}$ south head to tail. The result has magnitude $10\\sqrt2\\approx14.1\\ \\text{m s}^{-1}$ and points south-east. The speed is unchanged, but the velocity is not."
+ },
+ {
+  "id": "phy-11-03-q017",
+  "section": "phy-11-03.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A vector of magnitude $20$ units lies in the x-y plane and makes an angle of $30^\\circ$ with the y-axis, on the side of the positive x-axis. What is its x-component?",
+  "options": [
+   "$10\\ \\text{units}$",
+   "$17.3\\ \\text{units}$",
+   "$20\\ \\text{units}$",
+   "$11.5\\ \\text{units}$"
+  ],
+  "answer": 0,
+  "solution": "The angle with the x-axis is $90^\\circ-30^\\circ=60^\\circ$. So $A_x=20\\cos60^\\circ=10$ units. $20\\cos30^\\circ=17.3$ units is the y-component. Always check from which axis the angle is measured."
+ },
+ {
+  "id": "phy-11-03-q018",
+  "section": "phy-11-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The x- and y-components of a vector are $-6\\ \\text{m}$ and $+8\\ \\text{m}$. What angle does the vector make with the positive x-axis, measured anticlockwise?",
+  "options": [
+   "$127^\\circ$",
+   "$53^\\circ$",
+   "$143^\\circ$",
+   "$307^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "A negative x-component with a positive y-component puts the vector in the second quadrant. $\\tan^{-1}\\dfrac86=53^\\circ$ is the angle with the negative x-axis, so the angle with the positive x-axis is $180^\\circ-53^\\circ=127^\\circ$."
+ },
+ {
+  "id": "phy-11-03-q019",
+  "section": "phy-11-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The vector $7\\hat i+4\\hat j$ is to be written as $\\lambda\\vec a+\\mu\\vec b$, with $\\vec a=\\hat i+\\hat j$ and $\\vec b=\\hat i-2\\hat j$. What are $\\lambda$ and $\\mu$?",
+  "options": [
+   "$\\lambda=6,\\ \\mu=1$",
+   "$\\lambda=1,\\ \\mu=6$",
+   "$\\lambda=7,\\ \\mu=4$",
+   "$\\lambda=5,\\ \\mu=2$"
+  ],
+  "answer": 0,
+  "solution": "A vector can be resolved along any two directions in its plane that are not parallel. Compare the components: $\\lambda+\\mu=7$ and $\\lambda-2\\mu=4$. Subtracting gives $3\\mu=3$, so $\\mu=1$ and $\\lambda=6$."
+ },
+ {
+  "id": "phy-11-03-q020",
+  "section": "phy-11-03.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three forces act on a particle in the x-y plane: $10\\ \\text{N}$ along the positive x-axis, $10\\ \\text{N}$ at $120^\\circ$ to the positive x-axis (measured anticlockwise), and $5\\ \\text{N}$ along the negative x-axis. What is the resultant force?",
+  "options": [
+   "$8.7\\ \\text{N}$ along the positive y-axis",
+   "$5\\ \\text{N}$ along the positive x-axis",
+   "$10\\ \\text{N}$ along the positive y-axis",
+   "Zero"
+  ],
+  "answer": 0,
+  "solution": "Add the components. Along x: $10+10\\cos120^\\circ-5=10-5-5=0$. Along y: $10\\sin120^\\circ=8.7\\ \\text{N}$. The resultant is $8.7\\ \\text{N}$ along the positive y-axis."
+ },
+ {
+  "id": "phy-11-03-q021",
+  "section": "phy-11-03.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The position of a particle is $\\vec r=t^2\\,\\hat i+(6t-2t^2)\\,\\hat j$ in SI units. At what time is it moving at $45^\\circ$ to the positive x-axis, with both components of its velocity positive?",
+  "options": [
+   "$1\\ \\text{s}$",
+   "$1.5\\ \\text{s}$",
+   "$2\\ \\text{s}$",
+   "$3\\ \\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "Differentiate each component: $\\vec v=2t\\,\\hat i+(6-4t)\\,\\hat j$. The direction is $45^\\circ$ when the components are equal: $2t=6-4t$, so $t=1\\ \\text{s}$. (The position vector itself is at $45^\\circ$ at $t=2\\ \\text{s}$, but the direction of motion is that of the velocity.)"
+ },
+ {
+  "id": "phy-11-03-q022",
+  "section": "phy-11-03.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The velocity of a ball changes from $6\\hat i\\ \\text{m s}^{-1}$ to $8\\hat j\\ \\text{m s}^{-1}$ in $2\\ \\text{s}$. What is the magnitude of its average acceleration?",
+  "options": [
+   "$5\\ \\text{m s}^{-2}$",
+   "$1\\ \\text{m s}^{-2}$",
+   "$7\\ \\text{m s}^{-2}$",
+   "$10\\ \\text{m s}^{-2}$"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta\\vec v=8\\hat j-6\\hat i$, with magnitude $\\sqrt{8^2+6^2}=10\\ \\text{m s}^{-1}$. Dividing by $2\\ \\text{s}$ gives $5\\ \\text{m s}^{-2}$. Subtracting only the speeds would give $1\\ \\text{m s}^{-2}$, which is wrong because the direction changes too."
+ },
+ {
+  "id": "phy-11-03-q023",
+  "section": "phy-11-03.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A particle leaves the origin with velocity $10\\hat i\\ \\text{m s}^{-1}$ and has a constant acceleration $(-2\\hat i+4\\hat j)\\ \\text{m s}^{-2}$. What is its y-coordinate when its x-coordinate is greatest?",
+  "options": [
+   "$50\\ \\text{m}$",
+   "$25\\ \\text{m}$",
+   "$20\\ \\text{m}$",
+   "$100\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The x and y motions are independent. $x$ is greatest when $v_x=10-2t=0$, at $t=5\\ \\text{s}$. In that time $y=\\dfrac12\\times4\\times5^2=50\\ \\text{m}$. (The x-coordinate there is $25\\ \\text{m}$.)"
+ },
+ {
+  "id": "phy-11-03-q024",
+  "section": "phy-11-03.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A particle has velocity $3\\hat i\\ \\text{m s}^{-1}$ at $t=0$ and a constant acceleration $(\\hat i+6\\hat j)\\ \\text{m s}^{-2}$. What is its speed at $t=2\\ \\text{s}$?",
+  "options": [
+   "$13\\ \\text{m s}^{-1}$",
+   "$17\\ \\text{m s}^{-1}$",
+   "$15.2\\ \\text{m s}^{-1}$",
+   "$12\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$\\vec v=\\vec v_0+\\vec at=3\\hat i+2(\\hat i+6\\hat j)=5\\hat i+12\\hat j$. The speed is $\\sqrt{5^2+12^2}=13\\ \\text{m s}^{-1}$. The components cannot simply be added."
+ },
+ {
+  "id": "phy-11-03-q025",
+  "section": "phy-11-03.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A particle starts from the origin with velocity $(3\\hat i+8\\hat j)\\ \\text{m s}^{-1}$ and has a constant acceleration $(2\\hat i-4\\hat j)\\ \\text{m s}^{-2}$. How far from the origin is it when it crosses the x-axis again?",
+  "options": [
+   "$28\\ \\text{m}$",
+   "$12\\ \\text{m}$",
+   "$20\\ \\text{m}$",
+   "$10\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "It is on the x-axis when $y=8t-2t^2=0$, so $t=4\\ \\text{s}$. Then $x=3t+\\dfrac12\\times2t^2=12+16=28\\ \\text{m}$. The acceleration along x must be included; without it the answer would be $12\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-03-q026",
+  "section": "phy-11-03.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The tip of a fan blade is $0.5\\ \\text{m}$ from the axis. The fan turns at a steady 300 revolutions per minute. What is the magnitude of the acceleration of the tip? (Take $\\pi^2=9.87$.)",
+  "options": [
+   "$494\\ \\text{m s}^{-2}$",
+   "$15.7\\ \\text{m s}^{-2}$",
+   "$98.7\\ \\text{m s}^{-2}$",
+   "$0\\ \\text{m s}^{-2}$"
+  ],
+  "answer": 0,
+  "solution": "300 revolutions per minute is 5 per second, so $\\omega=2\\pi\\times5=10\\pi\\ \\text{rad s}^{-1}$. $a=\\omega^2r=100\\pi^2\\times0.5=494\\ \\text{m s}^{-2}$, towards the axis. The speed is steady, but the direction of the velocity keeps changing, so the acceleration is not zero."
+ },
+ {
+  "id": "phy-11-03-q027",
+  "section": "phy-11-03.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two points on a wheel that turns steadily are at distances $r$ and $3r$ from its axis. What is the ratio of the acceleration of the inner point to that of the outer point?",
+  "options": [
+   "$1:3$",
+   "$3:1$",
+   "$1:9$",
+   "$1:1$"
+  ],
+  "answer": 0,
+  "solution": "Both points turn through equal angles in equal times, so they share the same $\\omega$. With $a=\\omega^2r$, the ratio is $r:3r=1:3$. The form $a=\\dfrac{v^2}{r}$ would suggest $3:1$ only if the speeds were equal, but the outer point moves 3 times as fast."
  }
 ]

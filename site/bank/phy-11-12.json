@@ -103,5 +103,170 @@
   ],
   "answer": 0,
   "solution": "$PV=Nk_BT$. The number of particles $N$ doubles and $T$ doubles, while $V$ is fixed. The pressure becomes 4 times as large."
+ },
+ {
+  "id": "phy-11-12-q008",
+  "section": "phy-11-12.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "According to the atomic hypothesis, how does the force between two atoms depend on the distance between them?",
+  "options": [
+   "They attract when they are a little distance apart and repel when they are pushed very close together",
+   "They repel when they are a little distance apart and attract when they are pushed very close together",
+   "They attract at all distances, however close they are",
+   "They exert no force on each other at any distance"
+  ],
+  "answer": 0,
+  "solution": "The attraction at small distances holds solids and liquids together. The strong repulsion at still smaller distances is the reason why solids and liquids are so hard to compress. At large distances, as in a gas, the force is negligible."
+ },
+ {
+  "id": "phy-11-12-q009",
+  "section": "phy-11-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Equal volumes of oxygen (molar mass $32\\ \\text{g mol}^{-1}$) and helium (molar mass $4\\ \\text{g mol}^{-1}$) are at the same temperature and pressure. What are the ratios of the number of molecules and of the mass, oxygen to helium?",
+  "options": [
+   "$1:1$ and $8:1$",
+   "$8:1$ and $8:1$",
+   "$1:8$ and $1:1$",
+   "$1:1$ and $1:1$"
+  ],
+  "answer": 0,
+  "solution": "By Avogadro's law, equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules. Each oxygen molecule has $\\dfrac{32}4=8$ times the mass of a helium atom, so the masses are in the ratio $8:1$."
+ },
+ {
+  "id": "phy-11-12-q010",
+  "section": "phy-11-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "When a liquid boils away at ordinary pressure, its volume increases about 1000 times. By about what factor does the average distance between neighbouring molecules increase?",
+  "options": [
+   "10",
+   "1000",
+   "32",
+   "100"
+  ],
+  "answer": 0,
+  "solution": "The number of molecules does not change, so each molecule has 1000 times as much space. Volume is proportional to the cube of a length, so the distance between neighbours increases by $\\sqrt[3]{1000}=10$. In liquids the molecules are a few angstroms apart; in gases, tens of angstroms."
+ },
+ {
+  "id": "phy-11-12-q011",
+  "section": "phy-11-12.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Under which conditions does a real gas behave most nearly like an ideal gas?",
+  "options": [
+   "Low pressure and high temperature",
+   "High pressure and low temperature",
+   "High pressure and high temperature",
+   "Low pressure and low temperature"
+  ],
+  "answer": 0,
+  "solution": "The ideal gas equation ignores the forces between molecules. This is a good approximation when the molecules are far apart (low pressure) and move fast (high temperature, far above that at which the gas becomes liquid)."
+ },
+ {
+  "id": "phy-11-12-q012",
+  "section": "phy-11-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a vessel of fixed volume, half of the molecules of an ideal gas are let out, and the rms speed of the remaining molecules is doubled by heating. How does the pressure change?",
+  "options": [
+   "It becomes 2 times as large",
+   "It stays the same",
+   "It becomes 4 times as large",
+   "It becomes half as large"
+  ],
+  "answer": 0,
+  "solution": "$P=\\dfrac13nm\\overline{v^2}$. The number density $n$ is halved, and the mean square speed becomes 4 times as large. So the pressure changes by the factor $\\dfrac12\\times4=2$. Molecules hit the wall harder and also more often when they are faster, which gives the square of the speed."
+ },
+ {
+  "id": "phy-11-12-q013",
+  "section": "phy-11-12.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The molecules of a gas are rigid and diatomic. What fraction of the internal energy of the gas is energy of rotation?",
+  "options": [
+   "$\\dfrac25$",
+   "$\\dfrac35$",
+   "$\\dfrac12$",
+   "$\\dfrac13$"
+  ],
+  "answer": 0,
+  "solution": "By the law of equipartition, each degree of freedom has average energy $\\dfrac12k_BT$. A rigid diatomic molecule has 3 translational and 2 rotational degrees of freedom (rotation about the line joining the atoms does not count). The fraction is $\\dfrac25$."
+ },
+ {
+  "id": "phy-11-12-q014",
+  "section": "phy-11-12.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At high temperature the atoms of a diatomic molecule also vibrate along the line joining them. What is then the average energy of the molecule at temperature $T$, by the law of equipartition?",
+  "options": [
+   "$\\dfrac72k_BT$",
+   "$3k_BT$",
+   "$\\dfrac52k_BT$",
+   "$\\dfrac92k_BT$"
+  ],
+  "answer": 0,
+  "solution": "Translation gives $\\dfrac32k_BT$ and rotation $k_BT$. A vibrational mode has both kinetic and potential energy, each with an average of $\\dfrac12k_BT$, so it gives $k_BT$, not $\\dfrac12k_BT$. The total is $\\dfrac72k_BT$."
+ },
+ {
+  "id": "phy-11-12-q015",
+  "section": "phy-11-12.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A vessel contains a mixture of helium and nitrogen in equilibrium. Treat nitrogen as a rigid diatomic gas. How do the average energies of a helium atom and a nitrogen molecule compare?",
+  "options": [
+   "Their translational energies are equal, but the total energy of a nitrogen molecule is greater",
+   "Both their translational energies and their total energies are equal",
+   "The translational energy of a nitrogen molecule is greater, because it is heavier",
+   "The translational energy of a helium atom is greater, because it is faster"
+  ],
+  "answer": 0,
+  "solution": "At one temperature every degree of freedom has the same average energy, $\\dfrac12k_BT$, whatever the mass. Both particles have 3 translational degrees of freedom, so their translational energies are equal: $\\dfrac32k_BT$. Nitrogen also rotates, which adds $k_BT$. Helium atoms are faster, but lighter in just the right proportion."
+ },
+ {
+  "id": "phy-11-12-q016",
+  "section": "phy-11-12.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The molecules of a gas have three atoms that are not in a straight line. The molecules are rigid. What is $\\gamma=\\dfrac{C_P}{C_V}$ for the gas?",
+  "options": [
+   "$\\dfrac43$",
+   "$\\dfrac75$",
+   "$\\dfrac53$",
+   "$\\dfrac76$"
+  ],
+  "answer": 0,
+  "solution": "Such a molecule can rotate about three axes, so it has $3+3=6$ degrees of freedom. $C_V=\\dfrac62R=3R$ and $C_P=C_V+R=4R$. So $\\gamma=\\dfrac43$."
+ },
+ {
+  "id": "phy-11-12-q017",
+  "section": "phy-11-12.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For a certain ideal gas $\\gamma=1.40$. How much heat is needed to raise the temperature of $2$ moles of it by $10\\ \\text{K}$ at constant volume? (Take $R=8.3\\ \\text{J mol}^{-1}\\,\\text{K}^{-1}$.)",
+  "options": [
+   "$415\\ \\text{J}$",
+   "$581\\ \\text{J}$",
+   "$249\\ \\text{J}$",
+   "$166\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "$C_P=C_V+R$ and $C_P=1.40C_V$ give $C_V=\\dfrac{R}{0.40}=2.5R$. The heat is $2\\times2.5\\times8.3\\times10=415\\ \\text{J}$. The gas is one with rigid diatomic molecules. At constant pressure $581\\ \\text{J}$ would be needed."
+ },
+ {
+  "id": "phy-11-12-q018",
+  "section": "phy-11-12.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The absolute temperature of an ideal gas is doubled at constant pressure. What happens to the mean free path of its molecules?",
+  "options": [
+   "It is doubled",
+   "It is unchanged",
+   "It is halved",
+   "It becomes $\\sqrt2$ times as long"
+  ],
+  "answer": 0,
+  "solution": "$l=\\dfrac{1}{\\sqrt2\\,n\\pi d^2}$. At constant pressure $n=\\dfrac{P}{k_BT}$ is halved when $T$ is doubled, so $l$ is doubled. The speed of the molecules increases by $\\sqrt2$, but the mean free path depends only on how closely the molecules are packed and on their size."
  }
 ]

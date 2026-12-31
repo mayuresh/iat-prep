@@ -103,5 +103,125 @@
   ],
   "answer": 0,
   "solution": "The rise is $h=\\dfrac{2S\\cos\\theta}{r\\rho g}\\propto\\dfrac1r$. One quarter of the area means half the radius, so the rise doubles to $8\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-11-09-q008",
+  "section": "phy-11-09.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Why can two streamlines never cross in a steady flow?",
+  "options": [
+   "A fluid particle arriving at the crossing point would have two possible directions of velocity",
+   "The pressure would be zero at the crossing point",
+   "Fluid particles on different streamlines repel each other",
+   "The speed of the fluid must be the same at every point of a steady flow"
+  ],
+  "answer": 0,
+  "solution": "The tangent to a streamline gives the direction of the velocity at that point. At a crossing there would be two directions, so a particle could go either way, and the flow would not be steady. In a steady flow the speed may differ from point to point; it only stays constant in time at each point."
+ },
+ {
+  "id": "phy-11-09-q009",
+  "section": "phy-11-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Water comes out of a tap vertically downwards at $1.0\\ \\text{m s}^{-1}$ in a smooth stream. The area of cross-section of the stream at the tap is $2.0\\ \\text{cm}^2$. What is its area $15\\ \\text{cm}$ below the tap? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$1.0\\ \\text{cm}^2$",
+   "$2.0\\ \\text{cm}^2$",
+   "$0.50\\ \\text{cm}^2$",
+   "$1.4\\ \\text{cm}^2$"
+  ],
+  "answer": 0,
+  "solution": "The falling water speeds up: $v^2=1.0^2+2\\times10\\times0.15=4.0$, so $v=2.0\\ \\text{m s}^{-1}$. The volume passing each second is the same, $A_1v_1=A_2v_2$, so $A_2=\\dfrac{2.0\\times1.0}{2.0}=1.0\\ \\text{cm}^2$."
+ },
+ {
+  "id": "phy-11-09-q010",
+  "section": "phy-11-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Water flows at $3\\ \\text{m s}^{-1}$ through a pipe of cross-section $8\\ \\text{cm}^2$. The pipe divides into two branches, each with a cross-section of $3\\ \\text{cm}^2$. The flow is the same in both branches. What is the speed of the water in each branch?",
+  "options": [
+   "$4\\ \\text{m s}^{-1}$",
+   "$8\\ \\text{m s}^{-1}$",
+   "$3\\ \\text{m s}^{-1}$",
+   "$2.25\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The volume flowing per second is conserved: $8\\times3=2\\times3\\times v$, so $v=4\\ \\text{m s}^{-1}$. The total cross-section of the branches, $6\\ \\text{cm}^2$, is smaller than that of the main pipe, so the water speeds up."
+ },
+ {
+  "id": "phy-11-09-q011",
+  "section": "phy-11-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Water flows steadily through a horizontal pipe. At a wide part its speed is $2\\ \\text{m s}^{-1}$, and at a narrow part $4\\ \\text{m s}^{-1}$. By how much is the pressure at the narrow part lower than at the wide part? (Ignore viscosity. Density of water $=1000\\ \\text{kg m}^{-3}$.)",
+  "options": [
+   "$6000\\ \\text{Pa}$",
+   "$2000\\ \\text{Pa}$",
+   "$12000\\ \\text{Pa}$",
+   "$8000\\ \\text{Pa}$"
+  ],
+  "answer": 0,
+  "solution": "At equal heights, $P+\\dfrac12\\rho v^2$ is constant. $P_1-P_2=\\dfrac12\\times1000\\times(4^2-2^2)=6000\\ \\text{Pa}$. The squares are subtracted, not the speeds: $\\dfrac12\\rho(4-2)^2$ would give the wrong value $2000\\ \\text{Pa}$."
+ },
+ {
+  "id": "phy-11-09-q012",
+  "section": "phy-11-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A storm wind blows horizontally at $30\\ \\text{m s}^{-1}$ over a flat roof of area $200\\ \\text{m}^2$. The air inside the house is still and at the outside atmospheric pressure. Density of air $=1.2\\ \\text{kg m}^{-3}$. What is the net upward force on the roof due to the air?",
+  "options": [
+   "$1.08\\times10^{5}\\ \\text{N}$",
+   "$2.16\\times10^{5}\\ \\text{N}$",
+   "$5.4\\times10^{2}\\ \\text{N}$",
+   "$3.6\\times10^{3}\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "Fast air has a lower pressure. The pressure above the roof is lower by $\\dfrac12\\rho v^2=\\dfrac12\\times1.2\\times30^2=540\\ \\text{Pa}$. The larger pressure inside pushes the roof upwards with $540\\times200=1.08\\times10^5\\ \\text{N}$."
+ },
+ {
+  "id": "phy-11-09-q013",
+  "section": "phy-11-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A flat plate of area $0.020\\ \\text{m}^2$ lies on an oil film $1.0\\ \\text{mm}$ thick that covers a level table. The oil has viscosity $1.5\\ \\text{Pa s}$. What horizontal force keeps the plate moving at a steady $0.050\\ \\text{m s}^{-1}$?",
+  "options": [
+   "$1.5\\ \\text{N}$",
+   "$0.0015\\ \\text{N}$",
+   "$0.030\\ \\text{N}$",
+   "$15\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "The oil touching the table is at rest, and the oil touching the plate moves with it, so the velocity gradient is $\\dfrac{0.050}{1.0\\times10^{-3}}=50\\ \\text{s}^{-1}$. $F=\\eta A\\dfrac vl=1.5\\times0.020\\times50=1.5\\ \\text{N}$. At steady speed this balances the pull."
+ },
+ {
+  "id": "phy-11-09-q014",
+  "section": "phy-11-09.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Honey and air are both warmed. What happens to their viscosities?",
+  "options": [
+   "That of honey decreases and that of air increases",
+   "Both decrease",
+   "Both increase",
+   "That of honey increases and that of air decreases"
+  ],
+  "answer": 0,
+  "solution": "Warming a liquid weakens the hold of the molecules on their neighbours, so its layers slide more easily: warm honey flows faster. In a gas, viscosity comes from molecules carrying momentum between layers. They move faster when the gas is warmer, so the viscosity increases."
+ },
+ {
+  "id": "phy-11-09-q015",
+  "section": "phy-11-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The surface tension of a soap solution is $0.030\\ \\text{N m}^{-1}$. By how much is the pressure inside a soap bubble of radius $2.0\\ \\text{cm}$ greater than the pressure outside?",
+  "options": [
+   "$6.0\\ \\text{Pa}$",
+   "$3.0\\ \\text{Pa}$",
+   "$12\\ \\text{Pa}$",
+   "$0.060\\ \\text{Pa}$"
+  ],
+  "answer": 0,
+  "solution": "A soap bubble has two surfaces, one inside and one outside. The excess pressure is $\\dfrac{4S}r=\\dfrac{4\\times0.030}{0.020}=6.0\\ \\text{Pa}$. The formula $\\dfrac{2S}r$ is for a drop, or for an air bubble in a liquid, which has only one surface."
  }
 ]
