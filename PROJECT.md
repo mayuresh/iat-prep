@@ -36,22 +36,35 @@ untested and studied.
 - **Maths rendering:** KaTeX
 - **Chemical structures:** SMILES strings rendered in-browser (SmilesDrawer)
 - **Authored diagrams:** inline / file SVG; past-paper figures as cropped images
-- **Tests:** Node.js built-in test runner (`node --test`), no dependencies
+- **Tests:** Node.js built-in test runner (`npm test` runs `node --test`), no dependencies
 
 ## Folder layout (planned)
 ```
 /site            GitHub Pages root (HTML, JS, CSS)
   /js            app logic (pure logic modules are unit-tested)
+  /data          topic-map.json (generated; edit tools/topic_map_source.txt instead)
   /bank          question bank JSON, one file per NCERT chapter
   /img           figures
+/tools           scripts that build data files
 /tests           unit tests mirroring /site/js
 /docs            living HTML documentation (see CLAUDE.md Section 6)
 ```
 
 ## Key commands
-- **Run tests:** `node --test tests/`
+- **Run tests:** `npm test`
+- **Rebuild the topic map:** `python tools/build_topic_map.py` (needs the local NCERT PDFs)
 - **Run locally:** `npx serve site` (or any static server) then open http://localhost:3000
 - **Deploy:** merge to `main` — GitHub Pages publishes automatically
+
+## Topic map (site/data/topic-map.json)
+- Ids: chapter `phy-11-07`, section `phy-11-07.8` = Class 11 Physics section 7.8.
+  Questions and results must refer to topics by these ids.
+- `page` is the page number printed in the book.
+- `inSyllabus: false` means the 2026 IAT syllabus does not name the section. It may
+  still be background for topics that are named, so do not treat it as banned.
+- `syllabusExtras` are topics the IAT syllabus names but the current NCERT chapter
+  does not teach (all Maths). They need another book, e.g. R.D. Sharma.
+- Recheck both against the 2027 syllabus when it is released.
 
 ## Study material mapped to
 - Core: NCERT textbooks (https://ncert.nic.in/textbook.php) + NCERT Exemplar

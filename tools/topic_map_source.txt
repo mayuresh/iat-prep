@@ -1,0 +1,823 @@
+# Topic map source - edit this file, then run: python tools/build_topic_map.py
+#
+# Chapter line:  @ <subject> <class> <chapter number> <NCERT file> | <title>
+# Section lines: one title per line, in book order. The first is N.1, the next N.2 ...
+#   Leading "~"  the 2026 IAT syllabus does not name this section (it may still be
+#                background for topics that are named).
+#   Leading "^"  the section is in the supplementary pages at the back of the book.
+#   Leading "+"  the 2026 IAT syllabus names this topic but the current NCERT chapter
+#                does not teach it, so it needs another book.
+# Titles follow the headings in the chapters themselves, which sometimes differ
+# from the contents page or the box on the chapter's first page.
+
+@ bio 11 1 kebo101 | The Living World
+Diversity in the Living World
+Taxonomic Categories
+@ bio 11 2 kebo102 | Biological Classification
+Kingdom Monera
+Kingdom Protista
+Kingdom Fungi
+Kingdom Plantae
+Kingdom Animalia
+Viruses, Viroids, Prions and Lichens
+@ bio 11 3 kebo103 | Plant Kingdom
+Algae
+Bryophytes
+Pteridophytes
+Gymnosperms
+Angiosperms
+@ bio 11 4 kebo104 | Animal Kingdom
+Basis of Classification
+Classification of Animals
+@ bio 11 5 kebo105 | Morphology of Flowering Plants
+The Root
+The Stem
+The Leaf
+The Inflorescence
+The Flower
+The Fruit
+The Seed
+Semi-technical Description of a Typical Flowering Plant
+Solanaceae
+@ bio 11 6 kebo106 | Anatomy of Flowering Plants
+The Tissue System
+Anatomy of Dicotyledonous and Monocotyledonous Plants
+@ bio 11 7 kebo107 | Structural Organisation in Animals
+Organ and Organ System
+Frogs
+@ bio 11 8 kebo108 | Cell: The Unit of Life
+What is a Cell?
+Cell Theory
+An Overview of Cell
+Prokaryotic Cells
+Eukaryotic Cells
+@ bio 11 9 kebo109 | Biomolecules
+How to Analyse Chemical Composition?
+Primary and Secondary Metabolites
+Biomacromolecules
+Proteins
+Polysaccharides
+Nucleic Acids
+Structure of Proteins
+Enzymes
+@ bio 11 10 kebo110 | Cell Cycle and Cell Division
+Cell Cycle
+M Phase
+Significance of Mitosis
+Meiosis
+Significance of Meiosis
+@ bio 11 11 kebo111 | Photosynthesis in Higher Plants
+What do we Know?
+Early Experiments
+Where does Photosynthesis take Place?
+How many Types of Pigments are Involved in Photosynthesis?
+What is Light Reaction?
+The Electron Transport
+Where are the ATP and NADPH Used?
+The C4 Pathway
+Photorespiration
+Factors Affecting Photosynthesis
+@ bio 11 12 kebo112 | Respiration in Plants
+Do Plants Breathe?
+Glycolysis
+Fermentation
+Aerobic Respiration
+The Respiratory Balance Sheet
+~Amphibolic Pathway
+Respiratory Quotient
+@ bio 11 13 kebo113 | Plant Growth and Development
+Growth
+Differentiation, Dedifferentiation and Redifferentiation
+Development
+Plant Growth Regulators
+@ bio 11 14 kebo114 | Breathing and Exchange of Gases
+Respiratory Organs
+Mechanism of Breathing
+Exchange of Gases
+Transport of Gases
+Regulation of Respiration
+Disorders of Respiratory System
+@ bio 11 15 kebo115 | Body Fluids and Circulation
+Blood
+Lymph (Tissue Fluid)
+Circulatory Pathways
+Double Circulation
+Regulation of Cardiac Activity
+Disorders of Circulatory System
+@ bio 11 16 kebo116 | Excretory Products and their Elimination
+Human Excretory System
+Urine Formation
+Function of the Tubules
+Mechanism of Concentration of the Filtrate
+Regulation of Kidney Function
+Micturition
+Role of other Organs in Excretion
+Disorders of the Excretory System
+@ bio 11 17 kebo117 | Locomotion and Movement
+Types of Movement
+Muscle
+Skeletal System
+Joints
+Disorders of Muscular and Skeletal System
+@ bio 11 18 kebo118 | Neural Control and Coordination
+Neural System
+Human Neural System
+Neuron as Structural and Functional Unit of Neural System
+Central Neural System
+@ bio 11 19 kebo119 | Chemical Coordination and Integration
+Endocrine Glands and Hormones
+Human Endocrine System
+Hormones of Heart, Kidney and Gastrointestinal Tract
+Mechanism of Hormone Action
+
+@ bio 12 1 lebo101 | Sexual Reproduction in Flowering Plants
+Flower – A Fascinating Organ of Angiosperms
+Pre-fertilisation: Structures and Events
+Double Fertilisation
+Post-fertilisation: Structures and Events
+Apomixis and Polyembryony
+@ bio 12 2 lebo102 | Human Reproduction
+The Male Reproductive System
+The Female Reproductive System
+Gametogenesis
+Menstrual Cycle
+Fertilisation and Implantation
+Pregnancy and Embryonic Development
+Parturition and Lactation
+@ bio 12 3 lebo103 | Reproductive Health
+Reproductive Health – Problems and Strategies
+Population Stabilisation and Birth Control
+Medical Termination of Pregnancy (MTP)
+Sexually Transmitted Infections (STIs)
+Infertility
+@ bio 12 4 lebo104 | Principles of Inheritance and Variation
+Mendel's Laws of Inheritance
+Inheritance of One Gene
+Inheritance of Two Genes
+~Polygenic Inheritance
+~Pleiotropy
+Sex Determination
+Mutation
+Genetic Disorders
+@ bio 12 5 lebo105 | Molecular Basis of Inheritance
+The DNA
+The Search for Genetic Material
+RNA World
+Replication
+Transcription
+Genetic Code
+Translation
+Regulation of Gene Expression
+Human Genome Project
+DNA Fingerprinting
+@ bio 12 6 lebo106 | Evolution
+Origin of Life
+Evolution of Life Forms – A Theory
+What are the Evidences for Evolution?
+What is Adaptive Radiation?
+Biological Evolution
+Mechanism of Evolution
+Hardy-Weinberg Principle
+A Brief Account of Evolution
+Origin and Evolution of Man
+@ bio 12 7 lebo107 | Human Health and Disease
+Common Diseases in Humans
+Immunity
+AIDS
+Cancer
+Drugs and Alcohol Abuse
+@ bio 12 8 lebo108 | Microbes in Human Welfare
+Microbes in Household Products
+Microbes in Industrial Products
+Microbes in Sewage Treatment
+Microbes in Production of Biogas
+Microbes as Biocontrol Agents
+Microbes as Biofertilisers
+@ bio 12 9 lebo109 | Biotechnology: Principles and Processes
+Principles of Biotechnology
+Tools of Recombinant DNA Technology
+Processes of Recombinant DNA Technology
+@ bio 12 10 lebo110 | Biotechnology and its Applications
+Biotechnological Applications in Agriculture
+Biotechnological Applications in Medicine
+Transgenic Animals
+Ethical Issues
+@ bio 12 11 lebo111 | Organisms and Populations
+Populations
+@ bio 12 12 lebo112 | Ecosystem
+Ecosystem – Structure and Function
+Productivity
+Decomposition
+Energy Flow
+Ecological Pyramids
+@ bio 12 13 lebo113 | Biodiversity and Conservation
+Biodiversity
+Biodiversity Conservation
+
+@ chem 11 1 kech101 | Some Basic Concepts of Chemistry
+~Importance of Chemistry
+Nature of Matter
+~Properties of Matter and their Measurement
+~Uncertainty in Measurement
+Laws of Chemical Combinations
+Dalton's Atomic Theory
+Atomic and Molecular Masses
+Mole Concept and Molar Masses
+Percentage Composition
+Stoichiometry and Stoichiometric Calculations
+@ chem 11 2 kech102 | Structure of Atom
+Discovery of Sub-atomic Particles
+Atomic Models
+Developments Leading to the Bohr's Model of Atom
+Bohr's Model for Hydrogen Atom
+Towards Quantum Mechanical Model of the Atom
+Quantum Mechanical Model of Atom
+@ chem 11 3 kech103 | Classification of Elements and Periodicity in Properties
+~Why do we Need to Classify Elements?
+Genesis of Periodic Classification
+Modern Periodic Law and the Present Form of the Periodic Table
+~Nomenclature of Elements with Atomic Numbers > 100
+Electronic Configurations of Elements and the Periodic Table
+Electronic Configurations and Types of Elements: s-, p-, d-, f-Blocks
+Periodic Trends in Properties of Elements
+@ chem 11 4 kech104 | Chemical Bonding and Molecular Structure
+Kössel-Lewis Approach to Chemical Bonding
+Ionic or Electrovalent Bond
+Bond Parameters
+The Valence Shell Electron Pair Repulsion (VSEPR) Theory
+Valence Bond Theory
+Hybridisation
+Molecular Orbital Theory
+Bonding in Some Homonuclear Diatomic Molecules
+Hydrogen Bonding
+@ chem 11 5 kech105 | Thermodynamics
+Thermodynamic Terms
+~Applications
+Measurement of ΔU and ΔH: Calorimetry
+Enthalpy Change, ΔrH of a Reaction – Reaction Enthalpy
+Enthalpies for Different Types of Reactions
+Spontaneity
+Gibbs Energy Change and Equilibrium
+@ chem 11 6 kech106 | Equilibrium
+Equilibrium in Physical Processes
+Equilibrium in Chemical Processes – Dynamic Equilibrium
+Law of Chemical Equilibrium and Equilibrium Constant
+Homogeneous Equilibria
+Heterogeneous Equilibria
+Applications of Equilibrium Constants
+Relationship between Equilibrium Constant K, Reaction Quotient Q and Gibbs Energy G
+Factors Affecting Equilibria
+Ionic Equilibrium in Solution
+Acids, Bases and Salts
+Ionization of Acids and Bases
+Buffer Solutions
+Solubility Equilibria of Sparingly Soluble Salts
+@ chem 11 7 kech201 | Redox Reactions
+Classical Idea of Redox Reactions – Oxidation and Reduction Reactions
+Redox Reactions in Terms of Electron Transfer Reactions
+Oxidation Number
+Redox Reactions and Electrode Processes
+@ chem 11 8 kech202 | Organic Chemistry – Some Basic Principles and Techniques
+General Introduction
+Tetravalence of Carbon: Shapes of Organic Compounds
+Structural Representations of Organic Compounds
+Classification of Organic Compounds
+Nomenclature of Organic Compounds
+Isomerism
+Fundamental Concepts in Organic Reaction Mechanism
+Methods of Purification of Organic Compounds
+Qualitative Analysis of Organic Compounds
+Quantitative Analysis
+@ chem 11 9 kech203 | Hydrocarbons
+Classification
+Alkanes
+Alkenes
+Alkynes
+Aromatic Hydrocarbon
+Carcinogenicity and Toxicity
+
+@ chem 12 1 lech101 | Solutions
+Types of Solutions
+Expressing Concentration of Solutions
+Solubility
+Vapour Pressure of Liquid Solutions
+Ideal and Non-ideal Solutions
+Colligative Properties and Determination of Molar Mass
+Abnormal Molar Masses
+@ chem 12 2 lech102 | Electrochemistry
+Electrochemical Cells
+Galvanic Cells
+Nernst Equation
+Conductance of Electrolytic Solutions
+Electrolytic Cells and Electrolysis
+Batteries
+Fuel Cells
+Corrosion
+@ chem 12 3 lech103 | Chemical Kinetics
+Rate of a Chemical Reaction
+Factors Influencing Rate of a Reaction
+Integrated Rate Equations
+Temperature Dependence of the Rate of a Reaction
+Collision Theory of Chemical Reactions
+@ chem 12 4 lech104 | The d- and f-Block Elements
+Position in the Periodic Table
+Electronic Configurations of the d-Block Elements
+General Properties of the Transition Elements (d-Block)
+Some Important Compounds of Transition Elements
+The Lanthanoids
+The Actinoids
+Some Applications of d- and f-Block Elements
+@ chem 12 5 lech105 | Coordination Compounds
+Werner's Theory of Coordination Compounds
+Definitions of Some Important Terms Pertaining to Coordination Compounds
+Nomenclature of Coordination Compounds
+Isomerism in Coordination Compounds
+Bonding in Coordination Compounds
+Bonding in Metal Carbonyls
+Importance and Applications of Coordination Compounds
+@ chem 12 6 lech201 | Haloalkanes and Haloarenes
+Classification
+Nomenclature
+Nature of C–X Bond
+Methods of Preparation of Haloalkanes
+Preparation of Haloarenes
+Physical Properties
+Chemical Reactions
+Polyhalogen Compounds
+@ chem 12 7 lech202 | Alcohols, Phenols and Ethers
+Classification
+Nomenclature
+Structures of Functional Groups
+Alcohols and Phenols
+Some Commercially Important Alcohols
+Ethers
+@ chem 12 8 lech203 | Aldehydes, Ketones and Carboxylic Acids
+Nomenclature and Structure of Carbonyl Group
+Preparation of Aldehydes and Ketones
+Physical Properties
+Chemical Reactions
+Uses of Aldehydes and Ketones
+Nomenclature and Structure of Carboxyl Group
+Methods of Preparation of Carboxylic Acids
+Physical Properties
+Chemical Reactions
+Uses of Carboxylic Acids
+@ chem 12 9 lech204 | Amines
+Structure of Amines
+Classification
+Nomenclature
+Preparation of Amines
+Physical Properties
+Chemical Reactions
+Method of Preparation of Diazonium Salts
+Physical Properties
+Chemical Reactions
+Importance of Diazonium Salts in Synthesis of Aromatic Compounds
+@ chem 12 10 lech205 | Biomolecules
+Carbohydrates
+Proteins
+Enzymes
+Vitamins
+Nucleic Acids
+Hormones
+
+@ math 11 1 kemh101 | Sets
+Introduction
+Sets and their Representations
+The Empty Set
+Finite and Infinite Sets
+Equal Sets
+Subsets
+Universal Set
+Venn Diagrams
+Operations on Sets
+Complement of a Set
+@ math 11 2 kemh102 | Relations and Functions
+Introduction
+Cartesian Product of Sets
+Relations
+Functions
+@ math 11 3 kemh103 | Trigonometric Functions
+Introduction
+Angles
+Trigonometric Functions
+Trigonometric Functions of Sum and Difference of Two Angles
++Trigonometric equations
+@ math 11 4 kemh104 | Complex Numbers and Quadratic Equations
+Introduction
+Complex Numbers
+Algebra of Complex Numbers
+The Modulus and the Conjugate of a Complex Number
+Argand Plane and Polar Representation
++Statement of the Fundamental Theorem of Algebra
++Relation between roots and coefficients of quadratic equations
+@ math 11 5 kemh105 | Linear Inequalities
+Introduction
+Inequalities
+Algebraic Solutions of Linear Inequalities in One Variable and their Graphical Representation
+@ math 11 6 kemh106 | Permutations and Combinations
+Introduction
+Fundamental Principle of Counting
+Permutations
+Combinations
+@ math 11 7 kemh107 | Binomial Theorem
+Introduction
+Binomial Theorem for Positive Integral Indices
++General and middle term in binomial expansion
+@ math 11 8 kemh108 | Sequences and Series
+Introduction
+Sequences
+Series
+Geometric Progression (G.P.)
+Relationship Between A.M. and G.M.
+^Infinite G.P. and its Sum
++Sums of special series (n, n², n³)
+@ math 11 9 kemh109 | Straight Lines
+Introduction
+Slope of a Line
+Various Forms of the Equation of a Line
+Distance of a Point From a Line
++Shifting of origin
+@ math 11 10 kemh110 | Conic Sections
+Introduction
+Sections of a Cone
+Circle
+Parabola
+Ellipse
+Hyperbola
+@ math 11 11 kemh111 | Introduction to Three Dimensional Geometry
+Introduction
+Coordinate Axes and Coordinate Planes in Three Dimensional Space
+Coordinates of a Point in Space
+Distance between Two Points
+@ math 11 12 kemh112 | Limits and Derivatives
+Introduction
+Intuitive Idea of Derivatives
+Limits
+Limits of Trigonometric Functions
+Derivatives
+^Limits Involving Exponential and Logarithmic Functions
+@ math 11 13 kemh113 | Statistics
+Introduction
+Measures of Dispersion
+Range
+Mean Deviation
+Variance and Standard Deviation
+@ math 11 14 kemh114 | Probability
+Event
+Axiomatic Approach to Probability
+
+@ math 12 1 lemh101 | Relations and Functions
+Introduction
+Types of Relations
+Types of Functions
+Composition of Functions and Invertible Function
+@ math 12 2 lemh102 | Inverse Trigonometric Functions
+Introduction
+Basic Concepts
+Properties of Inverse Trigonometric Functions
+@ math 12 3 lemh103 | Matrices
+Introduction
+Matrix
+Types of Matrices
+Operations on Matrices
+Transpose of a Matrix
+Symmetric and Skew Symmetric Matrices
+Invertible Matrices
++Elementary row and column operations
+@ math 12 4 lemh104 | Determinants
+Introduction
+Determinant
+Area of a Triangle
+Minors and Cofactors
+Adjoint and Inverse of a Matrix
+Applications of Determinants and Matrices
++Properties of determinants
+@ math 12 5 lemh105 | Continuity and Differentiability
+Introduction
+Continuity
+Differentiability
+Exponential and Logarithmic Functions
+Logarithmic Differentiation
+Derivatives of Functions in Parametric Forms
+Second Order Derivative
+@ math 12 6 lemh106 | Application of Derivatives
+Introduction
+Rate of Change of Quantities
+Increasing and Decreasing Functions
+Maxima and Minima
++Tangents and normals
+@ math 12 7 lemh201 | Integrals
+Introduction
+Integration as an Inverse Process of Differentiation
+Methods of Integration
+Integrals of Some Particular Functions
+Integration by Partial Fractions
+Integration by Parts
+Definite Integral
+Fundamental Theorem of Calculus
+Evaluation of Definite Integrals by Substitution
+Some Properties of Definite Integrals
+@ math 12 8 lemh202 | Application of Integrals
+Introduction
+Area under Simple Curves
++Area of the region between two curves
+@ math 12 9 lemh203 | Differential Equations
+Introduction
+Basic Concepts
+General and Particular Solutions of a Differential Equation
+Methods of Solving First Order, First Degree Differential Equations
++Formation of a differential equation
+@ math 12 10 lemh204 | Vector Algebra
+Introduction
+Some Basic Concepts
+Types of Vectors
+Addition of Vectors
+Multiplication of a Vector by a Scalar
+Product of Two Vectors
+@ math 12 11 lemh205 | Three Dimensional Geometry
+Introduction
+Direction Cosines and Direction Ratios of a Line
+Equation of a Line in Space
+Angle between Two Lines
+Shortest Distance between Two Lines
++Equation of a plane (Cartesian and vector)
++Angle between two planes
++Distance of a point from a plane
+@ math 12 12 lemh206 | Linear Programming
+Introduction
+Linear Programming Problem and its Mathematical Formulation
+@ math 12 13 lemh207 | Probability
+Introduction
+Conditional Probability
+Multiplication Theorem on Probability
+Independent Events
+Bayes' Theorem
+
+@ phy 11 1 keph101 | Units and Measurements
+Introduction
+The International System of Units
+Significant Figures
+Dimensions of Physical Quantities
+Dimensional Formulae and Dimensional Equations
+Dimensional Analysis and its Applications
+@ phy 11 2 keph102 | Motion in a Straight Line
+Introduction
+Instantaneous Velocity and Speed
+Acceleration
+Kinematic Equations for Uniformly Accelerated Motion
+@ phy 11 3 keph103 | Motion in a Plane
+Introduction
+Scalars and Vectors
+Multiplication of Vectors by Real Numbers
+Addition and Subtraction of Vectors – Graphical Method
+Resolution of Vectors
+Vector Addition – Analytical Method
+Motion in a Plane
+Motion in a Plane with Constant Acceleration
+Projectile Motion
+Uniform Circular Motion
+@ phy 11 4 keph104 | Laws of Motion
+Introduction
+~Aristotle's Fallacy
+The Law of Inertia
+Newton's First Law of Motion
+Newton's Second Law of Motion
+Newton's Third Law of Motion
+Conservation of Momentum
+Equilibrium of a Particle
+Common Forces in Mechanics
+Circular Motion
+~Solving Problems in Mechanics
+@ phy 11 5 keph105 | Work, Energy and Power
+Introduction
+Notions of Work and Kinetic Energy: The Work-Energy Theorem
+Work
+Kinetic Energy
+Work Done by a Variable Force
+The Work-Energy Theorem for a Variable Force
+The Concept of Potential Energy
+The Conservation of Mechanical Energy
+The Potential Energy of a Spring
+Power
+Collisions
+@ phy 11 6 keph106 | System of Particles and Rotational Motion
+Introduction
+Centre of Mass
+Motion of Centre of Mass
+Linear Momentum of a System of Particles
+Vector Product of Two Vectors
+Angular Velocity and its Relation with Linear Velocity
+Torque and Angular Momentum
+Equilibrium of a Rigid Body
+Moment of Inertia
+Kinematics of Rotational Motion about a Fixed Axis
+Dynamics of Rotational Motion about a Fixed Axis
+Angular Momentum in Case of Rotations about a Fixed Axis
+@ phy 11 7 keph107 | Gravitation
+Introduction
+Kepler's Laws
+Universal Law of Gravitation
+The Gravitational Constant
+Acceleration due to Gravity of the Earth
+Acceleration due to Gravity Below and Above the Surface of Earth
+Gravitational Potential Energy
+Escape Speed
+Earth Satellites
+Energy of an Orbiting Satellite
+@ phy 11 8 keph201 | Mechanical Properties of Solids
+Introduction
+Stress and Strain
+Hooke's Law
+Stress-Strain Curve
+Elastic Moduli
+Applications of Elastic Behaviour of Materials
+@ phy 11 9 keph202 | Mechanical Properties of Fluids
+Introduction
+Pressure
+Streamline Flow
+Bernoulli's Principle
+Viscosity
+Surface Tension
+@ phy 11 10 keph203 | Thermal Properties of Matter
+Introduction
+Temperature and Heat
+Measurement of Temperature
+Ideal-Gas Equation and Absolute Temperature
+Thermal Expansion
+Specific Heat Capacity
+Calorimetry
+Change of State
+Heat Transfer
+Newton's Law of Cooling
+@ phy 11 11 keph204 | Thermodynamics
+Introduction
+Thermal Equilibrium
+Zeroth Law of Thermodynamics
+Heat, Internal Energy and Work
+First Law of Thermodynamics
+Specific Heat Capacity
+Thermodynamic State Variables and Equation of State
+Thermodynamic Processes
+Second Law of Thermodynamics
+Reversible and Irreversible Processes
+Carnot Engine
+@ phy 11 12 keph205 | Kinetic Theory
+Introduction
+Molecular Nature of Matter
+Behaviour of Gases
+Kinetic Theory of an Ideal Gas
+Law of Equipartition of Energy
+Specific Heat Capacity
+Mean Free Path
+@ phy 11 13 keph206 | Oscillations
+Introduction
+Periodic and Oscillatory Motions
+Simple Harmonic Motion
+Simple Harmonic Motion and Uniform Circular Motion
+Velocity and Acceleration in Simple Harmonic Motion
+Force Law for Simple Harmonic Motion
+Energy in Simple Harmonic Motion
+The Simple Pendulum
+@ phy 11 14 keph207 | Waves
+Introduction
+Transverse and Longitudinal Waves
+Displacement Relation in a Progressive Wave
+The Speed of a Travelling Wave
+The Principle of Superposition of Waves
+Reflection of Waves
+Beats
+
+@ phy 12 1 leph101 | Electric Charges and Fields
+Introduction
+Electric Charge
+Conductors and Insulators
+Basic Properties of Electric Charge
+Coulomb's Law
+Forces between Multiple Charges
+Electric Field
+Electric Field Lines
+Electric Flux
+Electric Dipole
+Dipole in a Uniform External Field
+Continuous Charge Distribution
+Gauss's Law
+Applications of Gauss's Law
+@ phy 12 2 leph102 | Electrostatic Potential and Capacitance
+Introduction
+Electrostatic Potential
+Potential due to a Point Charge
+Potential due to an Electric Dipole
+Potential due to a System of Charges
+Equipotential Surfaces
+Potential Energy of a System of Charges
+Potential Energy in an External Field
+Electrostatics of Conductors
+Dielectrics and Polarisation
+Capacitors and Capacitance
+The Parallel Plate Capacitor
+Effect of Dielectric on Capacitance
+Combination of Capacitors
+Energy Stored in a Capacitor
+@ phy 12 3 leph103 | Current Electricity
+Introduction
+Electric Current
+Electric Currents in Conductors
+Ohm's Law
+Drift of Electrons and the Origin of Resistivity
+Limitations of Ohm's Law
+Resistivity of Various Materials
+Temperature Dependence of Resistivity
+Electrical Energy, Power
+Cells, emf, Internal Resistance
+Cells in Series and in Parallel
+Kirchhoff's Rules
+Wheatstone Bridge
+@ phy 12 4 leph104 | Moving Charges and Magnetism
+Introduction
+Magnetic Force
+Motion in a Magnetic Field
+Magnetic Field due to a Current Element, Biot-Savart Law
+Magnetic Field on the Axis of a Circular Current Loop
+Ampere's Circuital Law
+The Solenoid
+Force between Two Parallel Currents, the Ampere
+Torque on Current Loop, Magnetic Dipole
+The Moving Coil Galvanometer
+@ phy 12 5 leph105 | Magnetism and Matter
+Introduction
+The Bar Magnet
+Magnetism and Gauss's Law
+Magnetisation and Magnetic Intensity
+Magnetic Properties of Materials
+@ phy 12 6 leph106 | Electromagnetic Induction
+Introduction
+The Experiments of Faraday and Henry
+Magnetic Flux
+Faraday's Law of Induction
+Lenz's Law and Conservation of Energy
+Motional Electromotive Force
+Inductance
+AC Generator
+@ phy 12 7 leph107 | Alternating Current
+Introduction
+AC Voltage Applied to a Resistor
+Representation of AC Current and Voltage by Rotating Vectors – Phasors
+AC Voltage Applied to an Inductor
+AC Voltage Applied to a Capacitor
+AC Voltage Applied to a Series LCR Circuit
+Power in AC Circuit: The Power Factor
+Transformers
+@ phy 12 8 leph108 | Electromagnetic Waves
+Introduction
+Displacement Current
+Electromagnetic Waves
+Electromagnetic Spectrum
+@ phy 12 9 leph201 | Ray Optics and Optical Instruments
+Introduction
+Reflection of Light by Spherical Mirrors
+Refraction
+Total Internal Reflection
+Refraction at Spherical Surfaces and by Lenses
+Refraction through a Prism
+Optical Instruments
+@ phy 12 10 leph202 | Wave Optics
+Introduction
+Huygens Principle
+Refraction and Reflection of Plane Waves using Huygens Principle
+Coherent and Incoherent Addition of Waves
+Interference of Light Waves and Young's Experiment
+Diffraction
+Polarisation
+@ phy 12 11 leph203 | Dual Nature of Radiation and Matter
+Introduction
+Electron Emission
+Photoelectric Effect
+Experimental Study of Photoelectric Effect
+Photoelectric Effect and Wave Theory of Light
+Einstein's Photoelectric Equation: Energy Quantum of Radiation
+Particle Nature of Light: The Photon
+Wave Nature of Matter
+@ phy 12 12 leph204 | Atoms
+Introduction
+Alpha-particle Scattering and Rutherford's Nuclear Model of Atom
+Atomic Spectra
+Bohr Model of the Hydrogen Atom
+The Line Spectra of the Hydrogen Atom
+de Broglie's Explanation of Bohr's Second Postulate of Quantisation
+@ phy 12 13 leph205 | Nuclei
+Introduction
+Atomic Masses and Composition of Nucleus
+Size of the Nucleus
+Mass-Energy and Nuclear Binding Energy
+Nuclear Force
+Radioactivity
+Nuclear Energy
+@ phy 12 14 leph206 | Semiconductor Electronics: Materials, Devices and Simple Circuits
+Introduction
+Classification of Metals, Conductors and Semiconductors
+Intrinsic Semiconductor
+Extrinsic Semiconductor
+p-n Junction
+Semiconductor Diode
+Application of Junction Diode as a Rectifier

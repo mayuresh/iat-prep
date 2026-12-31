@@ -1,0 +1,6004 @@
+{
+ "source": "NCERT textbooks, 2026-27 reprint; IAT syllabus 2026",
+ "subjects": [
+  {
+   "id": "bio",
+   "name": "Biology"
+  },
+  {
+   "id": "chem",
+   "name": "Chemistry"
+  },
+  {
+   "id": "math",
+   "name": "Mathematics"
+  },
+  {
+   "id": "phy",
+   "name": "Physics"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "bio-11-01",
+   "subject": "bio",
+   "class": 11,
+   "number": 1,
+   "title": "The Living World",
+   "ncertFile": "kebo101",
+   "sections": [
+    {
+     "id": "bio-11-01.1",
+     "number": "1.1",
+     "title": "Diversity in the Living World",
+     "inSyllabus": true,
+     "page": 3
+    },
+    {
+     "id": "bio-11-01.2",
+     "number": "1.2",
+     "title": "Taxonomic Categories",
+     "inSyllabus": true,
+     "page": 6
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-02",
+   "subject": "bio",
+   "class": 11,
+   "number": 2,
+   "title": "Biological Classification",
+   "ncertFile": "kebo102",
+   "sections": [
+    {
+     "id": "bio-11-02.1",
+     "number": "2.1",
+     "title": "Kingdom Monera",
+     "inSyllabus": true,
+     "page": 12
+    },
+    {
+     "id": "bio-11-02.2",
+     "number": "2.2",
+     "title": "Kingdom Protista",
+     "inSyllabus": true,
+     "page": 14
+    },
+    {
+     "id": "bio-11-02.3",
+     "number": "2.3",
+     "title": "Kingdom Fungi",
+     "inSyllabus": true,
+     "page": 16
+    },
+    {
+     "id": "bio-11-02.4",
+     "number": "2.4",
+     "title": "Kingdom Plantae",
+     "inSyllabus": true,
+     "page": 19
+    },
+    {
+     "id": "bio-11-02.5",
+     "number": "2.5",
+     "title": "Kingdom Animalia",
+     "inSyllabus": true,
+     "page": 19
+    },
+    {
+     "id": "bio-11-02.6",
+     "number": "2.6",
+     "title": "Viruses, Viroids, Prions and Lichens",
+     "inSyllabus": true,
+     "page": 19
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-03",
+   "subject": "bio",
+   "class": 11,
+   "number": 3,
+   "title": "Plant Kingdom",
+   "ncertFile": "kebo103",
+   "sections": [
+    {
+     "id": "bio-11-03.1",
+     "number": "3.1",
+     "title": "Algae",
+     "inSyllabus": true,
+     "page": 24
+    },
+    {
+     "id": "bio-11-03.2",
+     "number": "3.2",
+     "title": "Bryophytes",
+     "inSyllabus": true,
+     "page": 28
+    },
+    {
+     "id": "bio-11-03.3",
+     "number": "3.3",
+     "title": "Pteridophytes",
+     "inSyllabus": true,
+     "page": 30
+    },
+    {
+     "id": "bio-11-03.4",
+     "number": "3.4",
+     "title": "Gymnosperms",
+     "inSyllabus": true,
+     "page": 32
+    },
+    {
+     "id": "bio-11-03.5",
+     "number": "3.5",
+     "title": "Angiosperms",
+     "inSyllabus": true,
+     "page": 34
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-04",
+   "subject": "bio",
+   "class": 11,
+   "number": 4,
+   "title": "Animal Kingdom",
+   "ncertFile": "kebo104",
+   "sections": [
+    {
+     "id": "bio-11-04.1",
+     "number": "4.1",
+     "title": "Basis of Classification",
+     "inSyllabus": true,
+     "page": 37
+    },
+    {
+     "id": "bio-11-04.2",
+     "number": "4.2",
+     "title": "Classification of Animals",
+     "inSyllabus": true,
+     "page": 39
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-05",
+   "subject": "bio",
+   "class": 11,
+   "number": 5,
+   "title": "Morphology of Flowering Plants",
+   "ncertFile": "kebo105",
+   "sections": [
+    {
+     "id": "bio-11-05.1",
+     "number": "5.1",
+     "title": "The Root",
+     "inSyllabus": true,
+     "page": 57
+    },
+    {
+     "id": "bio-11-05.2",
+     "number": "5.2",
+     "title": "The Stem",
+     "inSyllabus": true,
+     "page": 59
+    },
+    {
+     "id": "bio-11-05.3",
+     "number": "5.3",
+     "title": "The Leaf",
+     "inSyllabus": true,
+     "page": 59
+    },
+    {
+     "id": "bio-11-05.4",
+     "number": "5.4",
+     "title": "The Inflorescence",
+     "inSyllabus": true,
+     "page": 61
+    },
+    {
+     "id": "bio-11-05.5",
+     "number": "5.5",
+     "title": "The Flower",
+     "inSyllabus": true,
+     "page": 62
+    },
+    {
+     "id": "bio-11-05.6",
+     "number": "5.6",
+     "title": "The Fruit",
+     "inSyllabus": true,
+     "page": 65
+    },
+    {
+     "id": "bio-11-05.7",
+     "number": "5.7",
+     "title": "The Seed",
+     "inSyllabus": true,
+     "page": 66
+    },
+    {
+     "id": "bio-11-05.8",
+     "number": "5.8",
+     "title": "Semi-technical Description of a Typical Flowering Plant",
+     "inSyllabus": true,
+     "page": 67
+    },
+    {
+     "id": "bio-11-05.9",
+     "number": "5.9",
+     "title": "Solanaceae",
+     "inSyllabus": true,
+     "page": 68
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-06",
+   "subject": "bio",
+   "class": 11,
+   "number": 6,
+   "title": "Anatomy of Flowering Plants",
+   "ncertFile": "kebo106",
+   "sections": [
+    {
+     "id": "bio-11-06.1",
+     "number": "6.1",
+     "title": "The Tissue System",
+     "inSyllabus": true,
+     "page": 71
+    },
+    {
+     "id": "bio-11-06.2",
+     "number": "6.2",
+     "title": "Anatomy of Dicotyledonous and Monocotyledonous Plants",
+     "inSyllabus": true,
+     "page": 73
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-07",
+   "subject": "bio",
+   "class": 11,
+   "number": 7,
+   "title": "Structural Organisation in Animals",
+   "ncertFile": "kebo107",
+   "sections": [
+    {
+     "id": "bio-11-07.1",
+     "number": "7.1",
+     "title": "Organ and Organ System",
+     "inSyllabus": true,
+     "page": 79
+    },
+    {
+     "id": "bio-11-07.2",
+     "number": "7.2",
+     "title": "Frogs",
+     "inSyllabus": true,
+     "page": 80
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-08",
+   "subject": "bio",
+   "class": 11,
+   "number": 8,
+   "title": "Cell: The Unit of Life",
+   "ncertFile": "kebo108",
+   "sections": [
+    {
+     "id": "bio-11-08.1",
+     "number": "8.1",
+     "title": "What is a Cell?",
+     "inSyllabus": true,
+     "page": 87
+    },
+    {
+     "id": "bio-11-08.2",
+     "number": "8.2",
+     "title": "Cell Theory",
+     "inSyllabus": true,
+     "page": 87
+    },
+    {
+     "id": "bio-11-08.3",
+     "number": "8.3",
+     "title": "An Overview of Cell",
+     "inSyllabus": true,
+     "page": 88
+    },
+    {
+     "id": "bio-11-08.4",
+     "number": "8.4",
+     "title": "Prokaryotic Cells",
+     "inSyllabus": true,
+     "page": 89
+    },
+    {
+     "id": "bio-11-08.5",
+     "number": "8.5",
+     "title": "Eukaryotic Cells",
+     "inSyllabus": true,
+     "page": 91
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-09",
+   "subject": "bio",
+   "class": 11,
+   "number": 9,
+   "title": "Biomolecules",
+   "ncertFile": "kebo109",
+   "sections": [
+    {
+     "id": "bio-11-09.1",
+     "number": "9.1",
+     "title": "How to Analyse Chemical Composition?",
+     "inSyllabus": true,
+     "page": 104
+    },
+    {
+     "id": "bio-11-09.2",
+     "number": "9.2",
+     "title": "Primary and Secondary Metabolites",
+     "inSyllabus": true,
+     "page": 108
+    },
+    {
+     "id": "bio-11-09.3",
+     "number": "9.3",
+     "title": "Biomacromolecules",
+     "inSyllabus": true,
+     "page": 108
+    },
+    {
+     "id": "bio-11-09.4",
+     "number": "9.4",
+     "title": "Proteins",
+     "inSyllabus": true,
+     "page": 109
+    },
+    {
+     "id": "bio-11-09.5",
+     "number": "9.5",
+     "title": "Polysaccharides",
+     "inSyllabus": true,
+     "page": 110
+    },
+    {
+     "id": "bio-11-09.6",
+     "number": "9.6",
+     "title": "Nucleic Acids",
+     "inSyllabus": true,
+     "page": 111
+    },
+    {
+     "id": "bio-11-09.7",
+     "number": "9.7",
+     "title": "Structure of Proteins",
+     "inSyllabus": true,
+     "page": 111
+    },
+    {
+     "id": "bio-11-09.8",
+     "number": "9.8",
+     "title": "Enzymes",
+     "inSyllabus": true,
+     "page": 112
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-10",
+   "subject": "bio",
+   "class": 11,
+   "number": 10,
+   "title": "Cell Cycle and Cell Division",
+   "ncertFile": "kebo110",
+   "sections": [
+    {
+     "id": "bio-11-10.1",
+     "number": "10.1",
+     "title": "Cell Cycle",
+     "inSyllabus": true,
+     "page": 120
+    },
+    {
+     "id": "bio-11-10.2",
+     "number": "10.2",
+     "title": "M Phase",
+     "inSyllabus": true,
+     "page": 122
+    },
+    {
+     "id": "bio-11-10.3",
+     "number": "10.3",
+     "title": "Significance of Mitosis",
+     "inSyllabus": true,
+     "page": 125
+    },
+    {
+     "id": "bio-11-10.4",
+     "number": "10.4",
+     "title": "Meiosis",
+     "inSyllabus": true,
+     "page": 125
+    },
+    {
+     "id": "bio-11-10.5",
+     "number": "10.5",
+     "title": "Significance of Meiosis",
+     "inSyllabus": true,
+     "page": 128
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-11",
+   "subject": "bio",
+   "class": 11,
+   "number": 11,
+   "title": "Photosynthesis in Higher Plants",
+   "ncertFile": "kebo111",
+   "sections": [
+    {
+     "id": "bio-11-11.1",
+     "number": "11.1",
+     "title": "What do we Know?",
+     "inSyllabus": true,
+     "page": 133
+    },
+    {
+     "id": "bio-11-11.2",
+     "number": "11.2",
+     "title": "Early Experiments",
+     "inSyllabus": true,
+     "page": 134
+    },
+    {
+     "id": "bio-11-11.3",
+     "number": "11.3",
+     "title": "Where does Photosynthesis take Place?",
+     "inSyllabus": true,
+     "page": 136
+    },
+    {
+     "id": "bio-11-11.4",
+     "number": "11.4",
+     "title": "How many Types of Pigments are Involved in Photosynthesis?",
+     "inSyllabus": true,
+     "page": 137
+    },
+    {
+     "id": "bio-11-11.5",
+     "number": "11.5",
+     "title": "What is Light Reaction?",
+     "inSyllabus": true,
+     "page": 138
+    },
+    {
+     "id": "bio-11-11.6",
+     "number": "11.6",
+     "title": "The Electron Transport",
+     "inSyllabus": true,
+     "page": 138
+    },
+    {
+     "id": "bio-11-11.7",
+     "number": "11.7",
+     "title": "Where are the ATP and NADPH Used?",
+     "inSyllabus": true,
+     "page": 142
+    },
+    {
+     "id": "bio-11-11.8",
+     "number": "11.8",
+     "title": "The C4 Pathway",
+     "inSyllabus": true,
+     "page": 145
+    },
+    {
+     "id": "bio-11-11.9",
+     "number": "11.9",
+     "title": "Photorespiration",
+     "inSyllabus": true,
+     "page": 147
+    },
+    {
+     "id": "bio-11-11.10",
+     "number": "11.10",
+     "title": "Factors Affecting Photosynthesis",
+     "inSyllabus": true,
+     "page": 149
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-12",
+   "subject": "bio",
+   "class": 11,
+   "number": 12,
+   "title": "Respiration in Plants",
+   "ncertFile": "kebo112",
+   "sections": [
+    {
+     "id": "bio-11-12.1",
+     "number": "12.1",
+     "title": "Do Plants Breathe?",
+     "inSyllabus": true,
+     "page": 154
+    },
+    {
+     "id": "bio-11-12.2",
+     "number": "12.2",
+     "title": "Glycolysis",
+     "inSyllabus": true,
+     "page": 155
+    },
+    {
+     "id": "bio-11-12.3",
+     "number": "12.3",
+     "title": "Fermentation",
+     "inSyllabus": true,
+     "page": 157
+    },
+    {
+     "id": "bio-11-12.4",
+     "number": "12.4",
+     "title": "Aerobic Respiration",
+     "inSyllabus": true,
+     "page": 158
+    },
+    {
+     "id": "bio-11-12.5",
+     "number": "12.5",
+     "title": "The Respiratory Balance Sheet",
+     "inSyllabus": true,
+     "page": 161
+    },
+    {
+     "id": "bio-11-12.6",
+     "number": "12.6",
+     "title": "Amphibolic Pathway",
+     "inSyllabus": false,
+     "page": 162
+    },
+    {
+     "id": "bio-11-12.7",
+     "number": "12.7",
+     "title": "Respiratory Quotient",
+     "inSyllabus": true,
+     "page": 163
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-13",
+   "subject": "bio",
+   "class": 11,
+   "number": 13,
+   "title": "Plant Growth and Development",
+   "ncertFile": "kebo113",
+   "sections": [
+    {
+     "id": "bio-11-13.1",
+     "number": "13.1",
+     "title": "Growth",
+     "inSyllabus": true,
+     "page": 167
+    },
+    {
+     "id": "bio-11-13.2",
+     "number": "13.2",
+     "title": "Differentiation, Dedifferentiation and Redifferentiation",
+     "inSyllabus": true,
+     "page": 172
+    },
+    {
+     "id": "bio-11-13.3",
+     "number": "13.3",
+     "title": "Development",
+     "inSyllabus": true,
+     "page": 172
+    },
+    {
+     "id": "bio-11-13.4",
+     "number": "13.4",
+     "title": "Plant Growth Regulators",
+     "inSyllabus": true,
+     "page": 174
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-14",
+   "subject": "bio",
+   "class": 11,
+   "number": 14,
+   "title": "Breathing and Exchange of Gases",
+   "ncertFile": "kebo114",
+   "sections": [
+    {
+     "id": "bio-11-14.1",
+     "number": "14.1",
+     "title": "Respiratory Organs",
+     "inSyllabus": true,
+     "page": 183
+    },
+    {
+     "id": "bio-11-14.2",
+     "number": "14.2",
+     "title": "Mechanism of Breathing",
+     "inSyllabus": true,
+     "page": 185
+    },
+    {
+     "id": "bio-11-14.3",
+     "number": "14.3",
+     "title": "Exchange of Gases",
+     "inSyllabus": true,
+     "page": 187
+    },
+    {
+     "id": "bio-11-14.4",
+     "number": "14.4",
+     "title": "Transport of Gases",
+     "inSyllabus": true,
+     "page": 189
+    },
+    {
+     "id": "bio-11-14.5",
+     "number": "14.5",
+     "title": "Regulation of Respiration",
+     "inSyllabus": true,
+     "page": 190
+    },
+    {
+     "id": "bio-11-14.6",
+     "number": "14.6",
+     "title": "Disorders of Respiratory System",
+     "inSyllabus": true,
+     "page": 190
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-15",
+   "subject": "bio",
+   "class": 11,
+   "number": 15,
+   "title": "Body Fluids and Circulation",
+   "ncertFile": "kebo115",
+   "sections": [
+    {
+     "id": "bio-11-15.1",
+     "number": "15.1",
+     "title": "Blood",
+     "inSyllabus": true,
+     "page": 193
+    },
+    {
+     "id": "bio-11-15.2",
+     "number": "15.2",
+     "title": "Lymph (Tissue Fluid)",
+     "inSyllabus": true,
+     "page": 197
+    },
+    {
+     "id": "bio-11-15.3",
+     "number": "15.3",
+     "title": "Circulatory Pathways",
+     "inSyllabus": true,
+     "page": 197
+    },
+    {
+     "id": "bio-11-15.4",
+     "number": "15.4",
+     "title": "Double Circulation",
+     "inSyllabus": true,
+     "page": 201
+    },
+    {
+     "id": "bio-11-15.5",
+     "number": "15.5",
+     "title": "Regulation of Cardiac Activity",
+     "inSyllabus": true,
+     "page": 202
+    },
+    {
+     "id": "bio-11-15.6",
+     "number": "15.6",
+     "title": "Disorders of Circulatory System",
+     "inSyllabus": true,
+     "page": 202
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-16",
+   "subject": "bio",
+   "class": 11,
+   "number": 16,
+   "title": "Excretory Products and their Elimination",
+   "ncertFile": "kebo116",
+   "sections": [
+    {
+     "id": "bio-11-16.1",
+     "number": "16.1",
+     "title": "Human Excretory System",
+     "inSyllabus": true,
+     "page": 206
+    },
+    {
+     "id": "bio-11-16.2",
+     "number": "16.2",
+     "title": "Urine Formation",
+     "inSyllabus": true,
+     "page": 208
+    },
+    {
+     "id": "bio-11-16.3",
+     "number": "16.3",
+     "title": "Function of the Tubules",
+     "inSyllabus": true,
+     "page": 209
+    },
+    {
+     "id": "bio-11-16.4",
+     "number": "16.4",
+     "title": "Mechanism of Concentration of the Filtrate",
+     "inSyllabus": true,
+     "page": 210
+    },
+    {
+     "id": "bio-11-16.5",
+     "number": "16.5",
+     "title": "Regulation of Kidney Function",
+     "inSyllabus": true,
+     "page": 212
+    },
+    {
+     "id": "bio-11-16.6",
+     "number": "16.6",
+     "title": "Micturition",
+     "inSyllabus": true,
+     "page": 212
+    },
+    {
+     "id": "bio-11-16.7",
+     "number": "16.7",
+     "title": "Role of other Organs in Excretion",
+     "inSyllabus": true,
+     "page": 213
+    },
+    {
+     "id": "bio-11-16.8",
+     "number": "16.8",
+     "title": "Disorders of the Excretory System",
+     "inSyllabus": true,
+     "page": 213
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-17",
+   "subject": "bio",
+   "class": 11,
+   "number": 17,
+   "title": "Locomotion and Movement",
+   "ncertFile": "kebo117",
+   "sections": [
+    {
+     "id": "bio-11-17.1",
+     "number": "17.1",
+     "title": "Types of Movement",
+     "inSyllabus": true,
+     "page": 217
+    },
+    {
+     "id": "bio-11-17.2",
+     "number": "17.2",
+     "title": "Muscle",
+     "inSyllabus": true,
+     "page": 218
+    },
+    {
+     "id": "bio-11-17.3",
+     "number": "17.3",
+     "title": "Skeletal System",
+     "inSyllabus": true,
+     "page": 224
+    },
+    {
+     "id": "bio-11-17.4",
+     "number": "17.4",
+     "title": "Joints",
+     "inSyllabus": true,
+     "page": 226
+    },
+    {
+     "id": "bio-11-17.5",
+     "number": "17.5",
+     "title": "Disorders of Muscular and Skeletal System",
+     "inSyllabus": true,
+     "page": 227
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-18",
+   "subject": "bio",
+   "class": 11,
+   "number": 18,
+   "title": "Neural Control and Coordination",
+   "ncertFile": "kebo118",
+   "sections": [
+    {
+     "id": "bio-11-18.1",
+     "number": "18.1",
+     "title": "Neural System",
+     "inSyllabus": true,
+     "page": 231
+    },
+    {
+     "id": "bio-11-18.2",
+     "number": "18.2",
+     "title": "Human Neural System",
+     "inSyllabus": true,
+     "page": 231
+    },
+    {
+     "id": "bio-11-18.3",
+     "number": "18.3",
+     "title": "Neuron as Structural and Functional Unit of Neural System",
+     "inSyllabus": true,
+     "page": 231
+    },
+    {
+     "id": "bio-11-18.4",
+     "number": "18.4",
+     "title": "Central Neural System",
+     "inSyllabus": true,
+     "page": 235
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-11-19",
+   "subject": "bio",
+   "class": 11,
+   "number": 19,
+   "title": "Chemical Coordination and Integration",
+   "ncertFile": "kebo119",
+   "sections": [
+    {
+     "id": "bio-11-19.1",
+     "number": "19.1",
+     "title": "Endocrine Glands and Hormones",
+     "inSyllabus": true,
+     "page": 239
+    },
+    {
+     "id": "bio-11-19.2",
+     "number": "19.2",
+     "title": "Human Endocrine System",
+     "inSyllabus": true,
+     "page": 240
+    },
+    {
+     "id": "bio-11-19.3",
+     "number": "19.3",
+     "title": "Hormones of Heart, Kidney and Gastrointestinal Tract",
+     "inSyllabus": true,
+     "page": 247
+    },
+    {
+     "id": "bio-11-19.4",
+     "number": "19.4",
+     "title": "Mechanism of Hormone Action",
+     "inSyllabus": true,
+     "page": 247
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-01",
+   "subject": "bio",
+   "class": 12,
+   "number": 1,
+   "title": "Sexual Reproduction in Flowering Plants",
+   "ncertFile": "lebo101",
+   "sections": [
+    {
+     "id": "bio-12-01.1",
+     "number": "1.1",
+     "title": "Flower – A Fascinating Organ of Angiosperms",
+     "inSyllabus": true,
+     "page": 3
+    },
+    {
+     "id": "bio-12-01.2",
+     "number": "1.2",
+     "title": "Pre-fertilisation: Structures and Events",
+     "inSyllabus": true,
+     "page": 4
+    },
+    {
+     "id": "bio-12-01.3",
+     "number": "1.3",
+     "title": "Double Fertilisation",
+     "inSyllabus": true,
+     "page": 18
+    },
+    {
+     "id": "bio-12-01.4",
+     "number": "1.4",
+     "title": "Post-fertilisation: Structures and Events",
+     "inSyllabus": true,
+     "page": 18
+    },
+    {
+     "id": "bio-12-01.5",
+     "number": "1.5",
+     "title": "Apomixis and Polyembryony",
+     "inSyllabus": true,
+     "page": 22
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-02",
+   "subject": "bio",
+   "class": 12,
+   "number": 2,
+   "title": "Human Reproduction",
+   "ncertFile": "lebo102",
+   "sections": [
+    {
+     "id": "bio-12-02.1",
+     "number": "2.1",
+     "title": "The Male Reproductive System",
+     "inSyllabus": true,
+     "page": 26
+    },
+    {
+     "id": "bio-12-02.2",
+     "number": "2.2",
+     "title": "The Female Reproductive System",
+     "inSyllabus": true,
+     "page": 28
+    },
+    {
+     "id": "bio-12-02.3",
+     "number": "2.3",
+     "title": "Gametogenesis",
+     "inSyllabus": true,
+     "page": 31
+    },
+    {
+     "id": "bio-12-02.4",
+     "number": "2.4",
+     "title": "Menstrual Cycle",
+     "inSyllabus": true,
+     "page": 33
+    },
+    {
+     "id": "bio-12-02.5",
+     "number": "2.5",
+     "title": "Fertilisation and Implantation",
+     "inSyllabus": true,
+     "page": 35
+    },
+    {
+     "id": "bio-12-02.6",
+     "number": "2.6",
+     "title": "Pregnancy and Embryonic Development",
+     "inSyllabus": true,
+     "page": 37
+    },
+    {
+     "id": "bio-12-02.7",
+     "number": "2.7",
+     "title": "Parturition and Lactation",
+     "inSyllabus": true,
+     "page": 38
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-03",
+   "subject": "bio",
+   "class": 12,
+   "number": 3,
+   "title": "Reproductive Health",
+   "ncertFile": "lebo103",
+   "sections": [
+    {
+     "id": "bio-12-03.1",
+     "number": "3.1",
+     "title": "Reproductive Health – Problems and Strategies",
+     "inSyllabus": true,
+     "page": 41
+    },
+    {
+     "id": "bio-12-03.2",
+     "number": "3.2",
+     "title": "Population Stabilisation and Birth Control",
+     "inSyllabus": true,
+     "page": 43
+    },
+    {
+     "id": "bio-12-03.3",
+     "number": "3.3",
+     "title": "Medical Termination of Pregnancy (MTP)",
+     "inSyllabus": true,
+     "page": 46
+    },
+    {
+     "id": "bio-12-03.4",
+     "number": "3.4",
+     "title": "Sexually Transmitted Infections (STIs)",
+     "inSyllabus": true,
+     "page": 47
+    },
+    {
+     "id": "bio-12-03.5",
+     "number": "3.5",
+     "title": "Infertility",
+     "inSyllabus": true,
+     "page": 47
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-04",
+   "subject": "bio",
+   "class": 12,
+   "number": 4,
+   "title": "Principles of Inheritance and Variation",
+   "ncertFile": "lebo104",
+   "sections": [
+    {
+     "id": "bio-12-04.1",
+     "number": "4.1",
+     "title": "Mendel's Laws of Inheritance",
+     "inSyllabus": true,
+     "page": 54
+    },
+    {
+     "id": "bio-12-04.2",
+     "number": "4.2",
+     "title": "Inheritance of One Gene",
+     "inSyllabus": true,
+     "page": 55
+    },
+    {
+     "id": "bio-12-04.3",
+     "number": "4.3",
+     "title": "Inheritance of Two Genes",
+     "inSyllabus": true,
+     "page": 62
+    },
+    {
+     "id": "bio-12-04.4",
+     "number": "4.4",
+     "title": "Polygenic Inheritance",
+     "inSyllabus": false,
+     "page": 69
+    },
+    {
+     "id": "bio-12-04.5",
+     "number": "4.5",
+     "title": "Pleiotropy",
+     "inSyllabus": false,
+     "page": 69
+    },
+    {
+     "id": "bio-12-04.6",
+     "number": "4.6",
+     "title": "Sex Determination",
+     "inSyllabus": true,
+     "page": 69
+    },
+    {
+     "id": "bio-12-04.7",
+     "number": "4.7",
+     "title": "Mutation",
+     "inSyllabus": true,
+     "page": 72
+    },
+    {
+     "id": "bio-12-04.8",
+     "number": "4.8",
+     "title": "Genetic Disorders",
+     "inSyllabus": true,
+     "page": 72
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-05",
+   "subject": "bio",
+   "class": 12,
+   "number": 5,
+   "title": "Molecular Basis of Inheritance",
+   "ncertFile": "lebo105",
+   "sections": [
+    {
+     "id": "bio-12-05.1",
+     "number": "5.1",
+     "title": "The DNA",
+     "inSyllabus": true,
+     "page": 80
+    },
+    {
+     "id": "bio-12-05.2",
+     "number": "5.2",
+     "title": "The Search for Genetic Material",
+     "inSyllabus": true,
+     "page": 84
+    },
+    {
+     "id": "bio-12-05.3",
+     "number": "5.3",
+     "title": "RNA World",
+     "inSyllabus": true,
+     "page": 88
+    },
+    {
+     "id": "bio-12-05.4",
+     "number": "5.4",
+     "title": "Replication",
+     "inSyllabus": true,
+     "page": 88
+    },
+    {
+     "id": "bio-12-05.5",
+     "number": "5.5",
+     "title": "Transcription",
+     "inSyllabus": true,
+     "page": 91
+    },
+    {
+     "id": "bio-12-05.6",
+     "number": "5.6",
+     "title": "Genetic Code",
+     "inSyllabus": true,
+     "page": 95
+    },
+    {
+     "id": "bio-12-05.7",
+     "number": "5.7",
+     "title": "Translation",
+     "inSyllabus": true,
+     "page": 98
+    },
+    {
+     "id": "bio-12-05.8",
+     "number": "5.8",
+     "title": "Regulation of Gene Expression",
+     "inSyllabus": true,
+     "page": 99
+    },
+    {
+     "id": "bio-12-05.9",
+     "number": "5.9",
+     "title": "Human Genome Project",
+     "inSyllabus": true,
+     "page": 102
+    },
+    {
+     "id": "bio-12-05.10",
+     "number": "5.10",
+     "title": "DNA Fingerprinting",
+     "inSyllabus": true,
+     "page": 105
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-06",
+   "subject": "bio",
+   "class": 12,
+   "number": 6,
+   "title": "Evolution",
+   "ncertFile": "lebo106",
+   "sections": [
+    {
+     "id": "bio-12-06.1",
+     "number": "6.1",
+     "title": "Origin of Life",
+     "inSyllabus": true,
+     "page": 110
+    },
+    {
+     "id": "bio-12-06.2",
+     "number": "6.2",
+     "title": "Evolution of Life Forms – A Theory",
+     "inSyllabus": true,
+     "page": 112
+    },
+    {
+     "id": "bio-12-06.3",
+     "number": "6.3",
+     "title": "What are the Evidences for Evolution?",
+     "inSyllabus": true,
+     "page": 113
+    },
+    {
+     "id": "bio-12-06.4",
+     "number": "6.4",
+     "title": "What is Adaptive Radiation?",
+     "inSyllabus": true,
+     "page": 116
+    },
+    {
+     "id": "bio-12-06.5",
+     "number": "6.5",
+     "title": "Biological Evolution",
+     "inSyllabus": true,
+     "page": 118
+    },
+    {
+     "id": "bio-12-06.6",
+     "number": "6.6",
+     "title": "Mechanism of Evolution",
+     "inSyllabus": true,
+     "page": 119
+    },
+    {
+     "id": "bio-12-06.7",
+     "number": "6.7",
+     "title": "Hardy-Weinberg Principle",
+     "inSyllabus": true,
+     "page": 120
+    },
+    {
+     "id": "bio-12-06.8",
+     "number": "6.8",
+     "title": "A Brief Account of Evolution",
+     "inSyllabus": true,
+     "page": 121
+    },
+    {
+     "id": "bio-12-06.9",
+     "number": "6.9",
+     "title": "Origin and Evolution of Man",
+     "inSyllabus": true,
+     "page": 124
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-07",
+   "subject": "bio",
+   "class": 12,
+   "number": 7,
+   "title": "Human Health and Disease",
+   "ncertFile": "lebo107",
+   "sections": [
+    {
+     "id": "bio-12-07.1",
+     "number": "7.1",
+     "title": "Common Diseases in Humans",
+     "inSyllabus": true,
+     "page": 130
+    },
+    {
+     "id": "bio-12-07.2",
+     "number": "7.2",
+     "title": "Immunity",
+     "inSyllabus": true,
+     "page": 134
+    },
+    {
+     "id": "bio-12-07.3",
+     "number": "7.3",
+     "title": "AIDS",
+     "inSyllabus": true,
+     "page": 138
+    },
+    {
+     "id": "bio-12-07.4",
+     "number": "7.4",
+     "title": "Cancer",
+     "inSyllabus": true,
+     "page": 140
+    },
+    {
+     "id": "bio-12-07.5",
+     "number": "7.5",
+     "title": "Drugs and Alcohol Abuse",
+     "inSyllabus": true,
+     "page": 142
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-08",
+   "subject": "bio",
+   "class": 12,
+   "number": 8,
+   "title": "Microbes in Human Welfare",
+   "ncertFile": "lebo108",
+   "sections": [
+    {
+     "id": "bio-12-08.1",
+     "number": "8.1",
+     "title": "Microbes in Household Products",
+     "inSyllabus": true,
+     "page": 151
+    },
+    {
+     "id": "bio-12-08.2",
+     "number": "8.2",
+     "title": "Microbes in Industrial Products",
+     "inSyllabus": true,
+     "page": 151
+    },
+    {
+     "id": "bio-12-08.3",
+     "number": "8.3",
+     "title": "Microbes in Sewage Treatment",
+     "inSyllabus": true,
+     "page": 153
+    },
+    {
+     "id": "bio-12-08.4",
+     "number": "8.4",
+     "title": "Microbes in Production of Biogas",
+     "inSyllabus": true,
+     "page": 155
+    },
+    {
+     "id": "bio-12-08.5",
+     "number": "8.5",
+     "title": "Microbes as Biocontrol Agents",
+     "inSyllabus": true,
+     "page": 156
+    },
+    {
+     "id": "bio-12-08.6",
+     "number": "8.6",
+     "title": "Microbes as Biofertilisers",
+     "inSyllabus": true,
+     "page": 157
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-09",
+   "subject": "bio",
+   "class": 12,
+   "number": 9,
+   "title": "Biotechnology: Principles and Processes",
+   "ncertFile": "lebo109",
+   "sections": [
+    {
+     "id": "bio-12-09.1",
+     "number": "9.1",
+     "title": "Principles of Biotechnology",
+     "inSyllabus": true,
+     "page": 163
+    },
+    {
+     "id": "bio-12-09.2",
+     "number": "9.2",
+     "title": "Tools of Recombinant DNA Technology",
+     "inSyllabus": true,
+     "page": 165
+    },
+    {
+     "id": "bio-12-09.3",
+     "number": "9.3",
+     "title": "Processes of Recombinant DNA Technology",
+     "inSyllabus": true,
+     "page": 171
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-10",
+   "subject": "bio",
+   "class": 12,
+   "number": 10,
+   "title": "Biotechnology and its Applications",
+   "ncertFile": "lebo110",
+   "sections": [
+    {
+     "id": "bio-12-10.1",
+     "number": "10.1",
+     "title": "Biotechnological Applications in Agriculture",
+     "inSyllabus": true,
+     "page": 177
+    },
+    {
+     "id": "bio-12-10.2",
+     "number": "10.2",
+     "title": "Biotechnological Applications in Medicine",
+     "inSyllabus": true,
+     "page": 181
+    },
+    {
+     "id": "bio-12-10.3",
+     "number": "10.3",
+     "title": "Transgenic Animals",
+     "inSyllabus": true,
+     "page": 183
+    },
+    {
+     "id": "bio-12-10.4",
+     "number": "10.4",
+     "title": "Ethical Issues",
+     "inSyllabus": true,
+     "page": 184
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-11",
+   "subject": "bio",
+   "class": 12,
+   "number": 11,
+   "title": "Organisms and Populations",
+   "ncertFile": "lebo111",
+   "sections": [
+    {
+     "id": "bio-12-11.1",
+     "number": "11.1",
+     "title": "Populations",
+     "inSyllabus": true,
+     "page": 191
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-12",
+   "subject": "bio",
+   "class": 12,
+   "number": 12,
+   "title": "Ecosystem",
+   "ncertFile": "lebo112",
+   "sections": [
+    {
+     "id": "bio-12-12.1",
+     "number": "12.1",
+     "title": "Ecosystem – Structure and Function",
+     "inSyllabus": true,
+     "page": 206
+    },
+    {
+     "id": "bio-12-12.2",
+     "number": "12.2",
+     "title": "Productivity",
+     "inSyllabus": true,
+     "page": 206
+    },
+    {
+     "id": "bio-12-12.3",
+     "number": "12.3",
+     "title": "Decomposition",
+     "inSyllabus": true,
+     "page": 207
+    },
+    {
+     "id": "bio-12-12.4",
+     "number": "12.4",
+     "title": "Energy Flow",
+     "inSyllabus": true,
+     "page": 209
+    },
+    {
+     "id": "bio-12-12.5",
+     "number": "12.5",
+     "title": "Ecological Pyramids",
+     "inSyllabus": true,
+     "page": 211
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "bio-12-13",
+   "subject": "bio",
+   "class": 12,
+   "number": 13,
+   "title": "Biodiversity and Conservation",
+   "ncertFile": "lebo113",
+   "sections": [
+    {
+     "id": "bio-12-13.1",
+     "number": "13.1",
+     "title": "Biodiversity",
+     "inSyllabus": true,
+     "page": 216
+    },
+    {
+     "id": "bio-12-13.2",
+     "number": "13.2",
+     "title": "Biodiversity Conservation",
+     "inSyllabus": true,
+     "page": 223
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-11-01",
+   "subject": "chem",
+   "class": 11,
+   "number": 1,
+   "title": "Some Basic Concepts of Chemistry",
+   "ncertFile": "kech101",
+   "sections": [
+    {
+     "id": "chem-11-01.1",
+     "number": "1.1",
+     "title": "Importance of Chemistry",
+     "inSyllabus": false,
+     "page": 4
+    },
+    {
+     "id": "chem-11-01.2",
+     "number": "1.2",
+     "title": "Nature of Matter",
+     "inSyllabus": true,
+     "page": 4
+    },
+    {
+     "id": "chem-11-01.3",
+     "number": "1.3",
+     "title": "Properties of Matter and their Measurement",
+     "inSyllabus": false,
+     "page": 6
+    },
+    {
+     "id": "chem-11-01.4",
+     "number": "1.4",
+     "title": "Uncertainty in Measurement",
+     "inSyllabus": false,
+     "page": 10
+    },
+    {
+     "id": "chem-11-01.5",
+     "number": "1.5",
+     "title": "Laws of Chemical Combinations",
+     "inSyllabus": true,
+     "page": 14
+    },
+    {
+     "id": "chem-11-01.6",
+     "number": "1.6",
+     "title": "Dalton's Atomic Theory",
+     "inSyllabus": true,
+     "page": 16
+    },
+    {
+     "id": "chem-11-01.7",
+     "number": "1.7",
+     "title": "Atomic and Molecular Masses",
+     "inSyllabus": true,
+     "page": 16
+    },
+    {
+     "id": "chem-11-01.8",
+     "number": "1.8",
+     "title": "Mole Concept and Molar Masses",
+     "inSyllabus": true,
+     "page": 18
+    },
+    {
+     "id": "chem-11-01.9",
+     "number": "1.9",
+     "title": "Percentage Composition",
+     "inSyllabus": true,
+     "page": 18
+    },
+    {
+     "id": "chem-11-01.10",
+     "number": "1.10",
+     "title": "Stoichiometry and Stoichiometric Calculations",
+     "inSyllabus": true,
+     "page": 20
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-11-02",
+   "subject": "chem",
+   "class": 11,
+   "number": 2,
+   "title": "Structure of Atom",
+   "ncertFile": "kech102",
+   "sections": [
+    {
+     "id": "chem-11-02.1",
+     "number": "2.1",
+     "title": "Discovery of Sub-atomic Particles",
+     "inSyllabus": true,
+     "page": 30
+    },
+    {
+     "id": "chem-11-02.2",
+     "number": "2.2",
+     "title": "Atomic Models",
+     "inSyllabus": true,
+     "page": 32
+    },
+    {
+     "id": "chem-11-02.3",
+     "number": "2.3",
+     "title": "Developments Leading to the Bohr's Model of Atom",
+     "inSyllabus": true,
+     "page": 37
+    },
+    {
+     "id": "chem-11-02.4",
+     "number": "2.4",
+     "title": "Bohr's Model for Hydrogen Atom",
+     "inSyllabus": true,
+     "page": 46
+    },
+    {
+     "id": "chem-11-02.5",
+     "number": "2.5",
+     "title": "Towards Quantum Mechanical Model of the Atom",
+     "inSyllabus": true,
+     "page": 49
+    },
+    {
+     "id": "chem-11-02.6",
+     "number": "2.6",
+     "title": "Quantum Mechanical Model of Atom",
+     "inSyllabus": true,
+     "page": 53
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-11-03",
+   "subject": "chem",
+   "class": 11,
+   "number": 3,
+   "title": "Classification of Elements and Periodicity in Properties",
+   "ncertFile": "kech103",
+   "sections": [
+    {
+     "id": "chem-11-03.1",
+     "number": "3.1",
+     "title": "Why do we Need to Classify Elements?",
+     "inSyllabus": false,
+     "page": 74
+    },
+    {
+     "id": "chem-11-03.2",
+     "number": "3.2",
+     "title": "Genesis of Periodic Classification",
+     "inSyllabus": true,
+     "page": 75
+    },
+    {
+     "id": "chem-11-03.3",
+     "number": "3.3",
+     "title": "Modern Periodic Law and the Present Form of the Periodic Table",
+     "inSyllabus": true,
+     "page": 78
+    },
+    {
+     "id": "chem-11-03.4",
+     "number": "3.4",
+     "title": "Nomenclature of Elements with Atomic Numbers > 100",
+     "inSyllabus": false,
+     "page": 78
+    },
+    {
+     "id": "chem-11-03.5",
+     "number": "3.5",
+     "title": "Electronic Configurations of Elements and the Periodic Table",
+     "inSyllabus": true,
+     "page": 81
+    },
+    {
+     "id": "chem-11-03.6",
+     "number": "3.6",
+     "title": "Electronic Configurations and Types of Elements: s-, p-, d-, f-Blocks",
+     "inSyllabus": true,
+     "page": 82
+    },
+    {
+     "id": "chem-11-03.7",
+     "number": "3.7",
+     "title": "Periodic Trends in Properties of Elements",
+     "inSyllabus": true,
+     "page": 85
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-11-04",
+   "subject": "chem",
+   "class": 11,
+   "number": 4,
+   "title": "Chemical Bonding and Molecular Structure",
+   "ncertFile": "kech104",
+   "sections": [
+    {
+     "id": "chem-11-04.1",
+     "number": "4.1",
+     "title": "Kössel-Lewis Approach to Chemical Bonding",
+     "inSyllabus": true,
+     "page": 101
+    },
+    {
+     "id": "chem-11-04.2",
+     "number": "4.2",
+     "title": "Ionic or Electrovalent Bond",
+     "inSyllabus": true,
+     "page": 106
+    },
+    {
+     "id": "chem-11-04.3",
+     "number": "4.3",
+     "title": "Bond Parameters",
+     "inSyllabus": true,
+     "page": 107
+    },
+    {
+     "id": "chem-11-04.4",
+     "number": "4.4",
+     "title": "The Valence Shell Electron Pair Repulsion (VSEPR) Theory",
+     "inSyllabus": true,
+     "page": 112
+    },
+    {
+     "id": "chem-11-04.5",
+     "number": "4.5",
+     "title": "Valence Bond Theory",
+     "inSyllabus": true,
+     "page": 117
+    },
+    {
+     "id": "chem-11-04.6",
+     "number": "4.6",
+     "title": "Hybridisation",
+     "inSyllabus": true,
+     "page": 120
+    },
+    {
+     "id": "chem-11-04.7",
+     "number": "4.7",
+     "title": "Molecular Orbital Theory",
+     "inSyllabus": true,
+     "page": 125
+    },
+    {
+     "id": "chem-11-04.8",
+     "number": "4.8",
+     "title": "Bonding in Some Homonuclear Diatomic Molecules",
+     "inSyllabus": true,
+     "page": 129
+    },
+    {
+     "id": "chem-11-04.9",
+     "number": "4.9",
+     "title": "Hydrogen Bonding",
+     "inSyllabus": true,
+     "page": 131
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-11-05",
+   "subject": "chem",
+   "class": 11,
+   "number": 5,
+   "title": "Thermodynamics",
+   "ncertFile": "kech105",
+   "sections": [
+    {
+     "id": "chem-11-05.1",
+     "number": "5.1",
+     "title": "Thermodynamic Terms",
+     "inSyllabus": true,
+     "page": 137
+    },
+    {
+     "id": "chem-11-05.2",
+     "number": "5.2",
+     "title": "Applications",
+     "inSyllabus": false,
+     "page": 140
+    },
+    {
+     "id": "chem-11-05.3",
+     "number": "5.3",
+     "title": "Measurement of ΔU and ΔH: Calorimetry",
+     "inSyllabus": true,
+     "page": 145
+    },
+    {
+     "id": "chem-11-05.4",
+     "number": "5.4",
+     "title": "Enthalpy Change, ΔrH of a Reaction – Reaction Enthalpy",
+     "inSyllabus": true,
+     "page": 146
+    },
+    {
+     "id": "chem-11-05.5",
+     "number": "5.5",
+     "title": "Enthalpies for Different Types of Reactions",
+     "inSyllabus": true,
+     "page": 152
+    },
+    {
+     "id": "chem-11-05.6",
+     "number": "5.6",
+     "title": "Spontaneity",
+     "inSyllabus": true,
+     "page": 157
+    },
+    {
+     "id": "chem-11-05.7",
+     "number": "5.7",
+     "title": "Gibbs Energy Change and Equilibrium",
+     "inSyllabus": true,
+     "page": 162
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-11-06",
+   "subject": "chem",
+   "class": 11,
+   "number": 6,
+   "title": "Equilibrium",
+   "ncertFile": "kech106",
+   "sections": [
+    {
+     "id": "chem-11-06.1",
+     "number": "6.1",
+     "title": "Equilibrium in Physical Processes",
+     "inSyllabus": true,
+     "page": 169
+    },
+    {
+     "id": "chem-11-06.2",
+     "number": "6.2",
+     "title": "Equilibrium in Chemical Processes – Dynamic Equilibrium",
+     "inSyllabus": true,
+     "page": 172
+    },
+    {
+     "id": "chem-11-06.3",
+     "number": "6.3",
+     "title": "Law of Chemical Equilibrium and Equilibrium Constant",
+     "inSyllabus": true,
+     "page": 174
+    },
+    {
+     "id": "chem-11-06.4",
+     "number": "6.4",
+     "title": "Homogeneous Equilibria",
+     "inSyllabus": true,
+     "page": 177
+    },
+    {
+     "id": "chem-11-06.5",
+     "number": "6.5",
+     "title": "Heterogeneous Equilibria",
+     "inSyllabus": true,
+     "page": 179
+    },
+    {
+     "id": "chem-11-06.6",
+     "number": "6.6",
+     "title": "Applications of Equilibrium Constants",
+     "inSyllabus": true,
+     "page": 181
+    },
+    {
+     "id": "chem-11-06.7",
+     "number": "6.7",
+     "title": "Relationship between Equilibrium Constant K, Reaction Quotient Q and Gibbs Energy G",
+     "inSyllabus": true,
+     "page": 184
+    },
+    {
+     "id": "chem-11-06.8",
+     "number": "6.8",
+     "title": "Factors Affecting Equilibria",
+     "inSyllabus": true,
+     "page": 184
+    },
+    {
+     "id": "chem-11-06.9",
+     "number": "6.9",
+     "title": "Ionic Equilibrium in Solution",
+     "inSyllabus": true,
+     "page": 188
+    },
+    {
+     "id": "chem-11-06.10",
+     "number": "6.10",
+     "title": "Acids, Bases and Salts",
+     "inSyllabus": true,
+     "page": 189
+    },
+    {
+     "id": "chem-11-06.11",
+     "number": "6.11",
+     "title": "Ionization of Acids and Bases",
+     "inSyllabus": true,
+     "page": 192
+    },
+    {
+     "id": "chem-11-06.12",
+     "number": "6.12",
+     "title": "Buffer Solutions",
+     "inSyllabus": true,
+     "page": 202
+    },
+    {
+     "id": "chem-11-06.13",
+     "number": "6.13",
+     "title": "Solubility Equilibria of Sparingly Soluble Salts",
+     "inSyllabus": true,
+     "page": 204
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-11-07",
+   "subject": "chem",
+   "class": 11,
+   "number": 7,
+   "title": "Redox Reactions",
+   "ncertFile": "kech201",
+   "sections": [
+    {
+     "id": "chem-11-07.1",
+     "number": "7.1",
+     "title": "Classical Idea of Redox Reactions – Oxidation and Reduction Reactions",
+     "inSyllabus": true,
+     "page": 235
+    },
+    {
+     "id": "chem-11-07.2",
+     "number": "7.2",
+     "title": "Redox Reactions in Terms of Electron Transfer Reactions",
+     "inSyllabus": true,
+     "page": 237
+    },
+    {
+     "id": "chem-11-07.3",
+     "number": "7.3",
+     "title": "Oxidation Number",
+     "inSyllabus": true,
+     "page": 239
+    },
+    {
+     "id": "chem-11-07.4",
+     "number": "7.4",
+     "title": "Redox Reactions and Electrode Processes",
+     "inSyllabus": true,
+     "page": 249
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-11-08",
+   "subject": "chem",
+   "class": 11,
+   "number": 8,
+   "title": "Organic Chemistry – Some Basic Principles and Techniques",
+   "ncertFile": "kech202",
+   "sections": [
+    {
+     "id": "chem-11-08.1",
+     "number": "8.1",
+     "title": "General Introduction",
+     "inSyllabus": true,
+     "page": 256
+    },
+    {
+     "id": "chem-11-08.2",
+     "number": "8.2",
+     "title": "Tetravalence of Carbon: Shapes of Organic Compounds",
+     "inSyllabus": true,
+     "page": 257
+    },
+    {
+     "id": "chem-11-08.3",
+     "number": "8.3",
+     "title": "Structural Representations of Organic Compounds",
+     "inSyllabus": true,
+     "page": 258
+    },
+    {
+     "id": "chem-11-08.4",
+     "number": "8.4",
+     "title": "Classification of Organic Compounds",
+     "inSyllabus": true,
+     "page": 261
+    },
+    {
+     "id": "chem-11-08.5",
+     "number": "8.5",
+     "title": "Nomenclature of Organic Compounds",
+     "inSyllabus": true,
+     "page": 262
+    },
+    {
+     "id": "chem-11-08.6",
+     "number": "8.6",
+     "title": "Isomerism",
+     "inSyllabus": true,
+     "page": 270
+    },
+    {
+     "id": "chem-11-08.7",
+     "number": "8.7",
+     "title": "Fundamental Concepts in Organic Reaction Mechanism",
+     "inSyllabus": true,
+     "page": 271
+    },
+    {
+     "id": "chem-11-08.8",
+     "number": "8.8",
+     "title": "Methods of Purification of Organic Compounds",
+     "inSyllabus": true,
+     "page": 278
+    },
+    {
+     "id": "chem-11-08.9",
+     "number": "8.9",
+     "title": "Qualitative Analysis of Organic Compounds",
+     "inSyllabus": true,
+     "page": 284
+    },
+    {
+     "id": "chem-11-08.10",
+     "number": "8.10",
+     "title": "Quantitative Analysis",
+     "inSyllabus": true,
+     "page": 285
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-11-09",
+   "subject": "chem",
+   "class": 11,
+   "number": 9,
+   "title": "Hydrocarbons",
+   "ncertFile": "kech203",
+   "sections": [
+    {
+     "id": "chem-11-09.1",
+     "number": "9.1",
+     "title": "Classification",
+     "inSyllabus": true,
+     "page": 295
+    },
+    {
+     "id": "chem-11-09.2",
+     "number": "9.2",
+     "title": "Alkanes",
+     "inSyllabus": true,
+     "page": 296
+    },
+    {
+     "id": "chem-11-09.3",
+     "number": "9.3",
+     "title": "Alkenes",
+     "inSyllabus": true,
+     "page": 306
+    },
+    {
+     "id": "chem-11-09.4",
+     "number": "9.4",
+     "title": "Alkynes",
+     "inSyllabus": true,
+     "page": 314
+    },
+    {
+     "id": "chem-11-09.5",
+     "number": "9.5",
+     "title": "Aromatic Hydrocarbon",
+     "inSyllabus": true,
+     "page": 318
+    },
+    {
+     "id": "chem-11-09.6",
+     "number": "9.6",
+     "title": "Carcinogenicity and Toxicity",
+     "inSyllabus": true,
+     "page": 325
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-01",
+   "subject": "chem",
+   "class": 12,
+   "number": 1,
+   "title": "Solutions",
+   "ncertFile": "lech101",
+   "sections": [
+    {
+     "id": "chem-12-01.1",
+     "number": "1.1",
+     "title": "Types of Solutions",
+     "inSyllabus": true,
+     "page": 1
+    },
+    {
+     "id": "chem-12-01.2",
+     "number": "1.2",
+     "title": "Expressing Concentration of Solutions",
+     "inSyllabus": true,
+     "page": 2
+    },
+    {
+     "id": "chem-12-01.3",
+     "number": "1.3",
+     "title": "Solubility",
+     "inSyllabus": true,
+     "page": 5
+    },
+    {
+     "id": "chem-12-01.4",
+     "number": "1.4",
+     "title": "Vapour Pressure of Liquid Solutions",
+     "inSyllabus": true,
+     "page": 9
+    },
+    {
+     "id": "chem-12-01.5",
+     "number": "1.5",
+     "title": "Ideal and Non-ideal Solutions",
+     "inSyllabus": true,
+     "page": 13
+    },
+    {
+     "id": "chem-12-01.6",
+     "number": "1.6",
+     "title": "Colligative Properties and Determination of Molar Mass",
+     "inSyllabus": true,
+     "page": 15
+    },
+    {
+     "id": "chem-12-01.7",
+     "number": "1.7",
+     "title": "Abnormal Molar Masses",
+     "inSyllabus": true,
+     "page": 23
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-02",
+   "subject": "chem",
+   "class": 12,
+   "number": 2,
+   "title": "Electrochemistry",
+   "ncertFile": "lech102",
+   "sections": [
+    {
+     "id": "chem-12-02.1",
+     "number": "2.1",
+     "title": "Electrochemical Cells",
+     "inSyllabus": true,
+     "page": 32
+    },
+    {
+     "id": "chem-12-02.2",
+     "number": "2.2",
+     "title": "Galvanic Cells",
+     "inSyllabus": true,
+     "page": 33
+    },
+    {
+     "id": "chem-12-02.3",
+     "number": "2.3",
+     "title": "Nernst Equation",
+     "inSyllabus": true,
+     "page": 36
+    },
+    {
+     "id": "chem-12-02.4",
+     "number": "2.4",
+     "title": "Conductance of Electrolytic Solutions",
+     "inSyllabus": true,
+     "page": 41
+    },
+    {
+     "id": "chem-12-02.5",
+     "number": "2.5",
+     "title": "Electrolytic Cells and Electrolysis",
+     "inSyllabus": true,
+     "page": 51
+    },
+    {
+     "id": "chem-12-02.6",
+     "number": "2.6",
+     "title": "Batteries",
+     "inSyllabus": true,
+     "page": 54
+    },
+    {
+     "id": "chem-12-02.7",
+     "number": "2.7",
+     "title": "Fuel Cells",
+     "inSyllabus": true,
+     "page": 56
+    },
+    {
+     "id": "chem-12-02.8",
+     "number": "2.8",
+     "title": "Corrosion",
+     "inSyllabus": true,
+     "page": 57
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-03",
+   "subject": "chem",
+   "class": 12,
+   "number": 3,
+   "title": "Chemical Kinetics",
+   "ncertFile": "lech103",
+   "sections": [
+    {
+     "id": "chem-12-03.1",
+     "number": "3.1",
+     "title": "Rate of a Chemical Reaction",
+     "inSyllabus": true,
+     "page": 62
+    },
+    {
+     "id": "chem-12-03.2",
+     "number": "3.2",
+     "title": "Factors Influencing Rate of a Reaction",
+     "inSyllabus": true,
+     "page": 66
+    },
+    {
+     "id": "chem-12-03.3",
+     "number": "3.3",
+     "title": "Integrated Rate Equations",
+     "inSyllabus": true,
+     "page": 71
+    },
+    {
+     "id": "chem-12-03.4",
+     "number": "3.4",
+     "title": "Temperature Dependence of the Rate of a Reaction",
+     "inSyllabus": true,
+     "page": 78
+    },
+    {
+     "id": "chem-12-03.5",
+     "number": "3.5",
+     "title": "Collision Theory of Chemical Reactions",
+     "inSyllabus": true,
+     "page": 82
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-04",
+   "subject": "chem",
+   "class": 12,
+   "number": 4,
+   "title": "The d- and f-Block Elements",
+   "ncertFile": "lech104",
+   "sections": [
+    {
+     "id": "chem-12-04.1",
+     "number": "4.1",
+     "title": "Position in the Periodic Table",
+     "inSyllabus": true,
+     "page": 90
+    },
+    {
+     "id": "chem-12-04.2",
+     "number": "4.2",
+     "title": "Electronic Configurations of the d-Block Elements",
+     "inSyllabus": true,
+     "page": 90
+    },
+    {
+     "id": "chem-12-04.3",
+     "number": "4.3",
+     "title": "General Properties of the Transition Elements (d-Block)",
+     "inSyllabus": true,
+     "page": 92
+    },
+    {
+     "id": "chem-12-04.4",
+     "number": "4.4",
+     "title": "Some Important Compounds of Transition Elements",
+     "inSyllabus": true,
+     "page": 105
+    },
+    {
+     "id": "chem-12-04.5",
+     "number": "4.5",
+     "title": "The Lanthanoids",
+     "inSyllabus": true,
+     "page": 108
+    },
+    {
+     "id": "chem-12-04.6",
+     "number": "4.6",
+     "title": "The Actinoids",
+     "inSyllabus": true,
+     "page": 111
+    },
+    {
+     "id": "chem-12-04.7",
+     "number": "4.7",
+     "title": "Some Applications of d- and f-Block Elements",
+     "inSyllabus": true,
+     "page": 113
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-05",
+   "subject": "chem",
+   "class": 12,
+   "number": 5,
+   "title": "Coordination Compounds",
+   "ncertFile": "lech105",
+   "sections": [
+    {
+     "id": "chem-12-05.1",
+     "number": "5.1",
+     "title": "Werner's Theory of Coordination Compounds",
+     "inSyllabus": true,
+     "page": 118
+    },
+    {
+     "id": "chem-12-05.2",
+     "number": "5.2",
+     "title": "Definitions of Some Important Terms Pertaining to Coordination Compounds",
+     "inSyllabus": true,
+     "page": 121
+    },
+    {
+     "id": "chem-12-05.3",
+     "number": "5.3",
+     "title": "Nomenclature of Coordination Compounds",
+     "inSyllabus": true,
+     "page": 122
+    },
+    {
+     "id": "chem-12-05.4",
+     "number": "5.4",
+     "title": "Isomerism in Coordination Compounds",
+     "inSyllabus": true,
+     "page": 125
+    },
+    {
+     "id": "chem-12-05.5",
+     "number": "5.5",
+     "title": "Bonding in Coordination Compounds",
+     "inSyllabus": true,
+     "page": 128
+    },
+    {
+     "id": "chem-12-05.6",
+     "number": "5.6",
+     "title": "Bonding in Metal Carbonyls",
+     "inSyllabus": true,
+     "page": 135
+    },
+    {
+     "id": "chem-12-05.7",
+     "number": "5.7",
+     "title": "Importance and Applications of Coordination Compounds",
+     "inSyllabus": true,
+     "page": 136
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-06",
+   "subject": "chem",
+   "class": 12,
+   "number": 6,
+   "title": "Haloalkanes and Haloarenes",
+   "ncertFile": "lech201",
+   "sections": [
+    {
+     "id": "chem-12-06.1",
+     "number": "6.1",
+     "title": "Classification",
+     "inSyllabus": true,
+     "page": 160
+    },
+    {
+     "id": "chem-12-06.2",
+     "number": "6.2",
+     "title": "Nomenclature",
+     "inSyllabus": true,
+     "page": 161
+    },
+    {
+     "id": "chem-12-06.3",
+     "number": "6.3",
+     "title": "Nature of C–X Bond",
+     "inSyllabus": true,
+     "page": 163
+    },
+    {
+     "id": "chem-12-06.4",
+     "number": "6.4",
+     "title": "Methods of Preparation of Haloalkanes",
+     "inSyllabus": true,
+     "page": 164
+    },
+    {
+     "id": "chem-12-06.5",
+     "number": "6.5",
+     "title": "Preparation of Haloarenes",
+     "inSyllabus": true,
+     "page": 166
+    },
+    {
+     "id": "chem-12-06.6",
+     "number": "6.6",
+     "title": "Physical Properties",
+     "inSyllabus": true,
+     "page": 167
+    },
+    {
+     "id": "chem-12-06.7",
+     "number": "6.7",
+     "title": "Chemical Reactions",
+     "inSyllabus": true,
+     "page": 169
+    },
+    {
+     "id": "chem-12-06.8",
+     "number": "6.8",
+     "title": "Polyhalogen Compounds",
+     "inSyllabus": true,
+     "page": 187
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-07",
+   "subject": "chem",
+   "class": 12,
+   "number": 7,
+   "title": "Alcohols, Phenols and Ethers",
+   "ncertFile": "lech202",
+   "sections": [
+    {
+     "id": "chem-12-07.1",
+     "number": "7.1",
+     "title": "Classification",
+     "inSyllabus": true,
+     "page": 194
+    },
+    {
+     "id": "chem-12-07.2",
+     "number": "7.2",
+     "title": "Nomenclature",
+     "inSyllabus": true,
+     "page": 195
+    },
+    {
+     "id": "chem-12-07.3",
+     "number": "7.3",
+     "title": "Structures of Functional Groups",
+     "inSyllabus": true,
+     "page": 198
+    },
+    {
+     "id": "chem-12-07.4",
+     "number": "7.4",
+     "title": "Alcohols and Phenols",
+     "inSyllabus": true,
+     "page": 199
+    },
+    {
+     "id": "chem-12-07.5",
+     "number": "7.5",
+     "title": "Some Commercially Important Alcohols",
+     "inSyllabus": true,
+     "page": 214
+    },
+    {
+     "id": "chem-12-07.6",
+     "number": "7.6",
+     "title": "Ethers",
+     "inSyllabus": true,
+     "page": 215
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-08",
+   "subject": "chem",
+   "class": 12,
+   "number": 8,
+   "title": "Aldehydes, Ketones and Carboxylic Acids",
+   "ncertFile": "lech203",
+   "sections": [
+    {
+     "id": "chem-12-08.1",
+     "number": "8.1",
+     "title": "Nomenclature and Structure of Carbonyl Group",
+     "inSyllabus": true,
+     "page": 228
+    },
+    {
+     "id": "chem-12-08.2",
+     "number": "8.2",
+     "title": "Preparation of Aldehydes and Ketones",
+     "inSyllabus": true,
+     "page": 231
+    },
+    {
+     "id": "chem-12-08.3",
+     "number": "8.3",
+     "title": "Physical Properties",
+     "inSyllabus": true,
+     "page": 235
+    },
+    {
+     "id": "chem-12-08.4",
+     "number": "8.4",
+     "title": "Chemical Reactions",
+     "inSyllabus": true,
+     "page": 236
+    },
+    {
+     "id": "chem-12-08.5",
+     "number": "8.5",
+     "title": "Uses of Aldehydes and Ketones",
+     "inSyllabus": true,
+     "page": 243
+    },
+    {
+     "id": "chem-12-08.6",
+     "number": "8.6",
+     "title": "Nomenclature and Structure of Carboxyl Group",
+     "inSyllabus": true,
+     "page": 244
+    },
+    {
+     "id": "chem-12-08.7",
+     "number": "8.7",
+     "title": "Methods of Preparation of Carboxylic Acids",
+     "inSyllabus": true,
+     "page": 245
+    },
+    {
+     "id": "chem-12-08.8",
+     "number": "8.8",
+     "title": "Physical Properties",
+     "inSyllabus": true,
+     "page": 249
+    },
+    {
+     "id": "chem-12-08.9",
+     "number": "8.9",
+     "title": "Chemical Reactions",
+     "inSyllabus": true,
+     "page": 249
+    },
+    {
+     "id": "chem-12-08.10",
+     "number": "8.10",
+     "title": "Uses of Carboxylic Acids",
+     "inSyllabus": true,
+     "page": 254
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-09",
+   "subject": "chem",
+   "class": 12,
+   "number": 9,
+   "title": "Amines",
+   "ncertFile": "lech204",
+   "sections": [
+    {
+     "id": "chem-12-09.1",
+     "number": "9.1",
+     "title": "Structure of Amines",
+     "inSyllabus": true,
+     "page": 259
+    },
+    {
+     "id": "chem-12-09.2",
+     "number": "9.2",
+     "title": "Classification",
+     "inSyllabus": true,
+     "page": 260
+    },
+    {
+     "id": "chem-12-09.3",
+     "number": "9.3",
+     "title": "Nomenclature",
+     "inSyllabus": true,
+     "page": 260
+    },
+    {
+     "id": "chem-12-09.4",
+     "number": "9.4",
+     "title": "Preparation of Amines",
+     "inSyllabus": true,
+     "page": 262
+    },
+    {
+     "id": "chem-12-09.5",
+     "number": "9.5",
+     "title": "Physical Properties",
+     "inSyllabus": true,
+     "page": 265
+    },
+    {
+     "id": "chem-12-09.6",
+     "number": "9.6",
+     "title": "Chemical Reactions",
+     "inSyllabus": true,
+     "page": 266
+    },
+    {
+     "id": "chem-12-09.7",
+     "number": "9.7",
+     "title": "Method of Preparation of Diazonium Salts",
+     "inSyllabus": true,
+     "page": 274
+    },
+    {
+     "id": "chem-12-09.8",
+     "number": "9.8",
+     "title": "Physical Properties",
+     "inSyllabus": true,
+     "page": 275
+    },
+    {
+     "id": "chem-12-09.9",
+     "number": "9.9",
+     "title": "Chemical Reactions",
+     "inSyllabus": true,
+     "page": 275
+    },
+    {
+     "id": "chem-12-09.10",
+     "number": "9.10",
+     "title": "Importance of Diazonium Salts in Synthesis of Aromatic Compounds",
+     "inSyllabus": true,
+     "page": 276
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "chem-12-10",
+   "subject": "chem",
+   "class": 12,
+   "number": 10,
+   "title": "Biomolecules",
+   "ncertFile": "lech205",
+   "sections": [
+    {
+     "id": "chem-12-10.1",
+     "number": "10.1",
+     "title": "Carbohydrates",
+     "inSyllabus": true,
+     "page": 281
+    },
+    {
+     "id": "chem-12-10.2",
+     "number": "10.2",
+     "title": "Proteins",
+     "inSyllabus": true,
+     "page": 290
+    },
+    {
+     "id": "chem-12-10.3",
+     "number": "10.3",
+     "title": "Enzymes",
+     "inSyllabus": true,
+     "page": 295
+    },
+    {
+     "id": "chem-12-10.4",
+     "number": "10.4",
+     "title": "Vitamins",
+     "inSyllabus": true,
+     "page": 295
+    },
+    {
+     "id": "chem-12-10.5",
+     "number": "10.5",
+     "title": "Nucleic Acids",
+     "inSyllabus": true,
+     "page": 297
+    },
+    {
+     "id": "chem-12-10.6",
+     "number": "10.6",
+     "title": "Hormones",
+     "inSyllabus": true,
+     "page": 300
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-11-01",
+   "subject": "math",
+   "class": 11,
+   "number": 1,
+   "title": "Sets",
+   "ncertFile": "kemh101",
+   "sections": [
+    {
+     "id": "math-11-01.1",
+     "number": "1.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 1
+    },
+    {
+     "id": "math-11-01.2",
+     "number": "1.2",
+     "title": "Sets and their Representations",
+     "inSyllabus": true,
+     "page": 1
+    },
+    {
+     "id": "math-11-01.3",
+     "number": "1.3",
+     "title": "The Empty Set",
+     "inSyllabus": true,
+     "page": 5
+    },
+    {
+     "id": "math-11-01.4",
+     "number": "1.4",
+     "title": "Finite and Infinite Sets",
+     "inSyllabus": true,
+     "page": 6
+    },
+    {
+     "id": "math-11-01.5",
+     "number": "1.5",
+     "title": "Equal Sets",
+     "inSyllabus": true,
+     "page": 7
+    },
+    {
+     "id": "math-11-01.6",
+     "number": "1.6",
+     "title": "Subsets",
+     "inSyllabus": true,
+     "page": 9
+    },
+    {
+     "id": "math-11-01.7",
+     "number": "1.7",
+     "title": "Universal Set",
+     "inSyllabus": true,
+     "page": 12
+    },
+    {
+     "id": "math-11-01.8",
+     "number": "1.8",
+     "title": "Venn Diagrams",
+     "inSyllabus": true,
+     "page": 13
+    },
+    {
+     "id": "math-11-01.9",
+     "number": "1.9",
+     "title": "Operations on Sets",
+     "inSyllabus": true,
+     "page": 13
+    },
+    {
+     "id": "math-11-01.10",
+     "number": "1.10",
+     "title": "Complement of a Set",
+     "inSyllabus": true,
+     "page": 18
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-11-02",
+   "subject": "math",
+   "class": 11,
+   "number": 2,
+   "title": "Relations and Functions",
+   "ncertFile": "kemh102",
+   "sections": [
+    {
+     "id": "math-11-02.1",
+     "number": "2.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 24
+    },
+    {
+     "id": "math-11-02.2",
+     "number": "2.2",
+     "title": "Cartesian Product of Sets",
+     "inSyllabus": true,
+     "page": 24
+    },
+    {
+     "id": "math-11-02.3",
+     "number": "2.3",
+     "title": "Relations",
+     "inSyllabus": true,
+     "page": 28
+    },
+    {
+     "id": "math-11-02.4",
+     "number": "2.4",
+     "title": "Functions",
+     "inSyllabus": true,
+     "page": 30
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-11-03",
+   "subject": "math",
+   "class": 11,
+   "number": 3,
+   "title": "Trigonometric Functions",
+   "ncertFile": "kemh103",
+   "sections": [
+    {
+     "id": "math-11-03.1",
+     "number": "3.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 43
+    },
+    {
+     "id": "math-11-03.2",
+     "number": "3.2",
+     "title": "Angles",
+     "inSyllabus": true,
+     "page": 43
+    },
+    {
+     "id": "math-11-03.3",
+     "number": "3.3",
+     "title": "Trigonometric Functions",
+     "inSyllabus": true,
+     "page": 49
+    },
+    {
+     "id": "math-11-03.4",
+     "number": "3.4",
+     "title": "Trigonometric Functions of Sum and Difference of Two Angles",
+     "inSyllabus": true,
+     "page": 57
+    }
+   ],
+   "syllabusExtras": [
+    "Trigonometric equations"
+   ]
+  },
+  {
+   "id": "math-11-04",
+   "subject": "math",
+   "class": 11,
+   "number": 4,
+   "title": "Complex Numbers and Quadratic Equations",
+   "ncertFile": "kemh104",
+   "sections": [
+    {
+     "id": "math-11-04.1",
+     "number": "4.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 76
+    },
+    {
+     "id": "math-11-04.2",
+     "number": "4.2",
+     "title": "Complex Numbers",
+     "inSyllabus": true,
+     "page": 76
+    },
+    {
+     "id": "math-11-04.3",
+     "number": "4.3",
+     "title": "Algebra of Complex Numbers",
+     "inSyllabus": true,
+     "page": 77
+    },
+    {
+     "id": "math-11-04.4",
+     "number": "4.4",
+     "title": "The Modulus and the Conjugate of a Complex Number",
+     "inSyllabus": true,
+     "page": 81
+    },
+    {
+     "id": "math-11-04.5",
+     "number": "4.5",
+     "title": "Argand Plane and Polar Representation",
+     "inSyllabus": true,
+     "page": 83
+    }
+   ],
+   "syllabusExtras": [
+    "Statement of the Fundamental Theorem of Algebra",
+    "Relation between roots and coefficients of quadratic equations"
+   ]
+  },
+  {
+   "id": "math-11-05",
+   "subject": "math",
+   "class": 11,
+   "number": 5,
+   "title": "Linear Inequalities",
+   "ncertFile": "kemh105",
+   "sections": [
+    {
+     "id": "math-11-05.1",
+     "number": "5.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 89
+    },
+    {
+     "id": "math-11-05.2",
+     "number": "5.2",
+     "title": "Inequalities",
+     "inSyllabus": true,
+     "page": 89
+    },
+    {
+     "id": "math-11-05.3",
+     "number": "5.3",
+     "title": "Algebraic Solutions of Linear Inequalities in One Variable and their Graphical Representation",
+     "inSyllabus": true,
+     "page": 91
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-11-06",
+   "subject": "math",
+   "class": 11,
+   "number": 6,
+   "title": "Permutations and Combinations",
+   "ncertFile": "kemh106",
+   "sections": [
+    {
+     "id": "math-11-06.1",
+     "number": "6.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 100
+    },
+    {
+     "id": "math-11-06.2",
+     "number": "6.2",
+     "title": "Fundamental Principle of Counting",
+     "inSyllabus": true,
+     "page": 100
+    },
+    {
+     "id": "math-11-06.3",
+     "number": "6.3",
+     "title": "Permutations",
+     "inSyllabus": true,
+     "page": 104
+    },
+    {
+     "id": "math-11-06.4",
+     "number": "6.4",
+     "title": "Combinations",
+     "inSyllabus": true,
+     "page": 114
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-11-07",
+   "subject": "math",
+   "class": 11,
+   "number": 7,
+   "title": "Binomial Theorem",
+   "ncertFile": "kemh107",
+   "sections": [
+    {
+     "id": "math-11-07.1",
+     "number": "7.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 126
+    },
+    {
+     "id": "math-11-07.2",
+     "number": "7.2",
+     "title": "Binomial Theorem for Positive Integral Indices",
+     "inSyllabus": true,
+     "page": 126
+    }
+   ],
+   "syllabusExtras": [
+    "General and middle term in binomial expansion"
+   ]
+  },
+  {
+   "id": "math-11-08",
+   "subject": "math",
+   "class": 11,
+   "number": 8,
+   "title": "Sequences and Series",
+   "ncertFile": "kemh108",
+   "sections": [
+    {
+     "id": "math-11-08.1",
+     "number": "8.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 135
+    },
+    {
+     "id": "math-11-08.2",
+     "number": "8.2",
+     "title": "Sequences",
+     "inSyllabus": true,
+     "page": 135
+    },
+    {
+     "id": "math-11-08.3",
+     "number": "8.3",
+     "title": "Series",
+     "inSyllabus": true,
+     "page": 137
+    },
+    {
+     "id": "math-11-08.4",
+     "number": "8.4",
+     "title": "Geometric Progression (G.P.)",
+     "inSyllabus": true,
+     "page": 139
+    },
+    {
+     "id": "math-11-08.5",
+     "number": "8.5",
+     "title": "Relationship Between A.M. and G.M.",
+     "inSyllabus": true,
+     "page": 144
+    },
+    {
+     "id": "math-11-08.6",
+     "number": "8.6",
+     "title": "Infinite G.P. and its Sum",
+     "inSyllabus": true,
+     "supplementary": true,
+     "page": 357
+    }
+   ],
+   "syllabusExtras": [
+    "Sums of special series (n, n², n³)"
+   ]
+  },
+  {
+   "id": "math-11-09",
+   "subject": "math",
+   "class": 11,
+   "number": 9,
+   "title": "Straight Lines",
+   "ncertFile": "kemh109",
+   "sections": [
+    {
+     "id": "math-11-09.1",
+     "number": "9.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 151
+    },
+    {
+     "id": "math-11-09.2",
+     "number": "9.2",
+     "title": "Slope of a Line",
+     "inSyllabus": true,
+     "page": 152
+    },
+    {
+     "id": "math-11-09.3",
+     "number": "9.3",
+     "title": "Various Forms of the Equation of a Line",
+     "inSyllabus": true,
+     "page": 159
+    },
+    {
+     "id": "math-11-09.4",
+     "number": "9.4",
+     "title": "Distance of a Point From a Line",
+     "inSyllabus": true,
+     "page": 164
+    }
+   ],
+   "syllabusExtras": [
+    "Shifting of origin"
+   ]
+  },
+  {
+   "id": "math-11-10",
+   "subject": "math",
+   "class": 11,
+   "number": 10,
+   "title": "Conic Sections",
+   "ncertFile": "kemh110",
+   "sections": [
+    {
+     "id": "math-11-10.1",
+     "number": "10.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 176
+    },
+    {
+     "id": "math-11-10.2",
+     "number": "10.2",
+     "title": "Sections of a Cone",
+     "inSyllabus": true,
+     "page": 176
+    },
+    {
+     "id": "math-11-10.3",
+     "number": "10.3",
+     "title": "Circle",
+     "inSyllabus": true,
+     "page": 179
+    },
+    {
+     "id": "math-11-10.4",
+     "number": "10.4",
+     "title": "Parabola",
+     "inSyllabus": true,
+     "page": 182
+    },
+    {
+     "id": "math-11-10.5",
+     "number": "10.5",
+     "title": "Ellipse",
+     "inSyllabus": true,
+     "page": 187
+    },
+    {
+     "id": "math-11-10.6",
+     "number": "10.6",
+     "title": "Hyperbola",
+     "inSyllabus": true,
+     "page": 195
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-11-11",
+   "subject": "math",
+   "class": 11,
+   "number": 11,
+   "title": "Introduction to Three Dimensional Geometry",
+   "ncertFile": "kemh111",
+   "sections": [
+    {
+     "id": "math-11-11.1",
+     "number": "11.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 208
+    },
+    {
+     "id": "math-11-11.2",
+     "number": "11.2",
+     "title": "Coordinate Axes and Coordinate Planes in Three Dimensional Space",
+     "inSyllabus": true,
+     "page": 209
+    },
+    {
+     "id": "math-11-11.3",
+     "number": "11.3",
+     "title": "Coordinates of a Point in Space",
+     "inSyllabus": true,
+     "page": 209
+    },
+    {
+     "id": "math-11-11.4",
+     "number": "11.4",
+     "title": "Distance between Two Points",
+     "inSyllabus": true,
+     "page": 211
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-11-12",
+   "subject": "math",
+   "class": 11,
+   "number": 12,
+   "title": "Limits and Derivatives",
+   "ncertFile": "kemh112",
+   "sections": [
+    {
+     "id": "math-11-12.1",
+     "number": "12.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 217
+    },
+    {
+     "id": "math-11-12.2",
+     "number": "12.2",
+     "title": "Intuitive Idea of Derivatives",
+     "inSyllabus": true,
+     "page": 217
+    },
+    {
+     "id": "math-11-12.3",
+     "number": "12.3",
+     "title": "Limits",
+     "inSyllabus": true,
+     "page": 220
+    },
+    {
+     "id": "math-11-12.4",
+     "number": "12.4",
+     "title": "Limits of Trigonometric Functions",
+     "inSyllabus": true,
+     "page": 234
+    },
+    {
+     "id": "math-11-12.5",
+     "number": "12.5",
+     "title": "Derivatives",
+     "inSyllabus": true,
+     "page": 239
+    },
+    {
+     "id": "math-11-12.6",
+     "number": "12.6",
+     "title": "Limits Involving Exponential and Logarithmic Functions",
+     "inSyllabus": true,
+     "supplementary": true,
+     "page": 359
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-11-13",
+   "subject": "math",
+   "class": 11,
+   "number": 13,
+   "title": "Statistics",
+   "ncertFile": "kemh113",
+   "sections": [
+    {
+     "id": "math-11-13.1",
+     "number": "13.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 257
+    },
+    {
+     "id": "math-11-13.2",
+     "number": "13.2",
+     "title": "Measures of Dispersion",
+     "inSyllabus": true,
+     "page": 259
+    },
+    {
+     "id": "math-11-13.3",
+     "number": "13.3",
+     "title": "Range",
+     "inSyllabus": true,
+     "page": 259
+    },
+    {
+     "id": "math-11-13.4",
+     "number": "13.4",
+     "title": "Mean Deviation",
+     "inSyllabus": true,
+     "page": 259
+    },
+    {
+     "id": "math-11-13.5",
+     "number": "13.5",
+     "title": "Variance and Standard Deviation",
+     "inSyllabus": true,
+     "page": 271
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-11-14",
+   "subject": "math",
+   "class": 11,
+   "number": 14,
+   "title": "Probability",
+   "ncertFile": "kemh114",
+   "sections": [
+    {
+     "id": "math-11-14.1",
+     "number": "14.1",
+     "title": "Event",
+     "inSyllabus": true,
+     "page": 289
+    },
+    {
+     "id": "math-11-14.2",
+     "number": "14.2",
+     "title": "Axiomatic Approach to Probability",
+     "inSyllabus": true,
+     "page": 295
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-12-01",
+   "subject": "math",
+   "class": 12,
+   "number": 1,
+   "title": "Relations and Functions",
+   "ncertFile": "lemh101",
+   "sections": [
+    {
+     "id": "math-12-01.1",
+     "number": "1.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 1
+    },
+    {
+     "id": "math-12-01.2",
+     "number": "1.2",
+     "title": "Types of Relations",
+     "inSyllabus": true,
+     "page": 2
+    },
+    {
+     "id": "math-12-01.3",
+     "number": "1.3",
+     "title": "Types of Functions",
+     "inSyllabus": true,
+     "page": 7
+    },
+    {
+     "id": "math-12-01.4",
+     "number": "1.4",
+     "title": "Composition of Functions and Invertible Function",
+     "inSyllabus": true,
+     "page": 12
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-12-02",
+   "subject": "math",
+   "class": 12,
+   "number": 2,
+   "title": "Inverse Trigonometric Functions",
+   "ncertFile": "lemh102",
+   "sections": [
+    {
+     "id": "math-12-02.1",
+     "number": "2.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 18
+    },
+    {
+     "id": "math-12-02.2",
+     "number": "2.2",
+     "title": "Basic Concepts",
+     "inSyllabus": true,
+     "page": 18
+    },
+    {
+     "id": "math-12-02.3",
+     "number": "2.3",
+     "title": "Properties of Inverse Trigonometric Functions",
+     "inSyllabus": true,
+     "page": 27
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-12-03",
+   "subject": "math",
+   "class": 12,
+   "number": 3,
+   "title": "Matrices",
+   "ncertFile": "lemh103",
+   "sections": [
+    {
+     "id": "math-12-03.1",
+     "number": "3.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 34
+    },
+    {
+     "id": "math-12-03.2",
+     "number": "3.2",
+     "title": "Matrix",
+     "inSyllabus": true,
+     "page": 34
+    },
+    {
+     "id": "math-12-03.3",
+     "number": "3.3",
+     "title": "Types of Matrices",
+     "inSyllabus": true,
+     "page": 39
+    },
+    {
+     "id": "math-12-03.4",
+     "number": "3.4",
+     "title": "Operations on Matrices",
+     "inSyllabus": true,
+     "page": 43
+    },
+    {
+     "id": "math-12-03.5",
+     "number": "3.5",
+     "title": "Transpose of a Matrix",
+     "inSyllabus": true,
+     "page": 61
+    },
+    {
+     "id": "math-12-03.6",
+     "number": "3.6",
+     "title": "Symmetric and Skew Symmetric Matrices",
+     "inSyllabus": true,
+     "page": 63
+    },
+    {
+     "id": "math-12-03.7",
+     "number": "3.7",
+     "title": "Invertible Matrices",
+     "inSyllabus": true,
+     "page": 68
+    }
+   ],
+   "syllabusExtras": [
+    "Elementary row and column operations"
+   ]
+  },
+  {
+   "id": "math-12-04",
+   "subject": "math",
+   "class": 12,
+   "number": 4,
+   "title": "Determinants",
+   "ncertFile": "lemh104",
+   "sections": [
+    {
+     "id": "math-12-04.1",
+     "number": "4.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 76
+    },
+    {
+     "id": "math-12-04.2",
+     "number": "4.2",
+     "title": "Determinant",
+     "inSyllabus": true,
+     "page": 76
+    },
+    {
+     "id": "math-12-04.3",
+     "number": "4.3",
+     "title": "Area of a Triangle",
+     "inSyllabus": true,
+     "page": 82
+    },
+    {
+     "id": "math-12-04.4",
+     "number": "4.4",
+     "title": "Minors and Cofactors",
+     "inSyllabus": true,
+     "page": 84
+    },
+    {
+     "id": "math-12-04.5",
+     "number": "4.5",
+     "title": "Adjoint and Inverse of a Matrix",
+     "inSyllabus": true,
+     "page": 87
+    },
+    {
+     "id": "math-12-04.6",
+     "number": "4.6",
+     "title": "Applications of Determinants and Matrices",
+     "inSyllabus": true,
+     "page": 93
+    }
+   ],
+   "syllabusExtras": [
+    "Properties of determinants"
+   ]
+  },
+  {
+   "id": "math-12-05",
+   "subject": "math",
+   "class": 12,
+   "number": 5,
+   "title": "Continuity and Differentiability",
+   "ncertFile": "lemh105",
+   "sections": [
+    {
+     "id": "math-12-05.1",
+     "number": "5.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 104
+    },
+    {
+     "id": "math-12-05.2",
+     "number": "5.2",
+     "title": "Continuity",
+     "inSyllabus": true,
+     "page": 104
+    },
+    {
+     "id": "math-12-05.3",
+     "number": "5.3",
+     "title": "Differentiability",
+     "inSyllabus": true,
+     "page": 118
+    },
+    {
+     "id": "math-12-05.4",
+     "number": "5.4",
+     "title": "Exponential and Logarithmic Functions",
+     "inSyllabus": true,
+     "page": 125
+    },
+    {
+     "id": "math-12-05.5",
+     "number": "5.5",
+     "title": "Logarithmic Differentiation",
+     "inSyllabus": true,
+     "page": 130
+    },
+    {
+     "id": "math-12-05.6",
+     "number": "5.6",
+     "title": "Derivatives of Functions in Parametric Forms",
+     "inSyllabus": true,
+     "page": 134
+    },
+    {
+     "id": "math-12-05.7",
+     "number": "5.7",
+     "title": "Second Order Derivative",
+     "inSyllabus": true,
+     "page": 137
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-12-06",
+   "subject": "math",
+   "class": 12,
+   "number": 6,
+   "title": "Application of Derivatives",
+   "ncertFile": "lemh106",
+   "sections": [
+    {
+     "id": "math-12-06.1",
+     "number": "6.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 147
+    },
+    {
+     "id": "math-12-06.2",
+     "number": "6.2",
+     "title": "Rate of Change of Quantities",
+     "inSyllabus": true,
+     "page": 147
+    },
+    {
+     "id": "math-12-06.3",
+     "number": "6.3",
+     "title": "Increasing and Decreasing Functions",
+     "inSyllabus": true,
+     "page": 152
+    },
+    {
+     "id": "math-12-06.4",
+     "number": "6.4",
+     "title": "Maxima and Minima",
+     "inSyllabus": true,
+     "page": 159
+    }
+   ],
+   "syllabusExtras": [
+    "Tangents and normals"
+   ]
+  },
+  {
+   "id": "math-12-07",
+   "subject": "math",
+   "class": 12,
+   "number": 7,
+   "title": "Integrals",
+   "ncertFile": "lemh201",
+   "sections": [
+    {
+     "id": "math-12-07.1",
+     "number": "7.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 225
+    },
+    {
+     "id": "math-12-07.2",
+     "number": "7.2",
+     "title": "Integration as an Inverse Process of Differentiation",
+     "inSyllabus": true,
+     "page": 226
+    },
+    {
+     "id": "math-12-07.3",
+     "number": "7.3",
+     "title": "Methods of Integration",
+     "inSyllabus": true,
+     "page": 235
+    },
+    {
+     "id": "math-12-07.4",
+     "number": "7.4",
+     "title": "Integrals of Some Particular Functions",
+     "inSyllabus": true,
+     "page": 243
+    },
+    {
+     "id": "math-12-07.5",
+     "number": "7.5",
+     "title": "Integration by Partial Fractions",
+     "inSyllabus": true,
+     "page": 252
+    },
+    {
+     "id": "math-12-07.6",
+     "number": "7.6",
+     "title": "Integration by Parts",
+     "inSyllabus": true,
+     "page": 259
+    },
+    {
+     "id": "math-12-07.7",
+     "number": "7.7",
+     "title": "Definite Integral",
+     "inSyllabus": true,
+     "page": 267
+    },
+    {
+     "id": "math-12-07.8",
+     "number": "7.8",
+     "title": "Fundamental Theorem of Calculus",
+     "inSyllabus": true,
+     "page": 267
+    },
+    {
+     "id": "math-12-07.9",
+     "number": "7.9",
+     "title": "Evaluation of Definite Integrals by Substitution",
+     "inSyllabus": true,
+     "page": 271
+    },
+    {
+     "id": "math-12-07.10",
+     "number": "7.10",
+     "title": "Some Properties of Definite Integrals",
+     "inSyllabus": true,
+     "page": 273
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-12-08",
+   "subject": "math",
+   "class": 12,
+   "number": 8,
+   "title": "Application of Integrals",
+   "ncertFile": "lemh202",
+   "sections": [
+    {
+     "id": "math-12-08.1",
+     "number": "8.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 292
+    },
+    {
+     "id": "math-12-08.2",
+     "number": "8.2",
+     "title": "Area under Simple Curves",
+     "inSyllabus": true,
+     "page": 292
+    }
+   ],
+   "syllabusExtras": [
+    "Area of the region between two curves"
+   ]
+  },
+  {
+   "id": "math-12-09",
+   "subject": "math",
+   "class": 12,
+   "number": 9,
+   "title": "Differential Equations",
+   "ncertFile": "lemh203",
+   "sections": [
+    {
+     "id": "math-12-09.1",
+     "number": "9.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 300
+    },
+    {
+     "id": "math-12-09.2",
+     "number": "9.2",
+     "title": "Basic Concepts",
+     "inSyllabus": true,
+     "page": 300
+    },
+    {
+     "id": "math-12-09.3",
+     "number": "9.3",
+     "title": "General and Particular Solutions of a Differential Equation",
+     "inSyllabus": true,
+     "page": 304
+    },
+    {
+     "id": "math-12-09.4",
+     "number": "9.4",
+     "title": "Methods of Solving First Order, First Degree Differential Equations",
+     "inSyllabus": true,
+     "page": 306
+    }
+   ],
+   "syllabusExtras": [
+    "Formation of a differential equation"
+   ]
+  },
+  {
+   "id": "math-12-10",
+   "subject": "math",
+   "class": 12,
+   "number": 10,
+   "title": "Vector Algebra",
+   "ncertFile": "lemh204",
+   "sections": [
+    {
+     "id": "math-12-10.1",
+     "number": "10.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 338
+    },
+    {
+     "id": "math-12-10.2",
+     "number": "10.2",
+     "title": "Some Basic Concepts",
+     "inSyllabus": true,
+     "page": 338
+    },
+    {
+     "id": "math-12-10.3",
+     "number": "10.3",
+     "title": "Types of Vectors",
+     "inSyllabus": true,
+     "page": 341
+    },
+    {
+     "id": "math-12-10.4",
+     "number": "10.4",
+     "title": "Addition of Vectors",
+     "inSyllabus": true,
+     "page": 343
+    },
+    {
+     "id": "math-12-10.5",
+     "number": "10.5",
+     "title": "Multiplication of a Vector by a Scalar",
+     "inSyllabus": true,
+     "page": 346
+    },
+    {
+     "id": "math-12-10.6",
+     "number": "10.6",
+     "title": "Product of Two Vectors",
+     "inSyllabus": true,
+     "page": 355
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-12-11",
+   "subject": "math",
+   "class": 12,
+   "number": 11,
+   "title": "Three Dimensional Geometry",
+   "ncertFile": "lemh205",
+   "sections": [
+    {
+     "id": "math-12-11.1",
+     "number": "11.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 377
+    },
+    {
+     "id": "math-12-11.2",
+     "number": "11.2",
+     "title": "Direction Cosines and Direction Ratios of a Line",
+     "inSyllabus": true,
+     "page": 377
+    },
+    {
+     "id": "math-12-11.3",
+     "number": "11.3",
+     "title": "Equation of a Line in Space",
+     "inSyllabus": true,
+     "page": 381
+    },
+    {
+     "id": "math-12-11.4",
+     "number": "11.4",
+     "title": "Angle between Two Lines",
+     "inSyllabus": true,
+     "page": 383
+    },
+    {
+     "id": "math-12-11.5",
+     "number": "11.5",
+     "title": "Shortest Distance between Two Lines",
+     "inSyllabus": true,
+     "page": 385
+    }
+   ],
+   "syllabusExtras": [
+    "Equation of a plane (Cartesian and vector)",
+    "Angle between two planes",
+    "Distance of a point from a plane"
+   ]
+  },
+  {
+   "id": "math-12-12",
+   "subject": "math",
+   "class": 12,
+   "number": 12,
+   "title": "Linear Programming",
+   "ncertFile": "lemh206",
+   "sections": [
+    {
+     "id": "math-12-12.1",
+     "number": "12.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 394
+    },
+    {
+     "id": "math-12-12.2",
+     "number": "12.2",
+     "title": "Linear Programming Problem and its Mathematical Formulation",
+     "inSyllabus": true,
+     "page": 395
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "math-12-13",
+   "subject": "math",
+   "class": 12,
+   "number": 13,
+   "title": "Probability",
+   "ncertFile": "lemh207",
+   "sections": [
+    {
+     "id": "math-12-13.1",
+     "number": "13.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 406
+    },
+    {
+     "id": "math-12-13.2",
+     "number": "13.2",
+     "title": "Conditional Probability",
+     "inSyllabus": true,
+     "page": 406
+    },
+    {
+     "id": "math-12-13.3",
+     "number": "13.3",
+     "title": "Multiplication Theorem on Probability",
+     "inSyllabus": true,
+     "page": 415
+    },
+    {
+     "id": "math-12-13.4",
+     "number": "13.4",
+     "title": "Independent Events",
+     "inSyllabus": true,
+     "page": 417
+    },
+    {
+     "id": "math-12-13.5",
+     "number": "13.5",
+     "title": "Bayes' Theorem",
+     "inSyllabus": true,
+     "page": 423
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-01",
+   "subject": "phy",
+   "class": 11,
+   "number": 1,
+   "title": "Units and Measurements",
+   "ncertFile": "keph101",
+   "sections": [
+    {
+     "id": "phy-11-01.1",
+     "number": "1.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 1
+    },
+    {
+     "id": "phy-11-01.2",
+     "number": "1.2",
+     "title": "The International System of Units",
+     "inSyllabus": true,
+     "page": 1
+    },
+    {
+     "id": "phy-11-01.3",
+     "number": "1.3",
+     "title": "Significant Figures",
+     "inSyllabus": true,
+     "page": 3
+    },
+    {
+     "id": "phy-11-01.4",
+     "number": "1.4",
+     "title": "Dimensions of Physical Quantities",
+     "inSyllabus": true,
+     "page": 7
+    },
+    {
+     "id": "phy-11-01.5",
+     "number": "1.5",
+     "title": "Dimensional Formulae and Dimensional Equations",
+     "inSyllabus": true,
+     "page": 7
+    },
+    {
+     "id": "phy-11-01.6",
+     "number": "1.6",
+     "title": "Dimensional Analysis and its Applications",
+     "inSyllabus": true,
+     "page": 7
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-02",
+   "subject": "phy",
+   "class": 11,
+   "number": 2,
+   "title": "Motion in a Straight Line",
+   "ncertFile": "keph102",
+   "sections": [
+    {
+     "id": "phy-11-02.1",
+     "number": "2.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 13
+    },
+    {
+     "id": "phy-11-02.2",
+     "number": "2.2",
+     "title": "Instantaneous Velocity and Speed",
+     "inSyllabus": true,
+     "page": 14
+    },
+    {
+     "id": "phy-11-02.3",
+     "number": "2.3",
+     "title": "Acceleration",
+     "inSyllabus": true,
+     "page": 15
+    },
+    {
+     "id": "phy-11-02.4",
+     "number": "2.4",
+     "title": "Kinematic Equations for Uniformly Accelerated Motion",
+     "inSyllabus": true,
+     "page": 17
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-03",
+   "subject": "phy",
+   "class": 11,
+   "number": 3,
+   "title": "Motion in a Plane",
+   "ncertFile": "keph103",
+   "sections": [
+    {
+     "id": "phy-11-03.1",
+     "number": "3.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 27
+    },
+    {
+     "id": "phy-11-03.2",
+     "number": "3.2",
+     "title": "Scalars and Vectors",
+     "inSyllabus": true,
+     "page": 27
+    },
+    {
+     "id": "phy-11-03.3",
+     "number": "3.3",
+     "title": "Multiplication of Vectors by Real Numbers",
+     "inSyllabus": true,
+     "page": 29
+    },
+    {
+     "id": "phy-11-03.4",
+     "number": "3.4",
+     "title": "Addition and Subtraction of Vectors – Graphical Method",
+     "inSyllabus": true,
+     "page": 29
+    },
+    {
+     "id": "phy-11-03.5",
+     "number": "3.5",
+     "title": "Resolution of Vectors",
+     "inSyllabus": true,
+     "page": 31
+    },
+    {
+     "id": "phy-11-03.6",
+     "number": "3.6",
+     "title": "Vector Addition – Analytical Method",
+     "inSyllabus": true,
+     "page": 33
+    },
+    {
+     "id": "phy-11-03.7",
+     "number": "3.7",
+     "title": "Motion in a Plane",
+     "inSyllabus": true,
+     "page": 34
+    },
+    {
+     "id": "phy-11-03.8",
+     "number": "3.8",
+     "title": "Motion in a Plane with Constant Acceleration",
+     "inSyllabus": true,
+     "page": 37
+    },
+    {
+     "id": "phy-11-03.9",
+     "number": "3.9",
+     "title": "Projectile Motion",
+     "inSyllabus": true,
+     "page": 38
+    },
+    {
+     "id": "phy-11-03.10",
+     "number": "3.10",
+     "title": "Uniform Circular Motion",
+     "inSyllabus": true,
+     "page": 40
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-04",
+   "subject": "phy",
+   "class": 11,
+   "number": 4,
+   "title": "Laws of Motion",
+   "ncertFile": "keph104",
+   "sections": [
+    {
+     "id": "phy-11-04.1",
+     "number": "4.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 49
+    },
+    {
+     "id": "phy-11-04.2",
+     "number": "4.2",
+     "title": "Aristotle's Fallacy",
+     "inSyllabus": false,
+     "page": 50
+    },
+    {
+     "id": "phy-11-04.3",
+     "number": "4.3",
+     "title": "The Law of Inertia",
+     "inSyllabus": true,
+     "page": 50
+    },
+    {
+     "id": "phy-11-04.4",
+     "number": "4.4",
+     "title": "Newton's First Law of Motion",
+     "inSyllabus": true,
+     "page": 51
+    },
+    {
+     "id": "phy-11-04.5",
+     "number": "4.5",
+     "title": "Newton's Second Law of Motion",
+     "inSyllabus": true,
+     "page": 53
+    },
+    {
+     "id": "phy-11-04.6",
+     "number": "4.6",
+     "title": "Newton's Third Law of Motion",
+     "inSyllabus": true,
+     "page": 56
+    },
+    {
+     "id": "phy-11-04.7",
+     "number": "4.7",
+     "title": "Conservation of Momentum",
+     "inSyllabus": true,
+     "page": 57
+    },
+    {
+     "id": "phy-11-04.8",
+     "number": "4.8",
+     "title": "Equilibrium of a Particle",
+     "inSyllabus": true,
+     "page": 58
+    },
+    {
+     "id": "phy-11-04.9",
+     "number": "4.9",
+     "title": "Common Forces in Mechanics",
+     "inSyllabus": true,
+     "page": 59
+    },
+    {
+     "id": "phy-11-04.10",
+     "number": "4.10",
+     "title": "Circular Motion",
+     "inSyllabus": true,
+     "page": 63
+    },
+    {
+     "id": "phy-11-04.11",
+     "number": "4.11",
+     "title": "Solving Problems in Mechanics",
+     "inSyllabus": false,
+     "page": 64
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-05",
+   "subject": "phy",
+   "class": 11,
+   "number": 5,
+   "title": "Work, Energy and Power",
+   "ncertFile": "keph105",
+   "sections": [
+    {
+     "id": "phy-11-05.1",
+     "number": "5.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 71
+    },
+    {
+     "id": "phy-11-05.2",
+     "number": "5.2",
+     "title": "Notions of Work and Kinetic Energy: The Work-Energy Theorem",
+     "inSyllabus": true,
+     "page": 73
+    },
+    {
+     "id": "phy-11-05.3",
+     "number": "5.3",
+     "title": "Work",
+     "inSyllabus": true,
+     "page": 73
+    },
+    {
+     "id": "phy-11-05.4",
+     "number": "5.4",
+     "title": "Kinetic Energy",
+     "inSyllabus": true,
+     "page": 74
+    },
+    {
+     "id": "phy-11-05.5",
+     "number": "5.5",
+     "title": "Work Done by a Variable Force",
+     "inSyllabus": true,
+     "page": 75
+    },
+    {
+     "id": "phy-11-05.6",
+     "number": "5.6",
+     "title": "The Work-Energy Theorem for a Variable Force",
+     "inSyllabus": true,
+     "page": 76
+    },
+    {
+     "id": "phy-11-05.7",
+     "number": "5.7",
+     "title": "The Concept of Potential Energy",
+     "inSyllabus": true,
+     "page": 77
+    },
+    {
+     "id": "phy-11-05.8",
+     "number": "5.8",
+     "title": "The Conservation of Mechanical Energy",
+     "inSyllabus": true,
+     "page": 78
+    },
+    {
+     "id": "phy-11-05.9",
+     "number": "5.9",
+     "title": "The Potential Energy of a Spring",
+     "inSyllabus": true,
+     "page": 80
+    },
+    {
+     "id": "phy-11-05.10",
+     "number": "5.10",
+     "title": "Power",
+     "inSyllabus": true,
+     "page": 83
+    },
+    {
+     "id": "phy-11-05.11",
+     "number": "5.11",
+     "title": "Collisions",
+     "inSyllabus": true,
+     "page": 83
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-06",
+   "subject": "phy",
+   "class": 11,
+   "number": 6,
+   "title": "System of Particles and Rotational Motion",
+   "ncertFile": "keph106",
+   "sections": [
+    {
+     "id": "phy-11-06.1",
+     "number": "6.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 92
+    },
+    {
+     "id": "phy-11-06.2",
+     "number": "6.2",
+     "title": "Centre of Mass",
+     "inSyllabus": true,
+     "page": 95
+    },
+    {
+     "id": "phy-11-06.3",
+     "number": "6.3",
+     "title": "Motion of Centre of Mass",
+     "inSyllabus": true,
+     "page": 99
+    },
+    {
+     "id": "phy-11-06.4",
+     "number": "6.4",
+     "title": "Linear Momentum of a System of Particles",
+     "inSyllabus": true,
+     "page": 100
+    },
+    {
+     "id": "phy-11-06.5",
+     "number": "6.5",
+     "title": "Vector Product of Two Vectors",
+     "inSyllabus": true,
+     "page": 101
+    },
+    {
+     "id": "phy-11-06.6",
+     "number": "6.6",
+     "title": "Angular Velocity and its Relation with Linear Velocity",
+     "inSyllabus": true,
+     "page": 103
+    },
+    {
+     "id": "phy-11-06.7",
+     "number": "6.7",
+     "title": "Torque and Angular Momentum",
+     "inSyllabus": true,
+     "page": 105
+    },
+    {
+     "id": "phy-11-06.8",
+     "number": "6.8",
+     "title": "Equilibrium of a Rigid Body",
+     "inSyllabus": true,
+     "page": 109
+    },
+    {
+     "id": "phy-11-06.9",
+     "number": "6.9",
+     "title": "Moment of Inertia",
+     "inSyllabus": true,
+     "page": 114
+    },
+    {
+     "id": "phy-11-06.10",
+     "number": "6.10",
+     "title": "Kinematics of Rotational Motion about a Fixed Axis",
+     "inSyllabus": true,
+     "page": 116
+    },
+    {
+     "id": "phy-11-06.11",
+     "number": "6.11",
+     "title": "Dynamics of Rotational Motion about a Fixed Axis",
+     "inSyllabus": true,
+     "page": 118
+    },
+    {
+     "id": "phy-11-06.12",
+     "number": "6.12",
+     "title": "Angular Momentum in Case of Rotations about a Fixed Axis",
+     "inSyllabus": true,
+     "page": 121
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-07",
+   "subject": "phy",
+   "class": 11,
+   "number": 7,
+   "title": "Gravitation",
+   "ncertFile": "keph107",
+   "sections": [
+    {
+     "id": "phy-11-07.1",
+     "number": "7.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 127
+    },
+    {
+     "id": "phy-11-07.2",
+     "number": "7.2",
+     "title": "Kepler's Laws",
+     "inSyllabus": true,
+     "page": 128
+    },
+    {
+     "id": "phy-11-07.3",
+     "number": "7.3",
+     "title": "Universal Law of Gravitation",
+     "inSyllabus": true,
+     "page": 129
+    },
+    {
+     "id": "phy-11-07.4",
+     "number": "7.4",
+     "title": "The Gravitational Constant",
+     "inSyllabus": true,
+     "page": 131
+    },
+    {
+     "id": "phy-11-07.5",
+     "number": "7.5",
+     "title": "Acceleration due to Gravity of the Earth",
+     "inSyllabus": true,
+     "page": 132
+    },
+    {
+     "id": "phy-11-07.6",
+     "number": "7.6",
+     "title": "Acceleration due to Gravity Below and Above the Surface of Earth",
+     "inSyllabus": true,
+     "page": 133
+    },
+    {
+     "id": "phy-11-07.7",
+     "number": "7.7",
+     "title": "Gravitational Potential Energy",
+     "inSyllabus": true,
+     "page": 134
+    },
+    {
+     "id": "phy-11-07.8",
+     "number": "7.8",
+     "title": "Escape Speed",
+     "inSyllabus": true,
+     "page": 135
+    },
+    {
+     "id": "phy-11-07.9",
+     "number": "7.9",
+     "title": "Earth Satellites",
+     "inSyllabus": true,
+     "page": 137
+    },
+    {
+     "id": "phy-11-07.10",
+     "number": "7.10",
+     "title": "Energy of an Orbiting Satellite",
+     "inSyllabus": true,
+     "page": 138
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-08",
+   "subject": "phy",
+   "class": 11,
+   "number": 8,
+   "title": "Mechanical Properties of Solids",
+   "ncertFile": "keph201",
+   "sections": [
+    {
+     "id": "phy-11-08.1",
+     "number": "8.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 167
+    },
+    {
+     "id": "phy-11-08.2",
+     "number": "8.2",
+     "title": "Stress and Strain",
+     "inSyllabus": true,
+     "page": 168
+    },
+    {
+     "id": "phy-11-08.3",
+     "number": "8.3",
+     "title": "Hooke's Law",
+     "inSyllabus": true,
+     "page": 169
+    },
+    {
+     "id": "phy-11-08.4",
+     "number": "8.4",
+     "title": "Stress-Strain Curve",
+     "inSyllabus": true,
+     "page": 169
+    },
+    {
+     "id": "phy-11-08.5",
+     "number": "8.5",
+     "title": "Elastic Moduli",
+     "inSyllabus": true,
+     "page": 170
+    },
+    {
+     "id": "phy-11-08.6",
+     "number": "8.6",
+     "title": "Applications of Elastic Behaviour of Materials",
+     "inSyllabus": true,
+     "page": 174
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-09",
+   "subject": "phy",
+   "class": 11,
+   "number": 9,
+   "title": "Mechanical Properties of Fluids",
+   "ncertFile": "keph202",
+   "sections": [
+    {
+     "id": "phy-11-09.1",
+     "number": "9.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 180
+    },
+    {
+     "id": "phy-11-09.2",
+     "number": "9.2",
+     "title": "Pressure",
+     "inSyllabus": true,
+     "page": 180
+    },
+    {
+     "id": "phy-11-09.3",
+     "number": "9.3",
+     "title": "Streamline Flow",
+     "inSyllabus": true,
+     "page": 186
+    },
+    {
+     "id": "phy-11-09.4",
+     "number": "9.4",
+     "title": "Bernoulli's Principle",
+     "inSyllabus": true,
+     "page": 187
+    },
+    {
+     "id": "phy-11-09.5",
+     "number": "9.5",
+     "title": "Viscosity",
+     "inSyllabus": true,
+     "page": 190
+    },
+    {
+     "id": "phy-11-09.6",
+     "number": "9.6",
+     "title": "Surface Tension",
+     "inSyllabus": true,
+     "page": 192
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-10",
+   "subject": "phy",
+   "class": 11,
+   "number": 10,
+   "title": "Thermal Properties of Matter",
+   "ncertFile": "keph203",
+   "sections": [
+    {
+     "id": "phy-11-10.1",
+     "number": "10.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 202
+    },
+    {
+     "id": "phy-11-10.2",
+     "number": "10.2",
+     "title": "Temperature and Heat",
+     "inSyllabus": true,
+     "page": 202
+    },
+    {
+     "id": "phy-11-10.3",
+     "number": "10.3",
+     "title": "Measurement of Temperature",
+     "inSyllabus": true,
+     "page": 203
+    },
+    {
+     "id": "phy-11-10.4",
+     "number": "10.4",
+     "title": "Ideal-Gas Equation and Absolute Temperature",
+     "inSyllabus": true,
+     "page": 203
+    },
+    {
+     "id": "phy-11-10.5",
+     "number": "10.5",
+     "title": "Thermal Expansion",
+     "inSyllabus": true,
+     "page": 204
+    },
+    {
+     "id": "phy-11-10.6",
+     "number": "10.6",
+     "title": "Specific Heat Capacity",
+     "inSyllabus": true,
+     "page": 208
+    },
+    {
+     "id": "phy-11-10.7",
+     "number": "10.7",
+     "title": "Calorimetry",
+     "inSyllabus": true,
+     "page": 209
+    },
+    {
+     "id": "phy-11-10.8",
+     "number": "10.8",
+     "title": "Change of State",
+     "inSyllabus": true,
+     "page": 210
+    },
+    {
+     "id": "phy-11-10.9",
+     "number": "10.9",
+     "title": "Heat Transfer",
+     "inSyllabus": true,
+     "page": 214
+    },
+    {
+     "id": "phy-11-10.10",
+     "number": "10.10",
+     "title": "Newton's Law of Cooling",
+     "inSyllabus": true,
+     "page": 219
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-11",
+   "subject": "phy",
+   "class": 11,
+   "number": 11,
+   "title": "Thermodynamics",
+   "ncertFile": "keph204",
+   "sections": [
+    {
+     "id": "phy-11-11.1",
+     "number": "11.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 226
+    },
+    {
+     "id": "phy-11-11.2",
+     "number": "11.2",
+     "title": "Thermal Equilibrium",
+     "inSyllabus": true,
+     "page": 227
+    },
+    {
+     "id": "phy-11-11.3",
+     "number": "11.3",
+     "title": "Zeroth Law of Thermodynamics",
+     "inSyllabus": true,
+     "page": 228
+    },
+    {
+     "id": "phy-11-11.4",
+     "number": "11.4",
+     "title": "Heat, Internal Energy and Work",
+     "inSyllabus": true,
+     "page": 229
+    },
+    {
+     "id": "phy-11-11.5",
+     "number": "11.5",
+     "title": "First Law of Thermodynamics",
+     "inSyllabus": true,
+     "page": 230
+    },
+    {
+     "id": "phy-11-11.6",
+     "number": "11.6",
+     "title": "Specific Heat Capacity",
+     "inSyllabus": true,
+     "page": 231
+    },
+    {
+     "id": "phy-11-11.7",
+     "number": "11.7",
+     "title": "Thermodynamic State Variables and Equation of State",
+     "inSyllabus": true,
+     "page": 232
+    },
+    {
+     "id": "phy-11-11.8",
+     "number": "11.8",
+     "title": "Thermodynamic Processes",
+     "inSyllabus": true,
+     "page": 233
+    },
+    {
+     "id": "phy-11-11.9",
+     "number": "11.9",
+     "title": "Second Law of Thermodynamics",
+     "inSyllabus": true,
+     "page": 236
+    },
+    {
+     "id": "phy-11-11.10",
+     "number": "11.10",
+     "title": "Reversible and Irreversible Processes",
+     "inSyllabus": true,
+     "page": 236
+    },
+    {
+     "id": "phy-11-11.11",
+     "number": "11.11",
+     "title": "Carnot Engine",
+     "inSyllabus": true,
+     "page": 237
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-12",
+   "subject": "phy",
+   "class": 11,
+   "number": 12,
+   "title": "Kinetic Theory",
+   "ncertFile": "keph205",
+   "sections": [
+    {
+     "id": "phy-11-12.1",
+     "number": "12.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 244
+    },
+    {
+     "id": "phy-11-12.2",
+     "number": "12.2",
+     "title": "Molecular Nature of Matter",
+     "inSyllabus": true,
+     "page": 244
+    },
+    {
+     "id": "phy-11-12.3",
+     "number": "12.3",
+     "title": "Behaviour of Gases",
+     "inSyllabus": true,
+     "page": 246
+    },
+    {
+     "id": "phy-11-12.4",
+     "number": "12.4",
+     "title": "Kinetic Theory of an Ideal Gas",
+     "inSyllabus": true,
+     "page": 248
+    },
+    {
+     "id": "phy-11-12.5",
+     "number": "12.5",
+     "title": "Law of Equipartition of Energy",
+     "inSyllabus": true,
+     "page": 252
+    },
+    {
+     "id": "phy-11-12.6",
+     "number": "12.6",
+     "title": "Specific Heat Capacity",
+     "inSyllabus": true,
+     "page": 253
+    },
+    {
+     "id": "phy-11-12.7",
+     "number": "12.7",
+     "title": "Mean Free Path",
+     "inSyllabus": true,
+     "page": 254
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-13",
+   "subject": "phy",
+   "class": 11,
+   "number": 13,
+   "title": "Oscillations",
+   "ncertFile": "keph206",
+   "sections": [
+    {
+     "id": "phy-11-13.1",
+     "number": "13.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 259
+    },
+    {
+     "id": "phy-11-13.2",
+     "number": "13.2",
+     "title": "Periodic and Oscillatory Motions",
+     "inSyllabus": true,
+     "page": 260
+    },
+    {
+     "id": "phy-11-13.3",
+     "number": "13.3",
+     "title": "Simple Harmonic Motion",
+     "inSyllabus": true,
+     "page": 262
+    },
+    {
+     "id": "phy-11-13.4",
+     "number": "13.4",
+     "title": "Simple Harmonic Motion and Uniform Circular Motion",
+     "inSyllabus": true,
+     "page": 264
+    },
+    {
+     "id": "phy-11-13.5",
+     "number": "13.5",
+     "title": "Velocity and Acceleration in Simple Harmonic Motion",
+     "inSyllabus": true,
+     "page": 266
+    },
+    {
+     "id": "phy-11-13.6",
+     "number": "13.6",
+     "title": "Force Law for Simple Harmonic Motion",
+     "inSyllabus": true,
+     "page": 267
+    },
+    {
+     "id": "phy-11-13.7",
+     "number": "13.7",
+     "title": "Energy in Simple Harmonic Motion",
+     "inSyllabus": true,
+     "page": 268
+    },
+    {
+     "id": "phy-11-13.8",
+     "number": "13.8",
+     "title": "The Simple Pendulum",
+     "inSyllabus": true,
+     "page": 270
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-11-14",
+   "subject": "phy",
+   "class": 11,
+   "number": 14,
+   "title": "Waves",
+   "ncertFile": "keph207",
+   "sections": [
+    {
+     "id": "phy-11-14.1",
+     "number": "14.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 278
+    },
+    {
+     "id": "phy-11-14.2",
+     "number": "14.2",
+     "title": "Transverse and Longitudinal Waves",
+     "inSyllabus": true,
+     "page": 280
+    },
+    {
+     "id": "phy-11-14.3",
+     "number": "14.3",
+     "title": "Displacement Relation in a Progressive Wave",
+     "inSyllabus": true,
+     "page": 281
+    },
+    {
+     "id": "phy-11-14.4",
+     "number": "14.4",
+     "title": "The Speed of a Travelling Wave",
+     "inSyllabus": true,
+     "page": 284
+    },
+    {
+     "id": "phy-11-14.5",
+     "number": "14.5",
+     "title": "The Principle of Superposition of Waves",
+     "inSyllabus": true,
+     "page": 287
+    },
+    {
+     "id": "phy-11-14.6",
+     "number": "14.6",
+     "title": "Reflection of Waves",
+     "inSyllabus": true,
+     "page": 288
+    },
+    {
+     "id": "phy-11-14.7",
+     "number": "14.7",
+     "title": "Beats",
+     "inSyllabus": true,
+     "page": 293
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-01",
+   "subject": "phy",
+   "class": 12,
+   "number": 1,
+   "title": "Electric Charges and Fields",
+   "ncertFile": "leph101",
+   "sections": [
+    {
+     "id": "phy-12-01.1",
+     "number": "1.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 1
+    },
+    {
+     "id": "phy-12-01.2",
+     "number": "1.2",
+     "title": "Electric Charge",
+     "inSyllabus": true,
+     "page": 1
+    },
+    {
+     "id": "phy-12-01.3",
+     "number": "1.3",
+     "title": "Conductors and Insulators",
+     "inSyllabus": true,
+     "page": 3
+    },
+    {
+     "id": "phy-12-01.4",
+     "number": "1.4",
+     "title": "Basic Properties of Electric Charge",
+     "inSyllabus": true,
+     "page": 4
+    },
+    {
+     "id": "phy-12-01.5",
+     "number": "1.5",
+     "title": "Coulomb's Law",
+     "inSyllabus": true,
+     "page": 6
+    },
+    {
+     "id": "phy-12-01.6",
+     "number": "1.6",
+     "title": "Forces between Multiple Charges",
+     "inSyllabus": true,
+     "page": 11
+    },
+    {
+     "id": "phy-12-01.7",
+     "number": "1.7",
+     "title": "Electric Field",
+     "inSyllabus": true,
+     "page": 14
+    },
+    {
+     "id": "phy-12-01.8",
+     "number": "1.8",
+     "title": "Electric Field Lines",
+     "inSyllabus": true,
+     "page": 19
+    },
+    {
+     "id": "phy-12-01.9",
+     "number": "1.9",
+     "title": "Electric Flux",
+     "inSyllabus": true,
+     "page": 21
+    },
+    {
+     "id": "phy-12-01.10",
+     "number": "1.10",
+     "title": "Electric Dipole",
+     "inSyllabus": true,
+     "page": 23
+    },
+    {
+     "id": "phy-12-01.11",
+     "number": "1.11",
+     "title": "Dipole in a Uniform External Field",
+     "inSyllabus": true,
+     "page": 27
+    },
+    {
+     "id": "phy-12-01.12",
+     "number": "1.12",
+     "title": "Continuous Charge Distribution",
+     "inSyllabus": true,
+     "page": 28
+    },
+    {
+     "id": "phy-12-01.13",
+     "number": "1.13",
+     "title": "Gauss's Law",
+     "inSyllabus": true,
+     "page": 29
+    },
+    {
+     "id": "phy-12-01.14",
+     "number": "1.14",
+     "title": "Applications of Gauss's Law",
+     "inSyllabus": true,
+     "page": 33
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-02",
+   "subject": "phy",
+   "class": 12,
+   "number": 2,
+   "title": "Electrostatic Potential and Capacitance",
+   "ncertFile": "leph102",
+   "sections": [
+    {
+     "id": "phy-12-02.1",
+     "number": "2.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 45
+    },
+    {
+     "id": "phy-12-02.2",
+     "number": "2.2",
+     "title": "Electrostatic Potential",
+     "inSyllabus": true,
+     "page": 47
+    },
+    {
+     "id": "phy-12-02.3",
+     "number": "2.3",
+     "title": "Potential due to a Point Charge",
+     "inSyllabus": true,
+     "page": 48
+    },
+    {
+     "id": "phy-12-02.4",
+     "number": "2.4",
+     "title": "Potential due to an Electric Dipole",
+     "inSyllabus": true,
+     "page": 49
+    },
+    {
+     "id": "phy-12-02.5",
+     "number": "2.5",
+     "title": "Potential due to a System of Charges",
+     "inSyllabus": true,
+     "page": 51
+    },
+    {
+     "id": "phy-12-02.6",
+     "number": "2.6",
+     "title": "Equipotential Surfaces",
+     "inSyllabus": true,
+     "page": 54
+    },
+    {
+     "id": "phy-12-02.7",
+     "number": "2.7",
+     "title": "Potential Energy of a System of Charges",
+     "inSyllabus": true,
+     "page": 55
+    },
+    {
+     "id": "phy-12-02.8",
+     "number": "2.8",
+     "title": "Potential Energy in an External Field",
+     "inSyllabus": true,
+     "page": 58
+    },
+    {
+     "id": "phy-12-02.9",
+     "number": "2.9",
+     "title": "Electrostatics of Conductors",
+     "inSyllabus": true,
+     "page": 61
+    },
+    {
+     "id": "phy-12-02.10",
+     "number": "2.10",
+     "title": "Dielectrics and Polarisation",
+     "inSyllabus": true,
+     "page": 65
+    },
+    {
+     "id": "phy-12-02.11",
+     "number": "2.11",
+     "title": "Capacitors and Capacitance",
+     "inSyllabus": true,
+     "page": 67
+    },
+    {
+     "id": "phy-12-02.12",
+     "number": "2.12",
+     "title": "The Parallel Plate Capacitor",
+     "inSyllabus": true,
+     "page": 68
+    },
+    {
+     "id": "phy-12-02.13",
+     "number": "2.13",
+     "title": "Effect of Dielectric on Capacitance",
+     "inSyllabus": true,
+     "page": 69
+    },
+    {
+     "id": "phy-12-02.14",
+     "number": "2.14",
+     "title": "Combination of Capacitors",
+     "inSyllabus": true,
+     "page": 71
+    },
+    {
+     "id": "phy-12-02.15",
+     "number": "2.15",
+     "title": "Energy Stored in a Capacitor",
+     "inSyllabus": true,
+     "page": 73
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-03",
+   "subject": "phy",
+   "class": 12,
+   "number": 3,
+   "title": "Current Electricity",
+   "ncertFile": "leph103",
+   "sections": [
+    {
+     "id": "phy-12-03.1",
+     "number": "3.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 81
+    },
+    {
+     "id": "phy-12-03.2",
+     "number": "3.2",
+     "title": "Electric Current",
+     "inSyllabus": true,
+     "page": 81
+    },
+    {
+     "id": "phy-12-03.3",
+     "number": "3.3",
+     "title": "Electric Currents in Conductors",
+     "inSyllabus": true,
+     "page": 82
+    },
+    {
+     "id": "phy-12-03.4",
+     "number": "3.4",
+     "title": "Ohm's Law",
+     "inSyllabus": true,
+     "page": 83
+    },
+    {
+     "id": "phy-12-03.5",
+     "number": "3.5",
+     "title": "Drift of Electrons and the Origin of Resistivity",
+     "inSyllabus": true,
+     "page": 85
+    },
+    {
+     "id": "phy-12-03.6",
+     "number": "3.6",
+     "title": "Limitations of Ohm's Law",
+     "inSyllabus": true,
+     "page": 89
+    },
+    {
+     "id": "phy-12-03.7",
+     "number": "3.7",
+     "title": "Resistivity of Various Materials",
+     "inSyllabus": true,
+     "page": 89
+    },
+    {
+     "id": "phy-12-03.8",
+     "number": "3.8",
+     "title": "Temperature Dependence of Resistivity",
+     "inSyllabus": true,
+     "page": 90
+    },
+    {
+     "id": "phy-12-03.9",
+     "number": "3.9",
+     "title": "Electrical Energy, Power",
+     "inSyllabus": true,
+     "page": 92
+    },
+    {
+     "id": "phy-12-03.10",
+     "number": "3.10",
+     "title": "Cells, emf, Internal Resistance",
+     "inSyllabus": true,
+     "page": 93
+    },
+    {
+     "id": "phy-12-03.11",
+     "number": "3.11",
+     "title": "Cells in Series and in Parallel",
+     "inSyllabus": true,
+     "page": 95
+    },
+    {
+     "id": "phy-12-03.12",
+     "number": "3.12",
+     "title": "Kirchhoff's Rules",
+     "inSyllabus": true,
+     "page": 97
+    },
+    {
+     "id": "phy-12-03.13",
+     "number": "3.13",
+     "title": "Wheatstone Bridge",
+     "inSyllabus": true,
+     "page": 100
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-04",
+   "subject": "phy",
+   "class": 12,
+   "number": 4,
+   "title": "Moving Charges and Magnetism",
+   "ncertFile": "leph104",
+   "sections": [
+    {
+     "id": "phy-12-04.1",
+     "number": "4.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 107
+    },
+    {
+     "id": "phy-12-04.2",
+     "number": "4.2",
+     "title": "Magnetic Force",
+     "inSyllabus": true,
+     "page": 108
+    },
+    {
+     "id": "phy-12-04.3",
+     "number": "4.3",
+     "title": "Motion in a Magnetic Field",
+     "inSyllabus": true,
+     "page": 112
+    },
+    {
+     "id": "phy-12-04.4",
+     "number": "4.4",
+     "title": "Magnetic Field due to a Current Element, Biot-Savart Law",
+     "inSyllabus": true,
+     "page": 113
+    },
+    {
+     "id": "phy-12-04.5",
+     "number": "4.5",
+     "title": "Magnetic Field on the Axis of a Circular Current Loop",
+     "inSyllabus": true,
+     "page": 115
+    },
+    {
+     "id": "phy-12-04.6",
+     "number": "4.6",
+     "title": "Ampere's Circuital Law",
+     "inSyllabus": true,
+     "page": 117
+    },
+    {
+     "id": "phy-12-04.7",
+     "number": "4.7",
+     "title": "The Solenoid",
+     "inSyllabus": true,
+     "page": 121
+    },
+    {
+     "id": "phy-12-04.8",
+     "number": "4.8",
+     "title": "Force between Two Parallel Currents, the Ampere",
+     "inSyllabus": true,
+     "page": 122
+    },
+    {
+     "id": "phy-12-04.9",
+     "number": "4.9",
+     "title": "Torque on Current Loop, Magnetic Dipole",
+     "inSyllabus": true,
+     "page": 124
+    },
+    {
+     "id": "phy-12-04.10",
+     "number": "4.10",
+     "title": "The Moving Coil Galvanometer",
+     "inSyllabus": true,
+     "page": 129
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-05",
+   "subject": "phy",
+   "class": 12,
+   "number": 5,
+   "title": "Magnetism and Matter",
+   "ncertFile": "leph105",
+   "sections": [
+    {
+     "id": "phy-12-05.1",
+     "number": "5.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 136
+    },
+    {
+     "id": "phy-12-05.2",
+     "number": "5.2",
+     "title": "The Bar Magnet",
+     "inSyllabus": true,
+     "page": 137
+    },
+    {
+     "id": "phy-12-05.3",
+     "number": "5.3",
+     "title": "Magnetism and Gauss's Law",
+     "inSyllabus": true,
+     "page": 142
+    },
+    {
+     "id": "phy-12-05.4",
+     "number": "5.4",
+     "title": "Magnetisation and Magnetic Intensity",
+     "inSyllabus": true,
+     "page": 145
+    },
+    {
+     "id": "phy-12-05.5",
+     "number": "5.5",
+     "title": "Magnetic Properties of Materials",
+     "inSyllabus": true,
+     "page": 147
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-06",
+   "subject": "phy",
+   "class": 12,
+   "number": 6,
+   "title": "Electromagnetic Induction",
+   "ncertFile": "leph106",
+   "sections": [
+    {
+     "id": "phy-12-06.1",
+     "number": "6.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 154
+    },
+    {
+     "id": "phy-12-06.2",
+     "number": "6.2",
+     "title": "The Experiments of Faraday and Henry",
+     "inSyllabus": true,
+     "page": 155
+    },
+    {
+     "id": "phy-12-06.3",
+     "number": "6.3",
+     "title": "Magnetic Flux",
+     "inSyllabus": true,
+     "page": 156
+    },
+    {
+     "id": "phy-12-06.4",
+     "number": "6.4",
+     "title": "Faraday's Law of Induction",
+     "inSyllabus": true,
+     "page": 157
+    },
+    {
+     "id": "phy-12-06.5",
+     "number": "6.5",
+     "title": "Lenz's Law and Conservation of Energy",
+     "inSyllabus": true,
+     "page": 160
+    },
+    {
+     "id": "phy-12-06.6",
+     "number": "6.6",
+     "title": "Motional Electromotive Force",
+     "inSyllabus": true,
+     "page": 162
+    },
+    {
+     "id": "phy-12-06.7",
+     "number": "6.7",
+     "title": "Inductance",
+     "inSyllabus": true,
+     "page": 165
+    },
+    {
+     "id": "phy-12-06.8",
+     "number": "6.8",
+     "title": "AC Generator",
+     "inSyllabus": true,
+     "page": 170
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-07",
+   "subject": "phy",
+   "class": 12,
+   "number": 7,
+   "title": "Alternating Current",
+   "ncertFile": "leph107",
+   "sections": [
+    {
+     "id": "phy-12-07.1",
+     "number": "7.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 177
+    },
+    {
+     "id": "phy-12-07.2",
+     "number": "7.2",
+     "title": "AC Voltage Applied to a Resistor",
+     "inSyllabus": true,
+     "page": 178
+    },
+    {
+     "id": "phy-12-07.3",
+     "number": "7.3",
+     "title": "Representation of AC Current and Voltage by Rotating Vectors – Phasors",
+     "inSyllabus": true,
+     "page": 181
+    },
+    {
+     "id": "phy-12-07.4",
+     "number": "7.4",
+     "title": "AC Voltage Applied to an Inductor",
+     "inSyllabus": true,
+     "page": 181
+    },
+    {
+     "id": "phy-12-07.5",
+     "number": "7.5",
+     "title": "AC Voltage Applied to a Capacitor",
+     "inSyllabus": true,
+     "page": 184
+    },
+    {
+     "id": "phy-12-07.6",
+     "number": "7.6",
+     "title": "AC Voltage Applied to a Series LCR Circuit",
+     "inSyllabus": true,
+     "page": 186
+    },
+    {
+     "id": "phy-12-07.7",
+     "number": "7.7",
+     "title": "Power in AC Circuit: The Power Factor",
+     "inSyllabus": true,
+     "page": 190
+    },
+    {
+     "id": "phy-12-07.8",
+     "number": "7.8",
+     "title": "Transformers",
+     "inSyllabus": true,
+     "page": 194
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-08",
+   "subject": "phy",
+   "class": 12,
+   "number": 8,
+   "title": "Electromagnetic Waves",
+   "ncertFile": "leph108",
+   "sections": [
+    {
+     "id": "phy-12-08.1",
+     "number": "8.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 201
+    },
+    {
+     "id": "phy-12-08.2",
+     "number": "8.2",
+     "title": "Displacement Current",
+     "inSyllabus": true,
+     "page": 202
+    },
+    {
+     "id": "phy-12-08.3",
+     "number": "8.3",
+     "title": "Electromagnetic Waves",
+     "inSyllabus": true,
+     "page": 205
+    },
+    {
+     "id": "phy-12-08.4",
+     "number": "8.4",
+     "title": "Electromagnetic Spectrum",
+     "inSyllabus": true,
+     "page": 208
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-09",
+   "subject": "phy",
+   "class": 12,
+   "number": 9,
+   "title": "Ray Optics and Optical Instruments",
+   "ncertFile": "leph201",
+   "sections": [
+    {
+     "id": "phy-12-09.1",
+     "number": "9.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 221
+    },
+    {
+     "id": "phy-12-09.2",
+     "number": "9.2",
+     "title": "Reflection of Light by Spherical Mirrors",
+     "inSyllabus": true,
+     "page": 222
+    },
+    {
+     "id": "phy-12-09.3",
+     "number": "9.3",
+     "title": "Refraction",
+     "inSyllabus": true,
+     "page": 228
+    },
+    {
+     "id": "phy-12-09.4",
+     "number": "9.4",
+     "title": "Total Internal Reflection",
+     "inSyllabus": true,
+     "page": 229
+    },
+    {
+     "id": "phy-12-09.5",
+     "number": "9.5",
+     "title": "Refraction at Spherical Surfaces and by Lenses",
+     "inSyllabus": true,
+     "page": 232
+    },
+    {
+     "id": "phy-12-09.6",
+     "number": "9.6",
+     "title": "Refraction through a Prism",
+     "inSyllabus": true,
+     "page": 239
+    },
+    {
+     "id": "phy-12-09.7",
+     "number": "9.7",
+     "title": "Optical Instruments",
+     "inSyllabus": true,
+     "page": 240
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-10",
+   "subject": "phy",
+   "class": 12,
+   "number": 10,
+   "title": "Wave Optics",
+   "ncertFile": "leph202",
+   "sections": [
+    {
+     "id": "phy-12-10.1",
+     "number": "10.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 255
+    },
+    {
+     "id": "phy-12-10.2",
+     "number": "10.2",
+     "title": "Huygens Principle",
+     "inSyllabus": true,
+     "page": 257
+    },
+    {
+     "id": "phy-12-10.3",
+     "number": "10.3",
+     "title": "Refraction and Reflection of Plane Waves using Huygens Principle",
+     "inSyllabus": true,
+     "page": 258
+    },
+    {
+     "id": "phy-12-10.4",
+     "number": "10.4",
+     "title": "Coherent and Incoherent Addition of Waves",
+     "inSyllabus": true,
+     "page": 262
+    },
+    {
+     "id": "phy-12-10.5",
+     "number": "10.5",
+     "title": "Interference of Light Waves and Young's Experiment",
+     "inSyllabus": true,
+     "page": 265
+    },
+    {
+     "id": "phy-12-10.6",
+     "number": "10.6",
+     "title": "Diffraction",
+     "inSyllabus": true,
+     "page": 266
+    },
+    {
+     "id": "phy-12-10.7",
+     "number": "10.7",
+     "title": "Polarisation",
+     "inSyllabus": true,
+     "page": 269
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-11",
+   "subject": "phy",
+   "class": 12,
+   "number": 11,
+   "title": "Dual Nature of Radiation and Matter",
+   "ncertFile": "leph203",
+   "sections": [
+    {
+     "id": "phy-12-11.1",
+     "number": "11.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 274
+    },
+    {
+     "id": "phy-12-11.2",
+     "number": "11.2",
+     "title": "Electron Emission",
+     "inSyllabus": true,
+     "page": 275
+    },
+    {
+     "id": "phy-12-11.3",
+     "number": "11.3",
+     "title": "Photoelectric Effect",
+     "inSyllabus": true,
+     "page": 276
+    },
+    {
+     "id": "phy-12-11.4",
+     "number": "11.4",
+     "title": "Experimental Study of Photoelectric Effect",
+     "inSyllabus": true,
+     "page": 277
+    },
+    {
+     "id": "phy-12-11.5",
+     "number": "11.5",
+     "title": "Photoelectric Effect and Wave Theory of Light",
+     "inSyllabus": true,
+     "page": 280
+    },
+    {
+     "id": "phy-12-11.6",
+     "number": "11.6",
+     "title": "Einstein's Photoelectric Equation: Energy Quantum of Radiation",
+     "inSyllabus": true,
+     "page": 281
+    },
+    {
+     "id": "phy-12-11.7",
+     "number": "11.7",
+     "title": "Particle Nature of Light: The Photon",
+     "inSyllabus": true,
+     "page": 283
+    },
+    {
+     "id": "phy-12-11.8",
+     "number": "11.8",
+     "title": "Wave Nature of Matter",
+     "inSyllabus": true,
+     "page": 284
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-12",
+   "subject": "phy",
+   "class": 12,
+   "number": 12,
+   "title": "Atoms",
+   "ncertFile": "leph204",
+   "sections": [
+    {
+     "id": "phy-12-12.1",
+     "number": "12.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 290
+    },
+    {
+     "id": "phy-12-12.2",
+     "number": "12.2",
+     "title": "Alpha-particle Scattering and Rutherford's Nuclear Model of Atom",
+     "inSyllabus": true,
+     "page": 291
+    },
+    {
+     "id": "phy-12-12.3",
+     "number": "12.3",
+     "title": "Atomic Spectra",
+     "inSyllabus": true,
+     "page": 296
+    },
+    {
+     "id": "phy-12-12.4",
+     "number": "12.4",
+     "title": "Bohr Model of the Hydrogen Atom",
+     "inSyllabus": true,
+     "page": 297
+    },
+    {
+     "id": "phy-12-12.5",
+     "number": "12.5",
+     "title": "The Line Spectra of the Hydrogen Atom",
+     "inSyllabus": true,
+     "page": 300
+    },
+    {
+     "id": "phy-12-12.6",
+     "number": "12.6",
+     "title": "de Broglie's Explanation of Bohr's Second Postulate of Quantisation",
+     "inSyllabus": true,
+     "page": 301
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-13",
+   "subject": "phy",
+   "class": 12,
+   "number": 13,
+   "title": "Nuclei",
+   "ncertFile": "leph205",
+   "sections": [
+    {
+     "id": "phy-12-13.1",
+     "number": "13.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 306
+    },
+    {
+     "id": "phy-12-13.2",
+     "number": "13.2",
+     "title": "Atomic Masses and Composition of Nucleus",
+     "inSyllabus": true,
+     "page": 306
+    },
+    {
+     "id": "phy-12-13.3",
+     "number": "13.3",
+     "title": "Size of the Nucleus",
+     "inSyllabus": true,
+     "page": 309
+    },
+    {
+     "id": "phy-12-13.4",
+     "number": "13.4",
+     "title": "Mass-Energy and Nuclear Binding Energy",
+     "inSyllabus": true,
+     "page": 310
+    },
+    {
+     "id": "phy-12-13.5",
+     "number": "13.5",
+     "title": "Nuclear Force",
+     "inSyllabus": true,
+     "page": 313
+    },
+    {
+     "id": "phy-12-13.6",
+     "number": "13.6",
+     "title": "Radioactivity",
+     "inSyllabus": true,
+     "page": 314
+    },
+    {
+     "id": "phy-12-13.7",
+     "number": "13.7",
+     "title": "Nuclear Energy",
+     "inSyllabus": true,
+     "page": 314
+    }
+   ],
+   "syllabusExtras": []
+  },
+  {
+   "id": "phy-12-14",
+   "subject": "phy",
+   "class": 12,
+   "number": 14,
+   "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+   "ncertFile": "leph206",
+   "sections": [
+    {
+     "id": "phy-12-14.1",
+     "number": "14.1",
+     "title": "Introduction",
+     "inSyllabus": true,
+     "page": 323
+    },
+    {
+     "id": "phy-12-14.2",
+     "number": "14.2",
+     "title": "Classification of Metals, Conductors and Semiconductors",
+     "inSyllabus": true,
+     "page": 324
+    },
+    {
+     "id": "phy-12-14.3",
+     "number": "14.3",
+     "title": "Intrinsic Semiconductor",
+     "inSyllabus": true,
+     "page": 327
+    },
+    {
+     "id": "phy-12-14.4",
+     "number": "14.4",
+     "title": "Extrinsic Semiconductor",
+     "inSyllabus": true,
+     "page": 329
+    },
+    {
+     "id": "phy-12-14.5",
+     "number": "14.5",
+     "title": "p-n Junction",
+     "inSyllabus": true,
+     "page": 333
+    },
+    {
+     "id": "phy-12-14.6",
+     "number": "14.6",
+     "title": "Semiconductor Diode",
+     "inSyllabus": true,
+     "page": 334
+    },
+    {
+     "id": "phy-12-14.7",
+     "number": "14.7",
+     "title": "Application of Junction Diode as a Rectifier",
+     "inSyllabus": true,
+     "page": 338
+    }
+   ],
+   "syllabusExtras": []
+  }
+ ]
+}
