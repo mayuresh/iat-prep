@@ -1,0 +1,137 @@
+[
+ {
+  "id": "phy-11-05-q001",
+  "section": "phy-11-05.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A particle moves along the x-axis with potential energy $U(x)=3x^2-12x$, with $U$ in joules and $x$ in metres. No other force acts on it. It is released from rest at $x=5\\ \\text{m}$. At what position does it next come to rest?",
+  "options": [
+   "$-1\\ \\text{m}$",
+   "$2\\ \\text{m}$",
+   "$0\\ \\text{m}$",
+   "$-5\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "It is at rest where $U$ again equals the starting value $U(5)=75-60=15\\ \\text{J}$. $3x^2-12x=15$ gives $x^2-4x-5=0$, so $x=5$ or $x=-1$. At $x=2\\ \\text{m}$ the potential energy is least, so there the particle is fastest, not at rest."
+ },
+ {
+  "id": "phy-11-05-q002",
+  "section": "phy-11-05.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A track has two smooth curved ends joined by a rough horizontal floor $3\\ \\text{m}$ long, with coefficient of kinetic friction $0.2$. A small block is released from rest on the left curved end, $2\\ \\text{m}$ above the floor. How far from the left end of the floor does it finally stop?",
+  "options": [
+   "$2\\ \\text{m}$",
+   "$1\\ \\text{m}$",
+   "$3\\ \\text{m}$",
+   "$0\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "Friction removes all the energy: $mgh=\\mu mgs$, so the total distance on the rough floor is $s=\\dfrac2{0.2}=10\\ \\text{m}$. Three crossings use $9\\ \\text{m}$ and leave the block at the right end. It comes back $1\\ \\text{m}$, so it stops $2\\ \\text{m}$ from the left end."
+ },
+ {
+  "id": "phy-11-05-q003",
+  "section": "phy-11-05.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two identical small balls move in the same direction along a straight smooth track. Ball A, at $5\\ \\text{m s}^{-1}$, catches up with ball B, at $2\\ \\text{m s}^{-1}$, and they collide elastically. How far apart are the balls $3\\ \\text{s}$ after the collision?",
+  "options": [
+   "$9\\ \\text{m}$",
+   "$0\\ \\text{m}$",
+   "$21\\ \\text{m}$",
+   "$6\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "In a head-on elastic collision, equal masses exchange velocities. A moves on at $2\\ \\text{m s}^{-1}$ and B at $5\\ \\text{m s}^{-1}$. The gap grows at $3\\ \\text{m s}^{-1}$, so it is $9\\ \\text{m}$ after $3\\ \\text{s}$."
+ },
+ {
+  "id": "phy-11-05-q004",
+  "section": "phy-11-05.9",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A $2\\ \\text{kg}$ block with a light spring of force constant $600\\ \\text{N m}^{-1}$ fixed to one side is at rest on a frictionless floor. A $1\\ \\text{kg}$ block moving at $3\\ \\text{m s}^{-1}$ runs into the free end of the spring. What is the greatest compression of the spring?",
+  "options": [
+   "$0.10\\ \\text{m}$",
+   "$0.12\\ \\text{m}$",
+   "$0.17\\ \\text{m}$",
+   "$0.07\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "At greatest compression both blocks have the same velocity: $1\\times3=(1+2)v$, so $v=1\\ \\text{m s}^{-1}$. The spring energy is $\\dfrac12(1)(3)^2-\\dfrac12(3)(1)^2=3\\ \\text{J}$. $\\dfrac12(600)x^2=3$ gives $x=0.10\\ \\text{m}$. The first block does not stop, so not all its energy goes into the spring."
+ },
+ {
+  "id": "phy-11-05-q005",
+  "section": "phy-11-05.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A small cart of mass $m$ starts from rest on a frictionless track at height $3R$ above the lowest point of a vertical circular loop of radius $R$. What force does the track exert on the cart at the top of the loop?",
+  "options": [
+   "$mg$",
+   "$2mg$",
+   "$0$",
+   "$3mg$"
+  ],
+  "answer": 0,
+  "solution": "The top of the loop is at height $2R$, so the cart has fallen $R$ and $v^2=2gR$. At the top $N+mg=\\dfrac{mv^2}R=2mg$, so $N=mg$."
+ },
+ {
+  "id": "phy-11-05-q006",
+  "section": "phy-11-05.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A small puck is tied by a light string of length $L$ to a nail on a smooth plane inclined at $30^\\circ$ to the horizontal. The puck slides on the plane in a full circle around the nail. What is the least speed it needs at the lowest point of the circle?",
+  "options": [
+   "$\\sqrt{\\dfrac{5gL}{2}}$",
+   "$\\sqrt{5gL}$",
+   "$\\sqrt{2gL}$",
+   "$\\sqrt{\\dfrac{gL}{2}}$"
+  ],
+  "answer": 0,
+  "solution": "Along the plane, the effective acceleration due to gravity is $g\\sin30^\\circ=\\dfrac g2$. A full vertical circle needs $\\sqrt{5gL}$ at the bottom. Replacing $g$ by $\\dfrac g2$ gives $\\sqrt{\\dfrac{5gL}2}$."
+ },
+ {
+  "id": "phy-11-05-q007",
+  "section": "phy-11-05.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A car of constant mass starts from rest and is driven by an engine that delivers constant power. Friction is negligible. How does the distance covered depend on time $t$?",
+  "options": [
+   "$\\propto t^{3/2}$",
+   "$\\propto t^{2}$",
+   "$\\propto t$",
+   "$\\propto t^{1/2}$"
+  ],
+  "answer": 0,
+  "solution": "$Pt=\\dfrac12mv^2$, so $v\\propto t^{1/2}$. Integrating the speed gives a distance $\\propto t^{3/2}$."
+ },
+ {
+  "id": "phy-11-05-q008",
+  "section": "phy-11-05.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A force $F=3x^2+2x$ (in newtons, with $x$ in metres) acts along the x-axis on a body. How much work does it do as the body moves from $x=1\\ \\text{m}$ to $x=3\\ \\text{m}$?",
+  "options": [
+   "$34\\ \\text{J}$",
+   "$36\\ \\text{J}$",
+   "$56\\ \\text{J}$",
+   "$28\\ \\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "$W=\\displaystyle\\int_1^3(3x^2+2x)\\,dx=\\left[x^3+x^2\\right]_1^3=36-2=34\\ \\text{J}$."
+ },
+ {
+  "id": "phy-11-05-q009",
+  "section": "phy-11-05.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Stretching a spring from its natural length by $5\\ \\text{cm}$ needs work $W$. How much more work is needed to stretch it by a further $5\\ \\text{cm}$?",
+  "options": [
+   "$3W$",
+   "$W$",
+   "$2W$",
+   "$4W$"
+  ],
+  "answer": 0,
+  "solution": "The energy stored is $\\dfrac12kx^2$. At $10\\ \\text{cm}$ it is $4W$, so the extra work is $4W-W=3W$."
+ }
+]

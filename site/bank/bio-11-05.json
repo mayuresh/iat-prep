@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bio-11-05-q001",
+  "section": "bio-11-05.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which observation shows that the hanging pillar-like roots of a banyan are adventitious?",
+  "options": [
+   "They arise from branches and not from the radicle",
+   "They are thicker than the primary root",
+   "They do not have a root cap",
+   "They grow towards the soil"
+  ],
+  "answer": 0,
+  "solution": "Any root that grows from a part of the plant other than the radicle is adventitious, whatever job it does. Thickness and direction of growth do not decide it, and these roots do have root caps."
+ },
+ {
+  "id": "bio-11-05-q002",
+  "section": "bio-11-05.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which description matches the floral formula of a pea-type flower that shows vexillary aestivation?",
+  "options": [
+   "Zygomorphic, $K_{(5)}\\ C_{1+2+(2)}\\ A_{(9)+1}$, ovary superior",
+   "Actinomorphic, $K_{(5)}\\ C_{(5)}\\ A_5$, ovary superior",
+   "Actinomorphic, $K_{2+2}\\ C_4\\ A_{2+4}$, ovary superior",
+   "Zygomorphic, $K_{(5)}\\ C_{1+2+(2)}\\ A_{(9)+1}$, ovary inferior"
+  ],
+  "answer": 0,
+  "solution": "$C_{1+2+(2)}$ shows one standard, two free wings and two fused keel petals: vexillary aestivation, seen only in zygomorphic flowers. $A_{(9)+1}$ is two bundles of stamens. Pea has a superior ovary. The second formula is of the potato family and the third of mustard."
+ },
+ {
+  "id": "bio-11-05-q003",
+  "section": "bio-11-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a maize grain, what is the scutellum?",
+  "options": [
+   "The single large, shield-shaped cotyledon",
+   "The protein-rich outer layer of the endosperm",
+   "The sheath covering the plumule",
+   "The seed coat fused with the fruit wall"
+  ],
+  "answer": 0,
+  "solution": "Maize is a monocot, and its one cotyledon is the scutellum. The outer protein-rich layer of the endosperm is the aleurone layer, and the sheath over the plumule is the coleoptile. The fused seed coat and fruit wall is just the covering of the grain."
+ },
+ {
+  "id": "bio-11-05-q004",
+  "section": "bio-11-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A flower has five petals of three different shapes and can be cut into two similar halves in only one vertical plane. Which plant is most likely to bear it?",
+  "options": [
+   "Bean",
+   "Mustard",
+   "Datura",
+   "Chilli"
+  ],
+  "answer": 0,
+  "solution": "A flower with only one plane of symmetry is zygomorphic, like the bean, whose petals are a standard, two wings and a keel. Mustard, datura and chilli flowers are actinomorphic: many planes through the centre give equal halves."
+ },
+ {
+  "id": "bio-11-05-q005",
+  "section": "bio-11-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cut across an ovary shows several chambers with ovules attached to a central axis. In another ovary there is a single chamber with ovules on a central axis and no septa. Which types of placentation are these?",
+  "options": [
+   "Axile, then free central",
+   "Free central, then axile",
+   "Parietal, then basal",
+   "Axile, then parietal"
+  ],
+  "answer": 0,
+  "solution": "Ovules on a central axis in a many-chambered ovary is axile placentation, as in tomato. If there are no septa it is free central, as in Dianthus. In parietal placentation the ovules are on the inner wall of the ovary."
+ },
+ {
+  "id": "bio-11-05-q006",
+  "section": "bio-11-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Flower X has petals and stamens on the rim of a cup-like thalamus around the ovary. In flower Y the thalamus encloses the ovary completely and fuses with it. Which plants could X and Y be?",
+  "options": [
+   "X: rose, Y: guava",
+   "X: guava, Y: rose",
+   "X: mustard, Y: cucumber",
+   "X: brinjal, Y: plum"
+  ],
+  "answer": 0,
+  "solution": "Parts on the rim at about the same level as the ovary make the flower perigynous, as in rose, plum and peach. An ovary enclosed by the thalamus is inferior and the flower epigynous, as in guava and cucumber. Mustard and brinjal have superior ovaries."
+ },
+ {
+  "id": "bio-11-05-q007",
+  "section": "bio-11-05.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which fruit is the part we eat the mesocarp?",
+  "options": [
+   "Mango",
+   "Coconut",
+   "Pea",
+   "Maize"
+  ],
+  "answer": 0,
+  "solution": "In mango the middle layer of the fruit wall, the mesocarp, is fleshy and edible. In coconut the mesocarp is the fibrous husk and we eat the endosperm. In pea and maize we eat seeds or whole grains."
+ },
+ {
+  "id": "bio-11-05-q008",
+  "section": "bio-11-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "On a flowering stalk the oldest flowers are at the bottom and new buds keep forming at the growing tip. What is this arrangement?",
+  "options": [
+   "Racemose, with acropetal succession",
+   "Racemose, with basipetal succession",
+   "Cymose, with acropetal succession",
+   "Cymose, with basipetal succession"
+  ],
+  "answer": 0,
+  "solution": "The main axis keeps growing, so the inflorescence is racemose. Flowers open from the base towards the tip, which is acropetal succession. In a cymose inflorescence the axis ends in a flower and its growth is limited."
+ }
+]

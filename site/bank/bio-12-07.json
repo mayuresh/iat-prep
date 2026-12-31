@@ -1,0 +1,137 @@
+[
+ {
+  "id": "bio-12-07-q001",
+  "section": "bio-12-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Cells in a dish are infected with a virus. After a day the liquid around them is collected, all virus particles are removed, and the liquid is added to healthy cells. These cells then resist infection by a different virus. What did the liquid most likely contain?",
+  "options": [
+   "Interferons released by the infected cells",
+   "Antibodies made by the infected cells",
+   "Histamine released by the infected cells",
+   "Memory cells against the first virus"
+  ],
+  "answer": 0,
+  "solution": "Virus-infected cells secrete interferons, proteins that protect cells not yet infected, and this protection is not limited to one kind of virus. Antibodies are made by B-lymphocytes and act only on their own antigen. Histamine is released by mast cells in allergy."
+ },
+ {
+  "id": "bio-12-07-q002",
+  "section": "bio-12-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A tiny amount of dust-mite extract placed under the skin of a boy causes swelling and redness within minutes. Which antibodies has he made against it, and which substance causes the swelling?",
+  "options": [
+   "IgE; histamine from mast cells",
+   "IgA; histamine from mast cells",
+   "IgE; interferon from virus-infected cells",
+   "IgG; haemozoin from red blood cells"
+  ],
+  "answer": 0,
+  "solution": "An exaggerated response to a harmless substance in the surroundings is an allergy. The antibodies are of the IgE type, and mast cells release histamine and serotonin. That is why anti-histamine drugs give quick relief."
+ },
+ {
+  "id": "bio-12-07-q003",
+  "section": "bio-12-07.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each condition (P to R) with the test used to confirm it (i to iii).\nP. Typhoid\nQ. AIDS\nR. Cancer of a tissue\n(i) Biopsy and study of thin stained sections\n(ii) Widal test\n(iii) ELISA",
+  "options": [
+   "P-(ii), Q-(iii), R-(i)",
+   "P-(iii), Q-(ii), R-(i)",
+   "P-(ii), Q-(i), R-(iii)",
+   "P-(i), Q-(iii), R-(ii)"
+  ],
+  "answer": 0,
+  "solution": "The Widal test confirms typhoid. ELISA is widely used to detect HIV infection. In a biopsy a piece of the suspected tissue is cut into thin sections, stained and examined under a microscope."
+ },
+ {
+  "id": "bio-12-07-q004",
+  "section": "bio-12-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A drug blocks reverse transcriptase. Which step in the life of HIV does it stop directly?",
+  "options": [
+   "Making of viral DNA from viral RNA",
+   "Entry of the virus into a macrophage",
+   "Making of viral RNA from viral DNA",
+   "Making of viral proteins on ribosomes"
+  ],
+  "answer": 0,
+  "solution": "HIV is a retrovirus: its genetic material is RNA, and reverse transcriptase copies it into DNA, which then joins the host's DNA. Making RNA from this DNA is ordinary transcription by host enzymes, and proteins are made on the host's ribosomes."
+ },
+ {
+  "id": "bio-12-07-q005",
+  "section": "bio-12-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A rabbit is injected with antigen X on day 1, and with antigens X and Y together on day 60. By day 70 its antibody level is very high against X but low against Y. Why?",
+  "options": [
+   "Memory cells formed after the first injection act against X only",
+   "Antigen X is stronger than any other antigen",
+   "Antibodies against X destroy the antigen Y",
+   "Antibodies from day 1 were stored and released on day 60"
+  ],
+  "answer": 0,
+  "solution": "The first meeting with an antigen gives a weak primary response and leaves memory cells. The second meeting with X gives a fast and strong secondary response. Y is new to the rabbit, so it gets only a primary response. Acquired immunity is specific for each antigen."
+ },
+ {
+  "id": "bio-12-07-q006",
+  "section": "bio-12-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A person bitten by a snake is given ready-made antibodies against the venom. How does this protection compare with that from a vaccine?",
+  "options": [
+   "It acts at once but does not last long",
+   "It acts slowly but lasts for life",
+   "It acts at once and leaves memory cells",
+   "It acts slowly and does not last long"
+  ],
+  "answer": 0,
+  "solution": "Ready-made antibodies give passive immunity: quick, but the person's own lymphocytes are not trained, so no memory remains. A vaccine gives active immunity, which takes time to develop but leaves memory cells."
+ },
+ {
+  "id": "bio-12-07-q007",
+  "section": "bio-12-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A kidney from an unrelated donor is rejected some weeks after the transplant. Which cells are mainly responsible, and what treatment reduces the risk?",
+  "options": [
+   "T-lymphocytes; drugs that suppress the immune system",
+   "B-lymphocytes; drugs that raise the number of antibodies",
+   "Platelets; drugs that slow clotting",
+   "Mast cells; anti-histamine drugs"
+  ],
+  "answer": 0,
+  "solution": "The body can tell self from non-self, and the cell-mediated response of T-lymphocytes attacks the graft. So tissues and blood groups are matched first, and the patient takes immuno-suppressants all his or her life."
+ },
+ {
+  "id": "bio-12-07-q008",
+  "section": "bio-12-07.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What causes the chill and high fever that return every three to four days in malaria?",
+  "options": [
+   "Release of haemozoin when infected red blood cells burst",
+   "Release of interferon by mosquito cells",
+   "Growth of sporozoites in the salivary glands of the patient",
+   "Blocking of lymph vessels by adult worms"
+  ],
+  "answer": 0,
+  "solution": "The parasites multiply inside red blood cells, which burst together and release the toxic haemozoin. Sporozoites are stored in the salivary glands of the mosquito, not of the patient. Worms that block lymph vessels cause elephantiasis."
+ },
+ {
+  "id": "bio-12-07-q009",
+  "section": "bio-12-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which property makes a malignant tumour far more dangerous than a benign one?",
+  "options": [
+   "Its cells break away and start new tumours in distant parts",
+   "Its cells show contact inhibition",
+   "It stays where it began and grows slowly",
+   "Its cells stop taking up nutrients"
+  ],
+  "answer": 0,
+  "solution": "Cells of a malignant tumour invade neighbouring tissue and travel through blood to distant sites: metastasis. A benign tumour stays where it began. Cancer cells have lost contact inhibition, and they compete with normal cells for nutrients."
+ }
+]

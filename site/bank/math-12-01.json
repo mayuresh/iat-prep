@@ -1,0 +1,182 @@
+[
+ {
+  "id": "math-12-01-q001",
+  "section": "math-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A relation $R$ on $\\mathbb{R}$ is defined by $a\\,R\\,b$ if $|a-b|\\le1$. Which statement is true?",
+  "options": [
+   "$R$ is reflexive and symmetric but not transitive",
+   "$R$ is an equivalence relation",
+   "$R$ is reflexive and transitive but not symmetric",
+   "$R$ is symmetric and transitive but not reflexive"
+  ],
+  "answer": 0,
+  "solution": "$|a-a|=0\\le1$, and $|a-b|=|b-a|$, so it is reflexive and symmetric. But $0\\,R\\,1$ and $1\\,R\\,2$ while $|0-2|=2>1$, so it is not transitive."
+ },
+ {
+  "id": "math-12-01-q002",
+  "section": "math-12-01.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "How many onto functions are there from $\\{1,2,3,4\\}$ to $\\{a,b,c\\}$?",
+  "options": [
+   "36",
+   "81",
+   "24",
+   "64"
+  ],
+  "answer": 0,
+  "solution": "Two elements must share an image. Choose that pair in $\\binom42=6$ ways, then assign the 3 groups to $a,b,c$ in $3!=6$ ways: 36."
+ },
+ {
+  "id": "math-12-01-q003",
+  "section": "math-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "If $f(x)=\\dfrac{3x+2}{5x-3}$, what is $f(f(7))$?",
+  "options": [
+   "$7$",
+   "$\\dfrac{23}{32}$",
+   "$\\dfrac17$",
+   "$-7$"
+  ],
+  "answer": 0,
+  "solution": "$f(f(x))=\\dfrac{3(3x+2)+2(5x-3)}{5(3x+2)-3(5x-3)}=\\dfrac{19x}{19}=x$, so $f(f(7))=7$."
+ },
+ {
+  "id": "math-12-01-q004",
+  "section": "math-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The function $f:[-2,\\infty)\\to[k,\\infty)$ given by $f(x)=x^2+4x+7$ is invertible. What is $k$?",
+  "options": [
+   "3",
+   "7",
+   "0",
+   "$-2$"
+  ],
+  "answer": 0,
+  "solution": "$f(x)=(x+2)^2+3$ increases from 3 on $[-2,\\infty)$, so its range is $[3,\\infty)$. It is onto only if $k=3$."
+ },
+ {
+  "id": "math-12-01-q005",
+  "section": "math-12-01.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "For a real number $a\\ne-1$, let $f_a(x)=a+x+ax$ for all real $x$. For which $b$ is $f_2\\circ f_b$ the identity function?",
+  "options": [
+   "$b=-\\dfrac23$",
+   "$b=-2$",
+   "$b=\\dfrac12$",
+   "$b=-\\dfrac13$"
+  ],
+  "answer": 0,
+  "solution": "Notice that $f_a(x)+1=(1+a)(1+x)$. So $f_2(f_b(x))+1=3(1+b)(1+x)$. For this to equal $x+1$ we need $3(1+b)=1$, so $b=-\\dfrac23$."
+ },
+ {
+  "id": "math-12-01-q006",
+  "section": "math-12-01.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$f:\\mathbb{R}\\to\\mathbb{R}$ and $g:\\mathbb{R}\\to\\mathbb{R}$ are functions with $g(f(x))=x^3-x$ for all real $x$. Which statement must be true?",
+  "options": [
+   "$g$ is onto",
+   "$f$ is onto",
+   "$f$ is one-one",
+   "$g$ is one-one"
+  ],
+  "answer": 0,
+  "solution": "$x^3-x$ takes every real value, so $g\\circ f$ is onto. Every value of $g\\circ f$ is a value of $g$, so $g$ must be onto. Nothing forces $f$ to be onto, as $g$ may reach all its values on just a part of $\\mathbb{R}$. Since $x^3-x$ is 0 at $x=0$ and $x=1$, $f$ and $g$ cannot both be one-one, and neither one has to be."
+ },
+ {
+  "id": "math-12-01-q007",
+  "section": "math-12-01.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "How many functions $f:\\{1,2,3,4\\}\\to\\{1,2,3,4\\}$ satisfy $f(f(x))=f(x)$ for every $x$?",
+  "options": [
+   "41",
+   "24",
+   "10",
+   "64"
+  ],
+  "answer": 0,
+  "solution": "The condition says that every number in the range is sent to itself. If the range has $k$ numbers, choose them in $\\binom4k$ ways. Each of the other $4-k$ numbers can go to any of those $k$. The total is $\\binom41 1^3+\\binom42 2^2+\\binom43 3^1+\\binom44=4+24+12+1=41$."
+ },
+ {
+  "id": "math-12-01-q008",
+  "section": "math-12-01.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "On the set of all $2\\times2$ real matrices, define $A\\,R\\,B$ if $A-B$ is a symmetric matrix. Which statement is TRUE?",
+  "options": [
+   "$R$ is an equivalence relation",
+   "$R$ is reflexive and symmetric but not transitive",
+   "$R$ is reflexive and transitive but not symmetric",
+   "$R$ is symmetric and transitive but not reflexive"
+  ],
+  "answer": 0,
+  "solution": "$A-A=O$ is symmetric, so $R$ is reflexive. If $A-B$ is symmetric, so is $B-A=-(A-B)$. If $A-B$ and $B-C$ are symmetric, their sum $A-C$ is symmetric too. So all three properties hold."
+ },
+ {
+  "id": "math-12-01-q009",
+  "section": "math-12-01.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A relation $R$ on $\\mathbb{R}$ is defined by $x\\,R\\,y$ if $x-y$ is irrational. Which statement is TRUE?",
+  "options": [
+   "$R$ is symmetric, but neither reflexive nor transitive",
+   "$R$ is symmetric and transitive but not reflexive",
+   "$R$ is an equivalence relation",
+   "$R$ is transitive, but neither reflexive nor symmetric"
+  ],
+  "answer": 0,
+  "solution": "$x-x=0$ is rational, so $R$ is not reflexive. If $x-y$ is irrational, so is $y-x$, so $R$ is symmetric. For transitivity take $x=0$, $y=\\sqrt2$, $z=0$ (or $z=1$): $x-y$ and $y-z$ are irrational but $x-z$ is rational, so it fails."
+ },
+ {
+  "id": "math-12-01-q010",
+  "section": "math-12-01.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A function $f:\\mathbb{Z}\\to\\mathbb{Z}$ satisfies $f(m+n)=f(m)+f(n)$ for all integers $m,n$, and $f(1)=3$. Which statement is TRUE?",
+  "options": [
+   "$f$ is one-one but not onto",
+   "$f$ is onto but not one-one",
+   "$f$ is one-one and onto",
+   "$f$ is neither one-one nor onto"
+  ],
+  "answer": 0,
+  "solution": "Adding 1 repeatedly gives $f(n)=3n$ for every integer $n$ (with $f(0)=0$ and $f(-n)=-f(n)$). Different integers have different images, so $f$ is one-one. Only multiples of 3 are images, so it is not onto. On the rational numbers the same rule would be onto as well."
+ },
+ {
+  "id": "math-12-01-q011",
+  "section": "math-12-01.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$f:\\mathbb{R}\\to\\mathbb{R}$ is defined by $f(x)=x^2+2$ for $x\\ge0$ and $f(x)=x+1$ for $x<0$. Which statement is TRUE?",
+  "options": [
+   "$f$ is one-one but not onto",
+   "$f$ is onto but not one-one",
+   "$f$ is one-one and onto",
+   "$f$ is neither one-one nor onto"
+  ],
+  "answer": 0,
+  "solution": "For $x\\ge0$ the values increase and fill $[2,\\infty)$. For $x<0$ the values increase and fill $(-\\infty,1)$. The two pieces are one-one and share no values, so $f$ is one-one. No $x$ gives a value in $[1,2)$, so $f$ is not onto."
+ },
+ {
+  "id": "math-12-01-q012",
+  "section": "math-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "On the set of all circular discs in a plane (each circle together with its inside), define $D_1\\,R\\,D_2$ if every point of $D_1$ is also a point of $D_2$. Which statement is TRUE?",
+  "options": [
+   "$R$ is reflexive and transitive but not symmetric",
+   "$R$ is reflexive and symmetric but not transitive",
+   "$R$ is symmetric and transitive but not reflexive",
+   "$R$ is an equivalence relation"
+  ],
+  "answer": 0,
+  "solution": "Every disc is contained in itself, so $R$ is reflexive. If $D_1$ is inside $D_2$ and $D_2$ is inside $D_3$, then $D_1$ is inside $D_3$, so it is transitive. A small disc can be inside a large one but not the other way round, so it is not symmetric."
+ }
+]

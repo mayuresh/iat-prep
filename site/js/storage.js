@@ -1,34 +1,69 @@
-// Browser storage for the test in progress and finished attempts.
-// Issue #5 adds saving attempts to Firestore.
-const SESSION = 'iat.session';
-const ATTEMPTS = 'iat.attempts';
+// Browser storage for the test in progress and finished attempts, kept apart for each signed-in
+// person. The lasting record is in Firestore (cloud.js); this copy covers lost connections.
+const SESSION = 'session';
+const ATTEMPTS = 'attempts';
+let account = null;
 
-function read(key, fallback) {
+const keyOf = (name) => {
+  if (!account) throw new Error('Nobody is signed in');
+  return `iat.${account}.${name}`;
+};
+
+function read(name, fallback) {
   try {
-    return JSON.parse(localStorage.getItem(key)) ?? fallback;
+    return JSON.parse(localStorage.getItem(keyOf(name))) ?? fallback;
   } catch {
     return fallback;
   }
 }
 
 /** Returns false if the browser refused to store it (private mode, storage full). */
-function write(key, value) {
+function write(name, value) {
   try {
-    localStorage.setItem(key, JSON.stringify(value));
+    localStorage.setItem(keyOf(name), JSON.stringify(value));
     return true;
   } catch {
     return false;
   }
 }
 
+/**
+ * Selects whose data to use. Results from before sign-in existed belong to
+ * the first person who signs in on this browser.
+ */
+export function useAccount(userId) {
+  account = userId;
+  if (!userId) return;
+  for (const name of [SESSION, ATTEMPTS]) {
+    const old = localStorage.getItem(`iat.${name}`);
+    if (old === null) continue;
+    if (localStorage.getItem(keyOf(name)) === null) localStorage.setItem(keyOf(name), old);
+    localStorage.removeItem(`iat.${name}`);
+  }
+}
+
 export const loadSession = () => read(SESSION, null);
 export const saveSession = (session) => write(SESSION, session);
-export const clearSession = () => localStorage.removeItem(SESSION);
+export const clearSession = () => localStorage.removeItem(keyOf(SESSION));
 export const loadAttempts = () => read(ATTEMPTS, []);
 
 export function saveAttempt(attempt) {
   const others = loadAttempts().filter((a) => a.id !== attempt.id);
   return write(ATTEMPTS, [...others, attempt]);
+}
+
+/**
+ * Brings this browser and the account level: afterwards both hold every attempt.
+ * cloud: { fetch(): attempts, upload(attempt) }. Throws if the account cannot be reached.
+ */
+export async function syncAttempts(cloud) {
+  const owner = account;
+  const remote = await cloud.fetch();
+  if (account !== owner) return; // someone else signed in meanwhile
+  const known = new Set(remote.map((a) => a.id));
+  const missing = loadAttempts().filter((a) => !known.has(a.id));
+  write(ATTEMPTS, [...remote, ...missing]);
+  for (const attempt of missing) await cloud.upload(attempt);
 }
 
 /** { questionId: times seen }, so new tests prefer unseen questions. */

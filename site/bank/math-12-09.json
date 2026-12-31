@@ -1,0 +1,169 @@
+[
+ {
+  "id": "math-12-09-q001",
+  "section": "math-12-09.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the sum of the order and the degree of $\\left(\\dfrac{d^2y}{dx^2}\\right)^3+\\left(\\dfrac{dy}{dx}\\right)^4+y=0$?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "The highest derivative is the second, so the order is 2. Its power is 3, so the degree is 3. The sum is 5."
+ },
+ {
+  "id": "math-12-09-q002",
+  "section": "math-12-09.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "If $\\dfrac{dy}{dx}=2xy$ and $y(0)=3$, what is $y(1)$?",
+  "options": [
+   "$3e$",
+   "$e^3$",
+   "$3+e$",
+   "$6$"
+  ],
+  "answer": 0,
+  "solution": "Separating variables, $\\log y=x^2+c$, so $y=3e^{x^2}$ and $y(1)=3e$."
+ },
+ {
+  "id": "math-12-09-q003",
+  "section": "math-12-09.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is an integrating factor of $x\\dfrac{dy}{dx}+2y=x^2$ for $x>0$?",
+  "options": [
+   "$x^2$",
+   "$x$",
+   "$e^{2x}$",
+   "$2\\log x$"
+  ],
+  "answer": 0,
+  "solution": "Divide by $x$: $\\dfrac{dy}{dx}+\\dfrac2xy=x$. The integrating factor is $e^{\\int 2/x\\,dx}=e^{2\\log x}=x^2$."
+ },
+ {
+  "id": "math-12-09-q004",
+  "section": "math-12-09.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which differential equation has the general solution $y=a\\cos x+b\\sin x$?",
+  "extraTopic": "Formation of a differential equation",
+  "options": [
+   "$\\dfrac{d^2y}{dx^2}+y=0$",
+   "$\\dfrac{d^2y}{dx^2}-y=0$",
+   "$\\dfrac{d^2y}{dx^2}+\\dfrac{dy}{dx}=0$",
+   "$\\dfrac{dy}{dx}+y=0$"
+  ],
+  "answer": 0,
+  "solution": "Differentiate twice: $y''=-a\\cos x-b\\sin x=-y$, so $y''+y=0$. Two constants need a second-order equation."
+ },
+ {
+  "id": "math-12-09-q005",
+  "section": "math-12-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "If $\\dfrac{dy}{dx}=\\dfrac{x+y}x$ and $y(1)=0$, what is $y(e)$?",
+  "options": [
+   "$e$",
+   "$1$",
+   "$e^2$",
+   "$0$"
+  ],
+  "answer": 0,
+  "solution": "Put $y=vx$: $v+x\\dfrac{dv}{dx}=1+v$, so $v=\\log x+c$. $y(1)=0$ gives $c=0$, so $y=x\\log x$ and $y(e)=e$."
+ },
+ {
+  "id": "math-12-09-q006",
+  "section": "math-12-09.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$y=xe^{-2x}$ is a solution of $\\dfrac{d^2y}{dx^2}+p\\dfrac{dy}{dx}+qy=0$, where $p$ and $q$ are constants. What is $p+q$?",
+  "options": [
+   "8",
+   "0",
+   "$-4$",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "$y'=(1-2x)e^{-2x}$ and $y''=(4x-4)e^{-2x}$. Substituting and dividing by $e^{-2x}$: $(4-2p+q)x+(p-4)=0$ for all $x$. The constant part gives $p=4$, then the $x$ part gives $q=2p-4=4$. So $p+q=8$."
+ },
+ {
+  "id": "math-12-09-q007",
+  "section": "math-12-09.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A continuous function $f$ satisfies $f(x)=x+\\displaystyle\\int_0^xf(t)\\,dt$ for all real $x$. What is $f(\\log_e5)$?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "$\\log_e5$"
+  ],
+  "answer": 0,
+  "solution": "Putting $x=0$ gives $f(0)=0$. Differentiating gives $f'(x)=1+f(x)$. Separating variables, $\\log(1+f)=x+c$, and $f(0)=0$ gives $c=0$. So $f(x)=e^x-1$ and $f(\\log_e5)=5-1=4$."
+ },
+ {
+  "id": "math-12-09-q008",
+  "section": "math-12-09.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Which differential equation do we get by eliminating the constants $a$ and $b$ from $y=e^x(a\\cos x+b\\sin x)$?",
+  "extraTopic": "Formation of a differential equation",
+  "options": [
+   "$y''-2y'+2y=0$",
+   "$y''+2y'+2y=0$",
+   "$y''-2y'+y=0$",
+   "$y''+y=0$"
+  ],
+  "answer": 0,
+  "solution": "$y'=y+e^x(-a\\sin x+b\\cos x)$. Differentiating again, $y''=y'+e^x(-a\\sin x+b\\cos x)-e^x(a\\cos x+b\\sin x)$. The middle term is $y'-y$ and the last is $y$. So $y''=y'+(y'-y)-y$, that is $y''-2y'+2y=0$."
+ },
+ {
+  "id": "math-12-09-q009",
+  "section": "math-12-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which function is a solution of $x^2\\dfrac{d^2y}{dx^2}+x\\dfrac{dy}{dx}-4y=0$ for $x>0$?",
+  "options": [
+   "$y=\\dfrac1{x^2}$",
+   "$y=x^2+1$",
+   "$y=x^4$",
+   "$y=e^{2x}$"
+  ],
+  "answer": 0,
+  "solution": "For $y=x^{-2}$, $y'=-2x^{-3}$ and $y''=6x^{-4}$. The left side is $6x^{-2}-2x^{-2}-4x^{-2}=0$. For $x^2+1$ it is $2x^2+2x^2-4x^2-4=-4$, and for $x^4$ it is $12x^4+4x^4-4x^4=12x^4$. For $e^{2x}$ it is $(4x^2+2x-4)e^{2x}$, which is not 0 for all $x$."
+ },
+ {
+  "id": "math-12-09-q010",
+  "section": "math-12-09.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$y$ satisfies $e^y\\dfrac{dy}{dx}+\\dfrac{e^y}x=3x$ for $x>0$, and $y=\\log_e2$ when $x=1$. What is $y$ when $x=2$?",
+  "options": [
+   "$\\log_e\\dfrac92$",
+   "$\\log_e9$",
+   "$\\log_e\\dfrac72$",
+   "$\\log_e4$"
+  ],
+  "answer": 0,
+  "solution": "Put $u=e^y$, so $\\dfrac{du}{dx}=e^y\\dfrac{dy}{dx}$ and the equation becomes $\\dfrac{du}{dx}+\\dfrac ux=3x$. The integrating factor is $x$: $\\dfrac{d}{dx}(xu)=3x^2$, so $xu=x^3+c$. At $x=1$, $u=2$, so $c=1$. At $x=2$, $2u=9$, so $u=\\dfrac92$ and $y=\\log_e\\dfrac92$."
+ },
+ {
+  "id": "math-12-09-q011",
+  "section": "math-12-09.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$y$ satisfies $\\cos x\\,\\dfrac{dy}{dx}+y\\sin x=1$ for $-\\dfrac\\pi2<x<\\dfrac\\pi2$, and $y=2$ when $x=0$. What is $y$ when $x=\\dfrac\\pi4$?",
+  "options": [
+   "$\\dfrac3{\\sqrt2}$",
+   "$3\\sqrt2$",
+   "$\\dfrac1{\\sqrt2}$",
+   "$1+2\\sqrt2$"
+  ],
+  "answer": 0,
+  "solution": "Divide by $\\cos x$: $\\dfrac{dy}{dx}+y\\tan x=\\sec x$. The integrating factor is $e^{\\int\\tan x\\,dx}=\\sec x$, so $\\dfrac{d}{dx}(y\\sec x)=\\sec^2x$ and $y\\sec x=\\tan x+c$. $y(0)=2$ gives $c=2$, so $y=\\sin x+2\\cos x$. At $\\dfrac\\pi4$ this is $\\dfrac3{\\sqrt2}$."
+ }
+]

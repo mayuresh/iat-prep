@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bio-12-02-q001",
+  "section": "bio-12-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each structure (P to S) with its role (i to iv).\nP. Leydig cells\nQ. Corpus luteum\nR. Acrosome\nS. Fimbriae\n(i) Contains enzymes that help the sperm to enter the ovum\n(ii) Collect the ovum after ovulation\n(iii) Secrete androgens\n(iv) Secretes progesterone",
+  "options": [
+   "P-(iii), Q-(iv), R-(i), S-(ii)",
+   "P-(iv), Q-(iii), R-(i), S-(ii)",
+   "P-(iii), Q-(iv), R-(ii), S-(i)",
+   "P-(iii), Q-(i), R-(iv), S-(ii)"
+  ],
+  "answer": 0,
+  "solution": "Leydig cells lie between the seminiferous tubules and make androgens. The corpus luteum, formed from the empty Graafian follicle, makes progesterone. The acrosome is the enzyme-filled cap of the sperm head. Fimbriae are the finger-like edges of the infundibulum."
+ },
+ {
+  "id": "bio-12-02-q002",
+  "section": "bio-12-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many chromosomes and chromatids does a human secondary oocyte have when it is released at ovulation?",
+  "options": [
+   "23 chromosomes and 46 chromatids",
+   "23 chromosomes and 23 chromatids",
+   "46 chromosomes and 92 chromatids",
+   "46 chromosomes and 46 chromatids"
+  ],
+  "answer": 0,
+  "solution": "The oocyte waits in prophase I from before birth until its follicle matures. It then completes meiosis I and is left with 23 chromosomes, each still of two chromatids. The chromatids separate only in meiosis II, which is completed when a sperm enters."
+ },
+ {
+  "id": "bio-12-02-q003",
+  "section": "bio-12-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many sperms can form from 50 primary spermatocytes, and how many ova from 50 primary oocytes?",
+  "options": [
+   "200 sperms and 50 ova",
+   "200 sperms and 200 ova",
+   "100 sperms and 50 ova",
+   "50 sperms and 50 ova"
+  ],
+  "answer": 0,
+  "solution": "Meiosis in the male gives four equal cells, all of which become sperms: $50\\times4=200$. In the female the divisions are unequal. Each primary oocyte gives one large ovum, and the rest are tiny polar bodies."
+ },
+ {
+  "id": "bio-12-02-q004",
+  "section": "bio-12-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In one menstrual cycle the ovum is not fertilised. Which change directly brings on the next menstrual flow?",
+  "options": [
+   "Fall in progesterone as the corpus luteum degenerates",
+   "Sudden rise in LH in the middle of the cycle",
+   "Rise in estrogen from the growing follicles",
+   "Rise in progesterone from the placenta"
+  ],
+  "answer": 0,
+  "solution": "Progesterone keeps the endometrium in place. Without pregnancy the corpus luteum breaks down, progesterone falls and the endometrium is shed. The LH surge causes ovulation. Estrogen from growing follicles rebuilds the endometrium."
+ },
+ {
+  "id": "bio-12-02-q005",
+  "section": "bio-12-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which mechanism makes sure that only one sperm fertilises an ovum?",
+  "options": [
+   "Contact of a sperm with the zona pellucida changes the membrane and blocks other sperms",
+   "The first sperm releases enzymes that kill all other sperms",
+   "The second polar body closes the entry point",
+   "The corona radiata falls off after ovulation"
+  ],
+  "answer": 0,
+  "solution": "When a sperm touches the zona pellucida layer, it causes changes in the membrane that block the entry of additional sperms. The enzymes of the acrosome only help the sperm to get in; they do not kill others."
+ },
+ {
+  "id": "bio-12-02-q006",
+  "section": "bio-12-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a blastocyst, which cells become attached to the endometrium and which become the embryo?",
+  "options": [
+   "Trophoblast attaches; inner cell mass becomes the embryo",
+   "Inner cell mass attaches; trophoblast becomes the embryo",
+   "Trophoblast does both",
+   "Corona radiata attaches; trophoblast becomes the embryo"
+  ],
+  "answer": 0,
+  "solution": "The outer layer, the trophoblast, gets attached to the endometrium and later helps to form the placenta. The inner cell mass gets differentiated as the embryo. The corona radiata surrounds the ovum and is lost early."
+ },
+ {
+  "id": "bio-12-02-q007",
+  "section": "bio-12-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which hormone, found in a woman's urine, shows that she is pregnant, and where does it come from?",
+  "options": [
+   "Human chorionic gonadotropin, from the placenta",
+   "Luteinising hormone, from the pituitary",
+   "Estrogen, from the ovary",
+   "Oxytocin, from the pituitary"
+  ],
+  "answer": 0,
+  "solution": "hCG, human placental lactogen and relaxin are produced in women only during pregnancy, so hCG in urine is a sign of pregnancy. The other three hormones are found in women who are not pregnant as well."
+ },
+ {
+  "id": "bio-12-02-q008",
+  "section": "bio-12-02.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "During childbirth, contractions of the uterus cause release of oxytocin, and oxytocin causes stronger contractions. What kind of control is this, and when does it end?",
+  "options": [
+   "Positive feedback; it ends when the baby is expelled",
+   "Positive feedback; it ends when oxytocin reaches a set level",
+   "Negative feedback; it ends when the contractions weaken",
+   "Negative feedback; it ends when progesterone rises"
+  ],
+  "answer": 0,
+  "solution": "Each effect strengthens its own cause, so it is positive feedback: contractions become stronger and stronger until the baby is born. In negative feedback the rise in oxytocin would weaken the contractions."
+ }
+]

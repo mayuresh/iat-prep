@@ -1,0 +1,109 @@
+[
+ {
+  "id": "math-11-07-q001",
+  "section": "math-11-07.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the coefficient of $x^3$ in the expansion of $(1+2x)^6$?",
+  "options": [
+   "160",
+   "20",
+   "120",
+   "240"
+  ],
+  "answer": 0,
+  "solution": "$\\binom63(2x)^3=20\\times8\\,x^3=160x^3$."
+ },
+ {
+  "id": "math-11-07-q002",
+  "section": "math-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the term independent of $x$ in the expansion of $\\left(x^2+\\dfrac1x\\right)^9$?",
+  "extraTopic": "General and middle term in binomial expansion",
+  "options": [
+   "84",
+   "126",
+   "36",
+   "9"
+  ],
+  "answer": 0,
+  "solution": "The general term is $\\binom9r x^{18-2r}x^{-r}=\\binom9r x^{18-3r}$. It is free of $x$ when $r=6$: $\\binom96=84$."
+ },
+ {
+  "id": "math-11-07-q003",
+  "section": "math-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the remainder when $7^{100}$ is divided by 25?",
+  "options": [
+   "1",
+   "7",
+   "24",
+   "18"
+  ],
+  "answer": 0,
+  "solution": "$7^{100}=49^{50}=(50-1)^{50}$. Every term of the expansion except the last, $(-1)^{50}=1$, is a multiple of 50. The remainder is 1."
+ },
+ {
+  "id": "math-11-07-q004",
+  "section": "math-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the middle term in the expansion of $\\left(x+\\dfrac1{2x}\\right)^8$?",
+  "extraTopic": "General and middle term in binomial expansion",
+  "options": [
+   "$\\dfrac{35}8$",
+   "$70$",
+   "$\\dfrac{35}{16}$",
+   "$\\dfrac74$"
+  ],
+  "answer": 0,
+  "solution": "There are 9 terms, so the middle one is the 5th: $\\binom84x^4\\left(\\dfrac1{2x}\\right)^4=\\dfrac{70}{16}=\\dfrac{35}8$."
+ },
+ {
+  "id": "math-11-07-q005",
+  "section": "math-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the value of $\\binom{11}0+\\binom{11}1+\\binom{11}2+\\binom{11}3+\\binom{11}4+\\binom{11}5$?",
+  "options": [
+   "1024",
+   "2048",
+   "1023",
+   "512"
+  ],
+  "answer": 0,
+  "solution": "All twelve coefficients $\\binom{11}0,\\ldots,\\binom{11}{11}$ add to $2^{11}$. Since $\\binom{11}r=\\binom{11}{11-r}$, the first six have the same sum as the last six. So the sum is $\\dfrac{2^{11}}2=1024$."
+ },
+ {
+  "id": "math-11-07-q006",
+  "section": "math-11-07.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "If $\\displaystyle\\sum_{r=1}^{n}\\binom nr2^r=2186$, what is $n$?",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "11"
+  ],
+  "answer": 0,
+  "solution": "With the $r=0$ term included, the sum is the expansion of $(1+2)^n=3^n$. Here the sum starts at $r=1$, so the term $\\binom n0=1$ is missing: $3^n-1=2186$. Then $3^n=2187$ and $n=7$."
+ },
+ {
+  "id": "math-11-07-q007",
+  "section": "math-11-07.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is the remainder when $11^{2023}+99^{2023}$ is divided by 100?",
+  "options": [
+   "30",
+   "32",
+   "10",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "Expand $(1+10)^{2023}$: every term from $10^2$ on is a multiple of 100, so it leaves the same remainder as $1+2023\\times10=20231$, which is 31. Also $99^{2023}=(100-1)^{2023}$ leaves the same remainder as $(-1)^{2023}=-1$. The total is $31-1=30$."
+ }
+]

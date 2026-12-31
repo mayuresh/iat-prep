@@ -1,0 +1,107 @@
+[
+ {
+  "id": "math-11-13-q001",
+  "section": "math-11-13.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the variance of 2, 4, 6, 8, 10?",
+  "options": [
+   "$8$",
+   "$10$",
+   "$2\\sqrt2$",
+   "$6$"
+  ],
+  "answer": 0,
+  "solution": "The mean is 6. The squared deviations are 16, 4, 0, 4, 16, and $\\dfrac{40}5=8$."
+ },
+ {
+  "id": "math-11-13-q002",
+  "section": "math-11-13.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The variance of $x_1,x_2,\\ldots,x_n$ is 5. What is the variance of $3x_1-2,\\,3x_2-2,\\ldots,3x_n-2$?",
+  "options": [
+   "45",
+   "15",
+   "43",
+   "13"
+  ],
+  "answer": 0,
+  "solution": "Subtracting a constant does not change the variance. Multiplying by 3 multiplies it by $3^2$: $9\\times5=45$."
+ },
+ {
+  "id": "math-11-13-q003",
+  "section": "math-11-13.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the mean deviation about the median of 4, 7, 1, 9, 14?",
+  "options": [
+   "3.6",
+   "7",
+   "4.5",
+   "3.2"
+  ],
+  "answer": 0,
+  "solution": "In order: 1, 4, 7, 9, 14, so the median is 7. The deviations are 6, 3, 0, 2, 7, and $\\dfrac{18}5=3.6$."
+ },
+ {
+  "id": "math-11-13-q004",
+  "section": "math-11-13.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The variance of the first $n$ natural numbers is 10. What is $n$?",
+  "options": [
+   "11",
+   "10",
+   "12",
+   "21"
+  ],
+  "answer": 0,
+  "solution": "The variance is $\\dfrac{n^2-1}{12}$. So $n^2=121$ and $n=11$."
+ },
+ {
+  "id": "math-11-13-q005",
+  "section": "math-11-13.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The observations $x_1,x_2,\\ldots,x_n$ have mean $m$ and standard deviation $s>0$. Each $x_i$ is replaced by $70-2x_i$. What are the mean and standard deviation of the new data?",
+  "options": [
+   "Mean $70-2m$, standard deviation $2s$",
+   "Mean $70-2m$, standard deviation $-2s$",
+   "Mean $70-2m$, standard deviation $70-2s$",
+   "Mean $70-2m$, standard deviation $4s$"
+  ],
+  "answer": 0,
+  "solution": "The mean changes in the same way as the observations. For the spread, adding 70 has no effect, and multiplying by $-2$ makes every distance from the mean 2 times as large. A standard deviation is never negative, so it is $2s$. (The variance becomes $4s^2$.)"
+ },
+ {
+  "id": "math-11-13-q006",
+  "section": "math-11-13.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Eight observations have mean 5 and variance 9. Two more observations, 2 and 8, are added. What is the variance of all ten observations?",
+  "options": [
+   "9",
+   "7.2",
+   "10",
+   "11.25"
+  ],
+  "answer": 0,
+  "solution": "The new values average 5, so the mean stays 5. The sum of squared deviations was $8\\times9=72$. The new values add $(2-5)^2+(8-5)^2=18$, giving 90. The variance is $\\dfrac{90}{10}=9$."
+ },
+ {
+  "id": "math-11-13-q007",
+  "section": "math-11-13.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Every employee of a company gets a 10% rise in salary. The salaries are not all equal. Which statement about the salaries is TRUE?",
+  "options": [
+   "The variance increases by 21%",
+   "The variance increases by 10%",
+   "The standard deviation does not change",
+   "The mean deviation about the median increases by 21%"
+  ],
+  "answer": 0,
+  "solution": "Every salary is multiplied by 1.1. Measures in the same unit as the data (mean, mean deviation, standard deviation) are also multiplied by 1.1, a rise of 10%. The variance is in squared units, so it is multiplied by $1.1^2=1.21$, a rise of 21%. This differs from adding the same amount to everyone, which would not change the spread at all."
+ }
+]

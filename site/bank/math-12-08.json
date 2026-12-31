@@ -1,0 +1,125 @@
+[
+ {
+  "id": "math-12-08-q001",
+  "section": "math-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the area bounded by the parabola $y^2=4x$ and the line $x=3$?",
+  "options": [
+   "$8\\sqrt3$",
+   "$4\\sqrt3$",
+   "$16\\sqrt3$",
+   "$6\\sqrt3$"
+  ],
+  "answer": 0,
+  "solution": "By symmetry, the area is $2\\displaystyle\\int_0^32\\sqrt x\\,dx=4\\cdot\\dfrac23\\cdot3\\sqrt3=8\\sqrt3$."
+ },
+ {
+  "id": "math-12-08-q002",
+  "section": "math-12-08.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the area enclosed by the ellipse $\\dfrac{x^2}{16}+\\dfrac{y^2}9=1$?",
+  "options": [
+   "$12\\pi$",
+   "$7\\pi$",
+   "$144\\pi$",
+   "$24\\pi$"
+  ],
+  "answer": 0,
+  "solution": "The area is $\\pi ab=\\pi\\times4\\times3=12\\pi$."
+ },
+ {
+  "id": "math-12-08-q003",
+  "section": "math-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the area of the region between the curves $y=x^2$ and $y=x$?",
+  "extraTopic": "Area of the region between two curves",
+  "options": [
+   "$\\dfrac16$",
+   "$\\dfrac13$",
+   "$\\dfrac12$",
+   "$\\dfrac14$"
+  ],
+  "answer": 0,
+  "solution": "They meet at $x=0$ and $x=1$, with $x\\ge x^2$ in between: $\\displaystyle\\int_0^1(x-x^2)\\,dx=\\dfrac12-\\dfrac13=\\dfrac16$."
+ },
+ {
+  "id": "math-12-08-q004",
+  "section": "math-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the total area between the curve $y=\\cos x$ and the x-axis from $x=0$ to $x=2\\pi$?",
+  "options": [
+   "4",
+   "0",
+   "2",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Area counts parts below the axis as positive: $\\displaystyle\\int_0^{2\\pi}|\\cos x|\\,dx=1+2+1=4$. The plain integral is 0 because the parts cancel."
+ },
+ {
+  "id": "math-12-08-q005",
+  "section": "math-12-08.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $f(x)=[x]\\,(x-[x])$, where $[x]$ is the greatest integer less than or equal to $x$. What is the area between the graph of $f$ and the x-axis from $x=0$ to $x=6$?",
+  "options": [
+   "$\\dfrac{15}2$",
+   "$\\dfrac{21}2$",
+   "$15$",
+   "$3$"
+  ],
+  "answer": 0,
+  "solution": "On $[n,n+1)$ the graph is the line $y=n(x-n)$, which rises from 0 to $n$. With the x-axis it makes a right triangle of base 1 and height $n$, so its area is $\\dfrac n2$. Adding for $n=0,1,\\ldots,5$ gives $\\dfrac{0+1+2+3+4+5}2=\\dfrac{15}2$."
+ },
+ {
+  "id": "math-12-08-q006",
+  "section": "math-12-08.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is the area enclosed by the curve $y=x+|\\cos x|$ and the lines $y=x-2$, $x=0$ and $x=2\\pi$?",
+  "extraTopic": "Area of the region between two curves",
+  "options": [
+   "$4+4\\pi$",
+   "$4\\pi$",
+   "$4\\pi-4$",
+   "$2+4\\pi$"
+  ],
+  "answer": 0,
+  "solution": "The curve is always above the line, and the height between them is $(x+|\\cos x|)-(x-2)=|\\cos x|+2$. The slanting part $x$ cancels. The area is $\\displaystyle\\int_0^{2\\pi}|\\cos x|\\,dx+\\int_0^{2\\pi}2\\,dx=4+4\\pi$."
+ },
+ {
+  "id": "math-12-08-q007",
+  "section": "math-12-08.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "For a natural number $n\\ge2$, the curves $y=x^n$ and $y=x^{1/n}$ with $0\\le x\\le1$ enclose a region of area $\\dfrac34$. What is $n$?",
+  "extraTopic": "Area of the region between two curves",
+  "options": [
+   "7",
+   "4",
+   "3",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "For $0<x<1$ the root is larger: $x^{1/n}>x^n$. The area is $\\displaystyle\\int_0^1\\left(x^{1/n}-x^n\\right)dx=\\dfrac n{n+1}-\\dfrac1{n+1}=\\dfrac{n-1}{n+1}$. Setting this to $\\dfrac34$ gives $4n-4=3n+3$, so $n=7$."
+ },
+ {
+  "id": "math-12-08-q008",
+  "section": "math-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the area of the region bounded by the curve $y=\\dfrac{\\log_ex}x$, the x-axis and the line $x=e^2$?",
+  "options": [
+   "$2$",
+   "$1$",
+   "$4$",
+   "$2-\\dfrac1{e^2}$"
+  ],
+  "answer": 0,
+  "solution": "The curve meets the x-axis at $x=1$ and is above it after that. With $u=\\log_ex$ and $du=\\dfrac{dx}x$, the area is $\\displaystyle\\int_1^{e^2}\\frac{\\log_ex}x\\,dx=\\int_0^2u\\,du=2$."
+ }
+]

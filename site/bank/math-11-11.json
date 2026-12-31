@@ -1,0 +1,122 @@
+[
+ {
+  "id": "math-11-11-q001",
+  "section": "math-11-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which point on the y-axis is equidistant from $(3,1,2)$ and $(5,5,2)$?",
+  "options": [
+   "$(0,\\,5,\\,0)$",
+   "$(0,\\,4,\\,0)$",
+   "$(0,\\,3,\\,0)$",
+   "$(0,\\,-5,\\,0)$"
+  ],
+  "answer": 0,
+  "solution": "For $(0,y,0)$: $9+(y-1)^2+4=25+(y-5)^2+4$. This gives $8y=40$, so $y=5$."
+ },
+ {
+  "id": "math-11-11-q002",
+  "section": "math-11-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the distance of the point $(3,-4,12)$ from the x-axis?",
+  "options": [
+   "$4\\sqrt{10}$",
+   "$13$",
+   "$5$",
+   "$3\\sqrt{17}$"
+  ],
+  "answer": 0,
+  "solution": "The nearest point on the x-axis is $(3,0,0)$, so the distance is $\\sqrt{(-4)^2+12^2}=\\sqrt{160}=4\\sqrt{10}$."
+ },
+ {
+  "id": "math-11-11-q003",
+  "section": "math-11-11.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which octant does the point $(-2,3,-5)$ lie?",
+  "options": [
+   "VI",
+   "II",
+   "VII",
+   "V"
+  ],
+  "answer": 0,
+  "solution": "$x<0$ and $y>0$ is the second quadrant of the XY-plane, which is octant II above the plane and octant VI below it. Here $z<0$, so it is octant VI."
+ },
+ {
+  "id": "math-11-11-q004",
+  "section": "math-11-11.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The points $(2,-1,3)$, $(3,0,3)$ and $(3,-1,4)$ are the vertices of which kind of triangle?",
+  "options": [
+   "Equilateral",
+   "Right-angled",
+   "Isosceles but not equilateral",
+   "Scalene"
+  ],
+  "answer": 0,
+  "solution": "Each side has length $\\sqrt2$, so the triangle is equilateral."
+ },
+ {
+  "id": "math-11-11-q005",
+  "section": "math-11-11.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many points in space are at a distance of 2 units from each of the three coordinate planes?",
+  "options": [
+   "8",
+   "1",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "The distances from the coordinate planes are $|x|$, $|y|$ and $|z|$. Each must be 2, so each coordinate is 2 or $-2$: $2\\times2\\times2=8$ points, one in every octant."
+ },
+ {
+  "id": "math-11-11-q006",
+  "section": "math-11-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which points on the z-axis are at a distance $\\sqrt{21}$ from $(1,2,3)$?",
+  "options": [
+   "$(0,0,7)$ and $(0,0,-1)$",
+   "$(0,0,4)$ and $(0,0,-4)$",
+   "$(0,0,1)$ and $(0,0,-7)$",
+   "$(0,0,5)$ and $(0,0,1)$"
+  ],
+  "answer": 0,
+  "solution": "For $(0,0,z)$: $1+4+(z-3)^2=21$, so $(z-3)^2=16$ and $z-3=\\pm4$. This gives $z=7$ or $z=-1$."
+ },
+ {
+  "id": "math-11-11-q007",
+  "section": "math-11-11.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Which equation is satisfied by every point $(x,y,z)$ that is equidistant from $(2,0,1)$ and $(0,4,3)$?",
+  "options": [
+   "$x-2y-z+5=0$",
+   "$x-2y-z=0$",
+   "$x+2y+z-5=0$",
+   "$x-2y-z-5=0$"
+  ],
+  "answer": 0,
+  "solution": "$(x-2)^2+y^2+(z-1)^2=x^2+(y-4)^2+(z-3)^2$. The squares cancel, leaving $-4x-2z+5=-8y-6z+25$, so $-4x+8y+4z-20=0$. Dividing by $-4$ gives $x-2y-z+5=0$."
+ },
+ {
+  "id": "math-11-11-q008",
+  "section": "math-11-11.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The point $(2,-3,6)$ is reflected in the XY-plane to give $A$, and reflected in the z-axis to give $B$. What is the distance $AB$?",
+  "options": [
+   "14",
+   "7",
+   "12",
+   "$2\\sqrt{13}$"
+  ],
+  "answer": 0,
+  "solution": "Reflecting in the XY-plane changes only the sign of $z$: $A=(2,-3,-6)$. Reflecting in the z-axis keeps $z$ and changes the signs of $x$ and $y$: $B=(-2,3,6)$. So $B=-A$, and $AB=2\\sqrt{4+9+36}=14$."
+ }
+]

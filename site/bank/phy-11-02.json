@@ -1,0 +1,111 @@
+[
+ {
+  "id": "phy-11-02-q001",
+  "section": "phy-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A metro train covers the $1200\\ \\text{m}$ between two stations in $80\\ \\text{s}$. It speeds up uniformly from rest for the first $15\\ \\text{s}$, runs at constant speed, and then slows down uniformly to rest in the last $25\\ \\text{s}$. What is its constant speed?",
+  "options": [
+   "$20\\ \\text{m s}^{-1}$",
+   "$15\\ \\text{m s}^{-1}$",
+   "$30\\ \\text{m s}^{-1}$",
+   "$24\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The distance is the area under the speed-time graph, a trapezium with parallel sides $80\\ \\text{s}$ and $80-15-25=40\\ \\text{s}$. $\\dfrac{80+40}{2}v=1200$, so $v=20\\ \\text{m s}^{-1}$."
+ },
+ {
+  "id": "phy-11-02-q002",
+  "section": "phy-11-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The engine of a boat is switched off. Water resistance then gives it an acceleration $a=-kv$, where $v$ is its speed and $k$ is a constant. The speed falls to half in time $\\tau$. What is the ratio of the distance covered in the first interval $\\tau$ to the distance covered in the next interval $\\tau$?",
+  "options": [
+   "$2$",
+   "$1$",
+   "$4$",
+   "$1.5$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{dv}{dt}=-k\\dfrac{dx}{dt}$, so the distance covered is (loss of speed)$/k$. The speed goes $v_0\\to\\dfrac{v_0}2\\to\\dfrac{v_0}4$. The losses are $\\dfrac{v_0}2$ and $\\dfrac{v_0}4$, a ratio of 2."
+ },
+ {
+  "id": "phy-11-02-q003",
+  "section": "phy-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A stone is thrown vertically upwards at $10\\ \\text{m s}^{-1}$ from the top of a tower $15\\ \\text{m}$ high and falls to the ground at the foot of the tower. For the whole flight, what is the ratio of the average speed to the magnitude of the average velocity? (Take $g=10\\ \\text{m s}^{-2}$ and ignore air resistance.)",
+  "options": [
+   "$\\dfrac53$",
+   "$\\dfrac43$",
+   "$1$",
+   "$\\dfrac73$"
+  ],
+  "answer": 0,
+  "solution": "It rises $\\dfrac{10^2}{2\\times10}=5\\ \\text{m}$, then falls $20\\ \\text{m}$. The path length is $25\\ \\text{m}$ and the displacement is $15\\ \\text{m}$. The time is the same for both, so the ratio is $\\dfrac{25}{15}=\\dfrac53$."
+ },
+ {
+  "id": "phy-11-02-q004",
+  "section": "phy-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The graph shows the velocity of a toy car moving along a straight line. What total distance does it cover between $t=0$ and $t=8\\ \\text{s}$?",
+  "figure": {
+   "src": "img/phy-vt-toy-car.svg",
+   "alt": "Velocity-time graph: velocity rises from 0 to 4 m/s in 2 s, stays at 4 m/s until 4 s, then falls in a straight line through 0 at 6 s to -4 m/s at 8 s"
+  },
+  "options": [
+   "$20\\ \\text{m}$",
+   "$12\\ \\text{m}$",
+   "$16\\ \\text{m}$",
+   "$24\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "Distance is the total area between the graph and the time axis, with every part taken as positive. From 0 to $6\\ \\text{s}$ the area is $\\dfrac{(6+2)}{2}\\times4=16\\ \\text{m}$. From 6 to $8\\ \\text{s}$ the car moves backwards by $\\dfrac12\\times2\\times4=4\\ \\text{m}$. The total is $20\\ \\text{m}$. (The displacement is $16-4=12\\ \\text{m}$.)"
+ },
+ {
+  "id": "phy-11-02-q005",
+  "section": "phy-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A car moving at a constant $15\\ \\text{m s}^{-1}$ passes a motorcycle that is just starting from rest in the same direction with constant acceleration $3\\ \\text{m s}^{-2}$. What is the greatest distance between them before the motorcycle catches the car?",
+  "options": [
+   "$37.5\\ \\text{m}$",
+   "$75\\ \\text{m}$",
+   "$18.75\\ \\text{m}$",
+   "$150\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The gap grows as long as the car is faster, so it is greatest when the speeds are equal: $3t=15$, $t=5\\ \\text{s}$. The gap is $15\\times5-\\dfrac12\\times3\\times5^2=37.5\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-02-q006",
+  "section": "phy-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The position of a particle on the x-axis is $x=t^3-6t^2+9t$, with $x$ in metres and $t$ in seconds. What distance does it travel in the first $3\\ \\text{s}$?",
+  "options": [
+   "$8\\ \\text{m}$",
+   "$0\\ \\text{m}$",
+   "$4\\ \\text{m}$",
+   "$6\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "$v=3t^2-12t+9=3(t-1)(t-3)$, so it turns round at $t=1\\ \\text{s}$. $x(0)=0$, $x(1)=4\\ \\text{m}$ and $x(3)=0$. It goes $4\\ \\text{m}$ out and $4\\ \\text{m}$ back: $8\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-02-q007",
+  "section": "phy-11-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A particle moves along the x-axis with speed $v=4\\sqrt{x}$, where $x$ is in metres and $v$ is in $\\text{m s}^{-1}$. What is its acceleration?",
+  "options": [
+   "$8\\ \\text{m s}^{-2}$",
+   "$4\\ \\text{m s}^{-2}$",
+   "$2\\ \\text{m s}^{-2}$",
+   "$16\\ \\text{m s}^{-2}$"
+  ],
+  "answer": 0,
+  "solution": "$v^2=16x$. Compare with $v^2=u^2+2ax$: $u=0$ and $2a=16$, so $a=8\\ \\text{m s}^{-2}$, the same at every point."
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "id": "phy-12-02-q001",
+  "section": "phy-12-02.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A parallel plate capacitor has metal plates with coefficient of linear expansion $\\alpha_1$. The plates are held apart by thin insulating spacers with coefficient of linear expansion $\\alpha_2$. The temperature rises by a small amount $\\Delta T$. What is the fractional change in capacitance?",
+  "options": [
+   "$(2\\alpha_1-\\alpha_2)\\Delta T$",
+   "$(\\alpha_1-\\alpha_2)\\Delta T$",
+   "$(2\\alpha_1+\\alpha_2)\\Delta T$",
+   "$(2\\alpha_1-3\\alpha_2)\\Delta T$"
+  ],
+  "answer": 0,
+  "solution": "$C=\\dfrac{\\epsilon_0A}d$. The plate area grows by the fraction $2\\alpha_1\\Delta T$ and the gap by $\\alpha_2\\Delta T$. A larger area raises $C$ and a larger gap lowers it, so $\\dfrac{\\Delta C}C=(2\\alpha_1-\\alpha_2)\\Delta T$."
+ },
+ {
+  "id": "phy-12-02-q002",
+  "section": "phy-12-02.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Charges $+q$, $-q$, $+q$ and $-q$ are fixed in this order at the corners of a square of side $a$. A charge $+3q$ is fixed at the centre of the square. What is the electrostatic potential energy of the system, in units of $\\dfrac{q^2}{4\\pi\\epsilon_0a}$?",
+  "options": [
+   "$\\sqrt2-4$",
+   "$4-\\sqrt2$",
+   "$-4$",
+   "$7\\sqrt2-4$"
+  ],
+  "answer": 0,
+  "solution": "The four corner charges add to zero and are equally far from the centre, so the potential there is zero and the $+3q$ charge adds nothing. The four sides each give $-1$. The two diagonals each give $+\\dfrac1{\\sqrt2}$. The total is $-4+\\sqrt2$."
+ },
+ {
+  "id": "phy-12-02-q003",
+  "section": "phy-12-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two thin concentric spherical shells have radii $R$ and $3R$. The inner shell has charge $+Q$ and the outer shell has charge $-2Q$. At what distance from the common centre is the electric potential zero? (Take the potential at infinity as zero.)",
+  "options": [
+   "$1.5R$",
+   "$R$",
+   "$2R$",
+   "$2.5R$"
+  ],
+  "answer": 0,
+  "solution": "Between the shells, $V=\\dfrac1{4\\pi\\epsilon_0}\\left(\\dfrac Qr-\\dfrac{2Q}{3R}\\right)$. The outer shell gives a constant potential everywhere inside it. $V=0$ at $r=\\dfrac{3R}2$. Inside the inner shell $V$ is constant and positive, and outside both shells it is negative."
+ },
+ {
+  "id": "phy-12-02-q004",
+  "section": "phy-12-02.15",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $3\\ \\mu\\text{F}$ capacitor is charged to $12\\ \\text{V}$ and disconnected from the battery. It is then connected across an uncharged $6\\ \\mu\\text{F}$ capacitor. How much electrostatic energy is lost?",
+  "options": [
+   "$144\\ \\mu\\text{J}$",
+   "$72\\ \\mu\\text{J}$",
+   "$216\\ \\mu\\text{J}$",
+   "$108\\ \\mu\\text{J}$"
+  ],
+  "answer": 0,
+  "solution": "The charge $3\\times12=36\\ \\mu\\text{C}$ is shared by $9\\ \\mu\\text{F}$ in all, so the common voltage is $4\\ \\text{V}$. The energy goes from $\\dfrac12(3)(12)^2=216\\ \\mu\\text{J}$ to $\\dfrac12(9)(4)^2=72\\ \\mu\\text{J}$. The loss of $144\\ \\mu\\text{J}$ becomes heat in the wires."
+ },
+ {
+  "id": "phy-12-02-q005",
+  "section": "phy-12-02.14",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "All four capacitors in the circuit are fully charged by the $18\\ \\text{V}$ battery while the switch S is open. S is then closed. How much charge flows through S?",
+  "figure": {
+   "src": "img/phy-cap-bridge.svg",
+   "alt": "An 18 V battery feeds two branches in parallel. The upper branch has 3 microfarad then 6 microfarad with junction P between them. The lower branch has 6 microfarad then 3 microfarad with junction Q between them. An open switch S joins P and Q"
+  },
+  "options": [
+   "$27\\ \\mu\\text{C}$",
+   "$0\\ \\mu\\text{C}$",
+   "$54\\ \\mu\\text{C}$",
+   "$36\\ \\mu\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "With S open, the plates joined at P have no net charge, and neither do those joined at Q. With S closed, P and Q are at the same potential. Each side is then $3+6=9\\ \\mu\\text{F}$, so each side has $9\\ \\text{V}$ across it. At P the plates carry $-3\\times9$ and $+6\\times9$, a net $+27\\ \\mu\\text{C}$. This charge must have come through S."
+ },
+ {
+  "id": "phy-12-02-q006",
+  "section": "phy-12-02.13",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The space between the plates of a parallel plate capacitor of capacitance $C$ is empty. A slab of dielectric constant $3$, with the same area as the plates and half the thickness of the gap, is put in parallel to the plates. What is the new capacitance?",
+  "options": [
+   "$\\dfrac{3C}2$",
+   "$2C$",
+   "$3C$",
+   "$\\dfrac{3C}4$"
+  ],
+  "answer": 0,
+  "solution": "The two layers act as capacitors in series. The empty half has capacitance $2C$ and the filled half has $2\\times3C=6C$. $\\dfrac{2C\\times6C}{8C}=\\dfrac{3C}2$."
+ },
+ {
+  "id": "phy-12-02-q007",
+  "section": "phy-12-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The electric potential in a region is $V=2x^2-3y$, with $V$ in volts and distances in metres. What is the magnitude of the electric field at the point $(1,\\,2)$?",
+  "options": [
+   "$5\\ \\text{V m}^{-1}$",
+   "$4\\ \\text{V m}^{-1}$",
+   "$7\\ \\text{V m}^{-1}$",
+   "$1\\ \\text{V m}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$E_x=-\\dfrac{\\partial V}{\\partial x}=-4x=-4$ and $E_y=-\\dfrac{\\partial V}{\\partial y}=3$. The magnitude is $\\sqrt{16+9}=5\\ \\text{V m}^{-1}$."
+ },
+ {
+  "id": "phy-12-02-q008",
+  "section": "phy-12-02.15",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A parallel plate capacitor is charged and then disconnected from the battery. The distance between its plates is then doubled. What happens to the energy stored?",
+  "options": [
+   "It doubles",
+   "It halves",
+   "It stays the same",
+   "It becomes 4 times as large"
+  ],
+  "answer": 0,
+  "solution": "The charge $Q$ cannot change. $C$ halves, so $U=\\dfrac{Q^2}{2C}$ doubles. The extra energy comes from the work done in pulling the attracting plates apart."
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-12-10-q001",
+  "section": "bio-12-10.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Crystals of a Bt protein taken from Bacillus thuringiensis are fed to bollworm caterpillars, which die, and to mice, which are not harmed. Which difference explains why the crystals become toxic in the caterpillar?",
+  "options": [
+   "The gut of the caterpillar is alkaline and dissolves the crystals",
+   "The gut of the caterpillar is strongly acidic and dissolves the crystals",
+   "Caterpillars have no enzymes that digest protein",
+   "The caterpillar's blood has antibodies against the protein"
+  ],
+  "answer": 0,
+  "solution": "The crystals hold an inactive protoxin. The alkaline pH of the insect gut dissolves them and the toxin becomes active; it then makes pores in the cells of the midgut. The mouse's stomach is acidic. The bacterium itself survives because its toxin is inactive."
+ },
+ {
+  "id": "bio-12-10-q002",
+  "section": "bio-12-10.1",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Part of the mRNA of a nematode gene reads $5'$-AUGCUUGGACCA-$3'$. A tobacco plant is to be protected from the nematode by RNA interference. Which pair of RNA strands, made in the plant, can form the double-stranded RNA needed?",
+  "options": [
+   "$5'$-AUGCUUGGACCA-$3'$ and $5'$-UGGUCCAAGCAU-$3'$",
+   "$5'$-AUGCUUGGACCA-$3'$ and $5'$-AUGCUUGGACCA-$3'$",
+   "$5'$-AUGCUUGGACCA-$3'$ and $5'$-UACGAACCUGGU-$3'$",
+   "$5'$-UGGUCCAAGCAU-$3'$ and $5'$-UGGUCCAAGCAU-$3'$"
+  ],
+  "answer": 0,
+  "solution": "RNAi needs a double-stranded RNA matching the target: a sense strand and an antisense strand that pair in opposite directions. The partner of the mRNA, read from its $5'$ end, is UGGUCCAAGCAU. The third pair has the right partner bases but in the wrong direction. Two equal strands do not pair along their length."
+ },
+ {
+  "id": "bio-12-10-q003",
+  "section": "bio-12-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why was human insulin made in E. coli by producing the A and B chains separately instead of putting the whole proinsulin gene into the cell?",
+  "options": [
+   "Bacteria do not remove the C-peptide from proinsulin",
+   "Bacteria cannot make proteins from human genes at all",
+   "The A and B chains are made in different human organs",
+   "Mature insulin has three chains, and bacteria can make only two"
+  ],
+  "answer": 0,
+  "solution": "In mammals proinsulin matures when its C-peptide is cut out, and the main problem was to get insulin assembled into this mature form. So the A and B chains were made separately, taken out and joined by disulphide bonds. Bacteria can make human proteins, because the genetic code is shared."
+ },
+ {
+  "id": "bio-12-10-q004",
+  "section": "bio-12-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the first gene therapy for ADA deficiency, the patient's own lymphocytes were given a working ADA gene and put back. Why did the infusions have to be repeated?",
+  "options": [
+   "These lymphocytes do not live for ever",
+   "The gene changes back into the faulty form",
+   "Antibodies destroy the ADA gene inside the cells",
+   "The working gene is used up as ADA is made"
+  ],
+  "answer": 0,
+  "solution": "Lymphocytes in the blood have a limited life, and new ones come from marrow cells that still have the faulty gene. If the gene were put into marrow cells at an early embryonic stage, the cure could be permanent. A gene is copied when it is used; it is not used up."
+ },
+ {
+  "id": "bio-12-10-q005",
+  "section": "bio-12-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two days after being infected by a virus, a person has no symptoms and no antibodies yet. Which method can best detect the infection now?",
+  "options": [
+   "PCR for the nucleic acid of the virus",
+   "ELISA for antibodies against the virus",
+   "Widal test",
+   "Examination of a blood film under a light microscope"
+  ],
+  "answer": 0,
+  "solution": "PCR makes many copies of the nucleic acid, so even a very small number of viruses can be found before symptoms appear. An antibody test works only after the body has responded. The Widal test is for typhoid, and viruses are too small for a light microscope."
+ },
+ {
+  "id": "bio-12-10-q006",
+  "section": "bio-12-10.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which product did the transgenic cow Rosie make in her milk?",
+  "options": [
+   "Human alpha-lactalbumin",
+   "Human insulin",
+   "Human alpha-1-antitrypsin",
+   "Cry protein"
+  ],
+  "answer": 0,
+  "solution": "Rosie (1997) gave milk rich in protein, with human alpha-lactalbumin, which is nutritionally more balanced for human babies than natural cow milk. Alpha-1-antitrypsin, used to treat emphysema, is another product sought from transgenic animals, but it was not Rosie's."
+ },
+ {
+  "id": "bio-12-10-q007",
+  "section": "bio-12-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A foreign company collects a medicinal plant from a village, develops a drug from it and sells it. It neither asks permission nor shares the profit. What is this called?",
+  "options": [
+   "Biopiracy",
+   "Bioremediation",
+   "Biofortification",
+   "Gene therapy"
+  ],
+  "answer": 0,
+  "solution": "Biopiracy is the use of bio-resources without proper authorisation from the countries and people concerned and without compensatory payment. Biofortification is breeding crops for better nutrition. Bioremediation is the use of organisms to clean up pollution."
+ }
+]

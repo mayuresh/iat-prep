@@ -3,3 +3,8 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+
+__pycache__/
+
+# IISER copyright: past papers stay off the public repo and site
+iat-past-papers*.json

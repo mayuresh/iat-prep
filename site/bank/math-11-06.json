@@ -13,5 +13,95 @@
   ],
   "answer": 0,
   "solution": "$\\binom42\\times\\binom63=6\\times20=120$."
+ },
+ {
+  "id": "math-11-06-q002",
+  "section": "math-11-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many 4-digit even numbers with no repeated digit can be made from the digits 0, 1, 2, 3, 4, 5?",
+  "options": [
+   "156",
+   "180",
+   "144",
+   "120"
+  ],
+  "answer": 0,
+  "solution": "Ending in 0: $5\\times4\\times3=60$. Ending in 2 or 4: the first digit cannot be 0, so $2\\times4\\times4\\times3=96$. The total is 156."
+ },
+ {
+  "id": "math-11-06-q003",
+  "section": "math-11-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In how many arrangements of the letters of BANANA are the two N's not next to each other?",
+  "options": [
+   "40",
+   "60",
+   "20",
+   "30"
+  ],
+  "answer": 0,
+  "solution": "All arrangements: $\\dfrac{6!}{3!\\,2!}=60$. With NN as one block: $\\dfrac{5!}{3!}=20$. So $60-20=40$."
+ },
+ {
+  "id": "math-11-06-q004",
+  "section": "math-11-06.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A polygon has 54 diagonals. How many sides does it have?",
+  "options": [
+   "12",
+   "9",
+   "11",
+   "13"
+  ],
+  "answer": 0,
+  "solution": "$\\binom n2-n=\\dfrac{n(n-3)}2=54$ gives $n(n-3)=108=12\\times9$, so $n=12$."
+ },
+ {
+  "id": "math-11-06-q005",
+  "section": "math-11-06.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "How many positive divisors of $2^5\\times3^4\\times5^3$ are perfect squares (including 1)?",
+  "options": [
+   "18",
+   "120",
+   "17",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "In a perfect square every prime has an even power. The power of 2 can be 0, 2 or 4. The power of 3 can be 0, 2 or 4. The power of 5 can be 0 or 2. So there are $3\\times3\\times2=18$."
+ },
+ {
+  "id": "math-11-06-q006",
+  "section": "math-11-06.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "How many 4-digit numbers with all digits different are divisible by 25?",
+  "options": [
+   "154",
+   "168",
+   "147",
+   "126"
+  ],
+  "answer": 0,
+  "solution": "The number must end in 25, 50 or 75 (00 repeats a digit). Ending in 50: the first two digits come from the other 8, none of them 0, in $8\\times7=56$ ways. Ending in 25 or 75: the first digit cannot be 0, so there are $7\\times7=49$ ways each. The total is $56+49+49=154$."
+ },
+ {
+  "id": "math-11-06-q007",
+  "section": "math-11-06.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "How many functions $f:\\{1,2,3,4,5\\}\\to\\{1,2,3,4,5\\}$ satisfy $f(1)<f(2)<f(3)$?",
+  "options": [
+   "250",
+   "1500",
+   "10",
+   "60"
+  ],
+  "answer": 0,
+  "solution": "Choose 3 different values in $\\binom53=10$ ways. Only one order of them is increasing, so $f(1),f(2),f(3)$ are then fixed. $f(4)$ and $f(5)$ are free, with $5\\times5=25$ choices. The total is $10\\times25=250$."
  }
 ]

@@ -1,0 +1,115 @@
+[
+ {
+  "id": "phy-12-14-q001",
+  "section": "phy-12-14.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The diodes in the circuit are ideal: they have no resistance when forward biased and do not conduct when reverse biased. The battery has negligible internal resistance. What current does the battery supply?",
+  "figure": {
+   "src": "img/phy-two-diodes.svg",
+   "alt": "A 12 V battery in series with a 2 ohm resistor feeds two parallel branches. In one branch diode D1, with its arrow pointing away from the positive terminal, is in series with 4 ohm. In the other branch diode D2, with its arrow pointing towards the positive terminal, is in series with 6 ohm"
+  },
+  "options": [
+   "$2.0\\ \\text{A}$",
+   "$2.7\\ \\text{A}$",
+   "$1.5\\ \\text{A}$",
+   "$6.0\\ \\text{A}$"
+  ],
+  "answer": 0,
+  "solution": "The arrow of $D_1$ points along the current driven by the battery, so $D_1$ is forward biased and acts as a plain wire. $D_2$ is reversed, so its branch carries no current. The circuit is $2\\ \\Omega$ and $4\\ \\Omega$ in series: $I=\\dfrac{12}{2+4}=2.0\\ \\text{A}$."
+ },
+ {
+  "id": "phy-12-14-q002",
+  "section": "phy-12-14.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the circuit, each input A and B can be held at either $0\\ \\text{V}$ or $5\\ \\text{V}$, which gives four possible combinations. The diodes are ideal. For how many of these combinations is the output Y at $5\\ \\text{V}$?",
+  "figure": {
+   "src": "img/phy-diode-inputs.svg",
+   "alt": "Input A and input B are each joined through a diode, with its arrow pointing towards the output, to a common point Y. A resistor R connects Y to ground at 0 V"
+  },
+  "options": [
+   "$3$",
+   "$1$",
+   "$2$",
+   "$4$"
+  ],
+  "answer": 0,
+  "solution": "If A or B (or both) is at $5\\ \\text{V}$, its diode is forward biased and joins Y to $5\\ \\text{V}$. A diode whose input is at $0\\ \\text{V}$ is then reverse biased and does no harm. Y is at $0\\ \\text{V}$ only when both inputs are at $0\\ \\text{V}$. So the answer is 3 of the 4 combinations."
+ },
+ {
+  "id": "phy-12-14-q003",
+  "section": "phy-12-14.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Pure silicon at a certain temperature has $1.5\\times10^{16}$ electrons per $\\text{m}^3$ in its conduction band. It is doped with indium (valency 3), and the hole concentration becomes $4.5\\times10^{22}\\ \\text{m}^{-3}$. What is the electron concentration now?",
+  "options": [
+   "$5.0\\times10^{9}\\ \\text{m}^{-3}$",
+   "$1.5\\times10^{16}\\ \\text{m}^{-3}$",
+   "$3.0\\times10^{6}\\ \\text{m}^{-3}$",
+   "$4.5\\times10^{22}\\ \\text{m}^{-3}$"
+  ],
+  "answer": 0,
+  "solution": "$n_en_h=n_i^2$. $n_e=\\dfrac{(1.5\\times10^{16})^2}{4.5\\times10^{22}}=5.0\\times10^9\\ \\text{m}^{-3}$. Trivalent doping makes holes the majority carriers and pushes the electron concentration below its value in pure silicon."
+ },
+ {
+  "id": "phy-12-14-q004",
+  "section": "phy-12-14.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The input of a rectifier is an ac supply of frequency $50\\ \\text{Hz}$. What are the frequencies of the output ripple for a half-wave rectifier and for a full-wave rectifier?",
+  "options": [
+   "$50\\ \\text{Hz}$ and $100\\ \\text{Hz}$",
+   "$25\\ \\text{Hz}$ and $50\\ \\text{Hz}$",
+   "$50\\ \\text{Hz}$ and $50\\ \\text{Hz}$",
+   "$100\\ \\text{Hz}$ and $200\\ \\text{Hz}$"
+  ],
+  "answer": 0,
+  "solution": "A half-wave rectifier passes one half of each cycle, so its output has one pulse per cycle: 50 per second. A full-wave rectifier gives a pulse for both halves of each cycle: 100 per second."
+ },
+ {
+  "id": "phy-12-14-q005",
+  "section": "phy-12-14.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A silicon diode has a steady drop of $0.7\\ \\text{V}$ when it conducts. It is connected in forward bias, in series with a resistor, to a $5.0\\ \\text{V}$ battery. What resistance limits the current to $10\\ \\text{mA}$?",
+  "options": [
+   "$430\\ \\Omega$",
+   "$500\\ \\Omega$",
+   "$570\\ \\Omega$",
+   "$70\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "The resistor has $5.0-0.7=4.3\\ \\text{V}$ across it. $R=\\dfrac{4.3}{0.010}=430\\ \\Omega$."
+ },
+ {
+  "id": "phy-12-14-q006",
+  "section": "phy-12-14.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The energy gap of germanium is $0.7\\ \\text{eV}$. Which of these wavelengths of light can lift an electron from its valence band to its conduction band? (Take $hc=1240\\ \\text{eV nm}$.)",
+  "options": [
+   "$1500\\ \\text{nm}$",
+   "$1900\\ \\text{nm}$",
+   "$2500\\ \\text{nm}$",
+   "$3500\\ \\text{nm}$"
+  ],
+  "answer": 0,
+  "solution": "The photon energy must be at least $0.7\\ \\text{eV}$, so $\\lambda\\le\\dfrac{1240}{0.7}\\approx1770\\ \\text{nm}$. Only $1500\\ \\text{nm}$ is short enough."
+ },
+ {
+  "id": "phy-12-14-q007",
+  "section": "phy-12-14.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A p-n junction diode is connected in reverse bias. Compared with the unbiased junction, what happens to its depletion region and its barrier height?",
+  "options": [
+   "The depletion region gets wider and the barrier gets higher",
+   "The depletion region gets narrower and the barrier gets lower",
+   "The depletion region gets wider and the barrier gets lower",
+   "The depletion region gets narrower and the barrier gets higher"
+  ],
+  "answer": 0,
+  "solution": "In reverse bias the applied voltage acts in the same direction as the barrier potential, so the barrier becomes higher. Charge carriers are pulled away from the junction, so the depletion region becomes wider. Very little current flows."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bio-11-02-q001",
+  "section": "bio-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An old scheme calls every organism with a cell wall a plant and every organism without one an animal. Which pair, placed together in Kingdom Protista today, would this scheme separate?",
+  "options": [
+   "Chlamydomonas and Amoeba",
+   "Chlorella and Chlamydomonas",
+   "Amoeba and Paramoecium",
+   "Chlorella and diatoms"
+  ],
+  "answer": 0,
+  "solution": "Chlamydomonas has a cell wall and Amoeba has none, so the old scheme would call one a plant and the other an animal. In each of the other pairs, both have walls or both lack them, so they stay together."
+ },
+ {
+  "id": "bio-11-02-q002",
+  "section": "bio-11-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The genome of a newly found virus has the base composition A $29\\%$, U $18\\%$, G $22\\%$ and C $31\\%$. What is its genetic material?",
+  "options": [
+   "Single-stranded RNA",
+   "Double-stranded RNA",
+   "Single-stranded DNA",
+   "Double-stranded DNA"
+  ],
+  "answer": 0,
+  "solution": "Uracil in place of thymine means RNA. In a double-stranded molecule every A pairs with U and every G with C, so A = U and G = C. Here they are unequal, so the RNA is single-stranded, as in the coronavirus and influenza virus."
+ },
+ {
+  "id": "bio-11-02-q003",
+  "section": "bio-11-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An agent that causes a plant disease loses its infectivity when treated with RNase, but not when treated with DNase or protease. No protein is found in it. What is the agent?",
+  "options": [
+   "A viroid",
+   "A prion",
+   "A bacteriophage",
+   "A mycoplasma"
+  ],
+  "answer": 0,
+  "solution": "RNase alone destroys it, so it is just RNA. A viroid is free RNA without a protein coat. A prion is an abnormally folded protein, so protease would affect it. Phages have a protein coat, and a mycoplasma is a whole cell."
+ },
+ {
+  "id": "bio-11-02-q004",
+  "section": "bio-11-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Nitrogenase is destroyed by oxygen, and photosynthesis releases oxygen. How does Nostoc, a photosynthetic cyanobacterium, manage to fix nitrogen in air?",
+  "options": [
+   "It fixes nitrogen inside specialised cells called heterocysts",
+   "It fixes nitrogen in its gelatinous sheath, outside the cells",
+   "Its nitrogenase is made by a fungus living with it",
+   "It converts nitrogen to nitrate, which needs no nitrogenase"
+  ],
+  "answer": 0,
+  "solution": "Heterocysts are thick-walled cells set apart for nitrogen fixation; the oxygen-releasing part of photosynthesis goes on in the other cells. Free-living Nostoc needs no fungal partner, and the product of nitrogenase is ammonia, not nitrate."
+ },
+ {
+  "id": "bio-11-02-q005",
+  "section": "bio-11-02.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which feature of archaebacteria is chiefly responsible for their survival in hot springs and very salty water?",
+  "options": [
+   "A cell wall structure different from that of other bacteria",
+   "A nuclear membrane that shields their DNA",
+   "Silica shells that cannot be destroyed",
+   "Mitochondria that work at high temperatures"
+  ],
+  "answer": 0,
+  "solution": "Archaebacteria are prokaryotes, so they have neither a nuclear membrane nor mitochondria. Silica walls belong to diatoms. Their unusual cell wall lets them live in extreme conditions."
+ },
+ {
+  "id": "bio-11-02-q006",
+  "section": "bio-11-02.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Euglena is grown in light and then moved to a dark tank that also holds smaller organisms. What is it expected to do?",
+  "options": [
+   "Live as a heterotroph by feeding on the smaller organisms",
+   "Form fruiting bodies bearing spores",
+   "Continue photosynthesis using stored light energy",
+   "Grow a rigid cellulose wall and die"
+  ],
+  "answer": 0,
+  "solution": "Euglena photosynthesises in sunlight, but without light it behaves like a heterotroph and preys on smaller organisms. Fruiting bodies with spores are typical of slime moulds. Euglena has a flexible protein-rich pellicle, not a cell wall."
+ },
+ {
+  "id": "bio-11-02-q007",
+  "section": "bio-11-02.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In a sac fungus the haploid number of chromosomes is 7. How many chromosomes are present in (i) one nucleus of a cell in the dikaryophase, (ii) the nucleus just after karyogamy and (iii) an ascospore?",
+  "options": [
+   "7, 14, 7",
+   "14, 14, 7",
+   "7, 7, 14",
+   "14, 28, 14"
+  ],
+  "answer": 0,
+  "solution": "In the dikaryophase each cell has two separate haploid nuclei (n + n), so one nucleus has 7. Karyogamy fuses the two nuclei: 14. Meiosis then gives haploid ascospores with 7. The tempting 14 for (i) counts both nuclei of the cell."
+ },
+ {
+  "id": "bio-11-02-q008",
+  "section": "bio-11-02.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a lichen, what does each partner contribute?",
+  "options": [
+   "The alga prepares food; the fungus gives shelter and absorbs water and minerals",
+   "The fungus prepares food; the alga gives shelter and absorbs water and minerals",
+   "The alga fixes nitrogen only; the fungus photosynthesises",
+   "The fungus feeds on the alga and gives nothing in return"
+  ],
+  "answer": 0,
+  "solution": "Only the algal partner (phycobiont) has chlorophyll, so it makes the food. The fungal partner (mycobiont) provides shelter and absorbs mineral nutrients and water. Both gain, so it is mutualism, not parasitism."
+ }
+]

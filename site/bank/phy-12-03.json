@@ -17,5 +17,118 @@
   ],
   "answer": 0,
   "solution": "$\\dfrac{2}{4}=\\dfrac{3}{6}$, so the bridge is balanced and no current flows in the $5\\ \\Omega$ resistor. This leaves $(2+4)=6\\ \\Omega$ in parallel with $(3+6)=9\\ \\Omega$: $\\dfrac{6\\times9}{6+9}=3.6\\ \\Omega$."
+ },
+ {
+  "id": "phy-12-03-q002",
+  "section": "phy-12-03.13",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is the equivalent resistance between A and B in the network shown?",
+  "figure": {
+   "src": "img/phy-net-bridge.svg",
+   "alt": "From A, three resistors of 6, 6 and 3 ohm in parallel lead to a point. From this point a bridge leads to B: upper arms 2 ohm and 4 ohm, lower arms 4 ohm and 8 ohm, with 7 ohm between the midpoints of the arms"
+  },
+  "options": [
+   "$5.5\\ \\Omega$",
+   "$19\\ \\Omega$",
+   "$4.0\\ \\Omega$",
+   "$7.1\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "The first group is three resistors in parallel: $\\dfrac16+\\dfrac16+\\dfrac13=\\dfrac23$, so $1.5\\ \\Omega$. The second group is a bridge with $\\dfrac24=\\dfrac48$, so it is balanced and the $7\\ \\Omega$ resistor carries no current. It gives $6\\ \\Omega$ in parallel with $12\\ \\Omega$, which is $4\\ \\Omega$. The total is $5.5\\ \\Omega$."
+ },
+ {
+  "id": "phy-12-03-q003",
+  "section": "phy-12-03.13",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Six equal resistors, each of resistance $R$, are joined to form the six edges of a regular tetrahedron. What is the resistance between any two corners?",
+  "options": [
+   "$\\dfrac R2$",
+   "$\\dfrac{2R}3$",
+   "$R$",
+   "$\\dfrac R3$"
+  ],
+  "answer": 0,
+  "solution": "Call the corners A, B, C and D and connect a battery across A and B. By symmetry C and D are at the same potential, so no current flows in CD. That leaves $R$ (edge AB), $2R$ (through C) and $2R$ (through D) in parallel: $\\dfrac1R+\\dfrac1{2R}+\\dfrac1{2R}=\\dfrac2R$. The resistance is $\\dfrac R2$."
+ },
+ {
+  "id": "phy-12-03-q004",
+  "section": "phy-12-03.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Resistors of $2\\ \\text{k}\\Omega$ and $4\\ \\text{k}\\Omega$ are connected in series across a $12\\ \\text{V}$ battery of negligible internal resistance. A $3\\ \\mu\\text{F}$ capacitor in series with a $5\\ \\text{k}\\Omega$ resistor is connected across the $4\\ \\text{k}\\Omega$ resistor. What is the charge on the capacitor after a long time?",
+  "options": [
+   "$24\\ \\mu\\text{C}$",
+   "$36\\ \\mu\\text{C}$",
+   "$12\\ \\mu\\text{C}$",
+   "$18\\ \\mu\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "After a long time no current flows into the capacitor, so there is no voltage drop across the $5\\ \\text{k}\\Omega$ resistor. The current in the other two is $\\dfrac{12}{6\\ \\text{k}\\Omega}=2\\ \\text{mA}$. The voltage across $4\\ \\text{k}\\Omega$ is $8\\ \\text{V}$, so $Q=3\\times8=24\\ \\mu\\text{C}$."
+ },
+ {
+  "id": "phy-12-03-q005",
+  "section": "phy-12-03.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The circuit shown has been connected for a long time. The battery has negligible internal resistance. What is the charge on the $5\\ \\mu\\text{F}$ capacitor?",
+  "figure": {
+   "src": "img/phy-rc-bridge.svg",
+   "alt": "A 10 V battery feeds two branches in parallel. From the positive side, the upper branch has 1 kilo-ohm then 4 kilo-ohm with junction P between them. The lower branch has 3 kilo-ohm then 2 kilo-ohm with junction Q between them. A 5 microfarad capacitor joins P and Q"
+  },
+  "options": [
+   "$20\\ \\mu\\text{C}$",
+   "$50\\ \\mu\\text{C}$",
+   "$10\\ \\mu\\text{C}$",
+   "$60\\ \\mu\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "No current flows through the charged capacitor, so each branch is a separate potential divider with total resistance $5\\ \\text{k}\\Omega$. Measured from the negative terminal, P is at $10\\times\\dfrac45=8\\ \\text{V}$ and Q is at $10\\times\\dfrac25=4\\ \\text{V}$. The capacitor has $4\\ \\text{V}$ across it: $Q=5\\times4=20\\ \\mu\\text{C}$."
+ },
+ {
+  "id": "phy-12-03-q006",
+  "section": "phy-12-03.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A uniform wire connected across an ideal battery gives out heat at rate $P$. The wire is cut into 3 equal pieces, and all three pieces are connected side by side (in parallel) across the same battery. What is the total rate of heating now?",
+  "options": [
+   "$9P$",
+   "$3P$",
+   "$\\dfrac P9$",
+   "$P$"
+  ],
+  "answer": 0,
+  "solution": "Each piece has resistance $\\dfrac R3$ and the full battery voltage, so it gives out $\\dfrac{V^2}{R/3}=3P$. Three pieces give $9P$."
+ },
+ {
+  "id": "phy-12-03-q007",
+  "section": "phy-12-03.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A steady current flows through a copper wire whose diameter at one place narrows to half its value elsewhere. How does the drift speed of the electrons in the narrow part compare with that in the wide part?",
+  "options": [
+   "It is 4 times as large",
+   "It is 2 times as large",
+   "It is the same",
+   "It is one quarter as large"
+  ],
+  "answer": 0,
+  "solution": "The current $I=neAv_d$ is the same everywhere. Half the diameter means one quarter of the area, so $v_d$ is 4 times as large."
+ },
+ {
+  "id": "phy-12-03-q008",
+  "section": "phy-12-03.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cell sends a current of $1.0\\ \\text{A}$ through a $2\\ \\Omega$ resistor. When the resistor is replaced by one of $5\\ \\Omega$, the current is $0.5\\ \\text{A}$. What is the emf of the cell?",
+  "options": [
+   "$3.0\\ \\text{V}$",
+   "$2.0\\ \\text{V}$",
+   "$2.5\\ \\text{V}$",
+   "$3.5\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "$\\varepsilon=I(R+r)$: $1.0(2+r)=0.5(5+r)$, so $r=1\\ \\Omega$ and $\\varepsilon=3.0\\ \\text{V}$. The terminal voltages $2.0\\ \\text{V}$ and $2.5\\ \\text{V}$ are smaller than the emf because of the drop across $r$."
  }
 ]

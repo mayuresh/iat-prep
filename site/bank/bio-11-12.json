@@ -1,0 +1,137 @@
+[
+ {
+  "id": "bio-11-12-q001",
+  "section": "bio-11-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Arrange these steps in the order in which carbon from glucose passes through them in aerobic respiration.\n(i) Citrate is changed to isocitrate\n(ii) Fructose 1,6-bisphosphate is split\n(iii) Succinate is changed to malate\n(iv) Pyruvate loses one carbon as $\\ce{CO2}$",
+  "options": [
+   "(ii), (iv), (i), (iii)",
+   "(ii), (i), (iv), (iii)",
+   "(iv), (ii), (i), (iii)",
+   "(ii), (iv), (iii), (i)"
+  ],
+  "answer": 0,
+  "solution": "Fructose 1,6-bisphosphate is split in glycolysis, in the cytoplasm. Pyruvate then enters the mitochondrion and is decarboxylated to acetyl CoA. In the Krebs' cycle citrate comes first, and succinate and malate appear near the end."
+ },
+ {
+  "id": "bio-11-12-q002",
+  "section": "bio-11-12.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A chemical makes the inner mitochondrial membrane freely permeable to protons, without touching the electron transport chain. What happens in actively respiring mitochondria when it is added?",
+  "options": [
+   "ATP synthesis falls sharply but oxygen is still used",
+   "ATP synthesis and oxygen use both stop at once",
+   "ATP synthesis rises because protons return faster",
+   "Protons collect in the intermembrane space and the pH there falls"
+  ],
+  "answer": 0,
+  "solution": "Electron transport pumps protons into the intermembrane space, and ATP forms when they return through ATP synthase. If the membrane leaks, protons return without passing through the enzyme. The gradient is lost and little ATP forms, while electrons still flow to oxygen."
+ },
+ {
+  "id": "bio-11-12-q003",
+  "section": "bio-11-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Plant cells are broken and separated into three fractions: cytosol, mitochondrial matrix and inner mitochondrial membrane. In which fraction is the activity of each enzyme highest?\nP. Lactate dehydrogenase or alcohol dehydrogenase\nQ. Citrate synthase\nR. Cytochrome c oxidase",
+  "options": [
+   "P: cytosol, Q: matrix, R: inner membrane",
+   "P: matrix, Q: cytosol, R: inner membrane",
+   "P: cytosol, Q: inner membrane, R: matrix",
+   "P: inner membrane, Q: matrix, R: cytosol"
+  ],
+  "answer": 0,
+  "solution": "Fermentation enzymes work in the cytosol. The Krebs' cycle, which starts with citrate synthase, runs in the matrix. Cytochrome c oxidase is complex IV of the electron transport system, which is built into the inner membrane."
+ },
+ {
+  "id": "bio-11-12-q004",
+  "section": "bio-11-12.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Mitochondria are given a drug that blocks only the passage of electrons from complex I to ubiquinone. They then oxidise 10 NADH and 2 $\\ce{FADH2}$ in the usual way as far as they can. Using the values 3 ATP per NADH and 2 ATP per $\\ce{FADH2}$, how many ATP are made?",
+  "options": [
+   "4",
+   "30",
+   "34",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "Electrons of NADH enter at complex I, so they are stuck. Electrons of $\\ce{FADH2}$ enter through complex II and reach ubiquinone without complex I, giving $2\\times2=4$ ATP. A block at complex III would have stopped both."
+ },
+ {
+  "id": "bio-11-12-q005",
+  "section": "bio-11-12.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Glutamic acid is a 5-carbon amino acid. Cells can make it by adding an amino group to a keto acid with the same number of carbon atoms. Which member of the Krebs' cycle is used?",
+  "options": [
+   "alpha-Ketoglutaric acid",
+   "Oxaloacetic acid",
+   "Succinic acid",
+   "Citric acid"
+  ],
+  "answer": 0,
+  "solution": "alpha-Ketoglutaric acid has 5 carbon atoms and a keto group. Oxaloacetic acid is a keto acid with 4 carbons, succinic acid has 4 carbons and no keto group, and citric acid has 6. Drawing off such compounds for synthesis is why the pathway is called amphibolic."
+ },
+ {
+  "id": "bio-11-12-q006",
+  "section": "bio-11-12.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the respiratory quotient when malic acid ($\\ce{C4H6O5}$) is completely oxidised to $\\ce{CO2}$ and water?",
+  "options": [
+   "1.33",
+   "1.0",
+   "0.75",
+   "0.7"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{C4H6O5 + 3O2 -> 4CO2 + 3H2O}$. So RQ $=\\dfrac{4}{3}=1.33$. Organic acids already hold much oxygen, so they need less from outside and their RQ is above 1. Carbohydrates give 1 and fats about 0.7."
+ },
+ {
+  "id": "bio-11-12-q007",
+  "section": "bio-11-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Taking the net gain as 38 ATP for each glucose in aerobic respiration, how many glucose molecules must yeast ferment to alcohol to gain as much ATP as from one glucose respired aerobically?",
+  "options": [
+   "19",
+   "2",
+   "38",
+   "9.5"
+  ],
+  "answer": 0,
+  "solution": "Fermentation gives a net gain of only 2 ATP for each glucose, from glycolysis. So $\\tfrac{38}{2}=19$ molecules are needed. Most of the energy stays locked in the alcohol."
+ },
+ {
+  "id": "bio-11-12-q008",
+  "section": "bio-11-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Of the six carbon atoms of a glucose molecule respired aerobically, how many leave as $\\ce{CO2}$ in (i) glycolysis, (ii) the change of pyruvic acid to acetyl CoA and (iii) the Krebs' cycle?",
+  "options": [
+   "0, 2, 4",
+   "0, 0, 6",
+   "2, 2, 2",
+   "0, 4, 2"
+  ],
+  "answer": 0,
+  "solution": "Glycolysis turns one 6-carbon glucose into two 3-carbon pyruvic acids with no loss of carbon. Each pyruvic acid loses one carbon to become the 2-carbon acetyl group (2 in all). Each acetyl group then gives two $\\ce{CO2}$ in the Krebs' cycle (4 in all)."
+ },
+ {
+  "id": "bio-11-12-q009",
+  "section": "bio-11-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Yeast growing in a closed tank of sugar solution stops producing alcohol after some time, though sugar is left. What is the most likely reason?",
+  "options": [
+   "The alcohol has reached a concentration that poisons the yeast",
+   "The yeast has run out of oxygen",
+   "Alcohol dehydrogenase works only in light",
+   "Glycolysis cannot run without the Krebs' cycle"
+  ],
+  "answer": 0,
+  "solution": "Yeasts poison themselves to death when the alcohol concentration reaches about 13 per cent. Fermentation needs no oxygen, and glycolysis can go on without the Krebs' cycle as long as $\\ce{NAD+}$ is formed again."
+ }
+]

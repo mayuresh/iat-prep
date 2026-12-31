@@ -13,5 +13,230 @@
   ],
   "answer": 0,
   "solution": "The Cannizzaro reaction needs an aldehyde with no $\\alpha$-hydrogen. Benzaldehyde has none. Ethanal and propanal have $\\alpha$-hydrogens and undergo aldol reactions instead, and propanone is a ketone with $\\alpha$-hydrogens."
+ },
+ {
+  "id": "chem-12-08-q002",
+  "section": "chem-12-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A compound $\\ce{C5H10O}$ gives a yellow precipitate with iodine and NaOH. When the solution is acidified, butanoic acid is obtained. What is the compound?",
+  "options": [
+   "[[smiles:CCCC(C)=O]]",
+   "[[smiles:CCC(=O)CC]]",
+   "[[smiles:CC(C)C(C)=O]]",
+   "[[smiles:CCCCC=O]]"
+  ],
+  "answer": 0,
+  "solution": "The iodoform reaction shows a $\\ce{CH3CO}$ group. This $\\ce{CH3}$ leaves as $\\ce{CHI3}$ and the rest becomes an acid with one carbon atom less. Butanoic acid has a straight chain, so the ketone is pentan-2-one. 3-Methylbutan-2-one would give 2-methylpropanoic acid."
+ },
+ {
+  "id": "chem-12-08-q003",
+  "section": "chem-12-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Ethanoyl chloride is treated with $\\ce{H2}$ and $\\ce{Pd-BaSO4}$ to give P. P is warmed with dilute NaOH and loses water to give Q. Q is treated with $\\ce{NaBH4}$ to give R. What is R?",
+  "options": [
+   "[[smiles:CC=CCO]]",
+   "[[smiles:CC=CC=O]]",
+   "[[smiles:CCCCO]]",
+   "[[smiles:CC(O)CC=O]]"
+  ],
+  "answer": 0,
+  "solution": "P is ethanal (Rosenmund reduction). Two molecules of ethanal join by aldol condensation: Q is but-2-enal, $\\ce{CH3CH=CHCHO}$. $\\ce{NaBH4}$ reduces the C=O group but not the C=C bond, so R is but-2-en-1-ol."
+ },
+ {
+  "id": "chem-12-08-q004",
+  "section": "chem-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Toluene reacts with CO and HCl in the presence of anhydrous $\\ce{AlCl3}$ to give mainly aldehyde X. The same aldehyde X can be made from a nitrile with $\\ce{SnCl2}$ and HCl, followed by $\\ce{H3O+}$. Which nitrile is needed?",
+  "options": [
+   "[[smiles:Cc1ccc(C#N)cc1]]",
+   "[[smiles:Cc1ccc(CC#N)cc1]]",
+   "[[smiles:N#Cc1ccccc1]]",
+   "[[smiles:Cc1cccc(C#N)c1]]"
+  ],
+  "answer": 0,
+  "solution": "The Gatterman–Koch reaction puts a CHO group on the ring, mainly para to the methyl group: X is 4-methylbenzaldehyde. The Stephen reaction changes $\\ce{-C#N}$ into $\\ce{-CHO}$ without changing the number of carbon atoms, so the nitrile is 4-methylbenzonitrile."
+ },
+ {
+  "id": "chem-12-08-q005",
+  "section": "chem-12-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Phenylethyne, $\\ce{C6H5C#CH}$, is warmed with dilute $\\ce{H2SO4}$ and $\\ce{HgSO4}$ to give Y. Y is then treated with benzaldehyde and dilute NaOH and heated. What is the product?",
+  "options": [
+   "[[smiles:O=C(C=Cc1ccccc1)c1ccccc1]]",
+   "[[smiles:O=C(CCc1ccccc1)c1ccccc1]]",
+   "[[smiles:O=CC=C(c1ccccc1)c1ccccc1]]",
+   "[[smiles:CC(=O)C=Cc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "Water adds by Markovnikov's rule, and the enol changes into a ketone: Y is acetophenone, $\\ce{C6H5COCH3}$. Its $\\ce{CH3}$ group has α-hydrogens but benzaldehyde has none, so only one crossed aldol condensation is likely: $\\ce{C6H5CO-CH=CH-C6H5}$."
+ },
+ {
+  "id": "chem-12-08-q006",
+  "section": "chem-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these reactions gives a ketone?",
+  "options": [
+   "$\\ce{C6H5CN}$ with $\\ce{CH3MgBr}$, then $\\ce{H3O+}$",
+   "$\\ce{C6H5CN}$ with $\\ce{SnCl2}$ and HCl, then $\\ce{H3O+}$",
+   "$\\ce{C6H5COCl}$ with $\\ce{H2}$ and $\\ce{Pd-BaSO4}$",
+   "$\\ce{C6H5CH3}$ with $\\ce{CrO2Cl2}$ in $\\ce{CS2}$, then $\\ce{H3O+}$"
+  ],
+  "answer": 0,
+  "solution": "The methyl group of the Grignard reagent joins the nitrile carbon, and hydrolysis of the imine gives acetophenone, $\\ce{C6H5COCH3}$. The other three (Stephen, Rosenmund and Etard reactions) all give benzaldehyde."
+ },
+ {
+  "id": "chem-12-08-q007",
+  "section": "chem-12-08.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "1-Phenylpropene, $\\ce{C6H5CH=CHCH3}$, is treated with ozone and then with zinc and water. The mixture of products is treated with excess $\\ce{CH3MgBr}$ and then with dilute acid. Which two compounds are formed?",
+  "options": [
+   "[[smiles:CC(O)c1ccccc1]] and [[smiles:CC(C)O]]",
+   "[[smiles:OCc1ccccc1]] and [[smiles:CCO]]",
+   "[[smiles:CC(O)c1ccccc1]] and [[smiles:CCO]]",
+   "[[smiles:CC(=O)c1ccccc1]] and [[smiles:CC(C)=O]]"
+  ],
+  "answer": 0,
+  "solution": "Ozonolysis cuts the double bond and gives benzaldehyde and ethanal. $\\ce{CH3MgBr}$ adds a methyl group to the C=O carbon of each aldehyde and gives secondary alcohols: 1-phenylethanol and propan-2-ol."
+ },
+ {
+  "id": "chem-12-08-q008",
+  "section": "chem-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Hex-4-enenitrile, $\\ce{CH3CH=CHCH2CH2CN}$, is treated with (i) DIBAL-H, (ii) $\\ce{H2O}$ and (iii) $\\ce{NaBH4}$. What is the final product?",
+  "options": [
+   "[[smiles:CC=CCCCO]]",
+   "[[smiles:CCCCCCO]]",
+   "[[smiles:CC=CCCCN]]",
+   "[[smiles:CC=CCCC]]"
+  ],
+  "answer": 0,
+  "solution": "DIBAL-H reduces the nitrile only as far as the imine, and water turns this into an aldehyde: hex-4-enal. $\\ce{NaBH4}$ then reduces the CHO group to $\\ce{CH2OH}$. Neither reagent attacks the C=C bond, so the product is hex-4-en-1-ol."
+ },
+ {
+  "id": "chem-12-08-q009",
+  "section": "chem-12-08.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Benzaldehyde with deuterium in the aldehyde group, $\\ce{C6H5CDO}$, is heated with concentrated NaOH in ordinary water. Which alcohol is formed?",
+  "options": [
+   "$\\ce{C6H5CD2OH}$",
+   "$\\ce{C6H5CHDOH}$",
+   "$\\ce{C6H5CH2OD}$",
+   "$\\ce{C6H5CH2OH}$"
+  ],
+  "answer": 0,
+  "solution": "In the Cannizzaro reaction, $\\ce{OH-}$ adds to one aldehyde molecule. This molecule then passes its aldehyde hydrogen, here D, directly to the carbon of a second molecule. The alcohol carbon therefore carries its own D and the transferred D. The H of the OH group comes from water."
+ },
+ {
+  "id": "chem-12-08-q010",
+  "section": "chem-12-08.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Bromobenzene is treated with (i) Mg in dry ether, (ii) dry ice and then $\\ce{H3O+}$, and (iii) concentrated $\\ce{HNO3}$ and $\\ce{H2SO4}$. What is the main product?",
+  "options": [
+   "3-Nitrobenzoic acid",
+   "4-Nitrobenzoic acid",
+   "2-Nitrobenzoic acid",
+   "Nitrobenzene"
+  ],
+  "answer": 0,
+  "solution": "Steps (i) and (ii) give phenylmagnesium bromide and then benzoic acid. The COOH group withdraws electrons and directs the nitro group to the meta position: 3-nitrobenzoic acid. The order of the steps matters: a nitro group put on first would react with the Grignard reagent."
+ },
+ {
+  "id": "chem-12-08-q011",
+  "section": "chem-12-08.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which reagent changes 4-nitrobenzoic acid into 4-nitrobenzyl alcohol in one step (followed by treatment with dilute acid)?",
+  "options": [
+   "$\\ce{B2H6}$ in ether",
+   "$\\ce{NaBH4}$ in ethanol",
+   "$\\ce{Sn}$ and HCl",
+   "$\\ce{H2}$ and Pd at room temperature"
+  ],
+  "answer": 0,
+  "solution": "Diborane reduces COOH easily but leaves nitro, halogen and ester groups alone. $\\ce{NaBH4}$ is too weak to reduce COOH. Sn with HCl, and $\\ce{H2}$ with Pd, reduce the nitro group to $\\ce{NH2}$ instead."
+ },
+ {
+  "id": "chem-12-08-q012",
+  "section": "chem-12-08.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is the smallest number of moles of $\\ce{CH3MgBr}$ needed to change one mole of 4-hydroxybenzaldehyde completely into 4-(1-hydroxyethyl)phenol (after acidification)?\n[[smiles:Oc1ccc(C=O)cc1]]",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "A Grignard reagent is a strong base. The first mole is used up by the acidic phenol OH group and gives methane. Only the second mole adds to the C=O group. With one mole, the aldehyde would be recovered after acidification."
+ },
+ {
+  "id": "chem-12-08-q013",
+  "section": "chem-12-08.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which order of strength of these carboxylic acids is correct?",
+  "options": [
+   "$\\ce{CH3CH2COOH} < \\ce{CH3COOH} < \\ce{ClCH2COOH} < \\ce{Cl2CHCOOH}$",
+   "$\\ce{CH3COOH} < \\ce{CH3CH2COOH} < \\ce{ClCH2COOH} < \\ce{Cl2CHCOOH}$",
+   "$\\ce{Cl2CHCOOH} < \\ce{ClCH2COOH} < \\ce{CH3COOH} < \\ce{CH3CH2COOH}$",
+   "$\\ce{CH3CH2COOH} < \\ce{CH3COOH} < \\ce{Cl2CHCOOH} < \\ce{ClCH2COOH}$"
+  ],
+  "answer": 0,
+  "solution": "Chlorine withdraws electrons through the σ bonds and stabilises the carboxylate ion; two Cl atoms do this more than one. Alkyl groups release electrons and have the opposite effect, so propanoic acid is slightly weaker than ethanoic acid."
+ },
+ {
+  "id": "chem-12-08-q014",
+  "section": "chem-12-08.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which order of reactivity towards the addition of HCN is correct?",
+  "options": [
+   "Di-tert-butyl ketone < propanone < ethanal < methanal",
+   "Methanal < ethanal < propanone < di-tert-butyl ketone",
+   "Propanone < di-tert-butyl ketone < ethanal < methanal",
+   "Di-tert-butyl ketone < propanone < methanal < ethanal"
+  ],
+  "answer": 0,
+  "solution": "The nucleophile attacks the C=O carbon. Alkyl groups get in the way, and they also release electrons and make this carbon less positive. Aldehydes therefore react faster than ketones, and bulky groups slow the reaction most."
+ },
+ {
+  "id": "chem-12-08-q015",
+  "section": "chem-12-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which test tells benzaldehyde and ethanal apart?",
+  "options": [
+   "Fehling's test",
+   "Tollens' test",
+   "2,4-Dinitrophenylhydrazine test",
+   "Sodium hydrogencarbonate test"
+  ],
+  "answer": 0,
+  "solution": "Both are aldehydes: both give a silver mirror with Tollens' reagent and an orange solid with 2,4-DNP. Neither is acidic enough to react with sodium hydrogencarbonate. But Fehling's solution is reduced only by aliphatic aldehydes, so only ethanal gives the red-brown precipitate."
+ },
+ {
+  "id": "chem-12-08-q016",
+  "section": "chem-12-08.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which carboxylic acid does NOT react with bromine and red phosphorus (Hell–Volhard–Zelinsky reaction)?",
+  "options": [
+   "[[smiles:CC(C)(C)C(=O)O]]",
+   "[[smiles:CC(C)C(=O)O]]",
+   "[[smiles:CCC(=O)O]]",
+   "[[smiles:OC(=O)Cc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "In this reaction a hydrogen on the α-carbon, the one next to COOH, is replaced by a halogen. In 2,2-dimethylpropanoic acid the α-carbon carries three methyl groups and no hydrogen."
  }
 ]

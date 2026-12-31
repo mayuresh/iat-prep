@@ -1,0 +1,182 @@
+[
+ {
+  "id": "chem-11-02-q001",
+  "section": "chem-11-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An atomic orbital has two angular nodes and one radial node. Which orbital is it?",
+  "options": [
+   "4d",
+   "3d",
+   "4f",
+   "3p"
+  ],
+  "answer": 0,
+  "solution": "The number of angular nodes is $l$, so $l=2$: a d orbital. The number of radial nodes is $n-l-1=1$, so $n=4$."
+ },
+ {
+  "id": "chem-11-02-q002",
+  "section": "chem-11-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many radial nodes does the highest-energy occupied orbital of a bromine atom ($Z=35$) have in the ground state?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "The configuration ends in $4s^2\\,3d^{10}\\,4p^5$, so the orbital is 4p. Radial nodes $=n-l-1=4-1-1=2$."
+ },
+ {
+  "id": "chem-11-02-q003",
+  "section": "chem-11-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At what distance from the nucleus is the 1s electron of $\\ce{He+}$ most likely to be found? ($a_0$ is the Bohr radius)",
+  "options": [
+   "$a_0/2$",
+   "$a_0$",
+   "$2a_0$",
+   "Zero (at the nucleus)"
+  ],
+  "answer": 0,
+  "solution": "The chance of finding the electron at distance $r$ depends on $4\\pi r^2\\psi^2$, with $\\psi\\propto e^{-Zr/a_0}$. This is greatest at $r=a_0/Z=a_0/2$. The density $\\psi^2$ itself is largest at the nucleus, but the shell there has no volume."
+ },
+ {
+  "id": "chem-11-02-q004",
+  "section": "chem-11-02.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "With $r$ measured in units of the Bohr radius, the radial part of a hydrogen wave function is proportional to $r(6-r)\\,e^{-r/3}$. Which orbital is this?",
+  "options": [
+   "3p",
+   "3s",
+   "2p",
+   "3d"
+  ],
+  "answer": 0,
+  "solution": "The factor $e^{-r/n}$ gives $n=3$. The function is zero at $r=6$, which is one radial node: $n-l-1=1$, so $l=1$. It is also zero at the nucleus, which is true of every orbital except s."
+ },
+ {
+  "id": "chem-11-02-q005",
+  "section": "chem-11-02.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "All the light from a 60 W source of wavelength 310 nm falls on a metal, and every photon ejects one electron. The electrons carry away a total of 15 J of kinetic energy each second. What is the threshold wavelength of the metal?",
+  "options": [
+   "413 nm",
+   "388 nm",
+   "233 nm",
+   "1240 nm"
+  ],
+  "answer": 0,
+  "solution": "The other 45 J per second is used to free the electrons, so the work function is $\\dfrac{45}{60}=0.75$ of the photon energy. As $E\\propto\\dfrac1\\lambda$, $\\lambda_0=\\dfrac{310}{0.75}=413$ nm."
+ },
+ {
+  "id": "chem-11-02-q006",
+  "section": "chem-11-02.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In the Bohr model, what is the ratio of the time for one revolution of the electron in the third orbit of $\\ce{Li^2+}$ to that in the second orbit of $\\ce{H}$?",
+  "options": [
+   "3 : 8",
+   "9 : 8",
+   "27 : 8",
+   "3 : 4"
+  ],
+  "answer": 0,
+  "solution": "$r\\propto\\dfrac{n^2}{Z}$ and $v\\propto\\dfrac Zn$, so the period $\\dfrac{2\\pi r}{v}\\propto\\dfrac{n^3}{Z^2}$. For $\\ce{Li^2+}$: $\\dfrac{27}{9}=3$. For H: $\\dfrac81=8$."
+ },
+ {
+  "id": "chem-11-02-q007",
+  "section": "chem-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which Bohr orbit of $\\ce{Li^2+}$ does the electron move at half the speed of the electron in the first orbit of hydrogen?",
+  "options": [
+   "6th",
+   "3rd",
+   "2nd",
+   "12th"
+  ],
+  "answer": 0,
+  "solution": "$v\\propto\\dfrac Zn$. For hydrogen in $n=1$ this is 1. We need $\\dfrac3n=\\dfrac12$, so $n=6$."
+ },
+ {
+  "id": "chem-11-02-q008",
+  "section": "chem-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Hydrogen atoms are excited to the level $n=5$ and return to the ground state by all possible routes. How many of the spectral lines are in the visible region?",
+  "options": [
+   "3",
+   "10",
+   "4",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Ten different transitions are possible, but only those ending at $n=2$ (Balmer series) give visible light: $5\\to2$, $4\\to2$ and $3\\to2$, at 434, 486 and 656 nm."
+ },
+ {
+  "id": "chem-11-02-q009",
+  "section": "chem-11-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A proton and an alpha particle ($\\ce{He^2+}$ nucleus) have the same kinetic energy. What is the ratio of the de Broglie wavelength of the proton to that of the alpha particle?",
+  "options": [
+   "2 : 1",
+   "1 : 2",
+   "4 : 1",
+   "1 : 1"
+  ],
+  "answer": 0,
+  "solution": "$\\lambda=\\dfrac{h}{\\sqrt{2mK}}$. For the same $K$, $\\lambda\\propto\\dfrac1{\\sqrt m}$. The alpha particle is 4 times as heavy, so its wavelength is half as long."
+ },
+ {
+  "id": "chem-11-02-q010",
+  "section": "chem-11-02.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which set of quantum numbers is NOT possible for an electron in an atom?",
+  "options": [
+   "$n=3,\\ l=3,\\ m_l=-2,\\ m_s=+\\frac12$",
+   "$n=4,\\ l=2,\\ m_l=0,\\ m_s=-\\frac12$",
+   "$n=2,\\ l=1,\\ m_l=-1,\\ m_s=+\\frac12$",
+   "$n=5,\\ l=0,\\ m_l=0,\\ m_s=-\\frac12$"
+  ],
+  "answer": 0,
+  "solution": "$l$ can only go from 0 to $n-1$. For $n=3$ the largest value is 2, so $l=3$ is impossible."
+ },
+ {
+  "id": "chem-11-02-q011",
+  "section": "chem-11-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The position of an electron is known to within $0.10\\ \\text{nm}$. What is the smallest possible uncertainty in its speed? ($h=6.63\\times10^{-34}\\ \\text{J s}$, $m_e=9.11\\times10^{-31}\\ \\text{kg}$)",
+  "options": [
+   "$5.8\\times10^{5}\\ \\text{m s}^{-1}$",
+   "$1.2\\times10^{6}\\ \\text{m s}^{-1}$",
+   "$7.3\\times10^{6}\\ \\text{m s}^{-1}$",
+   "$5.8\\times10^{4}\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta x\\,\\Delta p\\ge\\dfrac{h}{4\\pi}$, so $\\Delta v=\\dfrac{6.63\\times10^{-34}}{4\\pi\\times9.11\\times10^{-31}\\times1.0\\times10^{-10}}=5.8\\times10^5\\ \\text{m s}^{-1}$."
+ },
+ {
+  "id": "chem-11-02-q012",
+  "section": "chem-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The energy needed to remove the electron from the $n=2$ level of $\\ce{Be^3+}$ is the same as the energy needed to remove it from",
+  "options": [
+   "the ground state of $\\ce{He+}$",
+   "the ground state of $\\ce{H}$",
+   "the ground state of $\\ce{Li^2+}$",
+   "the $n=2$ level of $\\ce{Li^2+}$"
+  ],
+  "answer": 0,
+  "solution": "The energy is $13.6\\,\\dfrac{Z^2}{n^2}$ eV. For $\\ce{Be^3+}$ in $n=2$, $\\dfrac{16}{4}=4$. $\\ce{He+}$ in $n=1$ also gives $\\dfrac41=4$. The others give 1, 9 and $\\dfrac94$."
+ }
+]

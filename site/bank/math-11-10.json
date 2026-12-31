@@ -1,0 +1,137 @@
+[
+ {
+  "id": "math-11-10-q001",
+  "section": "math-11-10.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the radius of the circle $x^2+y^2-6x+8y-11=0$?",
+  "options": [
+   "6",
+   "$\\sqrt{14}$",
+   "5",
+   "36"
+  ],
+  "answer": 0,
+  "solution": "Completing squares: $(x-3)^2+(y+4)^2=9+16+11=36$, so the radius is 6."
+ },
+ {
+  "id": "math-11-10-q002",
+  "section": "math-11-10.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the eccentricity of the ellipse $9x^2+25y^2=225$?",
+  "options": [
+   "$\\dfrac45$",
+   "$\\dfrac35$",
+   "$\\dfrac34$",
+   "$\\dfrac{16}{25}$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{x^2}{25}+\\dfrac{y^2}9=1$, so $a=5$, $b=3$, $c=\\sqrt{25-9}=4$ and $e=\\dfrac ca=\\dfrac45$."
+ },
+ {
+  "id": "math-11-10-q003",
+  "section": "math-11-10.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the focus of the parabola $y^2=-12x$?",
+  "options": [
+   "$(-3,0)$",
+   "$(3,0)$",
+   "$(0,-3)$",
+   "$(-12,0)$"
+  ],
+  "answer": 0,
+  "solution": "Compare with $y^2=-4ax$: $a=3$. The parabola opens to the left, so the focus is $(-3,0)$."
+ },
+ {
+  "id": "math-11-10-q004",
+  "section": "math-11-10.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A hyperbola has foci $(\\pm5,0)$ and a transverse axis of length 6. What is its equation?",
+  "options": [
+   "$\\dfrac{x^2}9-\\dfrac{y^2}{16}=1$",
+   "$\\dfrac{x^2}{16}-\\dfrac{y^2}9=1$",
+   "$\\dfrac{x^2}9-\\dfrac{y^2}{25}=1$",
+   "$\\dfrac{x^2}{36}-\\dfrac{y^2}{11}=1$"
+  ],
+  "answer": 0,
+  "solution": "$2a=6$ gives $a=3$, and $c=5$. $b^2=c^2-a^2=25-9=16$."
+ },
+ {
+  "id": "math-11-10-q005",
+  "section": "math-11-10.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A circle with its centre in the first quadrant touches the y-axis and passes through $(1,0)$ and $(9,0)$. At which point does it touch the y-axis?",
+  "options": [
+   "$(0,3)$",
+   "$(0,4)$",
+   "$(0,5)$",
+   "$(0,\\sqrt{10})$"
+  ],
+  "answer": 0,
+  "solution": "The centre is on the perpendicular bisector of the two points, so its x-coordinate is 5. Touching the y-axis makes the radius 5 as well. The centre is $(5,k)$ with $(5-1)^2+k^2=25$, so $k=3$. The circle touches the y-axis level with its centre, at $(0,3)$."
+ },
+ {
+  "id": "math-11-10-q006",
+  "section": "math-11-10.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "From a point $P$, two tangents are drawn to the circle $x^2+y^2=9$, and they are perpendicular to each other. On which curve must $P$ lie?",
+  "options": [
+   "$x^2+y^2=18$",
+   "$x^2+y^2=36$",
+   "$x^2+y^2=27$",
+   "$x^2+y^2=12$"
+  ],
+  "answer": 0,
+  "solution": "Let the tangents touch the circle at $A$ and $B$, and let $O$ be the centre. The radii $OA$ and $OB$ are perpendicular to the tangents, so $OAPB$ has right angles at $A$, $B$ and $P$, and $OA=OB=3$. It is a square of side 3, so $OP=3\\sqrt2$ and $x^2+y^2=18$."
+ },
+ {
+  "id": "math-11-10-q007",
+  "section": "math-11-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A circle passes through $(2,0)$ and touches the line $x=-2$. Which curve contains the centres of all such circles?",
+  "options": [
+   "$y^2=8x$",
+   "$y^2=4x$",
+   "$y^2=-8x$",
+   "$x^2=8y$"
+  ],
+  "answer": 0,
+  "solution": "The centre is at a distance equal to the radius from both the point $(2,0)$ and the line $x=-2$. Points equidistant from a fixed point and a fixed line form a parabola. Here the focus is $(2,0)$ and the directrix is $x=-2$, so $a=2$ and $y^2=4ax=8x$."
+ },
+ {
+  "id": "math-11-10-q008",
+  "section": "math-11-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The equation $y^2=4x^2$ represents a pair of lines. In how many points does this pair of lines meet the parabola $y=x^2+1$?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "The lines are $y=2x$ and $y=-2x$. $x^2+1=2x$ gives $(x-1)^2=0$, one point $(1,2)$. In the same way $y=-2x$ gives only $(-1,2)$. Each line just touches the parabola, so there are 2 points."
+ },
+ {
+  "id": "math-11-10-q009",
+  "section": "math-11-10.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A point moves so that its distance from $(0,1)$ is always half its distance from the line $y=4$. Where does its path meet the x-axis?",
+  "options": [
+   "$(\\pm\\sqrt3,0)$",
+   "$(\\pm\\sqrt{15},0)$",
+   "$(\\pm2,0)$",
+   "$(\\pm1,0)$"
+  ],
+  "answer": 0,
+  "solution": "$x^2+(y-1)^2=\\dfrac{(y-4)^2}4$ simplifies to $4x^2+3y^2=12$, an ellipse. Putting $y=0$ gives $x^2=3$, so $x=\\pm\\sqrt3$."
+ }
+]

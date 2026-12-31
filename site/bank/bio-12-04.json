@@ -13,5 +13,212 @@
   ],
   "answer": 0,
   "solution": "The aabb parent makes only ab gametes. AaBb makes AB, Ab, aB and ab in equal numbers, so $\\tfrac14$ of the offspring are aabb."
+ },
+ {
+  "id": "bio-12-04-q002",
+  "section": "bio-12-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Four genes assort independently. In the cross AaBBCcDd × AabbCcDD, 640 offspring are produced. How many are expected to have the genotype AaBbccDD?",
+  "options": [
+   "40",
+   "80",
+   "0",
+   "160"
+  ],
+  "answer": 0,
+  "solution": "Take one gene at a time: Aa has chance $\\tfrac12$, Bb is certain, cc has chance $\\tfrac14$ and DD has chance $\\tfrac12$. The product is $\\tfrac1{16}$, and $\\tfrac{640}{16}=40$."
+ },
+ {
+  "id": "bio-12-04-q003",
+  "section": "bio-12-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Mice homozygous for one recessive allele are pale, have a poor sense of balance and die young. In over ten thousand offspring from many crosses, these three features have never been found apart. What is the best explanation?",
+  "options": [
+   "One gene affects several traits",
+   "Three genes each affect the same trait",
+   "Three genes lie on different chromosomes",
+   "The allele is codominant with the normal one"
+  ],
+  "answer": 0,
+  "solution": "A single gene with many effects is pleiotropic, as in phenylketonuria. Three genes on different chromosomes would separate in half of the gametes, and even close genes on one chromosome would be parted by crossing over now and then. Many genes for one trait is polygenic inheritance."
+ },
+ {
+  "id": "bio-12-04-q004",
+  "section": "bio-12-04.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the family shown, the filled symbol marks a person with a rare disorder. What is the pattern of inheritance, and what is the chance that the healthy brother II-2 carries the allele?",
+  "figure": {
+   "src": "img/bio-pedigree-1.svg",
+   "alt": "Pedigree of two generations. The unaffected man I-1 and the unaffected woman I-2 have three children: II-1, an affected daughter; II-2, an unaffected son; II-3, an unaffected daughter."
+  },
+  "options": [
+   "Autosomal recessive; $\\tfrac23$",
+   "Autosomal recessive; $\\tfrac12$",
+   "X-linked recessive; $\\tfrac12$",
+   "Autosomal dominant; $\\tfrac14$"
+  ],
+  "answer": 0,
+  "solution": "Healthy parents with an affected child mean a recessive allele. If it were X-linked, the affected daughter would need an affected father, so it is autosomal and both parents are Aa. Their children are AA, Aa and aa as $1:2:1$. II-2 is healthy, so aa is ruled out, and 2 of the remaining 3 cases are Aa."
+ },
+ {
+  "id": "bio-12-04-q005",
+  "section": "bio-12-04.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The pedigree shows a rare disorder; filled symbols are affected persons. Which pattern of inheritance fits it best?",
+  "figure": {
+   "src": "img/bio-pedigree-2.svg",
+   "alt": "Pedigree of three generations. I-1 is an affected man; his wife I-2 is unaffected. Their children II-2, II-3 and II-4 (daughter, son, daughter) are unaffected. II-2 and unaffected II-1 have an affected son III-1, an unaffected daughter III-2 and an unaffected son III-3. II-4 and unaffected II-5 have an unaffected daughter III-4, an affected son III-5 and an unaffected son III-6."
+  },
+  "options": [
+   "X-linked recessive",
+   "X-linked dominant",
+   "Autosomal dominant",
+   "Autosomal recessive"
+  ],
+  "answer": 0,
+  "solution": "Only males are affected, and the disorder passes from a grandfather through healthy daughters to about half of their sons. This is typical of an X-linked recessive allele. A dominant allele would show in the daughters who pass it on. An autosomal recessive one would need both II-1 and II-5, who married in, to be carriers of a rare allele."
+ },
+ {
+  "id": "bio-12-04-q006",
+  "section": "bio-12-04.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The pedigree shows a rare disorder caused by a gene on the X chromosome; filled symbols are affected persons. If III-8 marries an unaffected woman, which prediction about their children is most likely to be correct?",
+  "figure": {
+   "src": "img/bio-pedigree-3.svg",
+   "alt": "Pedigree of four generations. Affected I-1 (man) and unaffected I-2 have an affected daughter II-2, an unaffected son II-3 and an affected daughter II-4. II-2 and unaffected II-1 have III-2 (affected son), III-3 (unaffected daughter), III-4 (affected daughter) and III-5 (unaffected son). II-4 and unaffected II-5 have III-6 (affected daughter), III-7 (unaffected son) and III-8 (affected son). III-2 and unaffected III-1 have three affected daughters, IV-1, IV-3 and IV-5, and two unaffected sons, IV-2 and IV-4."
+  },
+  "options": [
+   "All daughters and no sons will be affected",
+   "About half of the daughters and half of the sons will be affected",
+   "All sons and no daughters will be affected",
+   "No child will be affected, but all daughters will be carriers"
+  ],
+  "answer": 0,
+  "solution": "Affected fathers I-1 and III-2 pass the disorder to every daughter and to no son, while affected mothers pass it to some children of both sexes. This fits an X-linked dominant allele. III-8 gives his X chromosome to all his daughters and his Y to all his sons. Half and half would fit a dominant allele on an autosome, not on the X chromosome, and the last choice an X-linked recessive one."
+ },
+ {
+  "id": "bio-12-04-q007",
+  "section": "bio-12-04.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A PpQq plant raised from two true-breeding parents is crossed with a ppqq plant. The 1000 offspring are:\nPpqq: 416\nppQq: 404\nppqq: 96\nPpQq: 84\nWhat were the genotypes of the true-breeding parents, and what is the recombination frequency of the two genes?",
+  "options": [
+   "PPqq and ppQQ; $18\\%$",
+   "PPQQ and ppqq; $18\\%$",
+   "PPqq and ppQQ; $82\\%$",
+   "PPQQ and ppqq; $9\\%$"
+  ],
+  "answer": 0,
+  "solution": "The two large classes come from gametes that kept the parental combinations: Pq and pQ. So the parents were PPqq and ppQQ. The two small classes are recombinants: $\\dfrac{96+84}{1000}=18\\%$. Recombination frequency can never exceed $50\\%$. Independent genes would have given four equal classes."
+ },
+ {
+  "id": "bio-12-04-q008",
+  "section": "bio-12-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In honey bees the allele B for brown eyes is dominant over b for white eyes. A white-eyed queen mates with a brown-eyed drone. What eye colours are expected in the offspring?",
+  "options": [
+   "All females brown and all males white",
+   "All females white and all males brown",
+   "Half of the females and half of the males brown",
+   "All females and all males brown"
+  ],
+  "answer": 0,
+  "solution": "The drone is haploid (B), so every sperm carries B, and fertilised eggs become Bb females with brown eyes. Males develop from unfertilised eggs. They have no father and get only the mother's b, so they are white-eyed."
+ },
+ {
+  "id": "bio-12-04-q009",
+  "section": "bio-12-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which couple could have children of all four ABO blood groups?",
+  "options": [
+   "Father A, mother B",
+   "Father AB, mother O",
+   "Father AB, mother AB",
+   "Father A, mother AB"
+  ],
+  "answer": 0,
+  "solution": "If the parents are $I^Ai$ and $I^Bi$, their children can be $I^AI^B$ (AB), $I^Ai$ (A), $I^Bi$ (B) or $ii$ (O). For a child of group O both parents must carry $i$, and a person of group AB cannot. AB and O give only groups A and B, neither of which is the group of a parent."
+ },
+ {
+  "id": "bio-12-04-q010",
+  "section": "bio-12-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In snapdragon, red flower (RR) and white flower (rr) give pink (Rr). In another gene, tall (T) is completely dominant over short (t). The genes assort independently. What fraction of the offspring of two TtRr plants is tall and pink?",
+  "options": [
+   "$\\dfrac38$",
+   "$\\dfrac9{16}$",
+   "$\\dfrac14$",
+   "$\\dfrac3{16}$"
+  ],
+  "answer": 0,
+  "solution": "Tall has chance $\\tfrac34$. Pink is only the heterozygote Rr, with chance $\\tfrac12$. The product is $\\tfrac38$. The answer $\\tfrac9{16}$ would be right only if R were completely dominant."
+ },
+ {
+  "id": "bio-12-04-q011",
+  "section": "bio-12-04.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A woman with normal vision, whose father is colour-blind, marries a man with normal vision. What is the chance that (i) their first child is colour-blind, and (ii) their first child, if a son, is colour-blind?",
+  "options": [
+   "$\\tfrac14$ and $\\tfrac12$",
+   "$\\tfrac12$ and $\\tfrac12$",
+   "$\\tfrac14$ and $\\tfrac14$",
+   "0 and $\\tfrac12$"
+  ],
+  "answer": 0,
+  "solution": "She must have received the allele from her father on one X, so she is a carrier. Half of the sons get this X and are colour-blind. All daughters get a normal X from their father. Over all children the chance is $\\tfrac12\\times\\tfrac12=\\tfrac14$."
+ },
+ {
+  "id": "bio-12-04-q012",
+  "section": "bio-12-04.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A boy with Klinefelter's syndrome (XXY) is colour-blind. Both his parents have normal vision. In which parent, and at which division of meiosis, did the chromosomes fail to separate? (Ignore crossing over.)",
+  "options": [
+   "Mother, second division",
+   "Mother, first division",
+   "Father, first division",
+   "Father, second division"
+  ],
+  "answer": 0,
+  "solution": "To be colour-blind he must have the recessive allele on both X chromosomes. His father has only a normal X, so both came from his carrier mother. In the first division her two different X chromosomes would stay together, giving a normal allele too. Two copies of the same X stay together when the second division fails."
+ },
+ {
+  "id": "bio-12-04-q013",
+  "section": "bio-12-04.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Skin colour is taken to depend on three independent genes, each dominant allele adding equally to the darkness. Two people of genotype AaBbCc have a child. What is the chance that the child's skin is of the same shade as theirs?",
+  "options": [
+   "$\\dfrac5{16}$",
+   "$\\dfrac18$",
+   "$\\dfrac{27}{64}$",
+   "$\\dfrac12$"
+  ],
+  "answer": 0,
+  "solution": "The shade depends only on the number of dominant alleles, here 3 out of 6. Each allele passed on is dominant with chance $\\tfrac12$, so the chance is $\\dfrac{\\binom63}{2^6}=\\dfrac{20}{64}=\\dfrac5{16}$. The value $\\tfrac18$ counts only the genotype AaBbCc and misses others such as AABbcc."
+ },
+ {
+  "id": "bio-12-04-q014",
+  "section": "bio-12-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In fowls, whose gamete decides the sex of the chick, and why?",
+  "options": [
+   "The hen's, because half of her eggs carry Z and half carry W",
+   "The cock's, because half of his sperms carry Z and half carry W",
+   "The cock's, because half of his sperms have no sex chromosome",
+   "The hen's, because unfertilised eggs become males"
+  ],
+  "answer": 0,
+  "solution": "In birds the female is ZW and the male ZZ. All sperms carry Z, while eggs are of two kinds: female heterogamety. In humans it is the reverse, and the sperm decides. Males from unfertilised eggs are a feature of honey bees."
  }
 ]

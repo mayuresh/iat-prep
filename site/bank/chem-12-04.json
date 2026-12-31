@@ -1,0 +1,167 @@
+[
+ {
+  "id": "chem-12-04-q001",
+  "section": "chem-12-04.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these ions is colourless in water?",
+  "options": [
+   "$\\ce{Sc^3+}$",
+   "$\\ce{Ti^3+}$",
+   "$\\ce{V^3+}$",
+   "$\\ce{Cu^2+}$"
+  ],
+  "answer": 0,
+  "solution": "The colour comes from an electron moving from one d orbital to another. This needs at least one d electron and at least one gap in the d subshell. $\\ce{Sc^3+}$ is $3d^0$; the others are $3d^1$, $3d^2$ and $3d^9$."
+ },
+ {
+  "id": "chem-12-04-q002",
+  "section": "chem-12-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A 0.1 M solution of $\\ce{KMnO4}$ is far more intensely coloured than a 0.1 M solution of $\\ce{MnSO4}$. Why can the colour of $\\ce{MnO4-}$ NOT come from d–d transitions?",
+  "options": [
+   "Manganese in it has no d electrons",
+   "The d orbitals of manganese in it are all full",
+   "Manganese in it has a half-filled d subshell",
+   "Manganese in it is surrounded by six oxygen atoms"
+  ],
+  "answer": 0,
+  "solution": "Manganese is in the +7 state, $3d^0$, so there is no d electron to be excited. The strong colour comes from electrons that light moves from oxygen to manganese (charge transfer). The very pale pink of $\\ce{Mn^2+}$ ($3d^5$) comes from weak d–d transitions."
+ },
+ {
+  "id": "chem-12-04-q003",
+  "section": "chem-12-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Potassium iodide solution is added to copper(II) sulphate solution. What is formed?",
+  "options": [
+   "$\\ce{Cu2I2}$ and $\\ce{I2}$",
+   "$\\ce{CuI2}$ only",
+   "$\\ce{Cu}$ and $\\ce{I2}$",
+   "$\\ce{Cu2I2}$ and $\\ce{SO2}$"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{CuF2}$, $\\ce{CuCl2}$ and $\\ce{CuBr2}$ exist, but $\\ce{CuI2}$ does not: $\\ce{Cu^2+}$ oxidises iodide. $\\ce{2Cu^2+ + 4I- -> Cu2I2 + I2}$. The iodine formed can be titrated with thiosulphate to find the amount of copper."
+ },
+ {
+  "id": "chem-12-04-q004",
+  "section": "chem-12-04.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An ion $\\ce{M^2+}$ of a 3d metal has a spin-only magnetic moment of 4.90 BM and forms high-spin complexes. Which ion could it be?",
+  "options": [
+   "$\\ce{Fe^2+}$",
+   "$\\ce{Mn^2+}$",
+   "$\\ce{Co^2+}$",
+   "$\\ce{Ni^2+}$"
+  ],
+  "answer": 0,
+  "solution": "$\\sqrt{n(n+2)}=4.90$ gives $n=4$ unpaired electrons. $\\ce{Fe^2+}$ is $3d^6$, which has 4. $\\ce{Mn^2+}$ ($3d^5$), $\\ce{Co^2+}$ ($3d^7$) and $\\ce{Ni^2+}$ ($3d^8$) have 5, 3 and 2."
+ },
+ {
+  "id": "chem-12-04-q005",
+  "section": "chem-12-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The highest oxide of manganese is $\\ce{Mn2O7}$, but its highest simple fluoride is $\\ce{MnF4}$. Why can oxygen bring out a higher oxidation state than fluorine?",
+  "options": [
+   "Oxygen can form multiple bonds with the metal",
+   "Oxygen is more electronegative than fluorine",
+   "The oxide ion is smaller than the fluoride ion",
+   "Manganese has only four valence electrons"
+  ],
+  "answer": 0,
+  "solution": "To reach +7 with fluorine, seven F atoms would have to fit round one Mn atom. With oxygen, $\\ce{Mn=O}$ double bonds do the job with only four O atoms round each Mn. Fluorine can form only single bonds."
+ },
+ {
+  "id": "chem-12-04-q006",
+  "section": "chem-12-04.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Zirconium and hafnium are in different periods, but their atomic radii are 160 pm and 159 pm. Why are they almost equal?",
+  "options": [
+   "The filling of the 4f orbitals before hafnium makes the atoms contract",
+   "Both atoms have the same number of protons",
+   "Hafnium has fewer electron shells than zirconium",
+   "The 4f electrons shield the outer electrons very well"
+  ],
+  "answer": 0,
+  "solution": "Between the two series, 14 electrons enter the 4f orbitals. They shield the nuclear charge poorly, so the atoms shrink steadily (lanthanoid contraction). This cancels the increase in size expected from one more shell."
+ },
+ {
+  "id": "chem-12-04-q007",
+  "section": "chem-12-04.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Dilute sulphuric acid is added to a yellow solution of potassium chromate. What happens?",
+  "options": [
+   "The solution turns orange, and the oxidation state of chromium stays +6",
+   "The solution turns orange, and chromium changes from +6 to +7",
+   "The solution turns green, and chromium changes from +6 to +3",
+   "The solution stays yellow, because acids do not react with chromates"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{2CrO4^2- + 2H+ -> Cr2O7^2- + H2O}$. Orange dichromate forms. Chromium is +6 in both ions, so this is not a redox reaction. Alkali turns the solution yellow again."
+ },
+ {
+  "id": "chem-12-04-q008",
+  "section": "chem-12-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In acid, green manganate ions $\\ce{MnO4^2-}$ change into $\\ce{MnO4-}$ and $\\ce{MnO2}$. How many moles of $\\ce{MnO4-}$ form from 3 moles of $\\ce{MnO4^2-}$?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "1.5"
+  ],
+  "answer": 0,
+  "solution": "Mn(+6) goes up by 1 to +7 and down by 2 to +4. For equal numbers of electrons, two ions are oxidised for each one that is reduced: $\\ce{3MnO4^2- + 4H+ -> 2MnO4- + MnO2 + 2H2O}$."
+ },
+ {
+  "id": "chem-12-04-q009",
+  "section": "chem-12-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\ce{Cr^2+}$ and $\\ce{Mn^3+}$ are both $d^4$ ions. Why is $\\ce{Mn^3+}$ a strong oxidising agent while $\\ce{Cr^2+}$ is a reducing agent?",
+  "options": [
+   "$\\ce{Mn^3+}$ gains an electron to become $d^5$, and $\\ce{Cr^2+}$ loses one to become $d^3$ with a half-filled $t_{2g}$ level",
+   "$\\ce{Mn^3+}$ loses an electron to become $d^3$, and $\\ce{Cr^2+}$ gains one to become $d^5$",
+   "$\\ce{Mn^3+}$ has more d electrons than $\\ce{Cr^2+}$",
+   "$\\ce{Cr^2+}$ is a larger ion, so it holds its electrons more tightly"
+  ],
+  "answer": 0,
+  "solution": "Each ion moves towards an especially stable arrangement. For manganese this is $\\ce{Mn^2+}$, a half-filled d subshell. For chromium it is $\\ce{Cr^3+}$, with one electron in each of the three $t_{2g}$ orbitals."
+ },
+ {
+  "id": "chem-12-04-q010",
+  "section": "chem-12-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these lanthanoid ions has a half-filled 4f subshell? (Atomic numbers: Ce 58, Sm 62, Eu 63, Yb 70)",
+  "options": [
+   "$\\ce{Eu^2+}$",
+   "$\\ce{Sm^2+}$",
+   "$\\ce{Yb^2+}$",
+   "$\\ce{Ce^3+}$"
+  ],
+  "answer": 0,
+  "solution": "The ions have the xenon core (54 electrons) and 4f electrons. $\\ce{Eu^2+}$: $63-2-54=7$, half-filled. $\\ce{Sm^2+}$ has 6, $\\ce{Yb^2+}$ has 14 (full) and $\\ce{Ce^3+}$ has 1."
+ },
+ {
+  "id": "chem-12-04-q011",
+  "section": "chem-12-04.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Small atoms such as H, C or N can be trapped between the atoms of a transition metal, as in $\\ce{TiC}$. Which statement about these interstitial compounds is NOT correct?",
+  "options": [
+   "They are softer than the pure metal",
+   "They melt at higher temperatures than the pure metal",
+   "They conduct electricity like a metal",
+   "They are chemically inert"
+  ],
+  "answer": 0,
+  "solution": "The trapped atoms make it hard for layers of metal atoms to slide over each other, so interstitial compounds are very hard. That is why carbon turns soft iron into hard steel."
+ }
+]

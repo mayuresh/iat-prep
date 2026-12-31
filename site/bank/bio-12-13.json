@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-12-13-q001",
+  "section": "bio-12-13.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which observation shows diversity at the genetic level?",
+  "options": [
+   "Mango trees of one species that give fruits of a thousand varieties",
+   "A lake with forty species of fish",
+   "A state with deserts, wetlands and mangroves",
+   "A forest with more kinds of frogs than another forest"
+  ],
+  "answer": 0,
+  "solution": "Genetic diversity is variation within a single species. The mango varieties belong to one species, so they differ in their genes. Different kinds of fish or frogs show species diversity. Different habitats show ecological diversity."
+ },
+ {
+  "id": "bio-12-13-q002",
+  "section": "bio-12-13.1",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In a region the species-area relationship has the slope $Z=0.15$. A forest is cut down to $\\tfrac1{100}$ of its area. About what fraction of the original number of species is expected to remain? (Take $\\log2=0.30$.)",
+  "options": [
+   "$\\dfrac12$",
+   "$\\dfrac1{100}$",
+   "$\\dfrac1{10}$",
+   "$\\dfrac{17}{20}$"
+  ],
+  "answer": 0,
+  "solution": "$\\log S=\\log C+Z\\log A$. The change in $\\log A$ is $-2$, so the change in $\\log S$ is $0.15\\times(-2)=-0.30=-\\log2$. So $S$ becomes about half. Species are not lost in proportion to the area."
+ },
+ {
+  "id": "bio-12-13-q003",
+  "section": "bio-12-13.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Graphs of $\\log S$ against $\\log A$ are drawn for plants on small areas of one country ($Z=0.15$) and for fruit-eating mammals across whole continents ($Z=1.15$). What does the steeper line mean?",
+  "options": [
+   "Species number rises faster with area among continents",
+   "Species number rises equally fast with area in both cases",
+   "Species number does not depend on area for mammals",
+   "The number of species falls as the area grows among continents"
+  ],
+  "answer": 0,
+  "solution": "Z is the slope: the rise in $\\log S$ for each unit rise in $\\log A$. With $Z=1.15$, ten times the area holds about 14 times as many species; with $Z=0.15$, only about 1.4 times. The slope is positive in both graphs, so species number rises with area in each."
+ },
+ {
+  "id": "bio-12-13-q004",
+  "section": "bio-12-13.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A tree is pollinated by only one species of bee, and this bee feeds only on that tree. All the trees are cut down, and the bee also disappears. What is this kind of loss called?",
+  "options": [
+   "Co-extinction",
+   "Over-exploitation of the bee",
+   "Invasion by an alien species",
+   "Competitive exclusion"
+  ],
+  "answer": 0,
+  "solution": "When a species becomes extinct, those that depend on it completely are lost too. This is one of the four major causes of loss of biodiversity (The Evil Quartet). The bee itself was not hunted, and no new species came in."
+ },
+ {
+  "id": "bio-12-13-q005",
+  "section": "bio-12-13.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which is an example of ex situ conservation?",
+  "options": [
+   "Keeping seeds of a rare plant in a seed bank",
+   "Making a forest with rare frogs a national park",
+   "Protecting a sacred grove from cutting",
+   "Setting up a biosphere reserve in a wetland"
+  ],
+  "answer": 0,
+  "solution": "Ex situ means off site: the species is protected away from its natural home, as in zoological parks, botanical gardens, seed banks and cryopreservation. The other three protect the whole habitat with all its species, which is in situ conservation."
+ },
+ {
+  "id": "bio-12-13-q006",
+  "section": "bio-12-13.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which two features are used to identify a region as a biodiversity hotspot?",
+  "options": [
+   "High species richness and many species found nowhere else",
+   "High species richness and a large area",
+   "A high temperature and many domestic animals",
+   "Many alien species and a small human population"
+  ],
+  "answer": 0,
+  "solution": "Hotspots have very high species richness and a high degree of endemism. They are also regions of accelerated habitat loss. All of them together cover less than 2 per cent of the earth's land, so a large area is not a feature."
+ },
+ {
+  "id": "bio-12-13-q007",
+  "section": "bio-12-13.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the rivet popper hypothesis an airplane stands for an ecosystem. What does the loss of a rivet from the wing stand for?",
+  "options": [
+   "Extinction of a key species with a major role",
+   "Extinction of any species, since all are equally important",
+   "Arrival of a new species",
+   "Death of one animal of a common species"
+  ],
+  "answer": 0,
+  "solution": "Rivets are species. Those on the wings are key species that drive major functions, so losing one is a more serious threat than losing a rivet on a seat. The hypothesis does not treat all species as equally important. The death of one animal is not the loss of a species."
+ }
+]

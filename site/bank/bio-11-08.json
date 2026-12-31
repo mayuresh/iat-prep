@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bio-11-08-q001",
+  "section": "bio-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The lengths of the two arms of four chromosomes were measured in micrometres.\nP: 4.0 and 4.1\nQ: 2.4 and 4.6\nR: 0.5 and 7.2\nS: a single arm of 6.8\nWhich chromosome is acrocentric?",
+  "options": [
+   "R",
+   "Q",
+   "P",
+   "S"
+  ],
+  "answer": 0,
+  "solution": "An acrocentric chromosome has its centromere close to one end, giving one very short and one very long arm: R. P has nearly equal arms (metacentric), Q slightly unequal arms (sub-metacentric), and S has its centromere at the tip (telocentric)."
+ },
+ {
+  "id": "bio-11-08-q002",
+  "section": "bio-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An antibiotic binds to the 50S ribosomal subunit and stops protein synthesis. In a green plant cell, where could it also stop protein synthesis?",
+  "options": [
+   "In mitochondria and chloroplasts",
+   "In the cytoplasm only",
+   "On the rough endoplasmic reticulum only",
+   "In the nucleus"
+  ],
+  "answer": 0,
+  "solution": "50S subunits belong to 70S ribosomes, which are found in prokaryotes and also inside mitochondria and chloroplasts. The ribosomes in the cytoplasm and on rough ER are 80S, made of 60S and 40S subunits."
+ },
+ {
+  "id": "bio-11-08-q003",
+  "section": "bio-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many microtubules are seen in a cross section of (i) the axoneme of a cilium and (ii) a centriole?",
+  "options": [
+   "20 and 27",
+   "20 and 20",
+   "11 and 9",
+   "27 and 20"
+  ],
+  "answer": 0,
+  "solution": "The axoneme has nine doublets around two single central microtubules: $9\\times2+2=20$. A centriole has nine triplets and no central microtubules: $9\\times3=27$."
+ },
+ {
+  "id": "bio-11-08-q004",
+  "section": "bio-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Cells of the pancreas are given radioactive amino acids for a short time. In what order will the label appear in the structures of the cell as digestive enzymes are made and released?",
+  "options": [
+   "Rough ER, Golgi apparatus, secretory vesicles",
+   "Golgi apparatus, rough ER, secretory vesicles",
+   "Smooth ER, lysosomes, secretory vesicles",
+   "Rough ER, secretory vesicles, Golgi apparatus"
+  ],
+  "answer": 0,
+  "solution": "Proteins for export are made by ribosomes on rough ER. They pass to the forming face of the Golgi apparatus, are modified there, and leave from the maturing face in vesicles that fuse with the cell membrane."
+ },
+ {
+  "id": "bio-11-08-q005",
+  "section": "bio-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A poison stops a cell from making ATP. Which movement across the cell membrane stops first as the ATP runs out?",
+  "options": [
+   "$\\ce{Na+}$ out of the cell against its concentration gradient",
+   "$\\ce{O2}$ into the cell down its concentration gradient",
+   "Water into the cell by osmosis",
+   "$\\ce{CO2}$ out of the cell down its concentration gradient"
+  ],
+  "answer": 0,
+  "solution": "Moving ions against a concentration gradient is active transport and uses ATP, as in the $\\ce{Na+}$/$\\ce{K+}$ pump. Diffusion of gases and osmosis are passive and need no ATP."
+ },
+ {
+  "id": "bio-11-08-q006",
+  "section": "bio-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why are mitochondria NOT counted as part of the endomembrane system?",
+  "options": [
+   "Their functions are not coordinated with those of the ER, Golgi, lysosomes and vacuoles",
+   "They are not bounded by any membrane",
+   "They are found only in plant cells",
+   "They contain digestive enzymes that work at acidic pH"
+  ],
+  "answer": 0,
+  "solution": "The endomembrane system is a group of organelles that work together, passing materials from ER to Golgi to lysosomes and vacuoles. Mitochondria have two membranes but work independently. Acidic-pH enzymes are a feature of lysosomes."
+ },
+ {
+  "id": "bio-11-08-q007",
+  "section": "bio-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A bacterium has a small circular DNA besides its main genome. When the small DNA is lost, the cell still grows normally but is now killed by an antibiotic. What was the small DNA?",
+  "options": [
+   "A plasmid",
+   "A nucleoid",
+   "A mesosome",
+   "An inclusion body"
+  ],
+  "answer": 0,
+  "solution": "Plasmids are small circular DNA molecules outside the genomic DNA. They are not essential for growth but may give special features such as antibiotic resistance. The nucleoid holds the main genome. Mesosomes are membrane folds, and inclusion bodies store reserves."
+ },
+ {
+  "id": "bio-11-08-q008",
+  "section": "bio-11-08.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A cube-shaped cell grows until each side is three times as long, without changing shape. What happens to the surface area available for each unit of its volume?",
+  "options": [
+   "It falls to one third",
+   "It rises three times",
+   "It falls to one ninth",
+   "It does not change"
+  ],
+  "answer": 0,
+  "solution": "Surface area grows $3^2=9$ times but volume grows $3^3=27$ times, so the ratio becomes $\\tfrac{9}{27}=\\tfrac13$ of its old value. This is one reason why active cells stay small."
+ }
+]

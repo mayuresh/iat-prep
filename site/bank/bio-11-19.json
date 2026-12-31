@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-11-19-q001",
+  "section": "bio-11-19.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A hormone is tied firmly to plastic beads too large to enter cells, and the beads are added to cells that normally respond to it. Which hormone would still produce its effect?",
+  "options": [
+   "Glucagon",
+   "Cortisol",
+   "Testosterone",
+   "Estradiol"
+  ],
+  "answer": 0,
+  "solution": "Glucagon is a peptide. It binds to a receptor on the cell membrane and works through a second messenger such as cyclic AMP, so it need not enter the cell. The other three are steroids: they must enter the cell and join intracellular receptors that regulate genes."
+ },
+ {
+  "id": "bio-11-19-q002",
+  "section": "bio-11-19.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A patient passes 10 litres of very dilute urine in a day and is always thirsty, but the urine has no glucose. Which hormone is most likely lacking?",
+  "options": [
+   "Vasopressin",
+   "Insulin",
+   "Glucagon",
+   "Oxytocin"
+  ],
+  "answer": 0,
+  "solution": "Vasopressin (ADH) makes the distal tubules take back water. Without enough of it, much water is lost: diabetes insipidus. Lack of insulin action also gives plenty of urine, but that urine contains glucose."
+ },
+ {
+  "id": "bio-11-19-q003",
+  "section": "bio-11-19.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Extra growth hormone is produced in two people: one aged 8 and one aged 45. What is the likely result?",
+  "options": [
+   "Gigantism in the child and acromegaly in the adult",
+   "Acromegaly in the child and gigantism in the adult",
+   "Gigantism in both",
+   "Dwarfism in the child and gigantism in the adult"
+  ],
+  "answer": 0,
+  "solution": "In a child the bones can still lengthen, so too much growth hormone leads to abnormal height. In an adult the long bones cannot grow in length, so the bones, mainly of the face and limbs, thicken: acromegaly. Dwarfism comes from too little of the hormone."
+ },
+ {
+  "id": "bio-11-19-q004",
+  "section": "bio-11-19.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The parathyroid glands of an animal are removed by accident during thyroid surgery. What happens to calcium in its blood, and why?",
+  "options": [
+   "It falls, because less calcium is released from bone and taken back by the kidneys",
+   "It rises, because thyrocalcitonin is no longer opposed",
+   "It rises, because bone is broken down faster",
+   "It stays the same, because calcium depends only on food"
+  ],
+  "answer": 0,
+  "solution": "Parathyroid hormone raises blood calcium by acting on bone, on the kidney tubules and on absorption from food. Without it, blood calcium falls and tetany may follow. Thyrocalcitonin lowers calcium, so leaving it unopposed would not raise the level."
+ },
+ {
+  "id": "bio-11-19-q005",
+  "section": "bio-11-19.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Soon after a meal rich in sugar, which change is expected in a healthy person?",
+  "options": [
+   "More insulin from beta cells, and glycogen formed in the liver",
+   "More glucagon from alpha cells, and glycogen broken down in the liver",
+   "More insulin from alpha cells, and glucose released by the liver",
+   "Less insulin from beta cells, and less glucose taken up by cells"
+  ],
+  "answer": 0,
+  "solution": "A rise in blood glucose stimulates the beta cells to release insulin. Insulin increases the uptake of glucose by liver and fat cells and its change to glycogen, so the level returns to normal. Glucagon, from alpha cells, does the opposite."
+ },
+ {
+  "id": "bio-11-19-q006",
+  "section": "bio-11-19.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "People with long-standing kidney failure often become anaemic, even when their food has enough iron. Why?",
+  "options": [
+   "Their kidneys release too little erythropoietin",
+   "Their kidneys destroy red blood cells",
+   "Their kidneys stop making haemoglobin",
+   "Their kidneys release too much renin"
+  ],
+  "answer": 0,
+  "solution": "Juxtaglomerular cells of the kidney make erythropoietin, which stimulates the formation of red blood cells. Red cells and haemoglobin are made in bone marrow, not in the kidney, and renin controls blood pressure."
+ },
+ {
+  "id": "bio-11-19-q007",
+  "section": "bio-11-19.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A patient is treated for many weeks with a synthetic glucocorticoid. Which effect is expected?",
+  "options": [
+   "Weaker immune response",
+   "Lower blood glucose",
+   "Faster building of muscle protein",
+   "Fewer red blood cells"
+  ],
+  "answer": 0,
+  "solution": "Glucocorticoids such as cortisol suppress inflammation and the immune response, which is why they are used against allergies and why patients catch infections easily. They promote formation of glucose and breakdown of protein, and cortisol stimulates red cell production."
+ }
+]

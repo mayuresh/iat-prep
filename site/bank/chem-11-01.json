@@ -1,0 +1,182 @@
+[
+ {
+  "id": "chem-11-01-q001",
+  "section": "chem-11-01.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "250 mL of 0.40 M glucose solution is boiled until its volume is 100 mL. Then 40 mL of this hot solution is mixed with 60 mL of 0.25 M glucose solution. What is the final concentration, if volumes simply add?",
+  "options": [
+   "0.55 M",
+   "0.31 M",
+   "0.63 M",
+   "0.40 M"
+  ],
+  "answer": 0,
+  "solution": "Boiling removes only water: $0.40\\times\\dfrac{250}{100}=1.0$ M. After mixing, the moles add: $\\dfrac{40\\times1.0+60\\times0.25}{100}=0.55$ M."
+ },
+ {
+  "id": "chem-11-01-q002",
+  "section": "chem-11-01.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At low pressure, one mole of a real gas follows $PV=RT+BP$, where $B$ depends only on the temperature. Which quantity has the same dimensions as the product $BP$?",
+  "options": [
+   "Energy",
+   "Force",
+   "Power",
+   "Momentum"
+  ],
+  "answer": 0,
+  "solution": "Every term in the equation has the same dimensions, so $BP$ has the dimensions of $PV$. Pressure $\\times$ volume $=\\dfrac{\\text{force}}{\\text{area}}\\times\\text{volume}=\\text{force}\\times\\text{length}$, which is energy."
+ },
+ {
+  "id": "chem-11-01-q003",
+  "section": "chem-11-01.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A crystal of iodine keeps its shape, but iodine vapour spreads out to fill any container. What is the reason?",
+  "options": [
+   "In the crystal the particles are held close together in an orderly way; in the vapour they are far apart and move freely",
+   "The iodine molecules in the vapour are much larger than those in the crystal",
+   "The molecules break up into single electrons and nuclei when iodine becomes a vapour",
+   "The particles in the crystal have no energy, and those in the vapour do"
+  ],
+  "answer": 0,
+  "solution": "Melting or vaporising does not change the molecules themselves. What changes is their spacing and freedom to move. The large empty spaces are also why a gas is easy to compress and a solid is not."
+ },
+ {
+  "id": "chem-11-01-q004",
+  "section": "chem-11-01.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Copper has a density of $8.96\\ \\text{g cm}^{-3}$ and a molar mass of $63.5\\ \\text{g mol}^{-1}$. How many copper atoms are there, on average, in a cube of the metal with edge $361\\ \\text{pm}$? ($N_A=6.02\\times10^{23}\\ \\text{mol}^{-1}$)",
+  "options": [
+   "4",
+   "2",
+   "6",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "Volume $=(3.61\\times10^{-8}\\ \\text{cm})^3=4.70\\times10^{-23}\\ \\text{cm}^3$. Mass $=8.96\\times4.70\\times10^{-23}=4.22\\times10^{-22}$ g. Number of atoms $=\\dfrac{4.22\\times10^{-22}}{63.5}\\times6.02\\times10^{23}\\approx4$."
+ },
+ {
+  "id": "chem-11-01-q005",
+  "section": "chem-11-01.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these iron minerals has the highest percentage of iron by mass? (Fe = 56, O = 16, C = 12, S = 32)",
+  "options": [
+   "Magnetite, $\\ce{Fe3O4}$",
+   "Haematite, $\\ce{Fe2O3}$",
+   "Siderite, $\\ce{FeCO3}$",
+   "Iron pyrites, $\\ce{FeS2}$"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{Fe3O4}$: $\\dfrac{168}{232}=72.4\\%$. $\\ce{Fe2O3}$: $\\dfrac{112}{160}=70\\%$. $\\ce{FeCO3}$: $\\dfrac{56}{116}=48.3\\%$. $\\ce{FeS2}$: $\\dfrac{56}{120}=46.7\\%$."
+ },
+ {
+  "id": "chem-11-01-q006",
+  "section": "chem-11-01.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "5.4 g of aluminium is heated with 14.2 g of chlorine: $\\ce{2Al + 3Cl2 -> 2AlCl3}$. What is the greatest mass of $\\ce{AlCl3}$ that can form? (Al = 27, Cl = 35.5)",
+  "options": [
+   "17.8 g",
+   "26.7 g",
+   "19.6 g",
+   "13.4 g"
+  ],
+  "answer": 0,
+  "solution": "Both are 0.20 mol. But 0.20 mol of Al would need 0.30 mol of $\\ce{Cl2}$, so chlorine runs out first. $0.20\\ \\text{mol}\\ \\ce{Cl2}$ gives $0.20\\times\\dfrac23=0.133$ mol of $\\ce{AlCl3}$, which is $0.133\\times133.5=17.8$ g."
+ },
+ {
+  "id": "chem-11-01-q007",
+  "section": "chem-11-01.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "On strong heating, crystals of $\\ce{MgSO4.xH2O}$ lose 51.2% of their mass as water. What is $x$? (Mg = 24, S = 32, O = 16, H = 1)",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "10"
+  ],
+  "answer": 0,
+  "solution": "100 g of crystals contains 51.2 g of water (2.84 mol) and 48.8 g of $\\ce{MgSO4}$ ($\\dfrac{48.8}{120}=0.407$ mol). The ratio is $\\dfrac{2.84}{0.407}=7$."
+ },
+ {
+  "id": "chem-11-01-q008",
+  "section": "chem-11-01.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A 5.0 M solution of KOH has a density of $1.23\\ \\text{g mL}^{-1}$. What is its molality? (molar mass of KOH = $56\\ \\text{g mol}^{-1}$)",
+  "options": [
+   "5.3 m",
+   "4.1 m",
+   "5.0 m",
+   "6.2 m"
+  ],
+  "answer": 0,
+  "solution": "1 L of solution has a mass of 1230 g and contains $5.0\\times56=280$ g of KOH, so there is 950 g of water. Molality $=\\dfrac{5.0}{0.950}=5.3$ m."
+ },
+ {
+  "id": "chem-11-01-q009",
+  "section": "chem-11-01.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Gallium has two isotopes, $\\ce{^{69}Ga}$ (mass 68.93 u) and $\\ce{^{71}Ga}$ (mass 70.92 u). Its average atomic mass is 69.72 u. What percentage of gallium atoms are $\\ce{^{69}Ga}$?",
+  "options": [
+   "60%",
+   "40%",
+   "50%",
+   "70%"
+  ],
+  "answer": 0,
+  "solution": "Let the fraction be $x$: $68.93x+70.92(1-x)=69.72$. So $x=\\dfrac{70.92-69.72}{70.92-68.93}=0.60$."
+ },
+ {
+  "id": "chem-11-01-q010",
+  "section": "chem-11-01.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the ratio of the masses of oxygen that combine with 14 g of nitrogen in $\\ce{N2O}$, $\\ce{NO}$ and $\\ce{NO2}$, in that order?",
+  "options": [
+   "1 : 2 : 4",
+   "1 : 1 : 2",
+   "2 : 1 : 2",
+   "1 : 2 : 3"
+  ],
+  "answer": 0,
+  "solution": "14 g of nitrogen is 1 mol of N atoms. It combines with 0.5, 1 and 2 mol of O atoms: 8 g, 16 g and 32 g. The ratio 1 : 2 : 4 has small whole numbers, as the law of multiple proportions says."
+ },
+ {
+  "id": "chem-11-01-q011",
+  "section": "chem-11-01.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which sample contains the greatest number of atoms? (H = 1, He = 4, C = 12, O = 16)",
+  "options": [
+   "8 g of $\\ce{CH4}$",
+   "9 g of $\\ce{H2O}$",
+   "16 g of $\\ce{O2}$",
+   "4 g of $\\ce{He}$"
+  ],
+  "answer": 0,
+  "solution": "Count moles of atoms, not molecules. $\\ce{CH4}$: $0.5\\times5=2.5$ mol. $\\ce{H2O}$: $0.5\\times3=1.5$ mol. $\\ce{O2}$: $0.5\\times2=1$ mol. He: 1 mol."
+ },
+ {
+  "id": "chem-11-01-q012",
+  "section": "chem-11-01.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "5.0 g of impure limestone reacts with excess hydrochloric acid and gives 1.76 g of $\\ce{CO2}$. The impurities do not react. What percentage of the limestone is $\\ce{CaCO3}$? (Ca = 40, C = 12, O = 16)",
+  "options": [
+   "80%",
+   "35%",
+   "88%",
+   "64%"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{CaCO3 + 2HCl -> CaCl2 + H2O + CO2}$. $\\dfrac{1.76}{44}=0.040$ mol of $\\ce{CO2}$ came from 0.040 mol of $\\ce{CaCO3}$, which is 4.0 g. $\\dfrac{4.0}{5.0}=80\\%$."
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-12-06-q001",
+  "section": "phy-12-06.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A long straight wire and a square loop of side $a$ lie in the same plane. Two sides of the loop are parallel to the wire, and the nearer one is at a distance $a$ from it. The current in the wire increases at a steady rate $k$ (in $\\text{A s}^{-1}$). What is the magnitude of the emf induced in the loop?",
+  "options": [
+   "$\\dfrac{\\mu_0ak}{2\\pi}\\ln2$",
+   "$\\dfrac{\\mu_0ak}{2\\pi}$",
+   "$\\dfrac{\\mu_0ak}{3\\pi}$",
+   "$\\dfrac{\\mu_0ak}{2\\pi}\\ln3$"
+  ],
+  "answer": 0,
+  "solution": "The field is not the same all over the loop, so integrate over strips parallel to the wire: $\\Phi=\\displaystyle\\int_a^{2a}\\dfrac{\\mu_0I}{2\\pi x}\\,a\\,dx=\\dfrac{\\mu_0Ia}{2\\pi}\\ln2$. The emf is $\\dfrac{d\\Phi}{dt}=\\dfrac{\\mu_0ak}{2\\pi}\\ln2$."
+ },
+ {
+  "id": "phy-12-06-q002",
+  "section": "phy-12-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The magnetic flux through a coil is $\\Phi=\\Phi_0\\sin^2\\omega t$. At what time after $t=0$ does the induced emf first have its greatest magnitude?",
+  "options": [
+   "$\\dfrac\\pi{4\\omega}$",
+   "$\\dfrac\\pi{2\\omega}$",
+   "$0$",
+   "$\\dfrac\\pi\\omega$"
+  ],
+  "answer": 0,
+  "solution": "$|\\varepsilon|=\\left|\\dfrac{d\\Phi}{dt}\\right|=\\Phi_0\\omega|\\sin2\\omega t|$. This is first greatest when $2\\omega t=\\dfrac\\pi2$, so $t=\\dfrac\\pi{4\\omega}$. At $t=\\dfrac\\pi{2\\omega}$ the flux is greatest, but it is not changing at that moment, so the emf is zero."
+ },
+ {
+  "id": "phy-12-06-q003",
+  "section": "phy-12-06.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A coil of superconducting wire (zero resistance) has self-inductance $L$ and carries a current $I$. Its two ends are joined together. The coil is slowly pulled out of shape until its self-inductance is $\\dfrac L2$. What happens to the energy stored in its magnetic field?",
+  "options": [
+   "It becomes 2 times as large",
+   "It becomes half as large",
+   "It stays the same",
+   "It becomes 4 times as large"
+  ],
+  "answer": 0,
+  "solution": "With no resistance the induced emf must be zero, so the flux linkage $LI$ cannot change. The current becomes $2I$. The energy is $\\dfrac12\\cdot\\dfrac L2(2I)^2=LI^2$, twice the old value $\\dfrac12LI^2$. The extra energy comes from the work done on the coil."
+ },
+ {
+  "id": "phy-12-06-q004",
+  "section": "phy-12-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A flexible metal ring lies in the plane of the page in a uniform magnetic field directed into the page. The ring is steadily squeezed so that it stays circular while its radius gets smaller. Which statement about the induced current is correct?",
+  "options": [
+   "It is clockwise and adds to the field inside the ring",
+   "It is anticlockwise and reduces the field inside the ring",
+   "It is clockwise and reduces the field inside the ring",
+   "It is anticlockwise and adds to the field inside the ring"
+  ],
+  "answer": 0,
+  "solution": "The flux into the page is falling because the area is falling. By Lenz's law the induced current opposes this fall, so its own field inside the ring also points into the page. By the right-hand rule this needs a clockwise current."
+ },
+ {
+  "id": "phy-12-06-q005",
+  "section": "phy-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two identical bulbs are connected in parallel branches across a battery. Bulb P has an ideal inductor of large inductance in series with it. Bulb Q has an uncharged capacitor of large capacitance in series with it. The switch is closed. Which bulbs glow just after closing the switch, and which glow after a very long time?",
+  "options": [
+   "Q just after closing, P after a long time",
+   "P just after closing, Q after a long time",
+   "Both just after closing, P after a long time",
+   "Q just after closing, both after a long time"
+  ],
+  "answer": 0,
+  "solution": "An inductor opposes a sudden change of current, so at first there is no current in P. An uncharged capacitor has no voltage across it, so at first Q gets the full battery voltage. After a long time the current in the inductor is steady, so it has no voltage across it and P glows. The capacitor is then fully charged and stops the current in Q."
+ },
+ {
+  "id": "phy-12-06-q006",
+  "section": "phy-12-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A metal rod of length $0.4\\ \\text{m}$ slides at a constant $5\\ \\text{m s}^{-1}$ on smooth parallel rails joined at one end by a $2\\ \\Omega$ resistor. A uniform magnetic field of $0.5\\ \\text{T}$ is perpendicular to the plane of the rails. The rod and rails have no resistance. What external force keeps the rod moving?",
+  "options": [
+   "$0.10\\ \\text{N}$",
+   "$0.20\\ \\text{N}$",
+   "$0.50\\ \\text{N}$",
+   "$0.25\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "The emf is $Blv=0.5\\times0.4\\times5=1.0\\ \\text{V}$, so the current is $0.5\\ \\text{A}$. The magnetic force on the rod is $BIl=0.5\\times0.5\\times0.4=0.10\\ \\text{N}$, against the motion. An equal external force is needed."
+ },
+ {
+  "id": "phy-12-06-q007",
+  "section": "phy-12-06.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A metal rod of length $0.5\\ \\text{m}$ turns at $40\\ \\text{rad s}^{-1}$ about one end, in a plane perpendicular to a uniform magnetic field of $0.4\\ \\text{T}$. What is the emf between its ends?",
+  "options": [
+   "$2\\ \\text{V}$",
+   "$4\\ \\text{V}$",
+   "$8\\ \\text{V}$",
+   "$1\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "Points on the rod move at speeds from $0$ to $\\omega l$, so the average speed is $\\dfrac{\\omega l}2$. The emf is $\\dfrac12B\\omega l^2=\\dfrac12\\times0.4\\times40\\times0.25=2\\ \\text{V}$."
+ }
+]

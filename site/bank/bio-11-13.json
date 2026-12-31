@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-11-13-q001",
+  "section": "bio-11-13.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A root is 2.0 cm long and grows arithmetically at $0.5$ cm per day. How long will it be after 10 days?",
+  "options": [
+   "7.0 cm",
+   "5.0 cm",
+   "12.0 cm",
+   "20.0 cm"
+  ],
+  "answer": 0,
+  "solution": "In arithmetic growth a constant length is added each day: $L_t=L_0+rt=2.0+0.5\\times10=7.0$ cm. Leaving out the starting length gives the wrong value 5.0 cm."
+ },
+ {
+  "id": "bio-11-13-q002",
+  "section": "bio-11-13.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In two days leaf P grows from 5 cm$^2$ to 10 cm$^2$, and leaf Q from 50 cm$^2$ to 55 cm$^2$. Which statement is correct?",
+  "options": [
+   "Absolute growth is equal, but relative growth is ten times higher in P",
+   "Absolute growth is equal, and so is relative growth",
+   "Absolute growth is higher in Q, and relative growth is higher in P",
+   "Relative growth is equal, but absolute growth is higher in P"
+  ],
+  "answer": 0,
+  "solution": "Both leaves add 5 cm$^2$, so absolute growth is the same. Relative growth compares the gain with the starting size: $\\tfrac55=100\\%$ for P and $\\tfrac5{50}=10\\%$ for Q."
+ },
+ {
+  "id": "bio-11-13-q003",
+  "section": "bio-11-13.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The shoot tip of a bean plant is cut off. On half of the plants, auxin paste is put on the cut end. What is expected?",
+  "options": [
+   "Side buds grow out only in the plants without auxin",
+   "Side buds grow out only in the plants with auxin",
+   "Side buds grow out in all the plants",
+   "Side buds stay dormant in all the plants"
+  ],
+  "answer": 0,
+  "solution": "Auxin from the growing tip keeps the lateral buds from growing: apical dominance. Removing the tip removes the auxin and the buds grow. Auxin paste replaces the tip, so the buds stay dormant."
+ },
+ {
+  "id": "bio-11-13-q004",
+  "section": "bio-11-13.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A mutant plant wilts quickly in dry soil because its stomata stay open. Spraying it with a certain growth regulator closes the stomata and prevents wilting. Which growth regulator can the mutant not make?",
+  "options": [
+   "Abscisic acid",
+   "Gibberellic acid",
+   "Cytokinin",
+   "Auxin"
+  ],
+  "answer": 0,
+  "solution": "Abscisic acid, the stress hormone, makes stomata close when water is short. The mutant lacks it, so supplying it repairs the fault. Gibberellins, cytokinins and auxins mainly promote growth and division."
+ },
+ {
+  "id": "bio-11-13-q005",
+  "section": "bio-11-13.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Cabbage grows as a rosette with very short internodes. Which treatment would make its stem lengthen just before flowering?",
+  "options": [
+   "Gibberellin",
+   "Abscisic acid",
+   "Ethylene",
+   "Cytokinin"
+  ],
+  "answer": 0,
+  "solution": "Gibberellins promote bolting, the sudden lengthening of internodes before flowering in rosette plants such as cabbage and beet. Abscisic acid is mainly an inhibitor, ethylene promotes ageing and ripening, and cytokinins act mainly on cell division."
+ },
+ {
+  "id": "bio-11-13-q006",
+  "section": "bio-11-13.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a woody dicot stem, fully formed parenchyma cells begin to divide again and form cork cambium, whose cells later become cork. Which two processes are these, in order?",
+  "options": [
+   "Dedifferentiation, then redifferentiation",
+   "Redifferentiation, then dedifferentiation",
+   "Differentiation, then dedifferentiation",
+   "Dedifferentiation, then senescence"
+  ],
+  "answer": 0,
+  "solution": "Mature cells regaining the power to divide is dedifferentiation. When the cells formed by this new meristem mature and lose the power to divide again, taking up special jobs, it is redifferentiation."
+ },
+ {
+  "id": "bio-11-13-q007",
+  "section": "bio-11-13.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A buttercup plant bears one kind of leaf under water and a different kind in air. What does this show?",
+  "options": [
+   "Plasticity: the same genes give different forms in different surroundings",
+   "A mutation in the cells of the submerged leaves",
+   "Loss of genes from the submerged part",
+   "Dedifferentiation of the leaf epidermis"
+  ],
+  "answer": 0,
+  "solution": "All cells of the plant come from one zygote and have the same genes. The surroundings change how the leaf develops. This heterophylly is an example of plasticity."
+ }
+]

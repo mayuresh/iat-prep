@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bio-12-01-q001",
+  "section": "bio-12-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A seed of a citrus fruit contains four embryos. One came from the zygote and three from cells of the nucellus. How do the plants grown from these embryos compare with the mother tree?",
+  "options": [
+   "Three are genetically identical to it and one may differ",
+   "All four are genetically identical to it",
+   "One is identical to it and three may differ",
+   "All four have half its number of chromosomes"
+  ],
+  "answer": 0,
+  "solution": "Nucellar cells are diploid body cells of the mother, and they form embryos by mitosis without fertilisation (apomixis), so these three are clones. The zygote got genes from pollen too, so its plant may differ. All four plants are diploid."
+ },
+ {
+  "id": "bio-12-01-q002",
+  "section": "bio-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each cell (P to S) with its description (i to iv).\nP. Central cell of the embryo sac\nQ. Tapetal cell\nR. Antipodal cell\nS. Functional megaspore\n(i) Haploid cell formed directly by meiosis\n(ii) Haploid cell with one nucleus, formed after mitosis\n(iii) Cell with two haploid nuclei\n(iv) Nourishing cell, often with more than one nucleus, outside the embryo sac",
+  "options": [
+   "P-(iii), Q-(iv), R-(ii), S-(i)",
+   "P-(iv), Q-(iii), R-(ii), S-(i)",
+   "P-(iii), Q-(iv), R-(i), S-(ii)",
+   "P-(ii), Q-(iv), R-(iii), S-(i)"
+  ],
+  "answer": 0,
+  "solution": "The megaspore is a direct product of meiosis. Its nucleus divides by mitosis three times to give eight nuclei: antipodals and other small cells get one each, and the central cell keeps two polar nuclei. The tapetum lies in the anther and feeds the pollen."
+ },
+ {
+  "id": "bio-12-01-q003",
+  "section": "bio-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a plant the allele T for thin fruit wall is dominant over t for thick fruit wall. Pollen from a TT plant is put on the stigmas of a tt plant. What will the fruit wall, the embryo and the endosperm of the fruits formed be?",
+  "options": [
+   "Thick wall (tt), embryo Tt, endosperm Ttt",
+   "Thin wall (Tt), embryo Tt, endosperm TTt",
+   "Thin wall (Tt), embryo Tt, endosperm Ttt",
+   "Thick wall (tt), embryo tt, endosperm ttt"
+  ],
+  "answer": 0,
+  "solution": "The fruit wall grows from the ovary wall of the mother, so it is tt and thick, whatever the pollen. The embryo comes from egg (t) and male gamete (T): Tt. The endosperm comes from two polar nuclei (t, t) and one male gamete (T): Ttt."
+ },
+ {
+  "id": "bio-12-01-q004",
+  "section": "bio-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the smallest number of meiotic divisions needed to produce 100 pea seeds, and how many megaspores degenerate in the process?",
+  "options": [
+   "125 divisions and 300 megaspores",
+   "200 divisions and 300 megaspores",
+   "125 divisions and 100 megaspores",
+   "50 divisions and 75 megaspores"
+  ],
+  "answer": 0,
+  "solution": "Each seed needs one egg and one pollen grain. A meiosis in an ovule gives four megaspores but only one survives, so 100 eggs need 100 divisions and $3\\times100=300$ megaspores are lost. A meiosis in an anther gives four pollen grains, so 100 grains need 25 divisions."
+ },
+ {
+  "id": "bio-12-01-q005",
+  "section": "bio-12-01.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Species M has $2n=14$ and species N has $2n=28$. They are crossed both ways and seeds form. How many chromosomes are in the endosperm when (i) M is the female parent and (ii) N is the female parent?",
+  "options": [
+   "(i) 28, (ii) 35",
+   "(i) 35, (ii) 28",
+   "(i) 21, (ii) 21",
+   "(i) 42, (ii) 42"
+  ],
+  "answer": 0,
+  "solution": "The endosperm gets two polar nuclei from the mother and one male gamete. With M as female: $7+7+14=28$. With N as female: $14+14+7=35$. The embryo has $7+14=21$ in both crosses, because the egg and the male gamete each give one set."
+ },
+ {
+  "id": "bio-12-01-q006",
+  "section": "bio-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which of these organisms are the male gametes formed by mitosis of a haploid cell?",
+  "options": [
+   "Rice",
+   "Frog",
+   "Grasshopper",
+   "Rabbit"
+  ],
+  "answer": 0,
+  "solution": "In rice, meiosis gives microspores, which become pollen grains. The generative cell of the pollen then divides by mitosis into two male gametes. In the three animals, sperms come from meiosis of diploid cells."
+ },
+ {
+  "id": "bio-12-01-q007",
+  "section": "bio-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which condition prevents both self-pollination within a flower and pollination between flowers of the same plant?",
+  "options": [
+   "Male and female flowers on separate plants, as in papaya",
+   "Male and female flowers on the same plant, as in maize",
+   "Flowers that never open, as in some flowers of Viola",
+   "Pollen and stigma of a flower ready at the same time"
+  ],
+  "answer": 0,
+  "solution": "If each plant has only male or only female flowers, pollen must come from another plant. In maize, pollen can still move between flowers of one plant (geitonogamy). Closed flowers always self-pollinate, and pollen and stigma ready together favour it."
+ },
+ {
+  "id": "bio-12-01-q008",
+  "section": "bio-12-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A breeder wants to cross two varieties of papaya, in which male and female flowers are on separate plants. Which step used for tomato can be left out?",
+  "options": [
+   "Removing the anthers from the flower buds of the female parent",
+   "Covering the female flower buds with bags",
+   "Dusting the chosen pollen on the stigma",
+   "Covering the flowers again after pollination"
+  ],
+  "answer": 0,
+  "solution": "Emasculation stops a bisexual flower from pollinating itself. A female flower has no anthers, so there is nothing to remove. Bagging is still needed, both before and after pollination, to keep out unwanted pollen."
+ }
+]

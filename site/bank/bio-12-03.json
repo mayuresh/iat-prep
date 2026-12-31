@@ -1,0 +1,92 @@
+[
+ {
+  "id": "bio-12-03-q001",
+  "section": "bio-12-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Some months after a successful vasectomy, how does the man's body differ from before?",
+  "options": [
+   "His semen has no sperms, but his testosterone level is normal",
+   "His semen has no sperms, and his testosterone level falls",
+   "He produces no semen at all",
+   "His testes stop making sperms and shrink"
+  ],
+  "answer": 0,
+  "solution": "Only the vas deferens is cut or tied, so sperms cannot reach the semen. Most of the semen is fluid from glands that lie beyond the cut. Testosterone goes from the testes directly into the blood, and the testes keep working."
+ },
+ {
+  "id": "bio-12-03-q002",
+  "section": "bio-12-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How does a copper-releasing device such as CuT placed in the uterus prevent pregnancy?",
+  "options": [
+   "It makes sperms less able to move and to fertilise",
+   "It stops the ovary from releasing an ovum",
+   "It closes the fallopian tubes",
+   "It kills the ovum in the ovary"
+  ],
+  "answer": 0,
+  "solution": "Copper ions suppress the motility of sperms and their capacity to fertilise, and the device increases the phagocytosis of sperms. Ovulation goes on as usual; stopping it is the work of hormonal pills. Closing the tubes is done by tubectomy."
+ },
+ {
+  "id": "bio-12-03-q003",
+  "section": "bio-12-03.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Eggs and sperms from a couple are mixed in the laboratory, and one embryo develops to a stage with more than 8 blastomeres. Where should it be placed for further development?",
+  "options": [
+   "In the uterus (IUT)",
+   "In the fallopian tube (ZIFT)",
+   "In the ovary",
+   "In the cervix"
+  ],
+  "answer": 0,
+  "solution": "A zygote or early embryo with up to 8 blastomeres can be put into the fallopian tube (ZIFT). With more than 8 blastomeres it goes into the uterus (IUT), where an embryo of that age would normally arrive."
+ },
+ {
+  "id": "bio-12-03-q004",
+  "section": "bio-12-03.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Fetal cells taken from the amniotic fluid are grown and their chromosomes are examined. Which condition can this detect?",
+  "options": [
+   "Down's syndrome",
+   "Phenylketonuria",
+   "Colour blindness",
+   "Myopia"
+  ],
+  "answer": 0,
+  "solution": "Down's syndrome is caused by an extra chromosome 21, so it is visible when chromosomes are counted. Phenylketonuria and colour blindness are changes within single genes: the chromosomes look normal, and other tests are needed."
+ },
+ {
+  "id": "bio-12-03-q005",
+  "section": "bio-12-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which group has only sexually transmitted infections that cannot be completely cured?",
+  "options": [
+   "Hepatitis-B, genital herpes and HIV infection",
+   "Syphilis, gonorrhoea and chlamydiasis",
+   "Hepatitis-B, syphilis and gonorrhoea",
+   "Genital herpes, trichomoniasis and syphilis"
+  ],
+  "answer": 0,
+  "solution": "Hepatitis-B, genital herpes and HIV infection are caused by viruses and are not completely curable. Syphilis, gonorrhoea and chlamydiasis are bacterial and trichomoniasis is caused by a protozoan; these can be cured if found early and treated properly."
+ },
+ {
+  "id": "bio-12-03-q006",
+  "section": "bio-12-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A new mother is told that breast-feeding her baby fully may delay her next pregnancy for a few months. What is the basis of this advice?",
+  "options": [
+   "Ovulation does not occur during intense lactation",
+   "Milk production uses up estrogen needed by sperms",
+   "The uterus stays closed during lactation",
+   "Sperms are destroyed by hormones in milk"
+  ],
+  "answer": 0,
+  "solution": "Lactational amenorrhea means no menstrual cycle, and hence no ovulation, during intense lactation after childbirth. It works only for up to about six months, and its chance of failure is high."
+ }
+]

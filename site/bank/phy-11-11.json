@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-11-11-q001",
+  "section": "phy-11-11.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "One mole of a monatomic ideal gas at temperature $T$ expands slowly and adiabatically until its volume is 8 times as large. It is then heated at constant volume back to temperature $T$. How much heat does it absorb? ($R$ is the gas constant.)",
+  "options": [
+   "$\\dfrac98RT$",
+   "$\\dfrac38RT$",
+   "$\\dfrac32RT$",
+   "$\\dfrac{15}8RT$"
+  ],
+  "answer": 0,
+  "solution": "$TV^{\\gamma-1}$ is constant with $\\gamma-1=\\dfrac23$, so the temperature falls to $\\dfrac T{8^{2/3}}=\\dfrac T4$. At constant volume no work is done, so $Q=C_V\\Delta T=\\dfrac32R\\cdot\\dfrac{3T}4=\\dfrac98RT$. The adiabatic step absorbs no heat."
+ },
+ {
+  "id": "phy-11-11-q002",
+  "section": "phy-11-11.11",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A Carnot engine takes $500\\ \\text{kJ}$ of heat from a furnace at $500\\ \\text{K}$ and rejects heat at $300\\ \\text{K}$. All its work drives a second Carnot engine backwards. The second engine takes heat from cold outside air at $270\\ \\text{K}$ and delivers heat to a house at $300\\ \\text{K}$. How much heat does it take from the outside air?",
+  "options": [
+   "$1800\\ \\text{kJ}$",
+   "$2000\\ \\text{kJ}$",
+   "$200\\ \\text{kJ}$",
+   "$1500\\ \\text{kJ}$"
+  ],
+  "answer": 0,
+  "solution": "The first engine does work $500\\left(1-\\dfrac{300}{500}\\right)=200\\ \\text{kJ}$. For the reversed engine $\\dfrac{Q_c}{Q_h}=\\dfrac{270}{300}=0.9$, and $W=Q_h-Q_c=0.1Q_h=200\\ \\text{kJ}$. So $Q_h=2000\\ \\text{kJ}$ and $Q_c=1800\\ \\text{kJ}$."
+ },
+ {
+  "id": "phy-11-11-q003",
+  "section": "phy-11-11.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An insulated box is divided by a thin partition. One part, of volume $V$, holds a monatomic ideal gas at temperature $T$. The other part, of volume $7V$, is empty. The partition breaks and the gas fills the box. A piston then slowly compresses the gas back to volume $V$, with no exchange of heat. What is the final temperature?",
+  "options": [
+   "$4T$",
+   "$T$",
+   "$2T$",
+   "$8T$"
+  ],
+  "answer": 0,
+  "solution": "In the free expansion $Q=0$ and $W=0$, so the temperature of the ideal gas stays $T$. In the slow adiabatic compression from $8V$ to $V$, $T'=T\\cdot8^{\\gamma-1}=T\\cdot8^{2/3}=4T$. The free expansion is irreversible, so the gas does not come back to its first state."
+ },
+ {
+  "id": "phy-11-11-q004",
+  "section": "phy-11-11.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two Carnot engines work in series. The first takes heat from a source at $900\\ \\text{K}$ and gives heat to a body at temperature $T$. The second takes this heat from the body and gives heat to a sink at $400\\ \\text{K}$. For what value of $T$ do the two engines have the same efficiency?",
+  "options": [
+   "$600\\ \\text{K}$",
+   "$650\\ \\text{K}$",
+   "$500\\ \\text{K}$",
+   "$450\\ \\text{K}$"
+  ],
+  "answer": 0,
+  "solution": "$1-\\dfrac T{900}=1-\\dfrac{400}T$ gives $T^2=900\\times400$, so $T=600\\ \\text{K}$. Each efficiency is $\\dfrac13$. Together they give $\\dfrac13+\\dfrac13-\\dfrac13\\cdot\\dfrac13=\\dfrac59$, the same as one Carnot engine between $900\\ \\text{K}$ and $400\\ \\text{K}$."
+ },
+ {
+  "id": "phy-11-11-q005",
+  "section": "phy-11-11.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A monatomic ideal gas is heated at constant pressure. What fraction of the heat supplied is used by the gas to do work?",
+  "options": [
+   "$\\dfrac25$",
+   "$\\dfrac35$",
+   "$\\dfrac27$",
+   "$\\dfrac13$"
+  ],
+  "answer": 0,
+  "solution": "$Q=nC_P\\Delta T=\\dfrac52nR\\Delta T$ and $W=P\\Delta V=nR\\Delta T$. So $\\dfrac WQ=\\dfrac25$. The other $\\dfrac35$ raises the internal energy."
+ },
+ {
+  "id": "phy-11-11-q006",
+  "section": "phy-11-11.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An ideal gas is taken round a cycle made of three straight lines on a P-V diagram: from $(V_0,P_0)$ to $(3V_0,3P_0)$, then to $(3V_0,P_0)$, and then back to $(V_0,P_0)$. What is the net work done by the gas in one cycle?",
+  "options": [
+   "$2P_0V_0$",
+   "$-2P_0V_0$",
+   "$4P_0V_0$",
+   "$6P_0V_0$"
+  ],
+  "answer": 0,
+  "solution": "The net work is the area enclosed: $\\dfrac12\\times2V_0\\times2P_0=2P_0V_0$. It is positive because the gas expands along the upper line and is compressed along the lower line (a clockwise cycle)."
+ },
+ {
+  "id": "phy-11-11-q007",
+  "section": "phy-11-11.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The same ideal gas, starting from the same state, is slowly compressed to half its volume in three separate ways: isothermally, adiabatically and at constant pressure. In which way is the most work done on the gas?",
+  "options": [
+   "Adiabatically",
+   "Isothermally",
+   "At constant pressure",
+   "The work is the same in all three"
+  ],
+  "answer": 0,
+  "solution": "The work done on the gas is the area under its curve on a P-V diagram. In adiabatic compression the gas also gets hotter, so its pressure rises most steeply and the area is greatest. At constant pressure the area is least."
+ }
+]

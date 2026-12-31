@@ -1,0 +1,200 @@
+[
+ {
+  "id": "math-11-04-q001",
+  "section": "math-11-04.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the value of $\\left(\\dfrac{1+i}{1-i}\\right)^{2027}$?",
+  "options": [
+   "$-i$",
+   "$i$",
+   "$1$",
+   "$-1$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{1+i}{1-i}=\\dfrac{(1+i)^2}{2}=i$. As $2027=4\\times506+3$, $i^{2027}=i^3=-i$."
+ },
+ {
+  "id": "math-11-04-q002",
+  "section": "math-11-04.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is $|z|$ if $z=\\dfrac{(3+4i)(1-2i)}{2+i}$?",
+  "options": [
+   "$5$",
+   "$\\sqrt5$",
+   "$25$",
+   "$5\\sqrt5$"
+  ],
+  "answer": 0,
+  "solution": "$|z|=\\dfrac{|3+4i|\\,|1-2i|}{|2+i|}=\\dfrac{5\\sqrt5}{\\sqrt5}=5$."
+ },
+ {
+  "id": "math-11-04-q003",
+  "section": "math-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "If $\\alpha$ and $\\beta$ are the roots of $x^2-4x+1=0$, what is $\\alpha^3+\\beta^3$?",
+  "extraTopic": "Relation between roots and coefficients of quadratic equations",
+  "options": [
+   "52",
+   "64",
+   "76",
+   "40"
+  ],
+  "answer": 0,
+  "solution": "$\\alpha+\\beta=4$ and $\\alpha\\beta=1$. $\\alpha^3+\\beta^3=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)=64-12=52$."
+ },
+ {
+  "id": "math-11-04-q004",
+  "section": "math-11-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The points $z=x+iy$ satisfying $|z-1|=|z+i|$ lie on which curve?",
+  "options": [
+   "The line $y=-x$",
+   "The line $y=x$",
+   "The circle $x^2+y^2=1$",
+   "The line $x=1$"
+  ],
+  "answer": 0,
+  "solution": "$(x-1)^2+y^2=x^2+(y+1)^2$ simplifies to $-2x=2y$, so $y=-x$. It is the perpendicular bisector of the segment joining $1$ and $-i$."
+ },
+ {
+  "id": "math-11-04-q005",
+  "section": "math-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A polynomial of degree 5 with real coefficients has $2+i$ and $3i$ among its roots. How many of its 5 roots are real?",
+  "extraTopic": "Statement of the Fundamental Theorem of Algebra",
+  "options": [
+   "Exactly 1",
+   "Exactly 3",
+   "None",
+   "It depends on the polynomial"
+  ],
+  "answer": 0,
+  "solution": "When the coefficients are real, non-real roots come in conjugate pairs. So $2-i$ and $-3i$ are also roots, which makes four. The fifth root has no partner left, so it must be real."
+ },
+ {
+  "id": "math-11-04-q006",
+  "section": "math-11-04.1",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "For how many positive integers $k$ are all the roots of $x^3-7x^2+(k+6)x-k=0$ real?",
+  "options": [
+   "9",
+   "8",
+   "36",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "$x=1$ is a root for every $k$, because $1-7+k+6-k=0$. Dividing by $x-1$ leaves $x^2-6x+k$, whose roots are real when $36-4k\\ge0$. So $k\\le9$, giving $k=1,2,\\ldots,9$."
+ },
+ {
+  "id": "math-11-04-q007",
+  "section": "math-11-04.1",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "For each real number $t$, let $q_t(x)=x^2-\\dfrac{4t}{1+t^2}\\,x+1$. Which statement is TRUE?",
+  "options": [
+   "$q_t$ has a real root only when $t=1$ or $t=-1$",
+   "$q_t$ has a real root for every $t$",
+   "$q_t$ has no real root for any $t$",
+   "$q_t$ has a real root exactly when $-1\\le t\\le1$"
+  ],
+  "answer": 0,
+  "solution": "A real root needs $\\left(\\dfrac{4t}{1+t^2}\\right)^2\\ge4$, that is $2|t|\\ge1+t^2$, or $(|t|-1)^2\\le0$. This is possible only when $|t|=1$."
+ },
+ {
+  "id": "math-11-04-q008",
+  "section": "math-11-04.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $\\omega$ be a complex root of $x^2+x+1=0$. What is the value of $\\displaystyle\\sum_{k=1}^{20}\\left(\\omega^k+\\frac1{\\omega^k}\\right)^2$?",
+  "options": [
+   "38",
+   "20",
+   "24",
+   "80"
+  ],
+  "answer": 0,
+  "solution": "$\\omega^3=1$ and $\\dfrac1\\omega=\\omega^2$. If $k$ is a multiple of 3, the bracket is $1+1=2$. Otherwise it is $\\omega+\\omega^2=-1$. From 1 to 20 there are 6 multiples of 3 and 14 other numbers, so the sum is $6\\times4+14\\times1=38$."
+ },
+ {
+  "id": "math-11-04-q009",
+  "section": "math-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The polynomial $p(x)=x^2+bx+c$ satisfies $p(1)=p(5)=3$. What is the product of the roots of $p(x)=0$?",
+  "extraTopic": "Relation between roots and coefficients of quadratic equations",
+  "options": [
+   "8",
+   "5",
+   "15",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "$p(x)-3$ is zero at $x=1$ and $x=5$, so $p(x)-3=(x-1)(x-5)$ and $p(x)=x^2-6x+8$. The product of the roots is the constant term, 8."
+ },
+ {
+  "id": "math-11-04-q010",
+  "section": "math-11-04.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "As $t$ takes all real values, the point representing $(1+it)^2$ in the Argand plane traces which curve?",
+  "options": [
+   "A parabola",
+   "A circle",
+   "A straight line",
+   "A hyperbola"
+  ],
+  "answer": 0,
+  "solution": "$(1+it)^2=(1-t^2)+2ti$, so $x=1-t^2$ and $y=2t$. Eliminating $t$ gives $x=1-\\dfrac{y^2}4$, or $y^2=-4(x-1)$, which is a parabola."
+ },
+ {
+  "id": "math-11-04-q011",
+  "section": "math-11-04.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Complex numbers $a$ and $b$ satisfy $|a|=1$, $|b|=2$ and $\\left|\\dfrac1a+\\dfrac4b\\right|=\\sqrt7$. What is $|a-b|$?",
+  "options": [
+   "$\\sqrt3$",
+   "$\\sqrt7$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": 0,
+  "solution": "Since $a\\bar a=1$ and $b\\bar b=4$, we have $\\dfrac1a=\\bar a$ and $\\dfrac4b=\\bar b$. So $|\\bar a+\\bar b|=|a+b|=\\sqrt7$. Then $|a+b|^2+|a-b|^2=2(|a|^2+|b|^2)=10$ gives $|a-b|^2=3$."
+ },
+ {
+  "id": "math-11-04-q012",
+  "section": "math-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The quadratic $p(x)=2x^2+bx+c$ satisfies $p(3+t)=p(3-t)$ for every real $t$. What is $b$?",
+  "options": [
+   "$-12$",
+   "$-6$",
+   "$12$",
+   "$-3$"
+  ],
+  "answer": 0,
+  "solution": "The graph is symmetric about $x=3$, so $p(x)=2(x-3)^2+k$ for some $k$. Expanding, the coefficient of $x$ is $-12$. The value of $c$ does not matter."
+ },
+ {
+  "id": "math-11-04-q013",
+  "section": "math-11-04.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $z=\\cos\\theta+i\\sin\\theta$. For which value of $\\theta$ (in radians) does the set $\\{z^n:n\\in\\mathbb{Z}\\}$ have only finitely many elements?",
+  "options": [
+   "$\\theta=\\dfrac{7\\pi}9$",
+   "$\\theta=1$",
+   "$\\theta=\\dfrac{22}7$",
+   "$\\theta=\\sqrt2\\,\\pi$"
+  ],
+  "answer": 0,
+  "solution": "$z^n=\\cos n\\theta+i\\sin n\\theta$, so the powers repeat only if some $n\\theta$ with $n\\ne0$ is a whole number of turns $2k\\pi$. That needs $\\theta$ to be a rational multiple of $\\pi$. For $\\dfrac{7\\pi}9$ the powers repeat after $n=18$. Note that $\\dfrac{22}7$ is only close to $\\pi$, not equal to it."
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-11-12-q001",
+  "section": "phy-11-12.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two identical vessels hold the same gas at the same temperature. The mean free paths of the molecules in them are $l$ and $2l$. A valve between the vessels is opened and the gases mix fully. What is the new mean free path?",
+  "options": [
+   "$\\dfrac{4l}3$",
+   "$\\dfrac{3l}2$",
+   "$\\sqrt2\\,l$",
+   "$\\dfrac{2l}3$"
+  ],
+  "answer": 0,
+  "solution": "The mean free path is inversely proportional to the number density $n$. In units of $\\dfrac1l$, the densities are $1$ and $\\dfrac12$. After mixing, the density is their average, $\\dfrac34$, so the mean free path is $\\dfrac{4l}3$. The mean free paths themselves do not average."
+ },
+ {
+  "id": "phy-11-12-q002",
+  "section": "phy-11-12.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two insulated vessels of equal volume hold the same ideal gas. The first has $N$ molecules at $300\\ \\text{K}$ with mean free path $\\lambda$. The second has $2N$ molecules at $450\\ \\text{K}$. A valve joining them is opened. What are the temperature and the mean free path once the gas has settled?",
+  "options": [
+   "$400\\ \\text{K}$ and $\\dfrac{2\\lambda}3$",
+   "$375\\ \\text{K}$ and $\\dfrac{2\\lambda}3$",
+   "$400\\ \\text{K}$ and $\\dfrac{3\\lambda}4$",
+   "$375\\ \\text{K}$ and $\\dfrac{3\\lambda}4$"
+  ],
+  "answer": 0,
+  "solution": "Energy is conserved: $T=\\dfrac{N(300)+2N(450)}{3N}=400\\ \\text{K}$. There are now $3N$ molecules in volume $2V$, so the number density is $\\dfrac32$ of that in the first vessel. The mean free path is $\\dfrac{2\\lambda}3$. It depends on number density, not directly on temperature."
+ },
+ {
+  "id": "phy-11-12-q003",
+  "section": "phy-11-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At what temperature is the rms speed of oxygen molecules (molar mass $32\\ \\text{g mol}^{-1}$) equal to the rms speed of hydrogen molecules (molar mass $2\\ \\text{g mol}^{-1}$) at $300\\ \\text{K}$?",
+  "options": [
+   "$4800\\ \\text{K}$",
+   "$1200\\ \\text{K}$",
+   "$300\\ \\text{K}$",
+   "$19\\ \\text{K}$"
+  ],
+  "answer": 0,
+  "solution": "$v_{rms}=\\sqrt{\\dfrac{3RT}M}$, so equal speeds need equal $\\dfrac TM$. $T=300\\times\\dfrac{32}2=4800\\ \\text{K}$. At equal temperature the two gases would have equal average kinetic energy, but the heavier oxygen molecules would be slower."
+ },
+ {
+  "id": "phy-11-12-q004",
+  "section": "phy-11-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A vessel contains equal masses of hydrogen (molar mass $2\\ \\text{g mol}^{-1}$) and oxygen (molar mass $32\\ \\text{g mol}^{-1}$). What fraction of the total pressure is due to hydrogen?",
+  "options": [
+   "$\\dfrac{16}{17}$",
+   "$\\dfrac1{17}$",
+   "$\\dfrac12$",
+   "$\\dfrac45$"
+  ],
+  "answer": 0,
+  "solution": "At the same $T$ and $V$, partial pressure is proportional to the number of moles. For mass $m$ of each, the moles are $\\dfrac m2$ and $\\dfrac m{32}$, a ratio of $16:1$. Hydrogen gives $\\dfrac{16}{17}$ of the pressure."
+ },
+ {
+  "id": "phy-11-12-q005",
+  "section": "phy-11-12.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One mole of helium is mixed with one mole of oxygen. Treat oxygen as a rigid diatomic gas. What is $\\gamma=C_P/C_V$ for the mixture?",
+  "options": [
+   "$\\dfrac32$",
+   "$\\dfrac{23}{15}$",
+   "$\\dfrac75$",
+   "$\\dfrac53$"
+  ],
+  "answer": 0,
+  "solution": "$C_V$ of the mixture is the average per mole: $\\dfrac{\\frac32R+\\frac52R}2=2R$. Then $C_P=3R$ and $\\gamma=\\dfrac32$. Averaging the two values of $\\gamma$ gives the wrong answer $\\dfrac{23}{15}$."
+ },
+ {
+  "id": "phy-11-12-q006",
+  "section": "phy-11-12.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A gas has pressure $1.0\\times10^5\\ \\text{Pa}$ and density $1.2\\ \\text{kg m}^{-3}$. What is the rms speed of its molecules?",
+  "options": [
+   "$500\\ \\text{m s}^{-1}$",
+   "$290\\ \\text{m s}^{-1}$",
+   "$410\\ \\text{m s}^{-1}$",
+   "$710\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$P=\\dfrac13\\rho v_{rms}^2$, so $v_{rms}=\\sqrt{\\dfrac{3P}\\rho}=\\sqrt{\\dfrac{3\\times10^5}{1.2}}=\\sqrt{2.5\\times10^5}=500\\ \\text{m s}^{-1}$."
+ },
+ {
+  "id": "phy-11-12-q007",
+  "section": "phy-11-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A sealed rigid vessel contains a diatomic gas. It is heated until its absolute temperature is doubled, and at this temperature every molecule has split into two atoms. By what factor has the pressure increased?",
+  "options": [
+   "4",
+   "2",
+   "8",
+   "$\\sqrt2$"
+  ],
+  "answer": 0,
+  "solution": "$PV=Nk_BT$. The number of particles $N$ doubles and $T$ doubles, while $V$ is fixed. The pressure becomes 4 times as large."
+ }
+]

@@ -13,5 +13,275 @@
   ],
   "answer": 0,
   "solution": "Cl has 7 valence electrons: 3 form bonds and 4 make two lone pairs. Five electron pairs are arranged as a trigonal bipyramid, with both lone pairs in equatorial positions, which leaves a T-shape."
+ },
+ {
+  "id": "chem-11-04-q002",
+  "section": "chem-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the best Lewis structure of nitromethane, $\\ce{CH3NO2}$, nitrogen has one double bond and one single bond to oxygen. What are the formal charges on N, on the double-bonded O and on the single-bonded O, in that order?",
+  "options": [
+   "+1, 0, −1",
+   "0, 0, 0",
+   "+1, −1, 0",
+   "−1, 0, +1"
+  ],
+  "answer": 0,
+  "solution": "Formal charge = valence electrons − lone-pair electrons − bonds. N: $5-0-4=+1$. Double-bonded O: $6-4-2=0$. Single-bonded O: $6-6-1=-1$. The sum is 0, as it must be for a neutral molecule."
+ },
+ {
+  "id": "chem-11-04-q003",
+  "section": "chem-11-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the most stable structure of $\\ce{PCl4F}$, the most electronegative atom takes an axial position. What are the ideal $\\ce{F-P-Cl}$ angles?",
+  "options": [
+   "Three of 90° and one of 180°",
+   "Two of 90° and two of 120°",
+   "Four of 90°",
+   "One of 90° and three of 120°"
+  ],
+  "answer": 0,
+  "solution": "Phosphorus has five bond pairs: a trigonal bipyramid. The axial F is at 90° to the three equatorial Cl atoms and at 180° to the Cl at the other end of the axis. (An equatorial F would give two angles of 90° and two of 120°.)"
+ },
+ {
+  "id": "chem-11-04-q004",
+  "section": "chem-11-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\ce{BF3}$ reacts with ammonia to give $\\ce{H3N-BF3}$. How do the $\\ce{F-B-F}$ angle and the $\\ce{B-F}$ bond length change?",
+  "options": [
+   "The angle becomes smaller and the bonds become longer",
+   "The angle becomes larger and the bonds become longer",
+   "The angle becomes smaller and the bonds become shorter",
+   "The angle stays the same and the bonds become shorter"
+  ],
+  "answer": 0,
+  "solution": "In $\\ce{BF3}$, boron is $sp^2$ (120°) and has an empty p orbital that accepts electron density from fluorine, which gives the $\\ce{B-F}$ bonds some double-bond character. The lone pair of $\\ce{NH3}$ fills this orbital. Boron becomes $sp^3$ (about 109°) and the extra $\\ce{B-F}$ bonding is lost."
+ },
+ {
+  "id": "chem-11-04-q005",
+  "section": "chem-11-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the $\\ce{C60}$ molecule every carbon atom is joined to three others and all four valence electrons are used in bonding. How many $\\sigma$ bonds and $\\pi$ bonds does the molecule have?",
+  "options": [
+   "90 $\\sigma$ and 30 $\\pi$",
+   "60 $\\sigma$ and 60 $\\pi$",
+   "180 $\\sigma$ and 60 $\\pi$",
+   "90 $\\sigma$ and 60 $\\pi$"
+  ],
+  "answer": 0,
+  "solution": "Each $\\sigma$ bond is shared by two atoms: $\\dfrac{60\\times3}{2}=90$. The fourth electron of each atom is in a p orbital, and two atoms share a $\\pi$ bond: $\\dfrac{60}{2}=30$. Each carbon is $sp^2$ hybridised."
+ },
+ {
+  "id": "chem-11-04-q006",
+  "section": "chem-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In white phosphorus, $\\ce{P4}$, each atom is bonded to the other three and has an octet. How many $\\ce{P-P}$ single bonds and how many lone pairs does the molecule have?",
+  "options": [
+   "6 bonds and 4 lone pairs",
+   "4 bonds and 6 lone pairs",
+   "6 bonds and 8 lone pairs",
+   "4 bonds and 4 lone pairs"
+  ],
+  "answer": 0,
+  "solution": "The four atoms are at the corners of a tetrahedron, which has 6 edges: 6 bonds. These use 12 of the 20 valence electrons. The other 8 make one lone pair on each atom. The faces are triangles, so the P–P–P angle is only 60°. This strain makes white phosphorus very reactive."
+ },
+ {
+  "id": "chem-11-04-q007",
+  "section": "chem-11-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What are the shapes of $\\ce{BrF5}$ and $\\ce{ICl4-}$, in that order?",
+  "options": [
+   "Square pyramidal and square planar",
+   "Trigonal bipyramidal and tetrahedral",
+   "Square pyramidal and tetrahedral",
+   "Trigonal bipyramidal and see-saw"
+  ],
+  "answer": 0,
+  "solution": "Br in $\\ce{BrF5}$ has 5 bond pairs and 1 lone pair. I in $\\ce{ICl4-}$ has 4 bond pairs and 2 lone pairs, which sit opposite each other. Both are octahedral arrangements of six pairs."
+ },
+ {
+  "id": "chem-11-04-q008",
+  "section": "chem-11-04.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these species is attracted by a magnet?",
+  "options": [
+   "$\\ce{N2+}$",
+   "$\\ce{C2}$",
+   "$\\ce{O2^2-}$",
+   "$\\ce{F2}$"
+  ],
+  "answer": 0,
+  "solution": "A paramagnetic species has unpaired electrons. $\\ce{N2+}$ has 13 electrons, so one must be unpaired. In $\\ce{C2}$ (12), $\\ce{O2^2-}$ (18) and $\\ce{F2}$ (18) all the molecular orbitals that are occupied are full."
+ },
+ {
+  "id": "chem-11-04-q009",
+  "section": "chem-11-04.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which pair do both species have the same number of electrons and the same bond order?",
+  "options": [
+   "$\\ce{CN-}$ and $\\ce{O2^2+}$",
+   "$\\ce{N2}$ and $\\ce{O2}$",
+   "$\\ce{NO}$ and $\\ce{N2+}$",
+   "$\\ce{O2-}$ and $\\ce{F2}$"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{CN-}$ has $6+7+1=14$ electrons and $\\ce{O2^2+}$ has $16-2=14$. Both have bond order 3, like $\\ce{N2}$. $\\ce{NO}$ (15) and $\\ce{N2+}$ (13) both have bond order 2.5 but different numbers of electrons."
+ },
+ {
+  "id": "chem-11-04-q010",
+  "section": "chem-11-04.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which change lowers the bond order and also turns a diamagnetic species into a paramagnetic one?",
+  "options": [
+   "$\\ce{N2 -> N2+ + e-}$",
+   "$\\ce{O2 -> O2+ + e-}$",
+   "$\\ce{NO -> NO+ + e-}$",
+   "$\\ce{O2 + e- -> O2-}$"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{N2}$ is diamagnetic with bond order 3. Losing a bonding electron leaves bond order 2.5 and one unpaired electron. $\\ce{O2}$ is already paramagnetic, and $\\ce{NO}$ becomes diamagnetic with a higher bond order."
+ },
+ {
+  "id": "chem-11-04-q011",
+  "section": "chem-11-04.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these molecules has a higher bond order after it gains one electron?",
+  "options": [
+   "$\\ce{C2}$",
+   "$\\ce{N2}$",
+   "$\\ce{O2}$",
+   "$\\ce{F2}$"
+  ],
+  "answer": 0,
+  "solution": "The bond order rises if the added electron goes into a bonding orbital. In $\\ce{C2}$ the bonding $\\sigma2p_z$ orbital is empty, so the bond order goes from 2 to 2.5. In the other three the next electron must enter an antibonding orbital."
+ },
+ {
+  "id": "chem-11-04-q012",
+  "section": "chem-11-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The dipole moment of $\\ce{NH3}$ is 1.47 D but that of $\\ce{NF3}$ is only 0.23 D. Why?",
+  "options": [
+   "In $\\ce{NF3}$ the effect of the lone pair opposes that of the $\\ce{N-F}$ bonds; in $\\ce{NH3}$ the two effects add up",
+   "The $\\ce{N-F}$ bond has a much smaller electronegativity difference than the $\\ce{N-H}$ bond",
+   "$\\ce{NF3}$ is planar, so its bond dipoles almost cancel",
+   "Nitrogen has no lone pair in $\\ce{NF3}$"
+  ],
+  "answer": 0,
+  "solution": "Both molecules are pyramidal with a lone pair on N. In $\\ce{NH3}$ the bond dipoles point towards N, the same way as the lone pair. In $\\ce{NF3}$ they point towards F, away from the lone pair, so most of the effect cancels."
+ },
+ {
+  "id": "chem-11-04-q013",
+  "section": "chem-11-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Suppose each $\\ce{C-Cl}$ bond in a dichlorobenzene has a bond moment $\\mu$ and the ring stays a regular hexagon. What are the dipole moments of 1,2-, 1,3- and 1,4-dichlorobenzene, in that order?",
+  "options": [
+   "$\\sqrt3\\,\\mu,\\ \\mu,\\ 0$",
+   "$2\\mu,\\ \\mu,\\ 0$",
+   "$\\mu,\\ \\sqrt3\\,\\mu,\\ 0$",
+   "$\\sqrt3\\,\\mu,\\ \\mu,\\ 2\\mu$"
+  ],
+  "answer": 0,
+  "solution": "The two bond moments are at 60°, 120° and 180° to each other. Their resultant is $2\\mu\\cos\\dfrac\\theta2$: $\\sqrt3\\,\\mu$, $\\mu$ and 0. The para isomer is non-polar because its two moments cancel."
+ },
+ {
+  "id": "chem-11-04-q014",
+  "section": "chem-11-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which comparison of bond enthalpies is correct for both pairs?",
+  "options": [
+   "$\\ce{C=O} > \\ce{C=S}$ and $\\ce{Br-Br} > \\ce{F-F}$",
+   "$\\ce{C=O} > \\ce{C=S}$ and $\\ce{F-F} > \\ce{Br-Br}$",
+   "$\\ce{C=S} > \\ce{C=O}$ and $\\ce{Br-Br} > \\ce{F-F}$",
+   "$\\ce{C=S} > \\ce{C=O}$ and $\\ce{F-F} > \\ce{Br-Br}$"
+  ],
+  "answer": 0,
+  "solution": "Bonds usually get weaker as the atoms get larger, because the orbitals overlap less: $\\ce{C=O}$ is stronger than $\\ce{C=S}$. $\\ce{F2}$ is an exception. Its atoms are so small that the lone pairs on them repel each other strongly, which weakens the bond (159 against 193 $\\text{kJ mol}^{-1}$)."
+ },
+ {
+  "id": "chem-11-04-q015",
+  "section": "chem-11-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the hybridisation of the three carbon atoms in propa-1,2-diene, $\\ce{CH2=C=CH2}$, from left to right?",
+  "options": [
+   "$sp^2,\\ sp,\\ sp^2$",
+   "$sp^2,\\ sp^2,\\ sp^2$",
+   "$sp,\\ sp^2,\\ sp$",
+   "$sp^2,\\ sp^3,\\ sp^2$"
+  ],
+  "answer": 0,
+  "solution": "Count the atoms attached. The end carbons have three (two H and one C), so they are $sp^2$. The middle carbon has only two, so it is $sp$ and uses its two p orbitals for the two $\\pi$ bonds."
+ },
+ {
+  "id": "chem-11-04-q016",
+  "section": "chem-11-04.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which order of $\\ce{H-N-H}$ bond angles is correct?",
+  "options": [
+   "$\\ce{NH2-} < \\ce{NH3} < \\ce{NH4+}$",
+   "$\\ce{NH4+} < \\ce{NH3} < \\ce{NH2-}$",
+   "$\\ce{NH3} < \\ce{NH2-} < \\ce{NH4+}$",
+   "$\\ce{NH3} < \\ce{NH4+} < \\ce{NH2-}$"
+  ],
+  "answer": 0,
+  "solution": "All have four electron pairs around N. $\\ce{NH4+}$ has no lone pair (109.5°), $\\ce{NH3}$ has one (107°) and $\\ce{NH2-}$ has two. Lone pairs repel more strongly than bond pairs and squeeze the bonds together."
+ },
+ {
+  "id": "chem-11-04-q017",
+  "section": "chem-11-04.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "How many $\\sigma$ and $\\pi$ bonds are there in acrylonitrile, $\\ce{CH2=CH-C#N}$?",
+  "options": [
+   "6 $\\sigma$ and 3 $\\pi$",
+   "6 $\\sigma$ and 2 $\\pi$",
+   "3 $\\sigma$ and 3 $\\pi$",
+   "9 $\\sigma$ and 3 $\\pi$"
+  ],
+  "answer": 0,
+  "solution": "$\\sigma$: three C–H, one in C=C, one C–C and one in C≡N, which is 6. $\\pi$: one in C=C and two in C≡N, which is 3."
+ },
+ {
+  "id": "chem-11-04-q018",
+  "section": "chem-11-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which order of carbon–oxygen bond lengths is correct?",
+  "options": [
+   "$\\ce{CO} < \\ce{CO2} < \\ce{CO3^2-}$",
+   "$\\ce{CO3^2-} < \\ce{CO2} < \\ce{CO}$",
+   "$\\ce{CO2} < \\ce{CO} < \\ce{CO3^2-}$",
+   "$\\ce{CO} < \\ce{CO3^2-} < \\ce{CO2}$"
+  ],
+  "answer": 0,
+  "solution": "The bond order is 3 in $\\ce{CO}$, 2 in $\\ce{CO2}$ and $\\dfrac43$ in $\\ce{CO3^2-}$, where one double bond is spread over three positions by resonance. A higher bond order means a shorter bond."
+ },
+ {
+  "id": "chem-11-04-q019",
+  "section": "chem-11-04.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which compound can form hydrogen bonds with water but not between its own molecules?",
+  "options": [
+   "Propanone",
+   "Ethanol",
+   "Ethanoic acid",
+   "Ethanamide"
+  ],
+  "answer": 0,
+  "solution": "A hydrogen bond needs a hydrogen atom attached to N, O or F, and a lone pair on another such atom. Propanone has the lone pairs on its oxygen, but all its hydrogen atoms are on carbon. So it can only accept hydrogen bonds from water."
  }
 ]

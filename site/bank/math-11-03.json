@@ -1,0 +1,124 @@
+[
+ {
+  "id": "math-11-03-q001",
+  "section": "math-11-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the value of $\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ$?",
+  "options": [
+   "$\\dfrac18$",
+   "$\\dfrac14$",
+   "$\\dfrac1{16}$",
+   "$\\dfrac{\\sqrt3}{8}$"
+  ],
+  "answer": 0,
+  "solution": "Multiply and divide by $8\\sin20^\\circ$ and use $2\\sin\\theta\\cos\\theta=\\sin2\\theta$ three times: $\\dfrac{\\sin160^\\circ}{8\\sin20^\\circ}=\\dfrac18$, since $\\sin160^\\circ=\\sin20^\\circ$."
+ },
+ {
+  "id": "math-11-03-q002",
+  "section": "math-11-03.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "If $\\sin x+\\cos x=\\dfrac12$, what is $\\sin2x$?",
+  "options": [
+   "$-\\dfrac34$",
+   "$\\dfrac34$",
+   "$-\\dfrac14$",
+   "$\\dfrac14$"
+  ],
+  "answer": 0,
+  "solution": "Square both sides: $1+\\sin2x=\\dfrac14$, so $\\sin2x=-\\dfrac34$."
+ },
+ {
+  "id": "math-11-03-q003",
+  "section": "math-11-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the maximum value of $5\\sin x+12\\cos x+3$?",
+  "options": [
+   "16",
+   "13",
+   "20",
+   "10"
+  ],
+  "answer": 0,
+  "solution": "$5\\sin x+12\\cos x$ has maximum $\\sqrt{5^2+12^2}=13$. Adding 3 gives 16."
+ },
+ {
+  "id": "math-11-03-q004",
+  "section": "math-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many solutions does $2\\cos^2x+3\\sin x=0$ have in $[0,2\\pi]$?",
+  "extraTopic": "Trigonometric equations",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Using $\\cos^2x=1-\\sin^2x$: $2\\sin^2x-3\\sin x-2=0$, so $(2\\sin x+1)(\\sin x-2)=0$. Only $\\sin x=-\\dfrac12$ is possible, giving $x=\\dfrac{7\\pi}6,\\dfrac{11\\pi}6$."
+ },
+ {
+  "id": "math-11-03-q005",
+  "section": "math-11-03.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What does the set of all points $(x,y)$ with $\\cos x=\\cos y$ look like?",
+  "extraTopic": "Trigonometric equations",
+  "options": [
+   "Infinitely many straight lines, in two perpendicular directions",
+   "Just the two lines $y=x$ and $y=-x$",
+   "Infinitely many straight lines, all parallel to $y=x$",
+   "Infinitely many circles with centre at the origin"
+  ],
+  "answer": 0,
+  "solution": "$\\cos x=\\cos y$ exactly when $x=2n\\pi+y$ or $x=2n\\pi-y$ for some integer $n$. These are the lines $x-y=2n\\pi$ (slope 1) and $x+y=2n\\pi$ (slope $-1$), one of each for every integer $n$."
+ },
+ {
+  "id": "math-11-03-q006",
+  "section": "math-11-03.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is the maximum value of $\\sin^2x+3\\cos x$ for real $x$?",
+  "options": [
+   "$3$",
+   "$\\dfrac{13}4$",
+   "$4$",
+   "$1$"
+  ],
+  "answer": 0,
+  "solution": "With $c=\\cos x$, the expression is $1+3c-c^2$. As a quadratic in $c$ it peaks at $c=\\dfrac32$, which $\\cos x$ can never reach. On $-1\\le c\\le1$ it keeps increasing, so the maximum is at $c=1$: $1+3-1=3$."
+ },
+ {
+  "id": "math-11-03-q007",
+  "section": "math-11-03.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A straight ramp starts at $O$ on level ground and ends at $B$, which is 12 m horizontally from $O$ and 5 m above the ground. A pole $BC$ of length 2 m is fixed at $B$ on the upper side of the ramp, perpendicular to the ramp. How high is $C$ above the ground?",
+  "options": [
+   "$\\dfrac{89}{13}$ m",
+   "$7$ m",
+   "$\\dfrac{75}{13}$ m",
+   "$\\dfrac{41}{13}$ m"
+  ],
+  "answer": 0,
+  "solution": "$OB=\\sqrt{12^2+5^2}=13$, so the ramp makes an angle $\\theta$ with the ground where $\\cos\\theta=\\dfrac{12}{13}$. The pole is perpendicular to the ramp, so it makes the same angle $\\theta$ with the vertical. It adds a height $2\\cos\\theta=\\dfrac{24}{13}$. The total is $5+\\dfrac{24}{13}=\\dfrac{89}{13}$."
+ },
+ {
+  "id": "math-11-03-q008",
+  "section": "math-11-03.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $f(x)=\\cos^23x-\\sin^2x$ for real $x$. Which statement is NOT true?",
+  "options": [
+   "$f\\left(x+\\dfrac\\pi2\\right)=f(x)$ for all $x$",
+   "$f(x)>0$ for all $x\\in\\left(0,\\dfrac\\pi8\\right)$",
+   "$f\\left(\\dfrac\\pi8\\right)=0$",
+   "$f(-x)=f(x)$ for all $x$"
+  ],
+  "answer": 0,
+  "solution": "$\\cos^2A-\\sin^2B=\\cos(A+B)\\cos(A-B)$, so $f(x)=\\cos4x\\cos2x$. Adding $\\dfrac\\pi2$ to $x$ leaves $\\cos4x$ unchanged but changes the sign of $\\cos2x$, so $f\\left(x+\\dfrac\\pi2\\right)=-f(x)$. The other three follow directly from $\\cos4x\\cos2x$."
+ }
+]

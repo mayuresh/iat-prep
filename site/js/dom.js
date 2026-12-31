@@ -1,4 +1,4 @@
-// Small DOM helpers. Text is always inserted as text, never as HTML.
+// Small DOM helpers. Text is inserted as text; HTML from the past-papers file goes through safeHtml().
 import katex from '../vendor/katex/katex.mjs';
 import '../vendor/katex/contrib/mhchem.mjs';
 import { parseContent } from './content.js';
@@ -33,8 +33,31 @@ function structure(smiles) {
   return svg;
 }
 
-/** Turns question markup into nodes. */
-export function content(text) {
+const SAFE_TAGS = new Set(('p div span strong em b i sub sup br ul ol li table thead tbody tr th td img math mrow mi mo mn '
+  + 'mtext mspace msub msup msubsup mfrac msqrt mroot mover munder munderover mtable mtr mtd mstyle semantics').split(' '));
+const SAFE_ATTRIBUTES = new Set(('alt width height colspan start mathvariant display displaystyle scriptlevel stretchy fence '
+  + 'separator lspace rspace accent linethickness columnalign columnspacing rowspacing').split(' '));
+
+/** Copies only known tags and attributes, so a tampered file cannot run code. */
+function safeHtml(html) {
+  const copy = (node) => {
+    if (node.nodeType === Node.TEXT_NODE) return [document.createTextNode(node.nodeValue)];
+    if (node.nodeType !== Node.ELEMENT_NODE || !SAFE_TAGS.has(node.localName)) return [];
+    const clean = document.createElementNS(node.namespaceURI, node.localName);
+    for (const { name, value } of node.attributes) {
+      const picture = name === 'src' && value.startsWith('data:image/svg+xml;base64,');
+      if (picture || SAFE_ATTRIBUTES.has(name)) clean.setAttribute(name, value);
+    }
+    clean.append(...[...node.childNodes].flatMap(copy));
+    return [clean];
+  };
+  const page = new DOMParser().parseFromString(html, 'text/html');
+  return [...page.body.childNodes].flatMap(copy);
+}
+
+/** Turns question text into nodes. `question.html` marks past papers, which are HTML with MathML. */
+export function content(text, question) {
+  if (question?.html) return safeHtml(text);
   return parseContent(text).flatMap(({ type, value }) => {
     if (type === 'smiles') return [structure(value)];
     if (type === 'math') {

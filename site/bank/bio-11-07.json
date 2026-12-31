@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-11-07-q001",
+  "section": "bio-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A frog spends winter buried deep in mud and hardly moves. How does it exchange gases during this time?",
+  "options": [
+   "Through its moist skin",
+   "Through its lungs",
+   "Through the lining of its buccal cavity",
+   "Through its cloaca"
+  ],
+  "answer": 0,
+  "solution": "During winter sleep and summer sleep the frog breathes only through its skin. The lungs and buccal cavity are used on land, when it is active and can draw in air. The cloaca passes out wastes and gametes and plays no part in breathing."
+ },
+ {
+  "id": "bio-11-07-q002",
+  "section": "bio-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which observation helps to tell a male frog from a female frog without dissection?",
+  "options": [
+   "A pad on the first digit of the fore limbs",
+   "Webbed digits on the hind limbs",
+   "A tympanum behind each eye",
+   "Four digits on each fore limb"
+  ],
+  "answer": 0,
+  "solution": "Male frogs have a copulatory pad on the first digit of the fore limb and sound-producing vocal sacs. Webbed feet, a tympanum and four digits on the fore limb are common to both sexes."
+ },
+ {
+  "id": "bio-11-07-q003",
+  "section": "bio-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a frog, blood carrying absorbed glucose leaves the intestine. Where does it go before it returns to the heart?",
+  "options": [
+   "To the liver, by the hepatic portal system",
+   "To the kidneys, by the renal portal system",
+   "To the skin, to pick up oxygen",
+   "To the spleen, through lymph channels"
+  ],
+  "answer": 0,
+  "solution": "A portal vein carries blood from one organ to another without passing through the heart. The hepatic portal system links the intestine to the liver, which can store the sugar. The renal portal system links the lower parts of the body with the kidneys."
+ },
+ {
+  "id": "bio-11-07-q004",
+  "section": "bio-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Tadpoles of many frogs feed on algae and have a long coiled intestine, but the adult has a short one. What best explains the change?",
+  "options": [
+   "The adult is a carnivore, and animal food needs a shorter intestine",
+   "The adult absorbs all its food through the skin",
+   "The adult has no stomach",
+   "The adult does not make digestive enzymes"
+  ],
+  "answer": 0,
+  "solution": "Plant food is slow to digest, so plant eaters usually have a long intestine. The adult frog eats insects and other animals, and its alimentary canal is short. The skin absorbs water, not food, and the adult has both a stomach and digestive enzymes."
+ },
+ {
+  "id": "bio-11-07-q005",
+  "section": "bio-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How does the frog's heart differ from the human heart?",
+  "options": [
+   "It has one ventricle, so blood from the two atria meets there",
+   "It has one atrium, so only deoxygenated blood reaches it",
+   "It has no covering membrane",
+   "It pumps blood into open spaces and not into vessels"
+  ],
+  "answer": 0,
+  "solution": "The frog's heart has two atria and one ventricle. Blood from the lungs and skin and blood from the body meet in the same ventricle, so some mixing takes place. The heart has a pericardium, and the circulation is closed."
+ },
+ {
+  "id": "bio-11-07-q006",
+  "section": "bio-11-07.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which list goes from the smallest to the largest level of organisation in an animal?",
+  "options": [
+   "Muscle fibre, muscular tissue, stomach, digestive system",
+   "Muscular tissue, muscle fibre, stomach, digestive system",
+   "Muscle fibre, stomach, muscular tissue, digestive system",
+   "Stomach, muscular tissue, muscle fibre, digestive system"
+  ],
+  "answer": 0,
+  "solution": "Cells such as muscle fibres form tissues, tissues are organised into organs such as the stomach, and organs work together as organ systems. The stomach, like the heart, has all four basic types of tissue."
+ },
+ {
+  "id": "bio-11-07-q007",
+  "section": "bio-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The body temperature of a frog and of a mouse is measured at room temperatures of $15\\,^\\circ$C and $30\\,^\\circ$C. Which result is expected?",
+  "options": [
+   "Only the frog's temperature changes much",
+   "Only the mouse's temperature changes much",
+   "Both change by about $15\\,^\\circ$C",
+   "Neither changes much"
+  ],
+  "answer": 0,
+  "solution": "A frog is a poikilotherm: its body temperature follows the surroundings. A mouse is a mammal and keeps a nearly constant temperature. This is also why frogs hide in burrows in extreme heat and cold."
+ }
+]

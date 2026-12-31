@@ -1,0 +1,122 @@
+[
+ {
+  "id": "phy-12-01-q001",
+  "section": "phy-12-01.14",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A sphere of radius $R$ has volume charge density $\\rho=\\rho_0\\left(1-\\beta\\dfrac rR\\right)$, where $r$ is the distance from its centre and $\\rho_0$ and $\\beta$ are constants. For which value of $\\beta$ is the electric field zero everywhere outside the sphere?",
+  "options": [
+   "$\\dfrac43$",
+   "$1$",
+   "$\\dfrac32$",
+   "$\\dfrac34$"
+  ],
+  "answer": 0,
+  "solution": "By Gauss's law the field outside is zero if the total charge is zero. $\\displaystyle\\int_0^R\\rho\\,4\\pi r^2dr=4\\pi\\rho_0R^3\\left(\\dfrac13-\\dfrac\\beta4\\right)=0$ gives $\\beta=\\dfrac43$. The factor $r^2$ matters: outer layers have more volume."
+ },
+ {
+  "id": "phy-12-01-q002",
+  "section": "phy-12-01.14",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A sphere of radius $2a$ has uniform charge density $\\rho$, except for an empty spherical cavity of radius $a$ whose centre is at a distance $a$ from the centre of the sphere. What is the magnitude of the electric field at the centre of the cavity?",
+  "options": [
+   "$\\dfrac{\\rho a}{3\\epsilon_0}$",
+   "$0$",
+   "$\\dfrac{2\\rho a}{3\\epsilon_0}$",
+   "$\\dfrac{\\rho a}{\\epsilon_0}$"
+  ],
+  "answer": 0,
+  "solution": "Treat the cavity as a full sphere of density $\\rho$ plus a small sphere of density $-\\rho$. At the centre of the small sphere its own field is zero. The full sphere gives $\\dfrac{\\rho r}{3\\epsilon_0}$ at $r=a$, which is $\\dfrac{\\rho a}{3\\epsilon_0}$."
+ },
+ {
+  "id": "phy-12-01-q003",
+  "section": "phy-12-01.13",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A very long straight wire carries charge $\\lambda$ per unit length. A sphere of radius $R$ is drawn with its centre at a distance $\\dfrac R2$ from the wire. What is the electric flux through the surface of the sphere?",
+  "options": [
+   "$\\dfrac{\\sqrt3\\,\\lambda R}{\\epsilon_0}$",
+   "$\\dfrac{2\\lambda R}{\\epsilon_0}$",
+   "$\\dfrac{\\sqrt3\\,\\lambda R}{2\\epsilon_0}$",
+   "$\\dfrac{\\lambda R}{\\epsilon_0}$"
+  ],
+  "answer": 0,
+  "solution": "Only the charge inside the sphere counts. The length of wire inside is a chord: $2\\sqrt{R^2-\\dfrac{R^2}4}=\\sqrt3R$. The charge inside is $\\sqrt3\\lambda R$, so the flux is $\\dfrac{\\sqrt3\\lambda R}{\\epsilon_0}$."
+ },
+ {
+  "id": "phy-12-01-q004",
+  "section": "phy-12-01.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two small balls of equal mass carry charges $+q$ and $+3q$. They hang from the same point by insulating threads of equal length and come to rest with the threads at angles $\\theta_1$ and $\\theta_2$ to the vertical. How are the angles related?",
+  "options": [
+   "$\\theta_1=\\theta_2$",
+   "$\\theta_1=3\\theta_2$",
+   "$\\theta_2=3\\theta_1$",
+   "$\\tan\\theta_1=3\\tan\\theta_2$"
+  ],
+  "answer": 0,
+  "solution": "The force on each ball due to the other has the same size, whatever the charges are (Newton's third law). The weights and the thread lengths are also equal, so the two threads make equal angles with the vertical."
+ },
+ {
+  "id": "phy-12-01-q005",
+  "section": "phy-12-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Charges $+q$ and $-q$ are fixed on the x-axis at $\\left(-\\dfrac l2,0\\right)$ and $\\left(\\dfrac l2,0\\right)$. A third charge $+q$ is placed on the y-axis at $\\left(0,\\dfrac{\\sqrt3}2l\\right)$. What is the force on the third charge?",
+  "options": [
+   "$\\dfrac{q^2}{4\\pi\\epsilon_0l^2}\\,\\hat i$",
+   "$\\dfrac{\\sqrt3\\,q^2}{4\\pi\\epsilon_0l^2}\\,\\hat i$",
+   "$\\dfrac{\\sqrt3\\,q^2}{4\\pi\\epsilon_0l^2}\\,\\hat j$",
+   "$-\\dfrac{q^2}{4\\pi\\epsilon_0l^2}\\,\\hat i$"
+  ],
+  "answer": 0,
+  "solution": "The three charges form an equilateral triangle of side $l$, so each force has size $F=\\dfrac{q^2}{4\\pi\\epsilon_0l^2}$. One pushes away from $+q$ and the other pulls towards $-q$. The y-components cancel. The x-components add: $2F\\cos60^\\circ=F$ along $+\\hat i$."
+ },
+ {
+  "id": "phy-12-01-q006",
+  "section": "phy-12-01.14",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Three large parallel plane sheets, each a distance $d$ from the next, have uniform surface charge densities $+\\sigma$, $+2\\sigma$ and $-\\sigma$, from left to right. A sphere of radius $\\dfrac d2$ is centred on a point of the middle sheet, which cuts it into a left half and a right half. Which statement about the outward flux through the curved surfaces of the two halves is correct?",
+  "options": [
+   "It is zero for the left half and not zero for the right half",
+   "It is equal for the two halves",
+   "It is zero for the right half and not zero for the left half",
+   "It is larger for the left half, but not zero for either half"
+  ],
+  "answer": 0,
+  "solution": "The field of one sheet is its charge density divided by $2\\epsilon_0$, pointing away from a positive sheet and towards a negative one. Between the first two sheets the fields are $\\dfrac{\\sigma-2\\sigma+\\sigma}{2\\epsilon_0}=0$. Between the last two they are $\\dfrac{\\sigma+2\\sigma+\\sigma}{2\\epsilon_0}=\\dfrac{2\\sigma}{\\epsilon_0}$, to the right. So all the flux leaves through the right half."
+ },
+ {
+  "id": "phy-12-01-q007",
+  "section": "phy-12-01.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A proton and an alpha particle start from rest in the same uniform electric field. What is the ratio of the time the alpha particle takes to the time the proton takes to travel the same distance? (Take the mass of an alpha particle as 4 times the proton mass.)",
+  "options": [
+   "$\\sqrt2$",
+   "$2$",
+   "$1$",
+   "$\\dfrac1{\\sqrt2}$"
+  ],
+  "answer": 0,
+  "solution": "$a=\\dfrac{qE}m$ and $d=\\dfrac12at^2$, so $t\\propto\\sqrt{\\dfrac mq}$. The alpha particle has 4 times the mass and 2 times the charge, so the ratio is $\\sqrt{\\dfrac42}=\\sqrt2$."
+ },
+ {
+  "id": "phy-12-01-q008",
+  "section": "phy-12-01.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A proton and an alpha particle are each accelerated from rest through the same potential difference. Each then enters the same region between two charged parallel plates, midway between the plates and moving parallel to them. Neither hits a plate. What is the ratio of the sideways deflection of the alpha particle to that of the proton as they leave the plates?",
+  "options": [
+   "$1:1$",
+   "$1:2$",
+   "$2:1$",
+   "$1:4$"
+  ],
+  "answer": 0,
+  "solution": "The kinetic energy on entry is $K=qV$. The deflection is $y=\\dfrac12\\cdot\\dfrac{qE}m\\cdot\\dfrac{l^2}{v^2}=\\dfrac{qEl^2}{4K}=\\dfrac{El^2}{4V}$. Charge and mass both cancel, so the deflections are equal."
+ }
+]

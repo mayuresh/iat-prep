@@ -1,0 +1,107 @@
+[
+ {
+  "id": "math-11-02-q001",
+  "section": "math-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the domain of the real function $f(x)=\\dfrac{1}{\\sqrt{x^2-5x+6}}$?",
+  "options": [
+   "$(-\\infty,2)\\cup(3,\\infty)$",
+   "$(-\\infty,2]\\cup[3,\\infty)$",
+   "$(2,3)$",
+   "$\\mathbb{R}-\\{2,3\\}$"
+  ],
+  "answer": 0,
+  "solution": "We need $x^2-5x+6=(x-2)(x-3)>0$, strictly because it is in the denominator. This holds for $x<2$ or $x>3$."
+ },
+ {
+  "id": "math-11-02-q002",
+  "section": "math-11-02.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Set A has 2 elements and set B has 3 elements. How many relations are there from A to B?",
+  "options": [
+   "64",
+   "6",
+   "12",
+   "36"
+  ],
+  "answer": 0,
+  "solution": "A relation is any subset of $A\\times B$, which has 6 elements. There are $2^6=64$ subsets."
+ },
+ {
+  "id": "math-11-02-q003",
+  "section": "math-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the range of $f(x)=\\dfrac{x^2}{1+x^2}$, $x\\in\\mathbb{R}$?",
+  "options": [
+   "$[0,1)$",
+   "$(0,1)$",
+   "$[0,1]$",
+   "$[0,\\infty)$"
+  ],
+  "answer": 0,
+  "solution": "$f(x)=1-\\dfrac{1}{1+x^2}$. Its least value is 0, at $x=0$. It gets as close to 1 as we like for large $x$ but never reaches it."
+ },
+ {
+  "id": "math-11-02-q004",
+  "section": "math-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A function satisfies $f(x+1)=x^2-3x+2$ for all real $x$. What is $f(-1)$?",
+  "options": [
+   "12",
+   "6",
+   "2",
+   "20"
+  ],
+  "answer": 0,
+  "solution": "Put $x=-2$: $f(-1)=(-2)^2-3(-2)+2=4+6+2=12$."
+ },
+ {
+  "id": "math-11-02-q005",
+  "section": "math-11-02.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $[t]$ denote the greatest integer less than or equal to $t$. How many positive integers $n$ satisfy $\\left[\\dfrac n2\\right]=\\left[\\dfrac n3\\right]+1$?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "The gap between $\\dfrac n2$ and $\\dfrac n3$ is $\\dfrac n6$, so $n$ must be small. Checking one by one, the difference $\\left[\\frac n2\\right]-\\left[\\frac n3\\right]$ is 1 for $n=2,4,5,6,7,9$. It is 2 for $n=8,10,11$, and from $n=10$ on it is always at least 2."
+ },
+ {
+  "id": "math-11-02-q006",
+  "section": "math-11-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the range of $f(x)=\\dfrac{x}{1+x^2}$, $x\\in\\mathbb{R}$?",
+  "options": [
+   "$\\left[-\\dfrac12,\\dfrac12\\right]$",
+   "$[-1,1]$",
+   "$\\left(-\\dfrac12,\\dfrac12\\right)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": 0,
+  "solution": "Put $y=\\dfrac x{1+x^2}$. Then $yx^2-x+y=0$ needs a real $x$, so $1-4y^2\\ge0$ and $-\\dfrac12\\le y\\le\\dfrac12$. Both ends are reached, at $x=\\pm1$."
+ },
+ {
+  "id": "math-11-02-q007",
+  "section": "math-11-02.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $[x]$ denote the greatest integer less than or equal to $x$. What is the domain of the real function $f(x)=\\dfrac{\\sqrt{9-x^2}}{[x]-1}$?",
+  "options": [
+   "$[-3,1)\\cup[2,3]$",
+   "$[-3,3]-\\{1\\}$",
+   "$[-3,1)\\cup(2,3]$",
+   "$[2,3]$"
+  ],
+  "answer": 0,
+  "solution": "The square root needs $-3\\le x\\le3$. The denominator is 0 when $[x]=1$, which happens for every $x$ with $1\\le x<2$, not only at $x=1$. Removing these leaves $[-3,1)\\cup[2,3]$."
+ }
+]

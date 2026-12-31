@@ -13,5 +13,215 @@
   ],
   "answer": 0,
   "solution": "Call the integral $I$. Replacing $x$ with $\\tfrac{\\pi}{2}-x$ gives $I=\\displaystyle\\int_0^{\\pi/2}\\frac{\\cos^3x}{\\sin^3x+\\cos^3x}\\,dx$. Adding the two, $2I=\\tfrac{\\pi}{2}$, so $I=\\tfrac{\\pi}{4}$."
+ },
+ {
+  "id": "math-12-07-q002",
+  "section": "math-12-07.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\int_0^1xe^x\\,dx$?",
+  "options": [
+   "$1$",
+   "$e$",
+   "$e-1$",
+   "$\\dfrac1e$"
+  ],
+  "answer": 0,
+  "solution": "By parts, $\\displaystyle\\int xe^x\\,dx=(x-1)e^x$. From 0 to 1 this is $0-(-1)=1$."
+ },
+ {
+  "id": "math-12-07-q003",
+  "section": "math-12-07.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\int_1^2\\frac{dx}{x(x+1)}$?",
+  "options": [
+   "$\\log_e\\dfrac43$",
+   "$\\log_e\\dfrac32$",
+   "$\\log_e\\dfrac34$",
+   "$\\log_e3$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac1{x(x+1)}=\\dfrac1x-\\dfrac1{x+1}$, so the integral is $\\left[\\log_e\\dfrac x{x+1}\\right]_1^2=\\log_e\\dfrac23-\\log_e\\dfrac12=\\log_e\\dfrac43$."
+ },
+ {
+  "id": "math-12-07-q004",
+  "section": "math-12-07.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\int_0^3|x-1|\\,dx$?",
+  "options": [
+   "$\\dfrac52$",
+   "$\\dfrac32$",
+   "$2$",
+   "$\\dfrac92$"
+  ],
+  "answer": 0,
+  "solution": "Split at $x=1$. The two triangles have areas $\\dfrac12$ and $2$, giving $\\dfrac52$."
+ },
+ {
+  "id": "math-12-07-q005",
+  "section": "math-12-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\int_{-1}^1\\frac{dx}{x^2+2x+5}$?",
+  "options": [
+   "$\\dfrac\\pi8$",
+   "$\\dfrac\\pi4$",
+   "$\\dfrac\\pi2$",
+   "$\\dfrac\\pi{16}$"
+  ],
+  "answer": 0,
+  "solution": "$x^2+2x+5=(x+1)^2+2^2$, so the integral is $\\dfrac12\\left[\\tan^{-1}\\dfrac{x+1}2\\right]_{-1}^1=\\dfrac12\\cdot\\dfrac\\pi4=\\dfrac\\pi8$."
+ },
+ {
+  "id": "math-12-07-q006",
+  "section": "math-12-07.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $P(x)=(1+x)(1+2x)(1+3x)(1+4x)$. What is $\\displaystyle\\int_0^1P(x)\\left(\\frac1{1+x}+\\frac2{1+2x}+\\frac3{1+3x}+\\frac4{1+4x}\\right)dx$?",
+  "options": [
+   "119",
+   "120",
+   "24",
+   "$\\log_e120$"
+  ],
+  "answer": 0,
+  "solution": "The bracket is the derivative of $\\log P(x)=\\log(1+x)+\\log(1+2x)+\\log(1+3x)+\\log(1+4x)$, so it equals $\\dfrac{P'(x)}{P(x)}$. The integrand is just $P'(x)$. The integral is $P(1)-P(0)=2\\cdot3\\cdot4\\cdot5-1=119$."
+ },
+ {
+  "id": "math-12-07-q007",
+  "section": "math-12-07.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $F(x)=\\displaystyle\\int_0^{x^2}(t^2-5t+4)\\,dt$. At how many values of $x$ does $F$ have a local minimum?",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "5"
+  ],
+  "answer": 0,
+  "solution": "The upper limit is $x^2$, so the chain rule gives $F'(x)=(x^4-5x^2+4)\\cdot2x=2x(x^2-1)(x^2-4)$, which is 0 at $x=0,\\pm1,\\pm2$. $F'$ changes sign at each of these. It goes from negative to positive at $-2$, $0$ and $2$, so these 3 are local minima. At $\\pm1$ there are local maxima."
+ },
+ {
+  "id": "math-12-07-q008",
+  "section": "math-12-07.10",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\int_2^8\\frac{\\log_e(10-x)}{\\log_ex+\\log_e(10-x)}\\,dx$?",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Replace $x$ with $2+8-x=10-x$. The integral $I$ becomes the same one with $\\log_ex$ on top. Adding the two forms, $2I=\\displaystyle\\int_2^81\\,dx=6$, so $I=3$."
+ },
+ {
+  "id": "math-12-07-q009",
+  "section": "math-12-07.9",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$f$ is a continuous function and $F$ is an antiderivative of $f$, with $F(1)=2$ and $F(4)=9$. What is $\\displaystyle\\int_1^2xf(x^2)\\,dx$?",
+  "options": [
+   "$\\dfrac72$",
+   "$7$",
+   "$14$",
+   "It cannot be found without knowing $F(2)$"
+  ],
+  "answer": 0,
+  "solution": "Put $u=x^2$, so $x\\,dx=\\dfrac12du$ and the limits 1 and 2 become 1 and 4. The integral is $\\dfrac12\\displaystyle\\int_1^4f(u)\\,du=\\dfrac12\\big(F(4)-F(1)\\big)=\\dfrac72$."
+ },
+ {
+  "id": "math-12-07-q010",
+  "section": "math-12-07.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\int_1^4\\frac{[x]}{x^2}\\,dx$, where $[x]$ is the greatest integer less than or equal to $x$?",
+  "options": [
+   "$\\dfrac{13}{12}$",
+   "$\\dfrac{11}6$",
+   "$\\dfrac34$",
+   "$\\log_e4$"
+  ],
+  "answer": 0,
+  "solution": "$[x]=n$ on $[n,n+1)$, so split at 2 and 3. Each part is $n\\left(\\dfrac1n-\\dfrac1{n+1}\\right)=\\dfrac1{n+1}$. The total is $\\dfrac12+\\dfrac13+\\dfrac14=\\dfrac{13}{12}$."
+ },
+ {
+  "id": "math-12-07-q011",
+  "section": "math-12-07.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$f$ is a continuous increasing function on $[0,4]$ with $f(0)=1$, $f(1)=2$, $f(2)=4$, $f(3)=8$ and $f(4)=16$. Which of these can be the value of $\\displaystyle\\int_0^4f(x)\\,dx$?",
+  "options": [
+   "20",
+   "12",
+   "14",
+   "32"
+  ],
+  "answer": 0,
+  "solution": "On each interval of length 1, an increasing $f$ stays between its values at the two ends. So the integral is at least $1+2+4+8=15$ and at most $2+4+8+16=30$. Only 20 is in this range."
+ },
+ {
+  "id": "math-12-07-q012",
+  "section": "math-12-07.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A curve $y=f(x)$ passes through $(0,2)$, and its slope at each point is $\\dfrac1{1+x^4}$. Between which two values is its height at $x=1$?",
+  "options": [
+   "2.5 and 3",
+   "2 and 2.5",
+   "3 and 3.5",
+   "1 and 2"
+  ],
+  "answer": 0,
+  "solution": "$f(1)=f(0)+\\displaystyle\\int_0^1\\frac{dx}{1+x^4}$. For $0<x<1$ the integrand is between $\\dfrac12$ and 1, so the integral is too. That puts $f(1)$ between $2+\\dfrac12$ and $2+1$. The exact integral is not needed."
+ },
+ {
+  "id": "math-12-07-q013",
+  "section": "math-12-07.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\int_1^{e^{\\pi/4}}\\left(\\tan(\\log_ex)+\\sec^2(\\log_ex)\\right)dx$?",
+  "options": [
+   "$e^{\\pi/4}$",
+   "$e^{\\pi/4}-1$",
+   "$1$",
+   "$\\dfrac\\pi4e^{\\pi/4}$"
+  ],
+  "answer": 0,
+  "solution": "Put $x=e^u$: the integral becomes $\\displaystyle\\int_0^{\\pi/4}e^u(\\tan u+\\sec^2u)\\,du$. This has the form $\\displaystyle\\int e^u\\big(g(u)+g'(u)\\big)du=e^ug(u)$ with $g(u)=\\tan u$. The value is $e^{\\pi/4}\\cdot1-1\\cdot0=e^{\\pi/4}$."
+ },
+ {
+  "id": "math-12-07-q014",
+  "section": "math-12-07.10",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\int_0^\\pi x\\sin^3x\\,dx$?",
+  "options": [
+   "$\\dfrac{2\\pi}3$",
+   "$\\dfrac{4\\pi}3$",
+   "$\\dfrac\\pi3$",
+   "$\\dfrac43$"
+  ],
+  "answer": 0,
+  "solution": "Replacing $x$ with $\\pi-x$ gives $I=\\displaystyle\\int_0^\\pi(\\pi-x)\\sin^3x\\,dx$, so $2I=\\pi\\displaystyle\\int_0^\\pi\\sin^3x\\,dx$. With $\\sin^3x=\\sin x(1-\\cos^2x)$ this integral is $2-\\dfrac23=\\dfrac43$. So $I=\\dfrac\\pi2\\cdot\\dfrac43=\\dfrac{2\\pi}3$."
+ },
+ {
+  "id": "math-12-07-q015",
+  "section": "math-12-07.10",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\int_{-1}^2\\max\\{x,\\,x^2\\}\\,dx$?",
+  "options": [
+   "$\\dfrac{19}6$",
+   "$3$",
+   "$\\dfrac32$",
+   "$\\dfrac{13}6$"
+  ],
+  "answer": 0,
+  "solution": "$x^2\\ge x$ for $x\\le0$ and for $x\\ge1$, while $x\\ge x^2$ on $[0,1]$. So the integral is $\\displaystyle\\int_{-1}^0x^2dx+\\int_0^1x\\,dx+\\int_1^2x^2dx=\\dfrac13+\\dfrac12+\\dfrac73=\\dfrac{19}6$."
  }
 ]

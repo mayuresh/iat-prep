@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-12-08-q001",
+  "section": "bio-12-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Seedlings are grown in two pots of soil that is poor in phosphorus. The soil of pot 1 is sterilised; pot 2 is also sterilised but then given the fungus Glomus. The plants in pot 2 grow much better. Why?",
+  "options": [
+   "The fungus absorbs phosphorus from the soil and passes it to the roots",
+   "The fungus fixes nitrogen from the air for the roots",
+   "The fungus makes sugar for the plant by photosynthesis",
+   "The fungus kills the root hairs that waste water"
+  ],
+  "answer": 0,
+  "solution": "Glomus forms mycorrhiza with roots. Its threads reach far into the soil and bring phosphorus and water to the plant, and the plant gives it food. Nitrogen is fixed by certain bacteria, not by fungi, and fungi have no chlorophyll."
+ },
+ {
+  "id": "bio-12-08-q002",
+  "section": "bio-12-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Pea plants are grown in sterile sand watered with a solution that has all minerals except nitrogen compounds. Set 1 gets Rhizobium and set 2 does not. What is expected after some weeks?",
+  "options": [
+   "Set 1 has root nodules and stays green; set 2 turns yellow",
+   "Both sets stay green, because leaves absorb nitrogen from air",
+   "Set 1 turns yellow, because bacteria take its nitrogen",
+   "Set 2 forms root nodules, because it needs nitrogen more"
+  ],
+  "answer": 0,
+  "solution": "Peas cannot use $\\ce{N2}$ themselves. Rhizobium in root nodules changes it to ammonia with the enzyme nitrogenase, and the plant uses this to make amino acids. Without the bacteria there are no nodules, and the lack of nitrogen makes the leaves yellow."
+ },
+ {
+  "id": "bio-12-08-q003",
+  "section": "bio-12-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three water samples were taken: untreated sewage, the outflow after secondary (biological) treatment, and clean river water. Their BOD values are P: 380 mg/L, Q: 8 mg/L and R: 25 mg/L. Which sample is which?",
+  "options": [
+   "P sewage, Q river water, R treated outflow",
+   "P river water, Q sewage, R treated outflow",
+   "P sewage, Q treated outflow, R river water",
+   "P treated outflow, Q river water, R sewage"
+  ],
+  "answer": 0,
+  "solution": "BOD measures the oxygen that microbes need to break down the organic matter in the water, so more organic matter means a higher BOD. Raw sewage has the most, the treated outflow much less, and clean river water the least."
+ },
+ {
+  "id": "bio-12-08-q004",
+  "section": "bio-12-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Air leaks into the digester of a cow-dung biogas plant. What happens to the output, and why?",
+  "options": [
+   "Less methane forms, because methanogens grow without oxygen",
+   "More methane forms, because methanogens need oxygen",
+   "The same amount of methane forms, but no carbon dioxide",
+   "Only oxygen is given off, because the bacteria photosynthesise"
+  ],
+  "answer": 0,
+  "solution": "Methanogens such as Methanobacterium break down cellulose-rich dung anaerobically and give off methane with carbon dioxide and hydrogen. Oxygen harms them, so the digester is kept closed."
+ },
+ {
+  "id": "bio-12-08-q005",
+  "section": "bio-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A product of the yeast Monascus purpureus resembles the substrate of an enzyme that the body uses to make cholesterol. How does it lower blood cholesterol?",
+  "options": [
+   "It competes for the active site of that enzyme",
+   "It dissolves cholesterol already in the blood",
+   "It destroys the enzyme by digesting it",
+   "It stops the intestine from absorbing any fat"
+  ],
+  "answer": 0,
+  "solution": "The product is a statin. Being like the substrate, it occupies the active site: competitive inhibition. Less cholesterol is then made. Dissolving clots in blood vessels is the work of streptokinase, another microbial product."
+ },
+ {
+  "id": "bio-12-08-q006",
+  "section": "bio-12-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why are baculoviruses preferred to ordinary insecticides where helpful insects such as bees must be protected?",
+  "options": [
+   "Each kind attacks only a narrow range of insect species",
+   "They kill every insect and then break down quickly",
+   "They are proteins that make plants taste bitter",
+   "They kill weeds but have no effect on insects"
+  ],
+  "answer": 0,
+  "solution": "Baculoviruses, mostly of the genus Nucleopolyhedrovirus, are species-specific, narrow-spectrum pathogens of insects and other arthropods. Plants, mammals, birds, fish and non-target insects are not harmed."
+ },
+ {
+  "id": "bio-12-08-q007",
+  "section": "bio-12-08.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A spoon of curd added to warm milk turns it into curd overnight. If the milk is boiling hot when the curd is added, it stays liquid. Why?",
+  "options": [
+   "The heat kills the lactic acid bacteria in the curd",
+   "Boiling destroys all the milk protein",
+   "Lactic acid bacteria need ice-cold milk",
+   "The milk loses the oxygen needed to form curd"
+  ],
+  "answer": 0,
+  "solution": "The added curd is an inoculum with millions of lactic acid bacteria. At a suitable temperature they multiply and make acid that coagulates the milk proteins. Boiling heat kills them. Milk that has been boiled and cooled does form curd, so its protein is not destroyed."
+ }
+]

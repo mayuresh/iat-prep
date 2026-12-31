@@ -13,5 +13,185 @@
   ],
   "answer": 0,
   "solution": "$E=E^\\circ-\\dfrac{0.059}{2}\\log\\dfrac{[\\ce{Zn^2+}]}{[\\ce{Cu^2+}]}=1.10-0.0295\\log 100=1.10-0.059\\approx1.04\\ \\text{V}$."
+ },
+ {
+  "id": "chem-12-02-q002",
+  "section": "chem-12-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A weak acid HA has $K_a=1.0\\times10^{-6}$ and a limiting molar conductivity of $400\\ \\text{S cm}^2\\,\\text{mol}^{-1}$. What is the molar conductivity of its 0.010 M solution?",
+  "options": [
+   "$4.0\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$40\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$0.40\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$396\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$\\alpha\\approx\\sqrt{\\dfrac{K_a}{c}}=\\sqrt{\\dfrac{10^{-6}}{10^{-2}}}=0.010$. Only this fraction of the acid conducts: $\\Lambda_m=\\alpha\\Lambda_m^\\circ=0.010\\times400=4.0\\ \\text{S cm}^2\\,\\text{mol}^{-1}$."
+ },
+ {
+  "id": "chem-12-02-q003",
+  "section": "chem-12-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What steady current reduces 0.10 mol of $\\ce{Cr2O7^2-}$ to $\\ce{Cr^3+}$ in exactly 2.0 hours? ($F=96500\\ \\text{C mol}^{-1}$)",
+  "options": [
+   "8.0 A",
+   "4.0 A",
+   "1.3 A",
+   "16 A"
+  ],
+  "answer": 0,
+  "solution": "Each $\\ce{Cr2O7^2-}$ contains two Cr atoms that go from +6 to +3, so it takes 6 electrons. Charge $=0.10\\times6\\times96500=57900$ C. $I=\\dfrac{57900}{7200}=8.0$ A."
+ },
+ {
+  "id": "chem-12-02-q004",
+  "section": "chem-12-02.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A solution with 0.10 M $\\ce{Ag+}$ and 1.0 M $\\ce{Cu^2+}$ is electrolysed slowly at 298 K. What is the concentration of $\\ce{Ag+}$ left in solution when copper just begins to deposit? ($E^\\circ$: $\\ce{Ag+/Ag}$ 0.80 V, $\\ce{Cu^2+/Cu}$ 0.34 V; $\\dfrac{2.303RT}{F}=0.059$ V)",
+  "options": [
+   "$1.6\\times10^{-8}$ M",
+   "$1.3\\times10^{-4}$ M",
+   "$2.5\\times10^{-16}$ M",
+   "$1.0\\times10^{-1}$ M"
+  ],
+  "answer": 0,
+  "solution": "Silver has the higher electrode potential, so it deposits first and $[\\ce{Ag+}]$ falls. Copper begins when both potentials are 0.34 V: $0.80+0.059\\log[\\ce{Ag+}]=0.34$. So $\\log[\\ce{Ag+}]=-7.8$ and $[\\ce{Ag+}]=1.6\\times10^{-8}$ M. The metals are separated almost completely."
+ },
+ {
+  "id": "chem-12-02-q005",
+  "section": "chem-12-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A strong electrolyte has a limiting molar conductivity of $130.0\\ \\text{S cm}^2\\,\\text{mol}^{-1}$. Its molar conductivity is $126.4\\ \\text{S cm}^2\\,\\text{mol}^{-1}$ at 0.0016 M. What is it at 0.0025 M?",
+  "options": [
+   "$125.5\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$124.4\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$127.7\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$121.0\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "For a strong electrolyte $\\Lambda_m=\\Lambda_m^\\circ-A\\sqrt c$. $A=\\dfrac{130.0-126.4}{\\sqrt{0.0016}}=\\dfrac{3.6}{0.040}=90$. At 0.0025 M, $\\sqrt c=0.050$ and $\\Lambda_m=130.0-4.5=125.5$. The fall is proportional to $\\sqrt c$, not to $c$."
+ },
+ {
+  "id": "chem-12-02-q006",
+  "section": "chem-12-02.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In acid, $E^\\circ(\\ce{MnO4-/MnO2})=1.70$ V and $E^\\circ(\\ce{MnO2/Mn^2+})=1.23$ V. What is $E^\\circ(\\ce{MnO4-/Mn^2+})$?",
+  "options": [
+   "1.51 V",
+   "1.47 V",
+   "2.93 V",
+   "1.42 V"
+  ],
+  "answer": 0,
+  "solution": "Potentials do not add, but $\\Delta G^\\circ=-nFE^\\circ$ does. The steps take 3 and 2 electrons: $5E^\\circ=3\\times1.70+2\\times1.23=7.56$, so $E^\\circ=1.51$ V."
+ },
+ {
+  "id": "chem-12-02-q007",
+  "section": "chem-12-02.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a lead storage battery the electrode that is the cathode during discharge is made of $\\ce{PbO2}$. Which reaction takes place at this same electrode while the battery is being charged?",
+  "options": [
+   "$\\ce{PbSO4 + 2H2O -> PbO2 + SO4^2- + 4H+ + 2e-}$",
+   "$\\ce{PbSO4 + 2e- -> Pb + SO4^2-}$",
+   "$\\ce{PbO2 + SO4^2- + 4H+ + 2e- -> PbSO4 + 2H2O}$",
+   "$\\ce{Pb + SO4^2- -> PbSO4 + 2e-}$"
+  ],
+  "answer": 0,
+  "solution": "During discharge $\\ce{PbO2}$ is reduced to $\\ce{PbSO4}$. Charging reverses the reaction at each electrode, so here $\\ce{PbSO4}$ is oxidised back to $\\ce{PbO2}$. At the other electrode $\\ce{PbSO4}$ is reduced to Pb."
+ },
+ {
+  "id": "chem-12-02-q008",
+  "section": "chem-12-02.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The limiting molar conductivities of HCl, NaCl and $\\ce{CH3COONa}$ are 426, 126 and $91\\ \\text{S cm}^2\\,\\text{mol}^{-1}$. What is the limiting molar conductivity of acetic acid?",
+  "options": [
+   "$391\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$461\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$643\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$209\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Each ion makes its own contribution (Kohlrausch's law). $\\ce{CH3COOH}=\\ce{HCl}+\\ce{CH3COONa}-\\ce{NaCl}=426+91-126=391$."
+ },
+ {
+  "id": "chem-12-02-q009",
+  "section": "chem-12-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The standard potential of a cell is 0.295 V at 298 K, and two electrons are transferred in the cell reaction. What is the equilibrium constant? ($\\dfrac{2.303RT}{F}=0.059$ V)",
+  "options": [
+   "$1\\times10^{10}$",
+   "$1\\times10^{5}$",
+   "$1\\times10^{-10}$",
+   "$1\\times10^{20}$"
+  ],
+  "answer": 0,
+  "solution": "At equilibrium $E=0$, so $E^\\circ=\\dfrac{0.059}{n}\\log K$. $\\log K=\\dfrac{2\\times0.295}{0.059}=10$."
+ },
+ {
+  "id": "chem-12-02-q010",
+  "section": "chem-12-02.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A conductivity cell filled with 0.10 M KCl ($\\kappa=0.0129\\ \\text{S cm}^{-1}$) has a resistance of $100\\ \\Omega$. Filled with a 0.010 M solution of another salt, it has a resistance of $860\\ \\Omega$. What is the molar conductivity of the salt?",
+  "options": [
+   "$150\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$129\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$15\\ \\text{S cm}^2\\,\\text{mol}^{-1}$",
+   "$116\\ \\text{S cm}^2\\,\\text{mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Cell constant $=\\kappa R=0.0129\\times100=1.29\\ \\text{cm}^{-1}$. For the salt $\\kappa=\\dfrac{1.29}{860}=1.50\\times10^{-3}\\ \\text{S cm}^{-1}$. $\\Lambda_m=\\dfrac{1000\\,\\kappa}{c}=\\dfrac{1.50}{0.010}=150\\ \\text{S cm}^2\\,\\text{mol}^{-1}$."
+ },
+ {
+  "id": "chem-12-02-q011",
+  "section": "chem-12-02.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the electrolysis of concentrated aqueous NaCl, water ($E^\\circ=1.23$ V) should be oxidised more easily than $\\ce{Cl-}$ ($E^\\circ=1.36$ V). Why is chlorine formed at the anode?",
+  "options": [
+   "The formation of oxygen needs a large overpotential",
+   "Chloride ions are heavier than water molecules",
+   "$\\ce{Na+}$ ions stop water from reaching the anode",
+   "$\\ce{O2}$ forms, but it changes $\\ce{Cl-}$ into $\\ce{Cl2}$ in the solution"
+  ],
+  "answer": 0,
+  "solution": "$E^\\circ$ values say what is possible, not how fast it happens. The oxidation of water to $\\ce{O2}$ is slow, and an extra voltage (overpotential) is needed. $\\ce{Cl-}$ is oxidised at a lower actual voltage."
+ },
+ {
+  "id": "chem-12-02-q012",
+  "section": "chem-12-02.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The potential of a mercury cell stays almost constant (1.35 V) during its whole life. Why?",
+  "options": [
+   "No ion in solution changes its concentration in the overall reaction",
+   "Mercury is a liquid at room temperature",
+   "The cell can be recharged",
+   "The electrolyte is a solid"
+  ],
+  "answer": 0,
+  "solution": "The overall reaction is $\\ce{Zn(Hg) + HgO(s) -> ZnO(s) + Hg(l)}$. Only solids and liquids appear in it, so the Nernst equation has no concentration that could change."
+ },
+ {
+  "id": "chem-12-02-q013",
+  "section": "chem-12-02.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One iron sheet is coated with zinc and another with tin. Both coatings are scratched through to the iron. What happens in moist air? ($E^\\circ$: $\\ce{Zn^2+/Zn}$ −0.76 V, $\\ce{Fe^2+/Fe}$ −0.44 V, $\\ce{Sn^2+/Sn}$ −0.14 V)",
+  "options": [
+   "Zinc still protects its iron sheet, but tin makes the iron rust faster",
+   "Tin still protects its iron sheet, but zinc makes the iron rust faster",
+   "Both coatings still protect the iron",
+   "Both coatings make the iron rust faster"
+  ],
+  "answer": 0,
+  "solution": "In a pair of metals in contact, the one with the lower potential is the anode and corrodes. Zinc is lower than iron, so zinc is used up and iron is saved. Iron is lower than tin, so iron is the anode and rusts."
  }
 ]

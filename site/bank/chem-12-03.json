@@ -13,5 +13,189 @@
   ],
   "answer": 0,
   "solution": "$12.5\\%=\\tfrac18=\\left(\\tfrac12\\right)^3$ remains, which takes three half-lives: $30$ minutes."
+ },
+ {
+  "id": "chem-12-03-q002",
+  "section": "chem-12-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a first-order reaction 90% of the reactant is used up in 20 minutes. How long does it take from the start until 99.9% is used up?",
+  "options": [
+   "60 minutes",
+   "22 minutes",
+   "40 minutes",
+   "200 minutes"
+  ],
+  "answer": 0,
+  "solution": "After every 20 minutes one tenth of the reactant is left: $\\dfrac1{10}$ at 20 min, $\\dfrac1{100}$ at 40 min and $\\dfrac1{1000}$ at 60 min. 99.9% used up means that $\\dfrac1{1000}$ is left."
+ },
+ {
+  "id": "chem-12-03-q003",
+  "section": "chem-12-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For a zero-order reaction the initial concentration is doubled and the rate constant is halved (by lowering the temperature). How does the half-life change?",
+  "options": [
+   "It becomes 4 times as long",
+   "It does not change",
+   "It becomes 2 times as long",
+   "It becomes half as long"
+  ],
+  "answer": 0,
+  "solution": "$t_{1/2}=\\dfrac{[\\text{R}]_0}{2k}$. Twice as much reactant is used at half the speed, so it takes $2\\times2=4$ times as long."
+ },
+ {
+  "id": "chem-12-03-q004",
+  "section": "chem-12-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The figure shows the energy profile of a reaction that takes place in two steps, A → B → C. Which statement is correct?",
+  "figure": {
+   "src": "img/chem-energy-profile.svg",
+   "alt": "Energy against reaction coordinate. From A the curve rises over a peak and falls to B, which is a little lower than A. It then rises over a second, higher peak and falls to C, which is the lowest level."
+  },
+  "options": [
+   "B → C is the slower step, and B is more stable than A",
+   "A → B is the slower step, and B is more stable than A",
+   "B → C is the slower step, and B is less stable than A",
+   "A → B is the slower step, and C is less stable than B"
+  ],
+  "answer": 0,
+  "solution": "The step with the higher barrier is slower. The barrier is measured from the minimum just before the peak: it is higher for B → C than for A → B. A lower energy means more stable, so B is more stable than A, and C is the most stable."
+ },
+ {
+  "id": "chem-12-03-q005",
+  "section": "chem-12-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The concentration of a reactant falls in a straight line with time, from $0.80\\ \\text{mol L}^{-1}$ at the start to $0.50\\ \\text{mol L}^{-1}$ after 15 minutes. What is the half-life for this starting concentration?",
+  "options": [
+   "20 minutes",
+   "22 minutes",
+   "35 minutes",
+   "12 minutes"
+  ],
+  "answer": 0,
+  "solution": "A straight line of $[\\text{R}]$ against $t$ means zero order. $k=\\dfrac{0.80-0.50}{15}=0.020\\ \\text{mol L}^{-1}\\,\\text{min}^{-1}$. To fall by $0.40\\ \\text{mol L}^{-1}$ takes $\\dfrac{0.40}{0.020}=20$ minutes. (22 minutes is the result if first order is wrongly assumed.)"
+ },
+ {
+  "id": "chem-12-03-q006",
+  "section": "chem-12-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The pre-exponential factor $A$ in the Arrhenius equation of a reaction $\\text{R}\\to\\text{P}$ has the unit $\\text{L mol}^{-1}\\,\\text{s}^{-1}$. What happens to the initial rate if the initial concentration of R is tripled?",
+  "options": [
+   "It becomes 9 times as large",
+   "It becomes 3 times as large",
+   "It does not change",
+   "It becomes 27 times as large"
+  ],
+  "answer": 0,
+  "solution": "In $k=Ae^{-E_a/RT}$ the exponential has no unit, so $k$ has the same unit as $A$. $\\text{L mol}^{-1}\\,\\text{s}^{-1}$ is the unit for a second-order reaction: rate $=k[\\text{R}]^2$, and $3^2=9$."
+ },
+ {
+  "id": "chem-12-03-q007",
+  "section": "chem-12-03.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The half-life of a first-order reaction is 60 minutes at 300 K and 10 minutes at 320 K. What is its activation energy? ($R=8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$, $\\ln6=1.79$)",
+  "options": [
+   "$71.5\\ \\text{kJ mol}^{-1}$",
+   "$31.1\\ \\text{kJ mol}^{-1}$",
+   "$4.5\\ \\text{kJ mol}^{-1}$",
+   "$143\\ \\text{kJ mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$k=\\dfrac{0.693}{t_{1/2}}$, so $k$ is 6 times as large at 320 K. $\\ln6=\\dfrac{E_a}{R}\\left(\\dfrac1{300}-\\dfrac1{320}\\right)$, so $E_a=\\dfrac{8.314\\times1.79}{2.083\\times10^{-4}}=71.5\\ \\text{kJ mol}^{-1}$."
+ },
+ {
+  "id": "chem-12-03-q008",
+  "section": "chem-12-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The initial rate of a reaction between A and B was measured three times.\nRun 1: [A] = 0.10 M, [B] = 0.10 M, rate = 2.0 (in some unit)\nRun 2: [A] = 0.20 M, [B] = 0.10 M, rate = 4.0\nRun 3: [A] = 0.20 M, [B] = 0.30 M, rate = 36\nWhat is the rate law?",
+  "options": [
+   "Rate $=k[\\text{A}][\\text{B}]^2$",
+   "Rate $=k[\\text{A}]^2[\\text{B}]$",
+   "Rate $=k[\\text{A}][\\text{B}]$",
+   "Rate $=k[\\text{A}][\\text{B}]^3$"
+  ],
+  "answer": 0,
+  "solution": "From run 1 to run 2 only [A] doubles and the rate doubles: order 1 in A. From run 2 to run 3 only [B] becomes 3 times as large and the rate becomes $9=3^2$ times as large: order 2 in B."
+ },
+ {
+  "id": "chem-12-03-q009",
+  "section": "chem-12-03.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these is a pseudo first order reaction?",
+  "options": [
+   "The inversion of cane sugar in dilute acid",
+   "The decomposition of $\\ce{N2O5}$ gas",
+   "The radioactive decay of radium",
+   "The decomposition of ammonia on hot platinum at high pressure"
+  ],
+  "answer": 0,
+  "solution": "In the inversion of cane sugar two substances react, sugar and water. Water is present in such a large excess that its concentration hardly changes, so the rate seems to depend only on the sugar. Radioactive decay and the decomposition of dinitrogen pentoxide are truly first order, and the reaction on platinum is zero order."
+ },
+ {
+  "id": "chem-12-03-q010",
+  "section": "chem-12-03.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What does a catalyst change in a reversible reaction?",
+  "options": [
+   "The activation energies of the forward and backward reactions",
+   "The equilibrium constant",
+   "The Gibbs energy change $\\Delta G$",
+   "The amount of product at equilibrium"
+  ],
+  "answer": 0,
+  "solution": "A catalyst offers another path with a lower energy barrier. The energies of the reactants and products stay the same, so the forward and backward barriers fall by the same amount. Equilibrium is reached sooner but is not shifted."
+ },
+ {
+  "id": "chem-12-03-q011",
+  "section": "chem-12-03.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "For $\\ce{2N2O5(g) -> 4NO2(g) + O2(g)}$, $\\ce{NO2}$ is formed at $2.0\\times10^{-3}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$. How fast does $\\ce{N2O5}$ disappear?",
+  "options": [
+   "$1.0\\times10^{-3}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$",
+   "$4.0\\times10^{-3}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$",
+   "$2.0\\times10^{-3}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$",
+   "$5.0\\times10^{-4}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "2 mol of $\\ce{N2O5}$ disappear while 4 mol of $\\ce{NO2}$ form, so $\\ce{N2O5}$ disappears half as fast. $5.0\\times10^{-4}$ is the rate of the reaction itself, $\\dfrac14\\dfrac{\\Delta[\\ce{NO2}]}{\\Delta t}$."
+ },
+ {
+  "id": "chem-12-03-q012",
+  "section": "chem-12-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The reaction $\\ce{NO2 + CO -> NO + CO2}$ takes place in two steps at low temperature.\nStep 1 (slow): $\\ce{NO2 + NO2 -> NO3 + NO}$\nStep 2 (fast): $\\ce{NO3 + CO -> NO2 + CO2}$\nWhat is the rate law?",
+  "options": [
+   "Rate $=k[\\ce{NO2}]^2$",
+   "Rate $=k[\\ce{NO2}][\\ce{CO}]$",
+   "Rate $=k[\\ce{NO3}][\\ce{CO}]$",
+   "Rate $=k[\\ce{NO2}]^2[\\ce{CO}]$"
+  ],
+  "answer": 0,
+  "solution": "The slow step decides the rate of the whole reaction. It needs two molecules of $\\ce{NO2}$, so the rate is proportional to $[\\ce{NO2}]^2$. $\\ce{CO}$ reacts only after the slow step, so its concentration does not matter."
+ },
+ {
+  "id": "chem-12-03-q013",
+  "section": "chem-12-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A catalyst lowers the activation energy of a reaction by $20\\ \\text{kJ mol}^{-1}$ at 300 K. The pre-exponential factor does not change. By about what factor does the rate constant increase? ($R=8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$, $e^{8}\\approx3000$)",
+  "options": [
+   "3000",
+   "20",
+   "8",
+   "300"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{k_{cat}}{k}=e^{\\Delta E_a/RT}$ with $\\dfrac{20000}{8.314\\times300}=8.0$. $e^{8.0}\\approx3000$: a small change in the barrier has a very large effect."
  }
 ]

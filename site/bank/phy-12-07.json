@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-12-07-q001",
+  "section": "phy-12-07.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A coil of inductance $L$ and resistance $R$ is connected in parallel with a capacitor $C$ across an ac source of angular frequency $\\omega$. For which value of $\\omega$ is the total current drawn from the source in phase with the source voltage?",
+  "options": [
+   "$\\sqrt{\\dfrac1{LC}-\\dfrac{R^2}{L^2}}$",
+   "$\\dfrac1{\\sqrt{LC}}$",
+   "$\\sqrt{\\dfrac1{LC}+\\dfrac{R^2}{L^2}}$",
+   "$\\sqrt{\\dfrac1{LC}-\\dfrac{R^2}{4L^2}}$"
+  ],
+  "answer": 0,
+  "solution": "The current in the coil lags the voltage. Its out-of-phase part is $\\dfrac V{Z}\\cdot\\dfrac{\\omega L}{Z}$ with $Z^2=R^2+\\omega^2L^2$. The capacitor current $V\\omega C$ leads by $90^\\circ$. They cancel when $\\dfrac{\\omega L}{R^2+\\omega^2L^2}=\\omega C$, so $R^2+\\omega^2L^2=\\dfrac LC$ and $\\omega=\\sqrt{\\dfrac1{LC}-\\dfrac{R^2}{L^2}}$."
+ },
+ {
+  "id": "phy-12-07-q002",
+  "section": "phy-12-07.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A sealed box contains one ideal circuit element or a simple combination. When an alternating voltage is applied to it, the current leads the voltage by $90^\\circ$. When the frequency is doubled with the same voltage amplitude, the current amplitude also doubles. What is in the box?",
+  "options": [
+   "A capacitor",
+   "An inductor",
+   "A resistor",
+   "A resistor and an inductor in series"
+  ],
+  "answer": 0,
+  "solution": "In a capacitor the current leads the voltage by $90^\\circ$, and $i_m=v_m\\omega C$ is proportional to the frequency. In an inductor the current lags and falls as the frequency rises."
+ },
+ {
+  "id": "phy-12-07-q003",
+  "section": "phy-12-07.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A series circuit with $R=30\\ \\Omega$, $X_L=80\\ \\Omega$ and $X_C=40\\ \\Omega$ is connected to an ac supply of $100\\ \\text{V}$ (rms). What average power does it use?",
+  "options": [
+   "$120\\ \\text{W}$",
+   "$200\\ \\text{W}$",
+   "$333\\ \\text{W}$",
+   "$160\\ \\text{W}$"
+  ],
+  "answer": 0,
+  "solution": "$Z=\\sqrt{30^2+(80-40)^2}=50\\ \\Omega$, so $I=2\\ \\text{A}$ (rms). Only the resistor uses power on average: $I^2R=4\\times30=120\\ \\text{W}$."
+ },
+ {
+  "id": "phy-12-07-q004",
+  "section": "phy-12-07.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a series LCR circuit connected to an ac source, the rms voltages across the resistor, the inductor and the capacitor are $80\\ \\text{V}$, $100\\ \\text{V}$ and $40\\ \\text{V}$. What is the rms voltage of the source?",
+  "options": [
+   "$100\\ \\text{V}$",
+   "$220\\ \\text{V}$",
+   "$140\\ \\text{V}$",
+   "$134\\ \\text{V}$"
+  ],
+  "answer": 0,
+  "solution": "The voltages across L and C are in opposite phase, so together they give $60\\ \\text{V}$. This is $90^\\circ$ out of phase with the voltage across R. The source voltage is $\\sqrt{80^2+60^2}=100\\ \\text{V}$. The voltages cannot simply be added."
+ },
+ {
+  "id": "phy-12-07-q005",
+  "section": "phy-12-07.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A transformer steps $2200\\ \\text{V}$ down to $220\\ \\text{V}$ and supplies $3960\\ \\text{W}$ to a workshop. Its efficiency is $90\\%$. What is the current in its primary coil?",
+  "options": [
+   "$2.0\\ \\text{A}$",
+   "$1.8\\ \\text{A}$",
+   "$18\\ \\text{A}$",
+   "$20\\ \\text{A}$"
+  ],
+  "answer": 0,
+  "solution": "The input power is $\\dfrac{3960}{0.9}=4400\\ \\text{W}$. The primary current is $\\dfrac{4400}{2200}=2.0\\ \\text{A}$."
+ },
+ {
+  "id": "phy-12-07-q006",
+  "section": "phy-12-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The current in a resistor is $i=3+4\\sqrt2\\sin\\omega t$, in amperes. What is its rms value?",
+  "options": [
+   "$5\\ \\text{A}$",
+   "$7\\ \\text{A}$",
+   "$4\\ \\text{A}$",
+   "$8.7\\ \\text{A}$"
+  ],
+  "answer": 0,
+  "solution": "Average $i^2$ over a cycle: $9+24\\sqrt2\\sin\\omega t+32\\sin^2\\omega t$ has mean $9+0+16=25$. The rms value is $\\sqrt{25}=5\\ \\text{A}$."
+ },
+ {
+  "id": "phy-12-07-q007",
+  "section": "phy-12-07.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A series LCR circuit has resonant frequency $f$. The inductance is made 2 times as large and the capacitance 8 times as large. What is the new resonant frequency?",
+  "options": [
+   "$\\dfrac f4$",
+   "$\\dfrac f{16}$",
+   "$4f$",
+   "$\\dfrac f2$"
+  ],
+  "answer": 0,
+  "solution": "$f=\\dfrac1{2\\pi\\sqrt{LC}}$. $LC$ becomes 16 times as large, so the frequency becomes $\\dfrac f4$. The resistance does not affect it."
+ }
+]

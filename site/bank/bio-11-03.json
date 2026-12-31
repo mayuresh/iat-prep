@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-11-03-q001",
+  "section": "bio-11-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these is a means of asexual reproduction?",
+  "options": [
+   "Gemmae of Marchantia",
+   "Antherozoids of Funaria",
+   "Female gametes of Volvox",
+   "Pollen grains of Cycas"
+  ],
+  "answer": 0,
+  "solution": "Gemmae are many-celled green buds that fall from the gemma cup and grow directly into new plants. Antherozoids and the egg of Volvox are gametes, and pollen grains are male gametophytes that lead to gametes; all of these serve sexual reproduction."
+ },
+ {
+  "id": "bio-11-03-q002",
+  "section": "bio-11-03.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cell in the seta of a moss sporophyte has 28 chromosomes. How many are expected in (i) a cell of the protonema, (ii) a cell of the foot and (iii) an antherozoid?",
+  "options": [
+   "14, 28, 14",
+   "28, 28, 14",
+   "14, 14, 14",
+   "28, 14, 28"
+  ],
+  "answer": 0,
+  "solution": "Foot, seta and capsule are parts of the diploid sporophyte: 28. Spores formed by meiosis grow into the protonema, so it is haploid: 14. The leafy moss plant is also haploid and makes antherozoids by mitosis: 14."
+ },
+ {
+  "id": "bio-11-03-q003",
+  "section": "bio-11-03.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A marine alga contains chlorophylls a and c, stores food as mannitol and has a gelatinous coat of algin outside its cellulose wall. Which alga could it be?",
+  "options": [
+   "Laminaria",
+   "Chara",
+   "Polysiphonia",
+   "Volvox"
+  ],
+  "answer": 0,
+  "solution": "Chlorophyll c, mannitol and algin all point to brown algae such as Laminaria. Chara and Volvox are green algae, with chlorophylls a and b and starch. Polysiphonia is a red alga, with chlorophylls a and d and floridean starch."
+ },
+ {
+  "id": "bio-11-03-q004",
+  "section": "bio-11-03.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Red algae are found at great depths in the sea as well as near the surface. Which statement about them is correct?",
+  "options": [
+   "They have no flagellated stage in their life cycle",
+   "They store food as laminarin",
+   "They contain chlorophyll b",
+   "They lack chlorophyll altogether"
+  ],
+  "answer": 0,
+  "solution": "In red algae even the spores and gametes are non-motile. They store floridean starch, not laminarin, and have chlorophylls a and d along with the red pigment r-phycoerythrin, which can use the light that reaches deep water."
+ },
+ {
+  "id": "bio-11-03-q005",
+  "section": "bio-11-03.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which event in Selaginella is regarded as a step towards the seed habit?",
+  "options": [
+   "The female gametophyte is retained on the parent sporophyte, where the zygote develops",
+   "The gametophyte becomes larger than the sporophyte",
+   "All spores become alike in size",
+   "Antherozoids reach the egg without water"
+  ],
+  "answer": 0,
+  "solution": "Selaginella makes two kinds of spores. Its female gametophyte stays on the parent sporophyte and the zygote grows into a young embryo inside it, much as in a seed. It still needs water for the antherozoids, and its main plant body is the sporophyte."
+ },
+ {
+  "id": "bio-11-03-q006",
+  "section": "bio-11-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Leaf cells of Pinus have 24 chromosomes. How many chromosomes are expected in the endosperm and in the embryo of its seed?",
+  "options": [
+   "12 in the endosperm, 24 in the embryo",
+   "36 in the endosperm, 24 in the embryo",
+   "24 in the endosperm, 24 in the embryo",
+   "12 in the endosperm, 12 in the embryo"
+  ],
+  "answer": 0,
+  "solution": "In gymnosperms the endosperm is simply the female gametophyte. It grows from a haploid megaspore before fertilisation, so it has 12. The embryo comes from the zygote and has 24. The 36 is a trap: triploid endosperm needs double fertilisation, which occurs only in angiosperms."
+ },
+ {
+  "id": "bio-11-03-q007",
+  "section": "bio-11-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why can Pinus complete fertilisation in dry surroundings while a fern cannot?",
+  "options": [
+   "Its pollen is carried by air and a pollen tube takes the male gametes to the egg",
+   "Its antherozoids swim through dew on the cones",
+   "Its egg develops into an embryo without fertilisation",
+   "Its ovules are protected inside an ovary"
+  ],
+  "answer": 0,
+  "solution": "In a fern the antherozoids must swim through water to the archegonium. In Pinus, air currents carry pollen to the ovule and a pollen tube discharges the male gametes near the archegonia. The ovules of Pinus are naked; an ovary is found only in angiosperms."
+ }
+]

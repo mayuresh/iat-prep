@@ -1,0 +1,167 @@
+[
+ {
+  "id": "bio-12-09-q001",
+  "section": "bio-12-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One strand of four short DNA pieces is given, read $5'$ to $3'$. Which piece, together with its partner strand, is palindromic?",
+  "options": [
+   "GGATCC",
+   "GGTTGG",
+   "GACCAG",
+   "CCTTCC"
+  ],
+  "answer": 0,
+  "solution": "Write the partner strand and read it $5'$ to $3'$ too. For GGATCC the partner is also GGATCC, so it is a palindrome (the site of BamHI). GACCAG reads the same backwards as a word, but its partner strand reads CTGGTC, so it is not a DNA palindrome."
+ },
+ {
+  "id": "bio-12-09-q002",
+  "section": "bio-12-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A circular plasmid of 5000 base pairs (bp) is cut once by each of three enzymes: EcoRI at position 700, BamHI at 1500 and HindIII at 3200. What fragments are seen on a gel after complete digestion with all three?",
+  "options": [
+   "800, 1700 and 2500 bp",
+   "700, 800, 1700 and 1800 bp",
+   "700, 1500 and 3200 bp",
+   "800, 1700 and 1800 bp"
+  ],
+  "answer": 0,
+  "solution": "Three cuts in a circle give three pieces: $1500-700=800$, $3200-1500=1700$, and the piece that passes through position 0: $5000-3200+700=2500$. They must add up to 5000. Four pieces would form only from a linear DNA."
+ },
+ {
+  "id": "bio-12-09-q003",
+  "section": "bio-12-09.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "One strand of a DNA segment begins and ends as follows:\n$5'$-ATGCCGTA . . . GATTGACCT-$3'$\nTaq polymerase adds nucleotides only to the $3'$ end of a primer. Which pair of primers will copy the whole segment by PCR?",
+  "options": [
+   "$5'$-ATGCCGTA-$3'$ and $5'$-AGGTCAAT-$3'$",
+   "$5'$-ATGCCGTA-$3'$ and $5'$-ATTGACCT-$3'$",
+   "$5'$-TACGGCAT-$3'$ and $5'$-AGGTCAAT-$3'$",
+   "$5'$-TACGGCAT-$3'$ and $5'$-ATTGACCT-$3'$"
+  ],
+  "answer": 0,
+  "solution": "The two strands are fully separated by heat, so each can be copied continuously from one primer at its $3'$ end. The first primer is the same as the start of the given strand. The second is the partner of its end, read $5'$ to $3'$: AGGTCAAT. With the other pairs, at least one primer points outwards, away from the segment."
+ },
+ {
+  "id": "bio-12-09-q004",
+  "section": "bio-12-09.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A 1200 bp gene is inserted at the only EcoRI site of a 3000 bp circular plasmid. The gene has one BamHI site, 300 bp from its start. The plasmid has one BamHI site, 500 bp from the EcoRI site. BamHI cuts the recombinant plasmid into pieces of 1400 and 2800 bp. What does this show?",
+  "options": [
+   "The end of the gene is nearer to the plasmid's BamHI site",
+   "The start of the gene is nearer to the plasmid's BamHI site",
+   "Two copies of the gene have been inserted",
+   "The gene has not been inserted"
+  ],
+  "answer": 0,
+  "solution": "The recombinant is 4200 bp. If the start of the gene faces the BamHI site 500 bp away, the sites are $300+500=800$ bp apart and the pieces are 800 and 3400. If the end faces it, they are $900+500=1400$ apart, giving 1400 and 2800, as seen. Without an insert there would be one 3000 bp piece."
+ },
+ {
+  "id": "bio-12-09-q005",
+  "section": "bio-12-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A 3000 bp plasmid has its origin of replication (ori) at positions 100 to 700 and its ampicillin resistance gene at 1500 to 2400. The short piece between one EcoRI site and one BamHI site is to be replaced by a foreign gene, and transformed cells are to be selected on ampicillin. Which positions of the two sites are suitable?",
+  "options": [
+   "EcoRI at 900 and BamHI at 1100",
+   "EcoRI at 900 and BamHI at 2000",
+   "EcoRI at 500 and BamHI at 1100",
+   "EcoRI at 1300 and BamHI at 2600"
+  ],
+  "answer": 0,
+  "solution": "Both the ori and the resistance gene must stay whole. Sites at 900 and 1100 lie between them. A site at 2000 cuts the resistance gene, and one at 500 cuts the ori. Sites at 1300 and 2600 cut neither, but the piece between them, which is thrown away, holds the whole resistance gene."
+ },
+ {
+  "id": "bio-12-09-q006",
+  "section": "bio-12-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A PCR starts from a few molecules and gives $3.2\\times10^8$ copies after 25 cycles, doubling in every cycle. After which cycle were there $4\\times10^7$ copies?",
+  "options": [
+   "22",
+   "24",
+   "17",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "The number doubles in each cycle, so going back one cycle halves it. $\\dfrac{3.2\\times10^8}{4\\times10^7}=8=2^3$, so it was 3 cycles before the 25th: cycle 22."
+ },
+ {
+  "id": "bio-12-09-q007",
+  "section": "bio-12-09.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A circular plasmid of 8 kb was digested and run on a gel.\nEnzyme X: one band, 8 kb\nEnzyme Y: two bands, 5 kb and 3 kb\nX and Y together: three bands, 5 kb, 2 kb and 1 kb\nWhere is the site of X?",
+  "options": [
+   "Inside the 3 kb Y fragment, 1 kb from one of its ends",
+   "Inside the 5 kb Y fragment, 1 kb from one of its ends",
+   "Inside the 5 kb Y fragment, 2 kb from one of its ends",
+   "Exactly in the middle of the 3 kb Y fragment"
+  ],
+  "answer": 0,
+  "solution": "X cuts once, because a circle cut once gives one linear piece of full length. In the double digest the 5 kb piece is still there, but the 3 kb piece has become 2 kb and 1 kb. So X cuts inside the 3 kb piece, 1 kb from one end."
+ },
+ {
+  "id": "bio-12-09-q008",
+  "section": "bio-12-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the vector pBR322 the PstI site lies inside the ampicillin resistance gene. A foreign gene is put into this site and E. coli cells are transformed. How can colonies with recombinant plasmids be recognised?",
+  "options": [
+   "They grow on tetracycline but not on ampicillin",
+   "They grow on ampicillin but not on tetracycline",
+   "They grow on both ampicillin and tetracycline",
+   "They grow on neither ampicillin nor tetracycline"
+  ],
+  "answer": 0,
+  "solution": "The insert breaks the ampicillin resistance gene (insertional inactivation), but the tetracycline resistance gene is whole. Cells with the plain vector grow on both antibiotics. Cells without any plasmid grow on neither."
+ },
+ {
+  "id": "bio-12-09-q009",
+  "section": "bio-12-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "DNA fragments are placed in wells at one end of an agarose gel and a current is passed. Which fragment moves farthest, and towards which electrode?",
+  "options": [
+   "The smallest, towards the anode",
+   "The smallest, towards the cathode",
+   "The largest, towards the anode",
+   "The largest, towards the cathode"
+  ],
+  "answer": 0,
+  "solution": "DNA is negatively charged because of its phosphate groups, so it moves to the positive electrode, the anode. The gel acts as a sieve, and small fragments pass through its pores more easily."
+ },
+ {
+  "id": "bio-12-09-q010",
+  "section": "bio-12-09.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "DNA is to be isolated from the mould Penicillium. Which enzyme should be used first to break open its cells?",
+  "options": [
+   "Chitinase",
+   "Lysozyme",
+   "Cellulase",
+   "Ribonuclease"
+  ],
+  "answer": 0,
+  "solution": "The wall of fungal cells is made mainly of chitin, so chitinase is needed. Lysozyme acts on bacterial walls and cellulase on plant cell walls. Ribonuclease is used later to remove RNA."
+ },
+ {
+  "id": "bio-12-09-q011",
+  "section": "bio-12-09.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A restriction enzyme recognises one particular sequence of 6 base pairs. If the four bases occur at random and equally often, about how many sites are expected in a bacterial genome of $4.1\\times10^6$ base pairs?",
+  "options": [
+   "1000",
+   "6",
+   "170",
+   "16000"
+  ],
+  "answer": 0,
+  "solution": "The chance that a given position starts the right sequence is $\\left(\\tfrac14\\right)^6=\\tfrac1{4096}$. So about $\\dfrac{4.1\\times10^6}{4096}\\approx1000$ sites are expected."
+ }
+]
