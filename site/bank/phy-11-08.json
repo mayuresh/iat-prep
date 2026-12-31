@@ -1,0 +1,92 @@
+[
+ {
+  "id": "phy-11-08-q001",
+  "section": "phy-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A solid glass sphere of bulk modulus $4\\times10^{10}\\ \\text{Pa}$ is lowered $4\\ \\text{km}$ into the sea. Take the density of sea water as $1000\\ \\text{kg m}^{-3}$ and $g=10\\ \\text{m s}^{-2}$. By what fraction does its radius decrease?",
+  "options": [
+   "$3.3\\times10^{-4}$",
+   "$1.0\\times10^{-3}$",
+   "$3.0\\times10^{-3}$",
+   "$5.0\\times10^{-4}$"
+  ],
+  "answer": 0,
+  "solution": "The extra pressure is $\\rho gh=4\\times10^7\\ \\text{Pa}$, so $\\dfrac{\\Delta V}V=\\dfrac{4\\times10^7}{4\\times10^{10}}=10^{-3}$. As $V\\propto R^3$, a small change in radius is one third of this: $\\dfrac{\\Delta R}R=3.3\\times10^{-4}$."
+ },
+ {
+  "id": "phy-11-08-q002",
+  "section": "phy-11-08.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two wires of the same material carry the same load. Wire P has length $L$ and radius $r$. Wire Q has length $2L$ and radius $2r$. What is the ratio of the extension of P to the extension of Q?",
+  "options": [
+   "$2:1$",
+   "$1:2$",
+   "$1:1$",
+   "$4:1$"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta L=\\dfrac{FL}{\\pi r^2Y}\\propto\\dfrac L{r^2}$. For P this is $\\dfrac L{r^2}$ and for Q it is $\\dfrac{2L}{4r^2}$, so the ratio is $2:1$."
+ },
+ {
+  "id": "phy-11-08-q003",
+  "section": "phy-11-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A metal has density $7800\\ \\text{kg m}^{-3}$ and breaks at a stress of $3.9\\times10^8\\ \\text{Pa}$. What is the greatest length of a uniform wire of this metal that can hang from one end without breaking under its own weight? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$5.0\\times10^{3}\\ \\text{m}$",
+   "$2.5\\times10^{3}\\ \\text{m}$",
+   "$1.0\\times10^{4}\\ \\text{m}$",
+   "$5.0\\times10^{4}\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The stress is greatest at the top, where the wire holds its whole weight: $\\dfrac{AL\\rho g}A=L\\rho g$. The area cancels. $L=\\dfrac{3.9\\times10^8}{7800\\times10}=5.0\\times10^3\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-08-q004",
+  "section": "phy-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A steel wire and a copper wire of equal cross-section are joined end to end and a weight is hung from them. Young's modulus is $2.0\\times10^{11}\\ \\text{Pa}$ for steel and $1.2\\times10^{11}\\ \\text{Pa}$ for copper. The steel wire is $2.5\\ \\text{m}$ long. What is the length of the copper wire if both wires stretch by the same amount?",
+  "options": [
+   "$1.5\\ \\text{m}$",
+   "$4.2\\ \\text{m}$",
+   "$2.5\\ \\text{m}$",
+   "$0.9\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "Both wires carry the same tension and have the same area, so $\\Delta L\\propto\\dfrac LY$. $\\dfrac{L_c}{1.2}=\\dfrac{2.5}{2.0}$ gives $L_c=1.5\\ \\text{m}$. The metal that stretches more easily must be shorter."
+ },
+ {
+  "id": "phy-11-08-q005",
+  "section": "phy-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The lower face of a metal cube of side $10\\ \\text{cm}$ is fixed. A force of $5\\times10^4\\ \\text{N}$ acts along its upper face. The shear modulus is $2.5\\times10^{10}\\ \\text{Pa}$. How far does the upper face move relative to the lower face?",
+  "options": [
+   "$2\\times10^{-5}\\ \\text{m}$",
+   "$2\\times10^{-4}\\ \\text{m}$",
+   "$2\\times10^{-6}\\ \\text{m}$",
+   "$5\\times10^{-5}\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The shearing stress is $\\dfrac{5\\times10^4}{(0.1)^2}=5\\times10^6\\ \\text{Pa}$. The strain is $\\dfrac{\\Delta x}L=\\dfrac{5\\times10^6}{2.5\\times10^{10}}=2\\times10^{-4}$. So $\\Delta x=2\\times10^{-4}\\times0.1=2\\times10^{-5}\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-08-q006",
+  "section": "phy-11-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A beam of rectangular cross-section rests on supports at its two ends and carries a load at its centre. How does the sag at the centre change if the depth (vertical thickness) of the beam is doubled and nothing else is changed?",
+  "options": [
+   "It becomes $\\dfrac18$ of its old value",
+   "It becomes $\\dfrac14$ of its old value",
+   "It becomes $\\dfrac12$ of its old value",
+   "It becomes $\\dfrac1{16}$ of its old value"
+  ],
+  "answer": 0,
+  "solution": "The sag is $\\delta=\\dfrac{Wl^3}{4bd^3Y}$, so $\\delta\\propto\\dfrac1{d^3}$. Doubling $d$ divides the sag by 8. Doubling the breadth $b$ would only halve it, which is why beams are made deep."
+ }
+]

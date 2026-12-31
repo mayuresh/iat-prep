@@ -58,5 +58,50 @@
   ],
   "answer": 0,
   "solution": "The corners are $(0,0)$, $(4,0)$, $(4,2)$, $(2,4)$ and $(0,4)$."
+ },
+ {
+  "id": "math-12-12-q005",
+  "section": "math-12-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the minimum value of $Z=3x-2y$ subject to $x+y\\ge3$, $2x+y\\le10$, $y\\le4$, $x\\ge0$, $y\\ge0$?",
+  "options": [
+   "$-8$",
+   "$-6$",
+   "$-20$",
+   "$1$"
+  ],
+  "answer": 0,
+  "solution": "The corner points are $(3,0)$, $(5,0)$, $(3,4)$, $(0,4)$ and $(0,3)$. There $Z=9,\\ 15,\\ 1,\\ -8,\\ -6$. The minimum is $-8$ at $(0,4)$. Ignoring $y\\le4$ would wrongly allow $(0,10)$ and $-20$."
+ },
+ {
+  "id": "math-12-12-q006",
+  "section": "math-12-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A workshop makes chairs and tables. A chair needs 2 hours of carpentry and 1 hour of painting. A table needs 3 hours of carpentry and 3 hours of painting. Each day there are at most 24 hours of carpentry and 18 hours of painting. The profit is ₹50 on a chair and ₹90 on a table. What is the largest possible profit in a day?",
+  "options": [
+   "₹660",
+   "₹600",
+   "₹540",
+   "₹700"
+  ],
+  "answer": 0,
+  "solution": "With $x$ chairs and $y$ tables, maximise $Z=50x+90y$ subject to $2x+3y\\le24$, $x+3y\\le18$, $x,y\\ge0$. The corner points $(0,0)$, $(12,0)$, $(6,4)$ and $(0,6)$ give $0,\\ 600,\\ 660,\\ 540$. The best is 6 chairs and 4 tables, for ₹660."
+ },
+ {
+  "id": "math-12-12-q007",
+  "section": "math-12-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Consider $Z=4x+3y$ subject to $x+y\\ge5$, $x+2y\\ge6$, $x\\ge0$, $y\\ge0$. Which statement is TRUE?",
+  "options": [
+   "$Z$ has minimum value 15 and no maximum value",
+   "$Z$ has minimum value 19 and no maximum value",
+   "$Z$ has minimum value 15 and maximum value 24",
+   "$Z$ has neither a minimum nor a maximum value"
+  ],
+  "answer": 0,
+  "solution": "The corner points are $(0,5)$, $(4,1)$ and $(6,0)$, where $Z=15,\\ 19,\\ 24$. The region is unbounded: $x$ and $y$ can be as large as we like, so $Z$ has no maximum. Since $4x+3y<15$ has no point in common with the region ($4x+3y\\ge3(x+y)\\ge15$), the minimum is 15."
  }
 ]

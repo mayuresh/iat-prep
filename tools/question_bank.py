@@ -54,6 +54,7 @@ class Bank:
         self.stems = set()
         self.quoted = 0
         self.texts = {}
+        self.sections = {}  # past question -> section of its first variation
 
     def q(self, section, difficulty, stem, options, solution, check, extra=None, covers="", figure=None, fixed=False):
         chapter = f"{self.subject}-{section.split('.')[0]}"
@@ -88,6 +89,7 @@ class Bank:
             if ref not in PAST:
                 bad(f"unknown past question {ref}")
             self.covered.add(ref)
+            self.sections.setdefault(ref, item["section"])
         items.append({**item, "options": options, "answer": 0, "solution": solution})
 
     def chapter_text(self, chapter):

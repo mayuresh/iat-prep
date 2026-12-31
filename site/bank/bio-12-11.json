@@ -1,0 +1,126 @@
+[
+ {
+  "id": "bio-12-11-q001",
+  "section": "bio-12-11.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The graph shows how the size N of a population changes with time. At which marked point is the population growing fastest?",
+  "figure": {
+   "src": "img/bio-s-curve.svg",
+   "alt": "Graph of population size N against time. The curve starts low at W, rises through X at half of K and Y near the top, and levels off at Z, where N equals K."
+  },
+  "options": [
+   "X",
+   "W",
+   "Y",
+   "Z"
+  ],
+  "answer": 0,
+  "solution": "The growth rate dN/dt is the steepness of the curve. In logistic growth, $\\dfrac{dN}{dt}=rN\\left(\\dfrac{K-N}{K}\\right)$, which is greatest when $N=\\tfrac K2$. At W there are few individuals to breed; at Y crowding slows growth; at Z the population has stopped growing."
+ },
+ {
+  "id": "bio-12-11-q002",
+  "section": "bio-12-11.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each pair of organisms (P to S) with the interaction between them (i to iv).\nP. Cuscuta growing on a hedge plant\nQ. Barnacles on the back of a whale\nR. Fig tree and its wasp\nS. Moth larvae feeding on prickly pear cactus\n(i) Commensalism\n(ii) Mutualism\n(iii) Parasitism\n(iv) Predation in the broad sense, which includes plant eating",
+  "options": [
+   "P-(iii), Q-(i), R-(ii), S-(iv)",
+   "P-(i), Q-(iii), R-(ii), S-(iv)",
+   "P-(iii), Q-(ii), R-(i), S-(iv)",
+   "P-(ii), Q-(i), R-(iii), S-(iv)"
+  ],
+  "answer": 0,
+  "solution": "Cuscuta has lost its chlorophyll and leaves and takes food from the host. Barnacles get a place to live and the whale is not affected. The wasp pollinates the fig, and the fig gives it a place and food for its larvae. The cactus-feeding moth was used in Australia to control the cactus."
+ },
+ {
+  "id": "bio-12-11-q003",
+  "section": "bio-12-11.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A fish population in a pond grows logistically with $r=0.2$ per year and carrying capacity 1000. At which other population size is it growing at the same rate as when $N=200$, and what is that rate?",
+  "options": [
+   "800; 32 fish per year",
+   "800; 40 fish per year",
+   "500; 50 fish per year",
+   "400; 32 fish per year"
+  ],
+  "answer": 0,
+  "solution": "At $N=200$: $\\dfrac{dN}{dt}=0.2\\times200\\times\\dfrac{1000-200}{1000}=32$. The same product appears when $N$ and $K-N$ change places, so $N=800$: $0.2\\times800\\times0.2=32$. The value 40 leaves out the factor $\\dfrac{K-N}K$."
+ },
+ {
+  "id": "bio-12-11-q004",
+  "section": "bio-12-11.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two species, P and Q, are kept separately and then together in the same conditions. The steady numbers reached are:\nP alone: 200\nQ alone: 150\nP with Q: 200\nQ with P: 310\nWhich interaction do the data show?",
+  "options": [
+   "Commensalism, with Q benefiting",
+   "Mutualism, with both benefiting",
+   "Predation, with Q eating P",
+   "Competition, with Q winning"
+  ],
+  "answer": 0,
+  "solution": "P reaches the same number with or without Q, so it is not affected (0). Q does better in the presence of P (+). A (+, 0) interaction is commensalism. If Q ate P or competed with it, P would be fewer when they live together."
+ },
+ {
+  "id": "bio-12-11-q005",
+  "section": "bio-12-11.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Deer on an island are eaten by wolves. All the wolves are removed, and the grass that the deer eat is not increased. Which course of events is most likely?",
+  "options": [
+   "Deer increase at first, then fall sharply after overgrazing",
+   "Deer decrease at once, because wolves kept them healthy",
+   "Deer increase without limit, because there is no predator",
+   "Deer numbers stay the same, because predators never control prey"
+  ],
+  "answer": 0,
+  "solution": "Predators keep the prey population under control. Without them the deer multiply, but the grass sets a limit. When it has been overgrazed, many deer starve. No population can grow without limit when its food is limited."
+ },
+ {
+  "id": "bio-12-11-q006",
+  "section": "bio-12-11.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A pond had 80 lotus plants. In a year 24 new plants were added by reproduction and 8 plants died. No plants came in or went out. What were the birth rate and the size of the population at the end?",
+  "options": [
+   "0.3 per plant per year; 96",
+   "0.3 per plant per year; 104",
+   "0.25 per plant per year; 96",
+   "24 per plant per year; 96"
+  ],
+  "answer": 0,
+  "solution": "The birth rate is $\\dfrac{24}{80}=0.3$ per plant per year. The final size is $80+24-8=96$. Rates are taken per member of the population at the start; dividing by 96 gives the wrong value 0.25."
+ },
+ {
+  "id": "bio-12-11-q007",
+  "section": "bio-12-11.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A bacterial population with unlimited resources doubles every 3 hours. How long will it take to become 64 times as large?",
+  "options": [
+   "18 hours",
+   "192 hours",
+   "96 hours",
+   "21 hours"
+  ],
+  "answer": 0,
+  "solution": "$64=2^6$, so six doublings are needed: $6\\times3=18$ hours. Exponential growth multiplies by the same factor in equal times, so you do not multiply 64 by 3."
+ },
+ {
+  "id": "bio-12-11-q008",
+  "section": "bio-12-11.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "On a rocky coast, barnacle species M is found only high on the shore while species N occupies the lower part. When N is removed, M spreads down the shore. What does this show?",
+  "options": [
+   "Competition with N was keeping M out of the lower part",
+   "M cannot live in the lower part",
+   "M is a parasite of N",
+   "M and N help each other"
+  ],
+  "answer": 0,
+  "solution": "M can live lower down, but N, the better competitor there, excludes it. The spread of a species after its competitor is removed is called competitive release. If M were a parasite of N, or if they helped each other, removing N would harm M."
+ }
+]

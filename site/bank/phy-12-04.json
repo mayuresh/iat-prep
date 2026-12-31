@@ -1,0 +1,122 @@
+[
+ {
+  "id": "phy-12-04-q001",
+  "section": "phy-12-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An electron moves with constant velocity $2\\times10^5\\,\\hat i\\ \\text{m s}^{-1}$ through a region with uniform electric field $3\\times10^4\\,\\hat j\\ \\text{V m}^{-1}$ and a uniform magnetic field perpendicular to its velocity. What is the magnetic field?",
+  "options": [
+   "$0.15\\,\\hat k\\ \\text{T}$",
+   "$-0.15\\,\\hat k\\ \\text{T}$",
+   "$0.15\\,\\hat j\\ \\text{T}$",
+   "$-0.15\\,\\hat j\\ \\text{T}$"
+  ],
+  "answer": 0,
+  "solution": "The velocity is constant, so the total force is zero: $\\vec E+\\vec v\\times\\vec B=0$. The charge cancels, so its sign does not matter. We need $\\vec v\\times\\vec B$ along $-\\hat j$. As $\\hat i\\times\\hat k=-\\hat j$, $\\vec B$ is along $+\\hat k$, with $B=\\dfrac Ev=0.15\\ \\text{T}$."
+ },
+ {
+  "id": "phy-12-04-q002",
+  "section": "phy-12-04.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A flat circular wire loop of radius $R$ carries a current $I$. It is folded along a diameter until its two halves are in planes at right angles to each other. What is the magnitude of its magnetic moment now?",
+  "options": [
+   "$\\dfrac{\\pi R^2I}{\\sqrt2}$",
+   "$\\pi R^2I$",
+   "$\\dfrac{\\pi R^2I}2$",
+   "$\\sqrt2\\,\\pi R^2I$"
+  ],
+  "answer": 0,
+  "solution": "Imagine equal and opposite currents $I$ along the fold. Each half is then a closed loop with moment $\\dfrac{\\pi R^2I}2$ perpendicular to its own plane. These two vectors are at right angles, so the total is $\\sqrt2\\times\\dfrac{\\pi R^2I}2=\\dfrac{\\pi R^2I}{\\sqrt2}$."
+ },
+ {
+  "id": "phy-12-04-q003",
+  "section": "phy-12-04.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A charged particle moves with initial velocity $\\vec v=v_0(2\\hat i+\\hat j)$ in a uniform magnetic field $\\vec B=B_0(\\hat i+\\hat j)$. Its path is a helix. What is the ratio of the pitch to the radius of the helix?",
+  "options": [
+   "$6\\pi$",
+   "$2\\pi$",
+   "$\\dfrac{2\\pi}3$",
+   "$4\\pi$"
+  ],
+  "answer": 0,
+  "solution": "The component of $\\vec v$ along $\\vec B$ is $\\dfrac{(2+1)v_0}{\\sqrt2}=\\dfrac{3v_0}{\\sqrt2}$. The perpendicular component is $\\sqrt{5-\\dfrac92}\\,v_0=\\dfrac{v_0}{\\sqrt2}$. Pitch $=v_\\parallel\\dfrac{2\\pi m}{qB}$ and radius $=\\dfrac{mv_\\perp}{qB}$, so the ratio is $2\\pi\\dfrac{v_\\parallel}{v_\\perp}=6\\pi$."
+ },
+ {
+  "id": "phy-12-04-q004",
+  "section": "phy-12-04.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A closed loop is made of two semicircular wires of radii $a$ and $2a$, both on the same side of their common centre and in one plane, joined by two short straight pieces along the diameter. A current $I$ flows round the loop. What is the magnitude of the magnetic field at the common centre?",
+  "options": [
+   "$\\dfrac{\\mu_0I}{8a}$",
+   "$\\dfrac{3\\mu_0I}{8a}$",
+   "$\\dfrac{\\mu_0I}{4a}$",
+   "$\\dfrac{\\mu_0I}{8\\pi a}$"
+  ],
+  "answer": 0,
+  "solution": "A semicircle of radius $r$ gives $\\dfrac{\\mu_0I}{4r}$ at its centre. The current goes round the two semicircles in opposite senses, so the fields subtract: $\\dfrac{\\mu_0I}4\\left(\\dfrac1a-\\dfrac1{2a}\\right)=\\dfrac{\\mu_0I}{8a}$. The straight pieces point towards the centre and give no field there."
+ },
+ {
+  "id": "phy-12-04-q005",
+  "section": "phy-12-04.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A long straight wire of circular cross-section and radius $a$ carries a steady current spread evenly over its cross-section. At what distance from the axis, outside the wire, is the magnetic field equal to the field at a distance $\\dfrac a3$ from the axis?",
+  "options": [
+   "$3a$",
+   "$9a$",
+   "$\\dfrac{4a}3$",
+   "$2a$"
+  ],
+  "answer": 0,
+  "solution": "Inside, $B=\\dfrac{\\mu_0Ir}{2\\pi a^2}$, which at $\\dfrac a3$ is one third of the surface value. Outside, $B=\\dfrac{\\mu_0I}{2\\pi r}$ falls to one third of the surface value at $r=3a$."
+ },
+ {
+  "id": "phy-12-04-q006",
+  "section": "phy-12-04.8",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two long parallel wires $12\\ \\text{cm}$ apart carry currents of $2\\ \\text{A}$ and $4\\ \\text{A}$ in the same direction. How far from the $2\\ \\text{A}$ wire is the point between them where the magnetic field is zero?",
+  "options": [
+   "$4\\ \\text{cm}$",
+   "$8\\ \\text{cm}$",
+   "$6\\ \\text{cm}$",
+   "$3\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "Between the wires the two fields are in opposite directions. They cancel where $\\dfrac2x=\\dfrac4{12-x}$, so $x=4\\ \\text{cm}$. The point is nearer the smaller current."
+ },
+ {
+  "id": "phy-12-04-q007",
+  "section": "phy-12-04.10",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A galvanometer has resistance $50\\ \\Omega$ and gives full-scale deflection for $2\\ \\text{mA}$. What resistance must be connected in series with it to make a voltmeter that reads up to $10\\ \\text{V}$?",
+  "options": [
+   "$4950\\ \\Omega$",
+   "$5000\\ \\Omega$",
+   "$5050\\ \\Omega$",
+   "$0.01\\ \\Omega$"
+  ],
+  "answer": 0,
+  "solution": "At full scale the total resistance must be $\\dfrac{10}{0.002}=5000\\ \\Omega$. The galvanometer already supplies $50\\ \\Omega$, so $4950\\ \\Omega$ must be added."
+ },
+ {
+  "id": "phy-12-04-q008",
+  "section": "phy-12-04.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A deuteron and an alpha particle have equal kinetic energies. They enter a uniform magnetic field at right angles to it. What is the ratio of the radius of the deuteron's path to the radius of the alpha particle's path? (The mass of an alpha particle is twice that of a deuteron.)",
+  "options": [
+   "$\\sqrt2$",
+   "$\\dfrac1{\\sqrt2}$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 0,
+  "solution": "$r=\\dfrac{mv}{qB}=\\dfrac{\\sqrt{2mK}}{qB}\\propto\\dfrac{\\sqrt m}q$. For the deuteron this is $\\dfrac{\\sqrt2}1$ and for the alpha particle $\\dfrac{\\sqrt4}2=1$. The ratio is $\\sqrt2$."
+ }
+]

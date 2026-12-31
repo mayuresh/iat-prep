@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-12-10-q001",
+  "section": "phy-12-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a Young's double slit experiment with light of wavelength $\\lambda$, the path difference is $\\dfrac\\lambda4$ at a point P on the screen and $\\dfrac\\lambda3$ at a point Q. What is the ratio of the intensity at P to the intensity at Q?",
+  "options": [
+   "$2:1$",
+   "$4:3$",
+   "$3:4$",
+   "$\\sqrt2:1$"
+  ],
+  "answer": 0,
+  "solution": "$I=I_{max}\\cos^2\\dfrac\\phi2$ with $\\phi=\\dfrac{2\\pi}\\lambda\\times$ path difference. At P, $\\phi=90^\\circ$ and $I=\\dfrac12I_{max}$. At Q, $\\phi=120^\\circ$ and $I=\\dfrac14I_{max}$. The ratio is $2:1$."
+ },
+ {
+  "id": "phy-12-10-q002",
+  "section": "phy-12-10.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Unpolarised light of intensity $I_0$ passes through three polaroids in a row. The pass-axis of the second is at $30^\\circ$ to that of the first, and the pass-axis of the third is at $90^\\circ$ to that of the first. What intensity comes out?",
+  "options": [
+   "$\\dfrac{3I_0}{32}$",
+   "$\\dfrac{3I_0}{16}$",
+   "$0$",
+   "$\\dfrac{3I_0}8$"
+  ],
+  "answer": 0,
+  "solution": "The first polaroid passes $\\dfrac{I_0}2$. The second passes a fraction $\\cos^230^\\circ=\\dfrac34$. The third is at $60^\\circ$ to the second, so it passes $\\cos^260^\\circ=\\dfrac14$. The result is $\\dfrac{I_0}2\\times\\dfrac34\\times\\dfrac14=\\dfrac{3I_0}{32}$. The middle polaroid turns the direction of polarisation, so the result is not zero."
+ },
+ {
+  "id": "phy-12-10-q003",
+  "section": "phy-12-10.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a double slit experiment in air, neighbouring bright fringes are $0.40\\ \\text{mm}$ apart. The whole apparatus is put in water of refractive index $\\dfrac43$. What is the fringe spacing now?",
+  "options": [
+   "$0.30\\ \\text{mm}$",
+   "$0.40\\ \\text{mm}$",
+   "$0.53\\ \\text{mm}$",
+   "$0.23\\ \\text{mm}$"
+  ],
+  "answer": 0,
+  "solution": "The wavelength in water is $\\dfrac\\lambda n$. The fringe spacing $\\beta=\\dfrac{\\lambda D}d$ is reduced in the same ratio: $0.40\\times\\dfrac34=0.30\\ \\text{mm}$."
+ },
+ {
+  "id": "phy-12-10-q004",
+  "section": "phy-12-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Light containing the two wavelengths $450\\ \\text{nm}$ and $600\\ \\text{nm}$ falls on two slits $0.6\\ \\text{mm}$ apart. The screen is $1.0\\ \\text{m}$ away. What is the least distance from the central bright fringe at which bright fringes of the two wavelengths fall at the same place?",
+  "options": [
+   "$3.0\\ \\text{mm}$",
+   "$1.0\\ \\text{mm}$",
+   "$0.75\\ \\text{mm}$",
+   "$12\\ \\text{mm}$"
+  ],
+  "answer": 0,
+  "solution": "We need $n_1\\times450=n_2\\times600$. The smallest whole numbers are $n_1=4$ and $n_2=3$. The distance is $\\dfrac{3\\lambda D}d=\\dfrac{3\\times600\\times10^{-9}\\times1.0}{0.6\\times10^{-3}}=3.0\\ \\text{mm}$."
+ },
+ {
+  "id": "phy-12-10-q005",
+  "section": "phy-12-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two coherent light waves with intensities in the ratio $9:1$ interfere. What is the ratio of the greatest intensity to the least intensity in the pattern?",
+  "options": [
+   "$4:1$",
+   "$9:1$",
+   "$2:1$",
+   "$5:4$"
+  ],
+  "answer": 0,
+  "solution": "The amplitudes are in the ratio $3:1$. The greatest amplitude is $3+1=4$ and the least is $3-1=2$. Intensity is proportional to amplitude squared: $16:4=4:1$."
+ },
+ {
+  "id": "phy-12-10-q006",
+  "section": "phy-12-10.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Light of wavelength $600\\ \\text{nm}$ falls normally on a single slit $0.2\\ \\text{mm}$ wide. A screen is $1.0\\ \\text{m}$ away. What is the width of the central bright band, measured between the first dark lines on its two sides?",
+  "options": [
+   "$6.0\\ \\text{mm}$",
+   "$3.0\\ \\text{mm}$",
+   "$1.5\\ \\text{mm}$",
+   "$12\\ \\text{mm}$"
+  ],
+  "answer": 0,
+  "solution": "The first dark lines are at $\\sin\\theta\\approx\\theta=\\dfrac\\lambda a=\\dfrac{600\\times10^{-9}}{0.2\\times10^{-3}}=3\\times10^{-3}\\ \\text{rad}$ on each side. The full width is $2\\times3\\times10^{-3}\\times1.0\\ \\text{m}=6.0\\ \\text{mm}$."
+ },
+ {
+  "id": "phy-12-10-q007",
+  "section": "phy-12-10.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A plane wavefront travels from medium 1 into medium 2. The angle of incidence is $45^\\circ$ and the angle of refraction is $30^\\circ$. The speed of light in medium 1 is $v$. What is it in medium 2?",
+  "options": [
+   "$\\dfrac v{\\sqrt2}$",
+   "$\\sqrt2\\,v$",
+   "$\\dfrac v2$",
+   "$\\dfrac{2v}3$"
+  ],
+  "answer": 0,
+  "solution": "While one end of the wavefront travels $v\\tau$ in medium 1, the other end travels $v_2\\tau$ in medium 2. This gives $\\dfrac{\\sin i}{\\sin r}=\\dfrac v{v_2}$. So $v_2=v\\dfrac{\\sin30^\\circ}{\\sin45^\\circ}=\\dfrac v{\\sqrt2}$."
+ }
+]

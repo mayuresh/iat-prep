@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-11-01-q001",
+  "section": "phy-11-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$e$ and $m$ are the charge and mass of an electron, $\\epsilon_0$ is the permittivity of free space and $c$ is the speed of light. What does $\\dfrac{e^2}{\\epsilon_0mc^2}$ have the dimensions of?",
+  "options": [
+   "Length",
+   "Energy",
+   "Time",
+   "A pure number"
+  ],
+  "answer": 0,
+  "solution": "From Coulomb's law, $\\dfrac{e^2}{\\epsilon_0r^2}$ is a force, so $\\dfrac{e^2}{\\epsilon_0}$ has the dimensions of force $\\times$ distance$^2$ = energy $\\times$ length. $mc^2$ is an energy. Dividing leaves a length."
+ },
+ {
+  "id": "phy-11-01-q002",
+  "section": "phy-11-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$h$ is Planck's constant and $e$ is the charge of an electron. The quantity $h/e$ can be measured in the same units as which of these?",
+  "options": [
+   "Magnetic flux",
+   "Electric potential",
+   "Electrical resistance",
+   "Magnetic field"
+  ],
+  "answer": 0,
+  "solution": "$h/e$ is in $\\text{J s C}^{-1}=\\text{V s}$. By Faraday's law, emf $=\\Delta\\Phi/\\Delta t$, so a volt second is the unit of magnetic flux (weber)."
+ },
+ {
+  "id": "phy-11-01-q003",
+  "section": "phy-11-01.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Four lengths are measured. Which measurement has the most significant figures?",
+  "options": [
+   "$0.2050\\ \\text{m}$",
+   "$0.00031\\ \\text{m}$",
+   "$1.20\\times10^3\\ \\text{m}$",
+   "$0.0472\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "Zeros in front only place the decimal point, so they do not count. Zeros between digits, and zeros at the end after a decimal point, do count. The numbers of significant figures are 4, 2, 3 and 3. A power of ten does not change the count."
+ },
+ {
+  "id": "phy-11-01-q004",
+  "section": "phy-11-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A particle at position $x$ moving with speed $v$ has acceleration $a=\\alpha v^3+\\beta x^2$, where $\\alpha$ and $\\beta$ are constants. What are the dimensions of $\\alpha$ and $\\beta$?",
+  "options": [
+   "$[\\alpha]=[L^{-2}T]$, $[\\beta]=[L^{-1}T^{-2}]$",
+   "$[\\alpha]=[L^{2}T^{-1}]$, $[\\beta]=[L^{-1}T^{-2}]$",
+   "$[\\alpha]=[L^{-2}T]$, $[\\beta]=[L^{3}T^{-2}]$",
+   "$[\\alpha]=[L^{-2}T^{-5}]$, $[\\beta]=[L^{-1}T^{-2}]$"
+  ],
+  "answer": 0,
+  "solution": "Each term must have the dimensions of acceleration, $[LT^{-2}]$. $[\\alpha]=\\dfrac{[LT^{-2}]}{[L^3T^{-3}]}=[L^{-2}T]$ and $[\\beta]=\\dfrac{[LT^{-2}]}{[L^2]}=[L^{-1}T^{-2}]$."
+ },
+ {
+  "id": "phy-11-01-q005",
+  "section": "phy-11-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A small liquid drop in a spacecraft vibrates about its spherical shape. The period $T$ depends only on its density $\\rho$, its radius $r$ and the surface tension $\\sigma$ (force per unit length). Which expression for $T$ is dimensionally possible? ($k$ is a pure number.)",
+  "options": [
+   "$k\\sqrt{\\dfrac{\\rho r^3}{\\sigma}}$",
+   "$k\\sqrt{\\dfrac{\\rho r^2}{\\sigma}}$",
+   "$k\\sqrt{\\dfrac{\\sigma}{\\rho r^3}}$",
+   "$k\\dfrac{\\rho r^3}{\\sigma}$"
+  ],
+  "answer": 0,
+  "solution": "$[\\rho r^3]=[M]$ and $[\\sigma]=[MLT^{-2}]/[L]=[MT^{-2}]$. So $\\rho r^3/\\sigma$ has dimensions $[T^2]$, and its square root is a time."
+ },
+ {
+  "id": "phy-11-01-q006",
+  "section": "phy-11-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a new system the unit of mass is $2\\ \\text{kg}$, the unit of length is $5\\ \\text{m}$ and the unit of time is $10\\ \\text{s}$. What is the numerical value of $10\\ \\text{J}$ in this system?",
+  "options": [
+   "$20$",
+   "$5$",
+   "$0.5$",
+   "$100$"
+  ],
+  "answer": 0,
+  "solution": "Energy has dimensions $[ML^2T^{-2}]$. The new unit is $\\dfrac{2\\times5^2}{10^2}=0.5\\ \\text{J}$, so $10\\ \\text{J}=20$ new units."
+ },
+ {
+  "id": "phy-11-01-q007",
+  "section": "phy-11-01.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Three pieces of wire have measured lengths $12.3\\ \\text{cm}$, $4.567\\ \\text{cm}$ and $0.89\\ \\text{cm}$. How should their total length be reported?",
+  "options": [
+   "$17.8\\ \\text{cm}$",
+   "$17.76\\ \\text{cm}$",
+   "$17.757\\ \\text{cm}$",
+   "$18\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "The sum is 17.757 cm. In addition, the result keeps only as many decimal places as the least precise value. That is 12.3 cm with one decimal place, so the total is 17.8 cm."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "phy-12-09-q001",
+  "section": "phy-12-09.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Light enters the flat end face of a long straight transparent rod in air. The end face is at right angles to the length of the rod. What is the smallest refractive index of the rod for which light entering at any angle of incidence is totally reflected at the side surface?",
+  "options": [
+   "$\\sqrt2$",
+   "$1.5$",
+   "$\\dfrac2{\\sqrt3}$",
+   "$2$"
+  ],
+  "answer": 0,
+  "solution": "The worst case is an angle of incidence of nearly $90^\\circ$. Then $\\sin r=\\dfrac1n$, and the ray meets the side at $90^\\circ-r$. Total reflection needs $\\sin(90^\\circ-r)=\\cos r\\ge\\dfrac1n$. So $1-\\dfrac1{n^2}\\ge\\dfrac1{n^2}$, which gives $n\\ge\\sqrt2$."
+ },
+ {
+  "id": "phy-12-09-q002",
+  "section": "phy-12-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A thin biconvex glass lens of refractive index $1.5$ has focal length $20\\ \\text{cm}$ in air. It is placed in a clear liquid of refractive index $1.6$. How does it behave in the liquid?",
+  "options": [
+   "As a diverging lens of focal length $160\\ \\text{cm}$",
+   "As a converging lens of focal length $160\\ \\text{cm}$",
+   "As a diverging lens of focal length $20\\ \\text{cm}$",
+   "As a converging lens of focal length $80\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "In air, $\\dfrac1{20}=(1.5-1)K$, where $K$ depends only on the curvatures, so $K=\\dfrac1{10}$. In the liquid, $\\dfrac1f=\\left(\\dfrac{1.5}{1.6}-1\\right)\\dfrac1{10}=-\\dfrac1{160}$. The lens has a lower index than its surroundings, so it diverges light, and a real object in front of it gives a virtual image on the same side."
+ },
+ {
+  "id": "phy-12-09-q003",
+  "section": "phy-12-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An object in front of a convex lens forms an image 3 times its own size. When the object is moved $12\\ \\text{cm}$ along the axis, the image is again 3 times its size, but it is now on the same side of the lens as the object. What is the focal length of the lens?",
+  "options": [
+   "$18\\ \\text{cm}$",
+   "$12\\ \\text{cm}$",
+   "$9\\ \\text{cm}$",
+   "$36\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "For a real image ($m=-3$) the object distance is $\\dfrac{4f}3$. For a virtual image ($m=+3$) it is $\\dfrac{2f}3$. The difference is $\\dfrac{2f}3=12\\ \\text{cm}$, so $f=18\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-12-09-q004",
+  "section": "phy-12-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A ray of light in air falls at an angle of incidence of $60^\\circ$ on a glass slab with parallel faces. The slab is $3\\ \\text{cm}$ thick and has refractive index $\\sqrt3$. By what distance is the emergent ray shifted sideways from the line of the incident ray?",
+  "options": [
+   "$\\sqrt3\\ \\text{cm}$",
+   "$1.5\\ \\text{cm}$",
+   "$2\\sqrt3\\ \\text{cm}$",
+   "$1\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "$\\sin r=\\dfrac{\\sin60^\\circ}{\\sqrt3}=\\dfrac12$, so $r=30^\\circ$. The path in the glass is $\\dfrac t{\\cos r}=\\dfrac3{\\cos30^\\circ}=2\\sqrt3\\ \\text{cm}$. The shift is $2\\sqrt3\\sin(60^\\circ-30^\\circ)=\\sqrt3\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-12-09-q005",
+  "section": "phy-12-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A glass prism with refracting angle $30^\\circ$ and refractive index $\\sqrt2$ stands in air. A plate of clear plastic with parallel faces and refractive index $1.8$ is fixed flat against its second face. A ray enters the first face of the prism at right angles to it. At what angle to the normal does the ray leave the plastic into the air?",
+  "options": [
+   "$45\\ ^\\circ$",
+   "$30\\ ^\\circ$",
+   "$23\\ ^\\circ$",
+   "$15\\ ^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "The ray is not bent at the first face, so it meets the second face at $30^\\circ$ to the normal. For parallel layers $n\\sin\\theta$ stays the same in every layer. So $\\sqrt2\\sin30^\\circ=1\\times\\sin e$ and $e=45^\\circ$. The plastic plate shifts the ray but does not change its final direction."
+ },
+ {
+  "id": "phy-12-09-q006",
+  "section": "phy-12-09.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A beam of light parallel to the principal axis falls on a convex lens of focal length $20\\ \\text{cm}$ and then on a concave mirror of focal length $10\\ \\text{cm}$ that faces the lens on the same axis. How far apart must the lens and mirror be for every ray to go back along its own path?",
+  "options": [
+   "$40\\ \\text{cm}$",
+   "$20\\ \\text{cm}$",
+   "$30\\ \\text{cm}$",
+   "$10\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "A ray goes back along its own path only if it hits the mirror along the normal, that is, along a line through the centre of curvature. The lens brings the beam to a point $20\\ \\text{cm}$ away. This point must be the mirror's centre of curvature, which is $2\\times10=20\\ \\text{cm}$ from the mirror. The separation is $20+20=40\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-12-09-q007",
+  "section": "phy-12-09.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An astronomical telescope in normal adjustment (final image at infinity) has magnifying power 20 and a tube $105\\ \\text{cm}$ long. What is the focal length of its objective?",
+  "options": [
+   "$100\\ \\text{cm}$",
+   "$105\\ \\text{cm}$",
+   "$5\\ \\text{cm}$",
+   "$85\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{f_o}{f_e}=20$ and $f_o+f_e=105\\ \\text{cm}$. So $21f_e=105$, $f_e=5\\ \\text{cm}$ and $f_o=100\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-12-09-q008",
+  "section": "phy-12-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A small lamp is $8\\ \\text{cm}$ below the surface of a liquid of refractive index $\\dfrac53$. What is the radius of the circle on the surface through which light comes out into the air?",
+  "options": [
+   "$6\\ \\text{cm}$",
+   "$4.8\\ \\text{cm}$",
+   "$8\\ \\text{cm}$",
+   "$10.7\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "Light escapes only if it meets the surface at less than the critical angle $C$, where $\\sin C=\\dfrac35$. Then $\\tan C=\\dfrac34$, and the radius is $8\\tan C=6\\ \\text{cm}$."
+ }
+]

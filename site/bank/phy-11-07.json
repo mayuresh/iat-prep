@@ -13,5 +13,95 @@
   ],
   "answer": 0,
   "solution": "$v_e=\\sqrt{2GM/R}$ and $M=\\tfrac43\\pi R^3\\rho$, so $v_e=R\\sqrt{8\\pi G\\rho/3}$. At equal density $v_e\\propto R$, so doubling the radius doubles the escape speed to $22.4\\ \\text{km s}^{-1}$."
+ },
+ {
+  "id": "phy-11-07-q002",
+  "section": "phy-11-07.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Treat Earth as a uniform sphere of radius $R$. At what depth below the surface is the acceleration due to gravity equal to its value at a height $\\dfrac R2$ above the surface?",
+  "options": [
+   "$\\dfrac{5R}9$",
+   "$\\dfrac R2$",
+   "$\\dfrac{4R}9$",
+   "$\\dfrac{R}{3}$"
+  ],
+  "answer": 0,
+  "solution": "At height $\\dfrac R2$: $g'=\\dfrac g{(3/2)^2}=\\dfrac49g$. At depth $d$: $g'=g\\left(1-\\dfrac dR\\right)$. So $1-\\dfrac dR=\\dfrac49$ and $d=\\dfrac{5R}9$."
+ },
+ {
+  "id": "phy-11-07-q003",
+  "section": "phy-11-07.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Two solid spheres of masses $M$ and $9M$, each of radius $R$, are fixed with their centres $8R$ apart. A small body is fired from the surface of the lighter sphere straight towards the other sphere. What is the least speed with which it can reach the heavier sphere?",
+  "options": [
+   "$\\sqrt{\\dfrac{4GM}{7R}}$",
+   "$\\sqrt{\\dfrac{2GM}{R}}$",
+   "$\\sqrt{\\dfrac{GM}{R}}$",
+   "$\\sqrt{\\dfrac{2GM}{7R}}$"
+  ],
+  "answer": 0,
+  "solution": "It only has to reach the point where the two pulls balance: $\\dfrac{M}{x^2}=\\dfrac{9M}{(8R-x)^2}$ gives $x=2R$. By energy conservation $\\dfrac{v^2}2=GM\\left(\\dfrac1R+\\dfrac9{7R}\\right)-GM\\left(\\dfrac1{2R}+\\dfrac9{6R}\\right)=\\dfrac{2GM}{7R}$. So $v=\\sqrt{\\dfrac{4GM}{7R}}$."
+ },
+ {
+  "id": "phy-11-07-q004",
+  "section": "phy-11-07.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A satellite moves in a circular orbit just above the surface of a uniform planet with period $T$. A second uniform planet has 3 times the radius and 4 times the density of the first. What is the period of a satellite orbiting just above its surface?",
+  "options": [
+   "$\\dfrac T2$",
+   "$\\dfrac{3T}2$",
+   "$T$",
+   "$\\dfrac T4$"
+  ],
+  "answer": 0,
+  "solution": "$T=2\\pi\\sqrt{\\dfrac{R^3}{GM}}$ with $M=\\dfrac43\\pi R^3\\rho$ gives $T=\\sqrt{\\dfrac{3\\pi}{G\\rho}}$. The radius cancels. With 4 times the density, the period is halved."
+ },
+ {
+  "id": "phy-11-07-q005",
+  "section": "phy-11-07.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A satellite of mass $m$ moves in a circular orbit of radius $r$ round Earth, of mass $M$. What is the least energy that must be supplied to move it to a circular orbit of radius $2r$?",
+  "options": [
+   "$\\dfrac{GMm}{4r}$",
+   "$\\dfrac{GMm}{2r}$",
+   "$\\dfrac{GMm}{r}$",
+   "$\\dfrac{3GMm}{4r}$"
+  ],
+  "answer": 0,
+  "solution": "The total energy in a circular orbit is $-\\dfrac{GMm}{2r}$. The change is $-\\dfrac{GMm}{4r}+\\dfrac{GMm}{2r}=\\dfrac{GMm}{4r}$. The potential energy rises by $\\dfrac{GMm}{2r}$, but the kinetic energy falls by $\\dfrac{GMm}{4r}$."
+ },
+ {
+  "id": "phy-11-07-q006",
+  "section": "phy-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A planet moves round a star in a circle of radius $r$ with period $T$. A comet moves round the same star so that its nearest distance from the star is $r$ and its farthest distance is $7r$. What is the period of the comet?",
+  "options": [
+   "$8T$",
+   "$7T$",
+   "$4T$",
+   "$7\\sqrt7\\,T$"
+  ],
+  "answer": 0,
+  "solution": "The semi-major axis of the comet's ellipse is $\\dfrac{r+7r}2=4r$. By Kepler's third law, $T^2\\propto a^3$, so its period is $4^{3/2}T=8T$."
+ },
+ {
+  "id": "phy-11-07-q007",
+  "section": "phy-11-07.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A body is thrown straight up from the surface of a planet of radius $R$ with half the escape speed. To what greatest height above the surface does it rise? (There is no atmosphere.)",
+  "options": [
+   "$\\dfrac R3$",
+   "$\\dfrac R4$",
+   "$\\dfrac R2$",
+   "$R$"
+  ],
+  "answer": 0,
+  "solution": "The starting kinetic energy is $\\dfrac14$ of the escape energy: $\\dfrac{GMm}{4R}$. At the top, $-\\dfrac{GMm}{R+h}=-\\dfrac{GMm}R+\\dfrac{GMm}{4R}=-\\dfrac{3GMm}{4R}$. So $R+h=\\dfrac{4R}3$ and $h=\\dfrac R3$."
  }
 ]

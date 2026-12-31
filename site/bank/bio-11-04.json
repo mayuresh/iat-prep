@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bio-11-04-q001",
+  "section": "bio-11-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The larva of an animal can be cut into identical halves in only one plane, but the adult can be cut so in several planes through its central axis. Which animal could it be?",
+  "options": [
+   "Asterias (star fish)",
+   "Aurelia (jelly fish)",
+   "Pleurobrachia (comb jelly)",
+   "Petromyzon (lamprey)"
+  ],
+  "answer": 0,
+  "solution": "Echinoderms such as Asterias have bilaterally symmetrical larvae and radially symmetrical adults. Aurelia and Pleurobrachia belong to groups with a radial body plan. A lamprey, being a vertebrate, is bilateral even as an adult."
+ },
+ {
+  "id": "bio-11-04-q002",
+  "section": "bio-11-04.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the embryo of an animal the mesoderm lies only as scattered pouches between ectoderm and endoderm, so the adult's body cavity is not lined by mesoderm. The adult has a complete alimentary canal. Which phylum fits?",
+  "options": [
+   "Aschelminthes",
+   "Platyhelminthes",
+   "Annelida",
+   "Coelenterata"
+  ],
+  "answer": 0,
+  "solution": "A body cavity not lined by mesoderm is a pseudocoelom, found in roundworms (Aschelminthes). Flatworms have no body cavity, annelids have a true coelom lined by mesoderm, and coelenterates have no mesoderm at all."
+ },
+ {
+  "id": "bio-11-04-q003",
+  "section": "bio-11-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why is Balanoglossus no longer placed in phylum Chordata?",
+  "options": [
+   "The structure in its collar region, the stomochord, only resembles a notochord",
+   "It has no gills of any kind",
+   "Its notochord disappears when the larva becomes an adult",
+   "It is radially symmetrical and has a water vascular system"
+  ],
+  "answer": 0,
+  "solution": "Hemichordates have a stomochord, which is similar to a notochord but is not one, so they are kept in a phylum of their own among the non-chordates. They do have gills. Loss of the larval notochord happens in urochordates, which are true chordates."
+ },
+ {
+  "id": "bio-11-04-q004",
+  "section": "bio-11-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each animal (P to S) with a feature (i to iv).\nP. Ascidia\nQ. Branchiostoma\nR. Scoliodon\nS. Catla\n(i) Notochord from head to tail throughout life; no vertebral column\n(ii) Gills covered by an operculum\n(iii) Notochord only in the tail of the larva\n(iv) Placoid scales and separate gill slits",
+  "options": [
+   "P-(iii), Q-(i), R-(iv), S-(ii)",
+   "P-(i), Q-(iii), R-(iv), S-(ii)",
+   "P-(iii), Q-(i), R-(ii), S-(iv)",
+   "P-(i), Q-(iii), R-(ii), S-(iv)"
+  ],
+  "answer": 0,
+  "solution": "Ascidia is a urochordate: its notochord is only in the larval tail. Branchiostoma is a cephalochordate and keeps its notochord for life. Scoliodon is a cartilaginous fish with placoid scales and uncovered gill slits. Catla is a bony fish with an operculum."
+ },
+ {
+  "id": "bio-11-04-q005",
+  "section": "bio-11-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two animals were kept in rooms at different temperatures.\nAnimal P: body temperature $36$ to $37\\,^\\circ$C in every room; surface area to volume ratio low\nAnimal Q: body temperature nearly equal to that of the room; surface area to volume ratio high\nWhich animals could P and Q be?",
+  "options": [
+   "P: horse, Q: wall lizard",
+   "P: wall lizard, Q: horse",
+   "P: small bat, Q: crocodile",
+   "P: crocodile, Q: tree frog"
+  ],
+  "answer": 0,
+  "solution": "P is warm-blooded and large; Q is cold-blooded and small. A small body has more surface for each unit of volume. A horse and a wall lizard fit both clues. A small bat has a high ratio, and a crocodile and a frog do not hold a constant body temperature."
+ },
+ {
+  "id": "bio-11-04-q006",
+  "section": "bio-11-04.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Many animals have 'fish' in their common name. Which one of these is truly a bony fish?",
+  "options": [
+   "Hippocampus (sea horse)",
+   "Asterias (star fish)",
+   "Sepia (cuttle fish)",
+   "Scoliodon (dog fish)"
+  ],
+  "answer": 0,
+  "solution": "Despite its odd shape, the sea horse is a marine bony fish (Osteichthyes). The star fish is an echinoderm, the cuttle fish a mollusc, and the dog fish a shark with a cartilaginous skeleton."
+ },
+ {
+  "id": "bio-11-04-q007",
+  "section": "bio-11-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A shark that stops swimming begins to sink, but a rohu can stay still at the same depth. What explains the difference?",
+  "options": [
+   "The rohu has an air bladder and the shark does not",
+   "The shark has a four-chambered heart and the rohu a two-chambered one",
+   "The skeleton of the shark is bony and heavier",
+   "The rohu has placoid scales that trap air"
+  ],
+  "answer": 0,
+  "solution": "The air bladder of bony fishes regulates buoyancy. Cartilaginous fishes lack it, so they must keep swimming. Both kinds of fish have two-chambered hearts, the bony skeleton belongs to the rohu, and placoid scales belong to the shark."
+ },
+ {
+  "id": "bio-11-04-q008",
+  "section": "bio-11-04.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which group does blood leave the heart and bathe the tissues directly, while the body is segmented and has jointed appendages?",
+  "options": [
+   "Arthropoda",
+   "Annelida",
+   "Mollusca",
+   "Chordata"
+  ],
+  "answer": 0,
+  "solution": "Segmentation, jointed appendages and an open circulatory system together identify arthropods. Annelids are segmented but have closed circulation. Molluscs are unsegmented. Chordates have closed circulation."
+ }
+]

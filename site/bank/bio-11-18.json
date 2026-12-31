@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-11-18-q001",
+  "section": "bio-11-18.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A dye stains only the Nissl's granules of neurons. Which part of a slice of the cerebral hemisphere will take up the dye most strongly?",
+  "options": [
+   "The outer grey layer, rich in cell bodies",
+   "The inner white part, rich in myelinated fibres",
+   "The corpus callosum joining the two halves",
+   "All parts equally"
+  ],
+  "answer": 0,
+  "solution": "Nissl's granules lie in cell bodies and dendrites, not in axons. Cell bodies are concentrated in the grey matter of the cortex. White matter and the corpus callosum are mostly bundles of axons with myelin."
+ },
+ {
+  "id": "bio-11-18-q002",
+  "section": "bio-11-18.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a resting axon the sodium-potassium pump works 200 times. What is the net effect on the number of positive charges inside the axon due to the pump alone?",
+  "options": [
+   "200 fewer",
+   "200 more",
+   "1000 fewer",
+   "No change"
+  ],
+  "answer": 0,
+  "solution": "Each turn sends 3 $\\ce{Na+}$ out and brings 2 $\\ce{K+}$ in, a net loss of 1 positive charge. After 200 turns, 200 positive charges have been lost. This helps to keep the inside negative."
+ },
+ {
+  "id": "bio-11-18-q003",
+  "section": "bio-11-18.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A toxin blocks the channels through which $\\ce{Na+}$ enters an axon. What happens when the axon is stimulated?",
+  "options": [
+   "The membrane is not depolarised and no impulse forms",
+   "The membrane is depolarised but cannot return to rest",
+   "The impulse travels faster than usual",
+   "The outer surface becomes negative and stays so"
+  ],
+  "answer": 0,
+  "solution": "An impulse starts with a rapid entry of $\\ce{Na+}$, which reverses the polarity of the membrane. Without this entry there is no action potential. Return to rest depends mainly on $\\ce{K+}$ leaving the axon."
+ },
+ {
+  "id": "bio-11-18-q004",
+  "section": "bio-11-18.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At a synapse the arriving impulse causes normal release of neurotransmitter, but no new potential appears in the next neuron. Which fault can explain this?",
+  "options": [
+   "Receptors on the post-synaptic membrane are blocked",
+   "Synaptic vesicles do not fuse with the pre-synaptic membrane",
+   "The axon of the first neuron has no $\\ce{Na+}$ channels",
+   "The first neuron has no synaptic vesicles"
+  ],
+  "answer": 0,
+  "solution": "The transmitter is being released, so the first neuron, its vesicles and its impulse are all working. The transmitter must then bind to receptors on the post-synaptic membrane to open ion channels. If these are blocked, the signal stops there."
+ },
+ {
+  "id": "bio-11-18-q005",
+  "section": "bio-11-18.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "After a head injury a person's breathing and heartbeat become irregular, but memory and speech are normal. Which part of the brain is most likely damaged?",
+  "options": [
+   "Medulla oblongata",
+   "Cerebellum",
+   "Cerebral cortex",
+   "Corpus callosum"
+  ],
+  "answer": 0,
+  "solution": "The medulla has the centres that control respiration, cardiovascular reflexes and gastric secretions. The cerebral cortex handles memory and speech, which are normal here. The cerebellum deals with balance and coordination."
+ },
+ {
+  "id": "bio-11-18-q006",
+  "section": "bio-11-18.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Signals that make the smooth muscle of the intestine contract travel from the central neural system through which division?",
+  "options": [
+   "Autonomic neural system",
+   "Somatic neural system",
+   "Afferent nerve fibres",
+   "Corpus callosum"
+  ],
+  "answer": 0,
+  "solution": "The autonomic neural system carries impulses from the CNS to involuntary organs and smooth muscles. The somatic system goes to skeletal muscles. Afferent fibres carry signals towards the CNS, not away from it."
+ },
+ {
+  "id": "bio-11-18-q007",
+  "section": "bio-11-18.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which centre controls body temperature, hunger and thirst, and also makes hormones that act on the pituitary?",
+  "options": [
+   "Hypothalamus",
+   "Thalamus",
+   "Pons",
+   "Medulla"
+  ],
+  "answer": 0,
+  "solution": "The hypothalamus, at the base of the thalamus, has centres for body temperature and the urge to eat and drink, and neurosecretory cells that make hypothalamic hormones. The thalamus is a relay centre for sensory and motor signals."
+ }
+]

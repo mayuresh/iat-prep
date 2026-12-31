@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-11-17-q001",
+  "section": "bio-11-17.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A substance that binds calcium ions very tightly is injected into a muscle fibre. The motor nerve is then stimulated. What happens?",
+  "options": [
+   "No contraction, because troponin keeps masking the myosin-binding sites on actin",
+   "No contraction, because myosin heads lose their ATPase",
+   "A normal contraction, because calcium is needed only for relaxation",
+   "A stronger contraction, because calcium normally blocks actin"
+  ],
+  "answer": 0,
+  "solution": "Calcium released from the sarcoplasmic reticulum must bind to troponin to uncover the active sites on actin. If the calcium is trapped, the sites stay masked and no cross bridges form. The ATPase in the myosin head is not affected."
+ },
+ {
+  "id": "bio-11-17-q002",
+  "section": "bio-11-17.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a relaxed muscle fibre the sarcomere is 2.4 micrometres long and the A band 1.6 micrometres. The sarcomere shortens to 2.0 micrometres. What are the lengths of the A band and of one full I band now?",
+  "options": [
+   "1.6 and 0.4 micrometres",
+   "1.2 and 0.8 micrometres",
+   "1.6 and 0.8 micrometres",
+   "1.4 and 0.6 micrometres"
+  ],
+  "answer": 0,
+  "solution": "Calcium uncovers actin, myosin heads pull the thin filaments towards the centre of the A band and the Z lines come closer. The filaments slide but do not shorten, so the A band stays 1.6. A sarcomere is one A band plus two half I bands, so the I band is $2.0-1.6=0.4$."
+ },
+ {
+  "id": "bio-11-17-q003",
+  "section": "bio-11-17.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which protein of the muscle fibre splits ATP to power the sliding of the filaments?",
+  "options": [
+   "Myosin",
+   "Tropomyosin",
+   "Troponin",
+   "Myoglobin"
+  ],
+  "answer": 0,
+  "solution": "The globular head of myosin is an active ATPase; it binds actin and turns, pulling the thin filament. Troponin and tropomyosin only control access to actin. Myoglobin stores oxygen."
+ },
+ {
+  "id": "bio-11-17-q004",
+  "section": "bio-11-17.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two muscles are compared. Muscle P is dark red and can work for hours. Muscle Q is pale, contracts strongly but tires in seconds. Which description is correct?",
+  "options": [
+   "P has more myoglobin and more mitochondria than Q",
+   "P has less myoglobin and more sarcoplasmic reticulum than Q",
+   "Q has more mitochondria and depends on oxygen",
+   "Q has more myoglobin and gets its energy aerobically"
+  ],
+  "answer": 0,
+  "solution": "Red fibres are rich in myoglobin, which stores oxygen, and in mitochondria, so they make ATP aerobically and tire slowly. White fibres have few mitochondria but much sarcoplasmic reticulum and depend on anaerobic processes, which build up lactic acid."
+ },
+ {
+  "id": "bio-11-17-q005",
+  "section": "bio-11-17.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each disorder (P to S) with its cause (i to iv).\nP. Tetany\nQ. Gout\nR. Myasthenia gravis\nS. Osteoporosis\n(i) Crystals of uric acid in joints\n(ii) Low calcium ions in body fluid\n(iii) Loss of bone mass with age, often from low estrogen\n(iv) Autoimmune damage at the neuromuscular junction",
+  "options": [
+   "P-(ii), Q-(i), R-(iv), S-(iii)",
+   "P-(iii), Q-(i), R-(iv), S-(ii)",
+   "P-(ii), Q-(iv), R-(i), S-(iii)",
+   "P-(iv), Q-(iii), R-(ii), S-(i)"
+  ],
+  "answer": 0,
+  "solution": "Low calcium in body fluid causes the rapid spasms of tetany. Uric acid crystals inflame the joints in gout. In myasthenia gravis the body attacks its own neuromuscular junctions, so muscles tire and weaken. In osteoporosis bone mass falls and fractures become likely."
+ },
+ {
+  "id": "bio-11-17-q006",
+  "section": "bio-11-17.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "You turn your head from side to side as if to say no. At which joint does most of this movement take place, and what type is it?",
+  "options": [
+   "Between atlas and axis; pivot joint",
+   "Between skull and atlas; fibrous joint",
+   "Between cervical vertebrae; cartilaginous joint",
+   "Between atlas and axis; hinge joint"
+  ],
+  "answer": 0,
+  "solution": "The atlas turns around the axis like a wheel on a peg: a pivot joint, one of the synovial joints. Fibrous joints allow no movement and cartilaginous joints between vertebrae only a little. A hinge joint, such as the knee, bends in one plane."
+ },
+ {
+  "id": "bio-11-17-q007",
+  "section": "bio-11-17.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many individual ribs (not pairs) in a human are attached at the front directly to the sternum by their own cartilage, and how many have no attachment at the front?",
+  "options": [
+   "14 and 4",
+   "7 and 2",
+   "14 and 6",
+   "20 and 4"
+  ],
+  "answer": 0,
+  "solution": "There are 12 pairs. The first 7 pairs (14 ribs) are true ribs, joined directly to the sternum. The 8th, 9th and 10th pairs join the seventh rib. The last 2 pairs (4 ribs) are floating ribs. The numbers 7 and 2 are pairs, not ribs."
+ }
+]

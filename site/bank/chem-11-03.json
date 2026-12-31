@@ -1,0 +1,137 @@
+[
+ {
+  "id": "chem-11-03-q001",
+  "section": "chem-11-03.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which order of first ionisation enthalpies is correct?",
+  "options": [
+   "B < Be < C < O < N",
+   "Be < B < C < N < O",
+   "B < Be < C < N < O",
+   "Be < B < C < O < N"
+  ],
+  "answer": 0,
+  "solution": "The general trend is upward from Be to O, with two exceptions. B loses a 2p electron, which is easier to remove than a 2s electron of Be. In O the electron removed shares a 2p orbital with another and is repelled by it, so O is below N."
+ },
+ {
+  "id": "chem-11-03-q002",
+  "section": "chem-11-03.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The first five ionisation enthalpies of an element M are 577, 1816, 2745, 11578 and 14842 $\\text{kJ mol}^{-1}$. What is the formula of its chloride?",
+  "options": [
+   "$\\ce{MCl3}$",
+   "$\\ce{MCl}$",
+   "$\\ce{MCl2}$",
+   "$\\ce{MCl4}$"
+  ],
+  "answer": 0,
+  "solution": "The big jump comes between the third and fourth values, so the fourth electron is in an inner shell. M has three valence electrons and forms a 3+ ion. (It is aluminium.)"
+ },
+ {
+  "id": "chem-11-03-q003",
+  "section": "chem-11-03.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Elements up to $Z=118$ are known. What would you expect of the element with $Z=119$?",
+  "options": [
+   "A reactive metal that forms $\\ce{M+}$ ions, with outer configuration $8s^1$",
+   "An unreactive gas with outer configuration $7s^2\\,7p^6$",
+   "A reactive metal that forms $\\ce{M^2+}$ ions, with outer configuration $8s^2$",
+   "A halogen with outer configuration $7s^2\\,7p^5$"
+  ],
+  "answer": 0,
+  "solution": "The seventh period ends at $Z=118$ with $7s^2\\,7p^6$. The next electron starts the 8s subshell, so element 119 would lie below francium in group 1."
+ },
+ {
+  "id": "chem-11-03-q004",
+  "section": "chem-11-03.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which oxide reacts both with hydrochloric acid and with aqueous sodium hydroxide?",
+  "options": [
+   "$\\ce{Al2O3}$",
+   "$\\ce{Na2O}$",
+   "$\\ce{Cl2O7}$",
+   "$\\ce{N2O}$"
+  ],
+  "answer": 0,
+  "solution": "An oxide that reacts with both acids and bases is amphoteric. $\\ce{Na2O}$ is basic, $\\ce{Cl2O7}$ is acidic and $\\ce{N2O}$ is neutral."
+ },
+ {
+  "id": "chem-11-03-q005",
+  "section": "chem-11-03.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "When one mole of gaseous atoms gains one mole of electrons, energy is released. Which order of the energy released is correct?",
+  "options": [
+   "O < S < F < Cl",
+   "S < O < Cl < F",
+   "O < S < Cl < F",
+   "S < O < F < Cl"
+  ],
+  "answer": 0,
+  "solution": "The halogens release more than the group 16 elements. Within each group, the second-period atom releases less than the one below it, because the added electron enters a small, crowded 2p subshell."
+ },
+ {
+  "id": "chem-11-03-q006",
+  "section": "chem-11-03.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which order of ionic radii is correct?",
+  "options": [
+   "$\\ce{Ca^2+} < \\ce{K+} < \\ce{Cl-} < \\ce{S^2-}$",
+   "$\\ce{S^2-} < \\ce{Cl-} < \\ce{K+} < \\ce{Ca^2+}$",
+   "$\\ce{K+} < \\ce{Ca^2+} < \\ce{S^2-} < \\ce{Cl-}$",
+   "$\\ce{Cl-} < \\ce{S^2-} < \\ce{K+} < \\ce{Ca^2+}$"
+  ],
+  "answer": 0,
+  "solution": "All four ions have 18 electrons. The more protons there are in the nucleus, the more tightly the same electrons are held, so the radius falls as the atomic number rises."
+ },
+ {
+  "id": "chem-11-03-q007",
+  "section": "chem-11-03.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Aluminium forms $\\ce{AlF6^3-}$ but boron forms only $\\ce{BF4-}$. Why?",
+  "options": [
+   "Boron has only four valence orbitals (2s and 2p), but aluminium can also use its 3d orbitals",
+   "Boron has fewer valence electrons than aluminium",
+   "Fluorine is less electronegative than boron",
+   "The $\\ce{B-F}$ bond is weaker than the $\\ce{Al-F}$ bond"
+  ],
+  "answer": 0,
+  "solution": "Both elements are in group 13 with three valence electrons. A second-period atom has only one 2s and three 2p orbitals, so its covalency cannot be more than 4. The larger third-period atom can go beyond this."
+ },
+ {
+  "id": "chem-11-03-q008",
+  "section": "chem-11-03.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which period and group is the element with the electronic configuration $[\\ce{Ar}]\\,3d^{10}\\,4s^2\\,4p^4$?",
+  "options": [
+   "Period 4, group 16",
+   "Period 4, group 14",
+   "Period 3, group 16",
+   "Period 4, group 6"
+  ],
+  "answer": 0,
+  "solution": "The highest value of $n$ gives the period: 4. For a p-block element the group is 10 + the number of valence electrons: $10+2+4=16$. The element is selenium."
+ },
+ {
+  "id": "chem-11-03-q009",
+  "section": "chem-11-03.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these elements has the largest second ionisation enthalpy?",
+  "options": [
+   "Na",
+   "Mg",
+   "Al",
+   "Si"
+  ],
+  "answer": 0,
+  "solution": "The second electron of sodium must come from $\\ce{Na+}$, which has the stable neon configuration $2s^2\\,2p^6$. In the other three it still comes from the third shell."
+ }
+]

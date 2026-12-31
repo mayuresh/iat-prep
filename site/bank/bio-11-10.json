@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bio-11-10-q001",
+  "section": "bio-11-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An onion plant has $2n=16$. How many chromatids are present in (i) a root-tip cell in $G_2$, (ii) a cell formed at the end of meiosis I and (iii) an egg cell in the ovule?",
+  "options": [
+   "32, 16, 8",
+   "32, 8, 8",
+   "16, 16, 8",
+   "32, 16, 16"
+  ],
+  "answer": 0,
+  "solution": "In $G_2$ all 16 chromosomes have been copied: 32 chromatids. Meiosis I halves the number to 8 chromosomes, but each still has two chromatids: 16. The egg has 8 chromosomes of one chromatid each."
+ },
+ {
+  "id": "bio-11-10-q002",
+  "section": "bio-11-10.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Arrange these events of meiosis in the order in which they occur.\n(i) Crossing over between non-sister chromatids\n(ii) Separation of sister chromatids\n(iii) Pairing of homologous chromosomes\n(iv) Separation of homologous chromosomes",
+  "options": [
+   "(iii), (i), (iv), (ii)",
+   "(i), (iii), (iv), (ii)",
+   "(iii), (i), (ii), (iv)",
+   "(iii), (iv), (i), (ii)"
+  ],
+  "answer": 0,
+  "solution": "Homologues pair in zygotene and cross over in pachytene. They separate in anaphase I. Sister chromatids stay joined until anaphase II. Crossing over cannot come before pairing, because it needs homologues lying side by side."
+ },
+ {
+  "id": "bio-11-10-q003",
+  "section": "bio-11-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a dividing animal cell, let Y be the distance between a centromere and the spindle pole to which its chromosome is attached. In which stage is the average value of Y smallest?",
+  "options": [
+   "Late anaphase",
+   "Early anaphase",
+   "Metaphase",
+   "It is the same in all stages"
+  ],
+  "answer": 0,
+  "solution": "In metaphase the chromosomes lie at the equator, about as far from both poles as possible. In anaphase the centromeres lead the way towards the poles, so Y keeps falling and is smallest late in anaphase."
+ },
+ {
+  "id": "bio-11-10-q004",
+  "section": "bio-11-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A root-tip cell with $2n=16$ enters mitosis in the presence of a drug that stops spindle fibres from forming. Its chromatids separate but stay in one nucleus, and the drug is then washed out. How many chromosomes does the cell have now?",
+  "options": [
+   "32",
+   "16",
+   "8",
+   "64"
+  ],
+  "answer": 0,
+  "solution": "The 16 chromosomes were copied in S phase, giving 32 chromatids. Without a spindle, the chromosomes cannot line up at the equator or be pulled apart to the poles. All 32 stay in one nucleus and each counts as a chromosome, so the cell is now $4n$."
+ },
+ {
+  "id": "bio-11-10-q005",
+  "section": "bio-11-10.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a tissue where cells divide at random times, 40 out of 1000 cells are seen in M phase. The cell cycle lasts 25 hours. About how long is M phase?",
+  "options": [
+   "1 hour",
+   "4 hours",
+   "40 minutes",
+   "2.5 hours"
+  ],
+  "answer": 0,
+  "solution": "The fraction of cells seen in a phase is about equal to the fraction of the cycle spent in it: $\\tfrac{40}{1000}\\times25=1$ hour. The remaining 24 hours are interphase."
+ },
+ {
+  "id": "bio-11-10-q006",
+  "section": "bio-11-10.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cell in $G_1$ has 24 chromosomes and 10 pg of DNA. What will it have at the end of S phase?",
+  "options": [
+   "24 chromosomes and 20 pg of DNA",
+   "48 chromosomes and 20 pg of DNA",
+   "48 chromosomes and 10 pg of DNA",
+   "24 chromosomes and 10 pg of DNA"
+  ],
+  "answer": 0,
+  "solution": "Replication doubles the DNA. The two copies stay joined at the centromere as sister chromatids of one chromosome, so the number of chromosomes does not change until they separate in anaphase."
+ },
+ {
+  "id": "bio-11-10-q007",
+  "section": "bio-11-10.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "An insect has $2n=8$. Ignoring crossing over, how many genetically different kinds of gametes can one individual make, if the members of every homologous pair differ?",
+  "options": [
+   "16",
+   "8",
+   "4",
+   "256"
+  ],
+  "answer": 0,
+  "solution": "There are 4 pairs. Each gamete receives either member of each pair, independently, so there are $2^4=16$ kinds. Crossing over would raise the number much further."
+ },
+ {
+  "id": "bio-11-10-q008",
+  "section": "bio-11-10.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Heart muscle cells of an adult do not divide but remain active. In which stage of the cell cycle are they?",
+  "options": [
+   "$G_0$",
+   "$G_1$",
+   "$G_2$",
+   "S"
+  ],
+  "answer": 0,
+  "solution": "Cells that leave $G_1$ and stop dividing enter the quiescent stage $G_0$. They remain metabolically active but do not proliferate unless called on to do so."
+ }
+]

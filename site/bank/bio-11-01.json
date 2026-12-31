@@ -1,0 +1,92 @@
+[
+ {
+  "id": "bio-11-01-q001",
+  "section": "bio-11-01.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A student writes the scientific name of the tiger by hand. Which way follows the rules of binomial nomenclature?",
+  "options": [
+   "Panthera tigris, with each word underlined separately",
+   "Panthera Tigris, with each word underlined separately",
+   "panthera tigris, with neither word underlined",
+   "Panthera tigris, with one unbroken line under both words"
+  ],
+  "answer": 0,
+  "solution": "The genus starts with a capital letter and the specific epithet with a small letter. In handwriting each word is underlined separately to show its Latin origin; in print, italics do this job."
+ },
+ {
+  "id": "bio-11-01-q002",
+  "section": "bio-11-01.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What happens as we climb the taxonomic hierarchy from species towards kingdom?",
+  "options": [
+   "Each group holds more kinds of organisms, which share fewer characters",
+   "Each group holds more kinds of organisms, which share more characters",
+   "Each group holds fewer kinds of organisms, which share fewer characters",
+   "Each group holds fewer kinds of organisms, which share more characters"
+  ],
+  "answer": 0,
+  "solution": "A higher category gathers several lower ones, so it holds more kinds of organisms. The features common to all of them must therefore be fewer. All lions share far more with one another than all animals do."
+ },
+ {
+  "id": "bio-11-01-q003",
+  "section": "bio-11-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which two organisms are expected to share the largest number of characters?",
+  "options": [
+   "Potato and brinjal",
+   "Potato and petunia",
+   "Lion and domestic cat",
+   "Cat and dog"
+  ],
+  "answer": 0,
+  "solution": "Potato and brinjal are both in the genus Solanum. Potato and petunia share only the family Solanaceae, lion and cat only the family Felidae, and cat and dog only the order Carnivora. The lower the shared category, the more characters are shared."
+ },
+ {
+  "id": "bio-11-01-q004",
+  "section": "bio-11-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Muscidae, Diptera, Insecta and Arthropoda are four taxa to which the housefly belongs. Which categories are they, in this order?",
+  "options": [
+   "Family, order, class, phylum",
+   "Genus, family, order, class",
+   "Order, family, class, phylum",
+   "Family, class, order, phylum"
+  ],
+  "answer": 0,
+  "solution": "The ending -idae marks an animal family. Several families of two-winged flies form the order Diptera, orders form the class Insecta, and classes form the phylum Arthropoda."
+ },
+ {
+  "id": "bio-11-01-q005",
+  "section": "bio-11-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A museum drawer holds one lion, one leopard, one domestic cat and one dog. How many genera, families and orders do these four specimens represent?",
+  "options": [
+   "3 genera, 2 families, 1 order",
+   "4 genera, 2 families, 1 order",
+   "3 genera, 3 families, 2 orders",
+   "2 genera, 2 families, 1 order"
+  ],
+  "answer": 0,
+  "solution": "Lion and leopard are both Panthera; the cat is Felis and the dog is Canis, so there are 3 genera. Panthera and Felis belong to Felidae and the dog to Canidae, giving 2 families. Both families are in the order Carnivora."
+ },
+ {
+  "id": "bio-11-01-q006",
+  "section": "bio-11-01.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two animals belong to the same order but to different families. Which conclusion must be true?",
+  "options": [
+   "They belong to the same class",
+   "They belong to the same genus",
+   "They can interbreed to give fertile young",
+   "They differ in phylum"
+  ],
+  "answer": 0,
+  "solution": "Categories are nested: every order lies inside one class and one phylum, so sharing an order means sharing all higher categories. A shared genus or species would need a shared family, which they do not have."
+ }
+]

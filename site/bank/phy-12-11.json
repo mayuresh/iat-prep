@@ -13,5 +13,114 @@
   ],
   "answer": 0,
   "solution": "Photon energy $=1240/400=3.1\\ \\text{eV}$. $K_{max}=3.1-2.0=1.1\\ \\text{eV}$, so the stopping potential is $1.1\\ \\text{V}$."
+ },
+ {
+  "id": "phy-12-11-q002",
+  "section": "phy-12-11.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two beams of light, of wavelengths $400\\ \\text{nm}$ and $600\\ \\text{nm}$, carry equal power. Both can eject electrons from a metal, and the same fraction of photons ejects electrons in each case. What is the ratio of the saturation current with the $400\\ \\text{nm}$ beam to that with the $600\\ \\text{nm}$ beam?",
+  "options": [
+   "$2:3$",
+   "$3:2$",
+   "$1:1$",
+   "$4:9$"
+  ],
+  "answer": 0,
+  "solution": "The saturation current is proportional to the number of photons arriving per second, $\\dfrac P{hc/\\lambda}\\propto\\lambda$. The $400\\ \\text{nm}$ photons carry more energy each, so there are fewer of them for the same power: $400:600=2:3$."
+ },
+ {
+  "id": "phy-12-11-q003",
+  "section": "phy-12-11.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A metal has work function $\\phi_0$. With photons of energy $2\\phi_0$, the fastest photoelectrons have de Broglie wavelength $\\lambda$. What is the de Broglie wavelength of the fastest photoelectrons if the photon energy is $5\\phi_0$?",
+  "options": [
+   "$\\dfrac\\lambda2$",
+   "$\\dfrac{2\\lambda}5$",
+   "$\\dfrac\\lambda4$",
+   "$\\sqrt{\\dfrac25}\\,\\lambda$"
+  ],
+  "answer": 0,
+  "solution": "The greatest kinetic energies are $2\\phi_0-\\phi_0=\\phi_0$ and $5\\phi_0-\\phi_0=4\\phi_0$. $\\lambda=\\dfrac h{\\sqrt{2mK}}$, so 4 times the kinetic energy gives half the wavelength."
+ },
+ {
+  "id": "phy-12-11-q004",
+  "section": "phy-12-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The graph shows how the photoelectric current from one metal plate depends on the collector potential for three beams of light, 1, 2 and 3. Curves 1 and 2 start from the same point on the potential axis. Which statement is correct?",
+  "figure": {
+   "src": "img/phy-photocurrent.svg",
+   "alt": "Photoelectric current against collector potential. Curves 1 and 2 both start at the same negative potential, and curve 1 levels off at a higher current than curve 2. Curve 3 starts at a more negative potential and levels off between them"
+  },
+  "options": [
+   "Beams 1 and 2 have the same frequency, and beam 3 has a higher frequency",
+   "Beams 1 and 2 have the same intensity, and beam 3 has a higher frequency",
+   "Beams 1 and 2 have the same frequency, and beam 3 has a lower frequency",
+   "Beams 2 and 3 have the same frequency, and beam 1 has a higher intensity than beam 2"
+  ],
+  "answer": 0,
+  "solution": "The stopping potential depends only on the frequency of the light. Beams 1 and 2 have the same stopping potential, so they have the same frequency. Beam 1 gives a larger saturation current, so it is more intense than beam 2. Beam 3 needs a larger stopping potential, so its frequency is higher."
+ },
+ {
+  "id": "phy-12-11-q005",
+  "section": "phy-12-11.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Light of wavelength $\\lambda$ falls on a metal and the stopping potential is $3V_0$. With light of wavelength $2\\lambda$ the stopping potential is $V_0$. What is the threshold wavelength of the metal?",
+  "options": [
+   "$4\\lambda$",
+   "$3\\lambda$",
+   "$6\\lambda$",
+   "$\\dfrac{8\\lambda}3$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{hc}\\lambda=\\phi_0+3eV_0$ and $\\dfrac{hc}{2\\lambda}=\\phi_0+eV_0$. Subtracting twice the second from the first gives $0=-\\phi_0+eV_0$, so $\\phi_0=eV_0$. Then $\\dfrac{hc}\\lambda=4eV_0=4\\phi_0$, and the threshold wavelength is $\\dfrac{hc}{\\phi_0}=4\\lambda$."
+ },
+ {
+  "id": "phy-12-11-q006",
+  "section": "phy-12-11.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A proton and an alpha particle are accelerated from rest through the same potential difference. What is the ratio of the de Broglie wavelength of the proton to that of the alpha particle? (Take the mass of an alpha particle as 4 times the proton mass.)",
+  "options": [
+   "$2\\sqrt2$",
+   "$2$",
+   "$8$",
+   "$\\dfrac1{2\\sqrt2}$"
+  ],
+  "answer": 0,
+  "solution": "$\\lambda=\\dfrac h{\\sqrt{2mqV}}\\propto\\dfrac1{\\sqrt{mq}}$. For the alpha particle $mq$ is $4\\times2=8$ times as large. The ratio is $\\sqrt8=2\\sqrt2$."
+ },
+ {
+  "id": "phy-12-11-q007",
+  "section": "phy-12-11.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A photon and an electron both have a wavelength of $1.24\\ \\text{nm}$. The photon's energy is $1000\\ \\text{eV}$. What is the approximate kinetic energy of the electron? (Rest energy of the electron $mc^2=0.51\\ \\text{MeV}$.)",
+  "options": [
+   "$0.98\\ \\text{eV}$",
+   "$1000\\ \\text{eV}$",
+   "$31\\ \\text{eV}$",
+   "$0.031\\ \\text{eV}$"
+  ],
+  "answer": 0,
+  "solution": "Equal wavelengths mean equal momenta: $p=\\dfrac h\\lambda=\\dfrac{E}{c}$, so $pc=1000\\ \\text{eV}$. The electron is slow, so $K=\\dfrac{p^2}{2m}=\\dfrac{(pc)^2}{2mc^2}=\\dfrac{10^6}{1.02\\times10^6}\\approx0.98\\ \\text{eV}$. The photon has about 1000 times as much energy."
+ },
+ {
+  "id": "phy-12-11-q008",
+  "section": "phy-12-11.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A narrow laser beam of power $P$ falls on a perfectly reflecting mirror at an angle of incidence of $60^\\circ$. What force does the beam exert on the mirror? ($c$ is the speed of light.)",
+  "options": [
+   "$\\dfrac Pc$",
+   "$\\dfrac{2P}c$",
+   "$\\dfrac{\\sqrt3P}c$",
+   "$\\dfrac P{2c}$"
+  ],
+  "answer": 0,
+  "solution": "The photons bring momentum $\\dfrac Pc$ each second. Only the component along the normal is reversed, so the momentum given to the mirror each second is $\\dfrac{2P}c\\cos60^\\circ=\\dfrac Pc$."
  }
 ]

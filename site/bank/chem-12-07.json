@@ -1,0 +1,182 @@
+[
+ {
+  "id": "chem-12-07-q001",
+  "section": "chem-12-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "All these compounds have the formula $\\ce{C4H10O}$. Which order of boiling points is correct?",
+  "options": [
+   "Ethoxyethane < 2-methylpropan-2-ol < butan-2-ol < butan-1-ol",
+   "Butan-1-ol < butan-2-ol < 2-methylpropan-2-ol < ethoxyethane",
+   "2-Methylpropan-2-ol < ethoxyethane < butan-2-ol < butan-1-ol",
+   "Ethoxyethane < butan-1-ol < butan-2-ol < 2-methylpropan-2-ol"
+  ],
+  "answer": 0,
+  "solution": "Ethoxyethane has no O–H group, so its molecules cannot form hydrogen bonds with each other: it has the lowest boiling point. Among the alcohols, more branching gives a rounder molecule with less contact area, and the boiling point falls."
+ },
+ {
+  "id": "chem-12-07-q002",
+  "section": "chem-12-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which order of acid strength is correct?",
+  "options": [
+   "Ethanol < 4-methylphenol < phenol < 4-nitrophenol",
+   "4-Nitrophenol < phenol < 4-methylphenol < ethanol",
+   "Ethanol < phenol < 4-methylphenol < 4-nitrophenol",
+   "Ethanol < 4-nitrophenol < phenol < 4-methylphenol"
+  ],
+  "answer": 0,
+  "solution": "The more stable the anion, the stronger the acid. In ethoxide the charge stays on oxygen; in phenoxide it is spread over the ring. A nitro group in the para position spreads the charge further. A methyl group releases electrons and makes the anion a little less stable."
+ },
+ {
+  "id": "chem-12-07-q003",
+  "section": "chem-12-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which alkene gives 3-methylbutan-2-ol on hydroboration–oxidation ($\\ce{B2H6}$, then $\\ce{H2O2}$ and NaOH)?",
+  "options": [
+   "[[smiles:CC(C)=CC]]",
+   "[[smiles:CC(C)C=C]]",
+   "[[smiles:C=C(C)CC]]",
+   "[[smiles:CC(C)CC=C]]"
+  ],
+  "answer": 0,
+  "solution": "Hydroboration–oxidation adds H and OH in the opposite way to Markovnikov's rule: OH goes to the doubly bonded carbon with more H atoms. In 2-methylbut-2-ene that is C3, which gives $\\ce{(CH3)2CH-CH(OH)-CH3}$. With dilute acid the same alkene would give 2-methylbutan-2-ol."
+ },
+ {
+  "id": "chem-12-07-q004",
+  "section": "chem-12-07.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Phenol is treated with NaOH and then with bromoethane to give X. X reacts with bromine in ethanoic acid to give Y as the main product. Y is heated with HI. What is formed from Y?",
+  "options": [
+   "[[smiles:Oc1ccc(Br)cc1]] and [[smiles:CCI]]",
+   "[[smiles:Ic1ccc(Br)cc1]] and [[smiles:CCO]]",
+   "[[smiles:Oc1cccc(Br)c1]] and [[smiles:CCI]]",
+   "[[smiles:Oc1ccc(I)cc1]] and [[smiles:CCBr]]"
+  ],
+  "answer": 0,
+  "solution": "X is ethoxybenzene (Williamson synthesis). The ethoxy group directs to ortho and para, and the main product Y is 1-bromo-4-ethoxybenzene. HI breaks the O–ethyl bond, because the O–ring bond is stronger (partial double-bond character). The products are 4-bromophenol and iodoethane."
+ },
+ {
+  "id": "chem-12-07-q005",
+  "section": "chem-12-07.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Four isomers of $\\ce{C5H12O}$ are shaken with Lucas reagent (concentrated HCl and $\\ce{ZnCl2}$) at room temperature. Which one turns cloudy at once?",
+  "options": [
+   "[[smiles:CCC(C)(C)O]]",
+   "[[smiles:CC(C)C(C)O]]",
+   "[[smiles:CC(C)CCO]]",
+   "[[smiles:CCCCCO]]"
+  ],
+  "answer": 0,
+  "solution": "The cloudiness is the insoluble chloroalkane. It forms through a carbocation, so tertiary alcohols react at once, secondary ones after some minutes, and primary ones hardly at all at room temperature. 2-Methylbutan-2-ol is tertiary."
+ },
+ {
+  "id": "chem-12-07-q006",
+  "section": "chem-12-07.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Ethanol is heated with concentrated sulphuric acid. What is the main organic product at 413 K, and what is it at 443 K?",
+  "options": [
+   "Ethoxyethane at 413 K and ethene at 443 K",
+   "Ethene at 413 K and ethoxyethane at 443 K",
+   "Ethanal at 413 K and ethanoic acid at 443 K",
+   "Ethane at 413 K and ethene at 443 K"
+  ],
+  "answer": 0,
+  "solution": "At the lower temperature a second ethanol molecule attacks the protonated alcohol (substitution) and gives the ether. At the higher temperature elimination wins and gives the alkene."
+ },
+ {
+  "id": "chem-12-07-q007",
+  "section": "chem-12-07.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which pair of reagents is best for making 2-methoxy-2-methylpropane (tert-butyl methyl ether) by Williamson synthesis?",
+  "options": [
+   "$\\ce{(CH3)3CONa}$ and $\\ce{CH3Br}$",
+   "$\\ce{CH3ONa}$ and $\\ce{(CH3)3CBr}$",
+   "$\\ce{(CH3)3COH}$ and $\\ce{CH3OH}$",
+   "$\\ce{(CH3)3CBr}$ and $\\ce{CH3OH}$ with sodium metal"
+  ],
+  "answer": 0,
+  "solution": "The reaction is $\\text{S}_\\text{N}2$, so the halide must not be crowded: use $\\ce{CH3Br}$. With a tertiary halide the alkoxide acts as a base instead and removes HBr, which gives 2-methylpropene. Sodium metal with methanol also makes $\\ce{CH3ONa}$, so using it with the tertiary bromide has the same problem."
+ },
+ {
+  "id": "chem-12-07-q008",
+  "section": "chem-12-07.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What are the products when $\\ce{(CH3)3C-O-CH3}$ reacts with one mole of cold concentrated HI?",
+  "options": [
+   "$\\ce{(CH3)3CI}$ and $\\ce{CH3OH}$",
+   "$\\ce{(CH3)3COH}$ and $\\ce{CH3I}$",
+   "$\\ce{(CH3)2C=CH2}$ and $\\ce{CH4}$",
+   "$\\ce{(CH3)3CH}$ and $\\ce{CH3OI}$"
+  ],
+  "answer": 0,
+  "solution": "The protonated ether breaks where it gives the more stable carbocation, $\\ce{(CH3)3C+}$, and iodide joins it ($\\text{S}_\\text{N}1$). If both groups were primary or secondary, iodide would attack the smaller group ($\\text{S}_\\text{N}2$)."
+ },
+ {
+  "id": "chem-12-07-q009",
+  "section": "chem-12-07.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Phenol is heated with chloroform and aqueous sodium hydroxide, and the mixture is then acidified. What is the main product?",
+  "options": [
+   "[[smiles:O=Cc1ccccc1O]]",
+   "[[smiles:O=C(O)c1ccccc1O]]",
+   "[[smiles:ClC(Cl)c1ccccc1]]",
+   "[[smiles:O=Cc1cccc(O)c1]]"
+  ],
+  "answer": 0,
+  "solution": "This is the Reimer–Tiemann reaction. A CHO group enters the ring in the ortho position: the product is salicylaldehyde (2-hydroxybenzaldehyde). With carbon dioxide instead of chloroform (Kolbe's reaction) the product is salicylic acid."
+ },
+ {
+  "id": "chem-12-07-q010",
+  "section": "chem-12-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A mixture of 2-nitrophenol and 4-nitrophenol is separated by steam distillation. Which one comes over with the steam, and why?",
+  "options": [
+   "2-Nitrophenol, because its hydrogen bond is inside the molecule",
+   "4-Nitrophenol, because its hydrogen bond is inside the molecule",
+   "2-Nitrophenol, because its molecules are linked in chains by hydrogen bonds",
+   "4-Nitrophenol, because it is the stronger acid"
+  ],
+  "answer": 0,
+  "solution": "In 2-nitrophenol the OH group and the nitro group are neighbours and form a hydrogen bond within the molecule. The molecules then hardly attract each other, so the compound is more volatile. In 4-nitrophenol the hydrogen bonds link different molecules."
+ },
+ {
+  "id": "chem-12-07-q011",
+  "section": "chem-12-07.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which reagent is best for changing but-2-en-1-ol into but-2-enal?",
+  "options": [
+   "Pyridinium chlorochromate (PCC)",
+   "Acidified $\\ce{KMnO4}$",
+   "$\\ce{LiAlH4}$",
+   "$\\ce{H2}$ with nickel"
+  ],
+  "answer": 0,
+  "solution": "A primary alcohol must be oxidised only as far as the aldehyde. PCC stops there and leaves the C=C bond alone. $\\ce{KMnO4}$ would go on to the acid and also attack the double bond. The other two are reducing agents."
+ },
+ {
+  "id": "chem-12-07-q012",
+  "section": "chem-12-07.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Bromine water is added to an aqueous solution of phenol, and a white solid appears. What is it?",
+  "options": [
+   "[[smiles:Oc1c(Br)cc(Br)cc1Br]]",
+   "[[smiles:Oc1ccc(Br)cc1]]",
+   "[[smiles:Oc1cc(Br)cc(Br)c1]]",
+   "[[smiles:Brc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "The OH group activates the ring strongly, and in water part of the phenol is present as phenoxide, which is even more reactive. All three ortho and para positions are brominated: 2,4,6-tribromophenol. In $\\ce{CS2}$ at low temperature the reaction stops at monobromophenols."
+ }
+]

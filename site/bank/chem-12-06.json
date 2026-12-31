@@ -1,0 +1,201 @@
+[
+ {
+  "id": "chem-12-06-q001",
+  "section": "chem-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these compounds changes most easily into a phenol when it is warmed with aqueous sodium hydroxide?",
+  "options": [
+   "1-Chloro-2,4-dinitrobenzene",
+   "1-Chloro-4-nitrobenzene",
+   "1-Chloro-3-nitrobenzene",
+   "Chlorobenzene"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{OH-}$ attacks the carbon that carries Cl and makes the ring negative. The negative charge appears at the ortho and para positions, where a nitro group can take it up. 1-Chloro-2,4-dinitrobenzene has two such groups. A nitro group in the meta position does not help."
+ },
+ {
+  "id": "chem-12-06-q002",
+  "section": "chem-12-06.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these is an allylic halide?",
+  "options": [
+   "[[smiles:BrC1C=CCCC1]]",
+   "[[smiles:BrC1=CCCCC1]]",
+   "[[smiles:BrC1CC=CCC1]]",
+   "[[smiles:Brc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "In an allylic halide the halogen is on an $sp^3$ carbon atom next to a C=C bond. If the halogen is on the C=C carbon itself, the halide is vinylic, and if it is on a benzene ring, it is an aryl halide. In 4-bromocyclohexene the double bond is one carbon further away."
+ },
+ {
+  "id": "chem-12-06-q003",
+  "section": "chem-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which bromoalkane reacts fastest with sodium iodide in dry acetone?",
+  "options": [
+   "[[smiles:CCCCBr]]",
+   "[[smiles:CC(C)(C)CBr]]",
+   "[[smiles:CCC(C)Br]]",
+   "[[smiles:CC(C)(C)Br]]"
+  ],
+  "answer": 0,
+  "solution": "This is an $\\text{S}_\\text{N}2$ reaction: iodide attacks from the back while bromide leaves, so crowding slows it down. The order is primary > secondary > tertiary. 1-Bromo-2,2-dimethylpropane is primary too, but the bulky tert-butyl group next to the $\\ce{CH2}$ blocks the attack."
+ },
+ {
+  "id": "chem-12-06-q004",
+  "section": "chem-12-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Iodoalkanes are made from chloroalkanes or bromoalkanes with sodium iodide. Why is dry acetone used as the solvent?",
+  "options": [
+   "Sodium chloride and sodium bromide do not dissolve in it, so the reaction is driven forward",
+   "Sodium iodide does not dissolve in it, so the iodoalkane stays pure",
+   "It gives up protons that help the halide ion to leave",
+   "It reduces iodine back to iodide ions"
+  ],
+  "answer": 0,
+  "solution": "NaI dissolves in acetone but NaCl and NaBr do not. They come out as solids, which removes a product. By Le Chatelier's principle the equilibrium moves towards the iodoalkane."
+ },
+ {
+  "id": "chem-12-06-q005",
+  "section": "chem-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "1-Bromo-1-methylcyclohexane reacts with $\\ce{OH-}$ by the $\\text{S}_\\text{N}1$ mechanism. The concentration of the bromide is doubled and that of $\\ce{OH-}$ is tripled. By what factor does the rate change?",
+  "options": [
+   "2",
+   "6",
+   "3",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "The slow step is the breaking of the C–Br bond, which gives a tertiary carbocation. $\\ce{OH-}$ joins only in the fast second step, so rate $=k[\\text{RBr}]$. Doubling the bromide doubles the rate; $\\ce{OH-}$ has no effect."
+ },
+ {
+  "id": "chem-12-06-q006",
+  "section": "chem-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these compounds is chiral?",
+  "options": [
+   "[[smiles:CC1CCCC1=O]]",
+   "[[smiles:CC1CCC(=O)CC1]]",
+   "[[smiles:CCC(Cl)CC]]",
+   "[[smiles:CC(C)CCl]]"
+  ],
+  "answer": 0,
+  "solution": "Look for a carbon atom with four different groups. In 2-methylcyclopentanone C2 carries H, $\\ce{CH3}$, the C=O carbon and a ring $\\ce{CH2}$. In 4-methylcyclohexanone the two ways round the ring from C4 are the same, 3-chloropentane has two equal ethyl groups, and 1-chloro-2-methylpropane has two equal methyl groups."
+ },
+ {
+  "id": "chem-12-06-q007",
+  "section": "chem-12-06.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Which of these ring compounds is chiral?",
+  "options": [
+   "trans-1,2-Dimethylcyclopentane",
+   "cis-1,2-Dimethylcyclopentane",
+   "cis-1,3-Dimethylcyclopentane",
+   "trans-1,4-Dimethylcyclohexane"
+  ],
+  "answer": 0,
+  "solution": "A molecule with a plane of symmetry is achiral. In both cis compounds a plane passes between the two methyl groups and swaps them (they are meso). In trans-1,4-dimethylcyclohexane a plane passes through C1 and C4. The trans-1,2 compound has no such plane, so it is different from its mirror image."
+ },
+ {
+  "id": "chem-12-06-q008",
+  "section": "chem-12-06.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The Newman projections P and Q show two molecules of butan-2-ol. The front carbon atom is C2 and the back one is C3. What is the relation between P and Q?",
+  "figure": {
+   "src": "img/chem-newman-pair.svg",
+   "alt": "Two Newman projections. In both, the front carbon has CH3 at the top and the back carbon has CH3 at the bottom and H at the upper left and upper right. In P the front carbon has H at the lower left and OH at the lower right. In Q it has OH at the lower left and H at the lower right."
+  },
+  "options": [
+   "They are enantiomers",
+   "They are conformers of the same molecule",
+   "They are position isomers",
+   "They are identical"
+  ],
+  "answer": 0,
+  "solution": "P and Q are mirror images. Rotation about the C–C bond turns the front groups together and keeps their order. Going clockwise, the front groups are $\\ce{CH3}$, OH, H in P but $\\ce{CH3}$, H, OH in Q. No rotation changes one order into the other, so C2 has opposite configurations."
+ },
+ {
+  "id": "chem-12-06-q009",
+  "section": "chem-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many β-hydrogen atoms are there in 1-bromo-1-methylcyclohexane?\n[[smiles:BrC1(C)CCCCC1]]",
+  "options": [
+   "7",
+   "4",
+   "3",
+   "10"
+  ],
+  "answer": 0,
+  "solution": "The carbon atom that carries Br is the α-carbon. The β-carbons are the ones next to it: two ring $\\ce{CH2}$ groups and the $\\ce{CH3}$ group. $2+2+3=7$. Each of these hydrogens can be lost in the elimination of HBr."
+ },
+ {
+  "id": "chem-12-06-q010",
+  "section": "chem-12-06.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the main product when 2-bromo-3-methylbutane is heated with alcoholic potassium hydroxide?",
+  "options": [
+   "[[smiles:CC=C(C)C]]",
+   "[[smiles:C=CC(C)C]]",
+   "[[smiles:C=C(C)CC]]",
+   "[[smiles:CC=CC]]"
+  ],
+  "answer": 0,
+  "solution": "HBr is lost. The H can come from C1 or from C3. By Zaitsev's (Saytzeff's) rule the main product is the alkene with more alkyl groups on the double bond, so the H comes from C3: 2-methylbut-2-ene (three alkyl groups)."
+ },
+ {
+  "id": "chem-12-06-q011",
+  "section": "chem-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One enantiomer of 2-bromooctane reacts with NaOH by the $\\text{S}_\\text{N}2$ mechanism. What is the product?",
+  "options": [
+   "Octan-2-ol with the opposite arrangement at C2, optically active",
+   "Octan-2-ol with the same arrangement at C2, optically active",
+   "A racemic mixture of octan-2-ol",
+   "Octan-1-ol, optically inactive"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{OH-}$ attacks from the side opposite to Br, and the other three groups flip over like an umbrella in the wind. Every molecule is inverted, so the product is a single enantiomer. A racemic mixture would be typical of $\\text{S}_\\text{N}1$, where a flat carbocation can be attacked from both sides."
+ },
+ {
+  "id": "chem-12-06-q012",
+  "section": "chem-12-06.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Bromoethane is heated with silver cyanide, $\\ce{AgCN}$. What is the main organic product?",
+  "options": [
+   "Ethyl isocyanide, $\\ce{CH3CH2NC}$",
+   "Propanenitrile, $\\ce{CH3CH2CN}$",
+   "Ethanamine, $\\ce{CH3CH2NH2}$",
+   "Ethene, $\\ce{CH2=CH2}$"
+  ],
+  "answer": 0,
+  "solution": "The cyanide group can attack through C or through N. In ionic KCN, carbon attacks and gives the nitrile. In AgCN the carbon is bonded covalently to silver, so only the lone pair on nitrogen is free to attack."
+ },
+ {
+  "id": "chem-12-06-q013",
+  "section": "chem-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Bromoethane is treated with magnesium in dry ether, and heavy water, $\\ce{D2O}$, is then added. Which hydrocarbon is formed?",
+  "options": [
+   "$\\ce{CH3CH2D}$",
+   "$\\ce{CH3CH3}$",
+   "$\\ce{CH2DCH2D}$",
+   "$\\ce{CH3CH2CH2CH3}$"
+  ],
+  "answer": 0,
+  "solution": "The Grignard reagent $\\ce{CH3CH2MgBr}$ has a negatively polarised carbon, which takes a proton from water. From $\\ce{D2O}$ it takes D. The same reaction with ordinary water destroys the reagent, which is why the ether must be dry."
+ }
+]

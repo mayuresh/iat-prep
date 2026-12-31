@@ -1,0 +1,197 @@
+[
+ {
+  "id": "chem-11-09-q001",
+  "section": "chem-11-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the angle between the two $\\ce{C-Cl}$ bonds in the Newman projection of the most stable conformation of 1,2-dichloroethane, and what is the dipole moment of this conformation?",
+  "options": [
+   "180°, and the dipole moment is zero",
+   "180°, and the dipole moment has its largest value",
+   "60°, and the dipole moment is zero",
+   "0°, and the dipole moment has its largest value"
+  ],
+  "answer": 0,
+  "solution": "The most stable form is staggered, with the two large Cl atoms as far apart as possible (anti, 180°). The two C–Cl dipoles then point in opposite directions and cancel. Eclipsing at 0° gives the largest dipole moment but the least stable form."
+ },
+ {
+  "id": "chem-11-09-q002",
+  "section": "chem-11-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these compounds is aromatic?",
+  "options": [
+   "[[smiles:C1=COC=C1]]",
+   "[[smiles:C1=CC=CC=CC=C1]]",
+   "[[smiles:C1C=CC=C1]]",
+   "[[smiles:C1CC=CC=C1]]"
+  ],
+  "answer": 0,
+  "solution": "An aromatic ring is planar, conjugated all the way round and has $4n+2$ $\\pi$ electrons. In furan, oxygen gives one lone pair: $4+2=6$. Cyclooctatetraene has 8 $\\pi$ electrons. The other two have $sp^3$ carbon atoms that break the conjugation."
+ },
+ {
+  "id": "chem-11-09-q003",
+  "section": "chem-11-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these ions is aromatic?",
+  "options": [
+   "[[smiles:[CH+]1C=CC=CC=C1]]",
+   "[[smiles:[CH-]1C=CC=CC=C1]]",
+   "[[smiles:[CH+]1C=CC=C1]]",
+   "[[smiles:[CH-]1C=C1]]"
+  ],
+  "answer": 0,
+  "solution": "A carbon with a positive charge has an empty p orbital (0 electrons), and one with a negative charge has two $\\pi$ electrons. The seven-membered cation has $6+0=6$ $\\pi$ electrons, which fits $4n+2$. The others have 8, 4 and 4."
+ },
+ {
+  "id": "chem-11-09-q004",
+  "section": "chem-11-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the major product when dry HCl is added to 1-phenylcyclohexene?\n[[smiles:C1=C(c2ccccc2)CCCC1]]",
+  "options": [
+   "[[smiles:ClC1(c2ccccc2)CCCCC1]]",
+   "[[smiles:ClC1CCCCC1c1ccccc1]]",
+   "[[smiles:Clc1ccc(cc1)C1=CCCCC1]]",
+   "[[smiles:ClC1CCCC(C1)c1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{H+}$ adds first and gives the more stable carbocation. Here the positive charge is on the carbon that carries the phenyl group: it is tertiary and also stabilised by resonance with the ring. $\\ce{Cl-}$ then joins that carbon (Markovnikov's rule). HCl does not attack the benzene ring."
+ },
+ {
+  "id": "chem-11-09-q005",
+  "section": "chem-11-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the major product when 2-methylpropene reacts with HBr in the presence of benzoyl peroxide?\n[[smiles:CC(C)=C]]",
+  "options": [
+   "[[smiles:CC(C)CBr]]",
+   "[[smiles:CC(C)(C)Br]]",
+   "[[smiles:BrCC(C)CBr]]",
+   "[[smiles:CC(=C)CBr]]"
+  ],
+  "answer": 0,
+  "solution": "With peroxide and HBr the reaction goes through free radicals. A bromine atom adds first, to the $\\ce{CH2}$ end, because this leaves the more stable tertiary radical. So Br ends up on the carbon with more H atoms, the opposite of Markovnikov's rule."
+ },
+ {
+  "id": "chem-11-09-q006",
+  "section": "chem-11-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Benzene is treated with an acyl chloride and anhydrous $\\ce{AlCl3}$, and the product is reduced with Zn–Hg and concentrated HCl. Which acyl chloride gives (2-methylpropyl)benzene?\n[[smiles:CC(C)Cc1ccccc1]]",
+  "options": [
+   "$\\ce{(CH3)2CHCOCl}$",
+   "$\\ce{(CH3)2CHCH2COCl}$",
+   "$\\ce{CH3CH2CH2COCl}$",
+   "$\\ce{(CH3)3CCOCl}$"
+  ],
+  "answer": 0,
+  "solution": "The $\\ce{C=O}$ of the acyl chloride becomes the $\\ce{CH2}$ next to the ring, so the acyl chloride must have the same four-carbon skeleton: 2-methylpropanoyl chloride. Direct alkylation with 1-chloro-2-methylpropane is a poor route, because the carbocation rearranges and gives mainly tert-butylbenzene."
+ },
+ {
+  "id": "chem-11-09-q007",
+  "section": "chem-11-09.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An alkene is treated with ozone and then with zinc and water. The only products are propanone and ethanal. Which alkene is it?",
+  "options": [
+   "[[smiles:CC(C)=CC]]",
+   "[[smiles:C=C(C)CC]]",
+   "[[smiles:CC=CCC]]",
+   "[[smiles:C=CC(C)C]]"
+  ],
+  "answer": 0,
+  "solution": "Ozonolysis cuts the $\\ce{C=C}$ bond and puts an oxygen atom on each end. Work backwards: remove the two oxygen atoms and join $\\ce{(CH3)2C=}$ to $\\ce{=CHCH3}$. This is 2-methylbut-2-ene."
+ },
+ {
+  "id": "chem-11-09-q008",
+  "section": "chem-11-09.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which reagent changes but-2-yne into trans-but-2-ene?",
+  "options": [
+   "Sodium in liquid ammonia",
+   "Hydrogen with Lindlar's catalyst",
+   "Hydrogen with platinum",
+   "Mercuric sulphate with dilute sulphuric acid"
+  ],
+  "answer": 0,
+  "solution": "Lindlar's catalyst adds both H atoms to the same side of the triple bond and gives the cis alkene. Hydrogen with platinum goes on to butane. Mercuric sulphate with dilute acid adds water and gives butanone."
+ },
+ {
+  "id": "chem-11-09-q009",
+  "section": "chem-11-09.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these hydrocarbons reacts with sodamide ($\\ce{NaNH2}$) to form a sodium salt?",
+  "options": [
+   "[[smiles:CCC#C]]",
+   "[[smiles:CC#CC]]",
+   "[[smiles:C=CC=C]]",
+   "[[smiles:CCC=C]]"
+  ],
+  "answer": 0,
+  "solution": "Only a hydrogen atom on a triply bonded carbon is acidic enough. The $sp$ carbon has 50% s-character, is more electronegative and holds the negative charge better. But-1-yne has such a hydrogen; but-2-yne does not."
+ },
+ {
+  "id": "chem-11-09-q010",
+  "section": "chem-11-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many different monochlorinated structural isomers can form when 2-methylbutane reacts with chlorine in sunlight?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Count the different kinds of hydrogen in $\\ce{(CH3)2CHCH2CH3}$: the two methyl groups on C2 (the same), the H on C2, the $\\ce{CH2}$, and the last $\\ce{CH3}$. That makes 4."
+ },
+ {
+  "id": "chem-11-09-q011",
+  "section": "chem-11-09.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A mixture of bromomethane and bromoethane is heated with sodium in dry ether. How many different alkanes can be formed by coupling?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Any two alkyl groups can join: methyl + methyl (ethane), methyl + ethyl (propane) and ethyl + ethyl (butane). This is why the Wurtz reaction is not a good way to make alkanes with an odd number of carbon atoms."
+ },
+ {
+  "id": "chem-11-09-q012",
+  "section": "chem-11-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "10 mL of a gaseous hydrocarbon needs exactly 65 mL of oxygen for complete combustion and gives 40 mL of carbon dioxide. All volumes are measured at the same temperature and pressure. What is the formula of the hydrocarbon?",
+  "options": [
+   "$\\ce{C4H10}$",
+   "$\\ce{C4H8}$",
+   "$\\ce{C4H6}$",
+   "$\\ce{C3H8}$"
+  ],
+  "answer": 0,
+  "solution": "Volumes of gases are in the ratio of moles. $\\text{C}_x\\text{H}_y+\\left(x+\\tfrac y4\\right)\\ce{O2}\\rightarrow x\\,\\ce{CO2}+\\tfrac y2\\,\\ce{H2O}$. $x=\\dfrac{40}{10}=4$, and $4+\\dfrac y4=6.5$ gives $y=10$."
+ },
+ {
+  "id": "chem-11-09-q013",
+  "section": "chem-11-09.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these alkenes shows cis–trans isomerism?",
+  "options": [
+   "[[smiles:CC=C(C)CC]]",
+   "[[smiles:CC(C)=CC]]",
+   "[[smiles:C=C(C)CC]]",
+   "[[smiles:CC(C)=C(C)CC]]"
+  ],
+  "answer": 0,
+  "solution": "Each carbon atom of the double bond must carry two different groups. In 3-methylpent-2-ene one has H and methyl, and the other has methyl and ethyl. In each of the other alkenes at least one of the doubly bonded carbon atoms carries two identical groups."
+ }
+]

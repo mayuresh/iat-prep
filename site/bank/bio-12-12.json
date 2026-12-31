@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-12-12-q001",
+  "section": "bio-12-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Four places have the following conditions.\nP: warm and wet all year\nQ: warm, with a long dry season\nR: very cold, with a growing season of two months\nS: open ocean, poor in nutrients\nWhich place is expected to have the highest net primary productivity per unit area, and why?",
+  "options": [
+   "P, because temperature and water allow photosynthesis all year",
+   "R, because the cold stops respiration",
+   "S, because the ocean covers the largest area",
+   "Q, because dry air lets in more sunlight"
+  ],
+  "answer": 0,
+  "solution": "Productivity depends on the plants present, nutrients and conditions such as temperature and water. In P nothing stops growth for long, as in a tropical rain forest. A large area raises the total production of the oceans, not the production per unit area. In R, photosynthesis is as limited as respiration."
+ },
+ {
+  "id": "bio-12-12-q002",
+  "section": "bio-12-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which statement about an ecosystem is false?",
+  "options": [
+   "Energy lost as heat by animals is taken up again by plants for photosynthesis",
+   "Nutrients can be used again and again",
+   "Dead bodies of all trophic levels give energy to decomposers",
+   "A longer food chain leaves less energy for the top carnivore"
+  ],
+  "answer": 0,
+  "solution": "Heat cannot be used for photosynthesis, so energy flows one way and the sun must keep supplying it. Nutrients, in contrast, are cycled. Energy is lost at each step, so little remains after many steps."
+ },
+ {
+  "id": "bio-12-12-q003",
+  "section": "bio-12-12.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a grassland the gross primary productivity is 12,000 $\\text{kcal m}^{-2}\\,\\text{yr}^{-1}$ and plants use $40\\%$ of it in respiration. If the 10 per cent law holds from the net productivity onwards, how much energy reaches the primary carnivores?",
+  "options": [
+   "72 $\\text{kcal m}^{-2}\\,\\text{yr}^{-1}$",
+   "48 $\\text{kcal m}^{-2}\\,\\text{yr}^{-1}$",
+   "720 $\\text{kcal m}^{-2}\\,\\text{yr}^{-1}$",
+   "120 $\\text{kcal m}^{-2}\\,\\text{yr}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Net productivity is $12000-4800=7200$. Herbivores get $10\\%$ of it, 720, and primary carnivores $10\\%$ of that, 72. The value 120 forgets the respiration of the plants, and 720 stops one level too early."
+ },
+ {
+  "id": "bio-12-12-q004",
+  "section": "bio-12-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which conditions will dead leaves decompose fastest?",
+  "options": [
+   "Leaves rich in nitrogen and sugars, in warm moist soil with air",
+   "Leaves rich in lignin, in warm moist soil with air",
+   "Leaves rich in nitrogen and sugars, in cold waterlogged soil",
+   "Leaves rich in lignin, in cold dry soil"
+  ],
+  "answer": 0,
+  "solution": "Soil microbes work fastest when it is warm and moist and oxygen is present. Lignin and chitin are hard to break down, while nitrogen and water-soluble sugars speed up the process. Waterlogged soil lacks oxygen."
+ },
+ {
+  "id": "bio-12-12-q005",
+  "section": "bio-12-12.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which step of decomposition carries water-soluble inorganic nutrients down into the soil?",
+  "options": [
+   "Leaching",
+   "Fragmentation",
+   "Humification",
+   "Catabolism"
+  ],
+  "answer": 0,
+  "solution": "In leaching, water-soluble nutrients go down into the soil and get precipitated as unavailable salts. Fragmentation is the breaking of detritus into small pieces by animals like earthworms. Catabolism is breakdown by microbial enzymes, and humification forms the dark humus."
+ },
+ {
+  "id": "bio-12-12-q006",
+  "section": "bio-12-12.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a part of the sea, $4\\ \\text{g m}^{-2}$ of phytoplankton support $20\\ \\text{g m}^{-2}$ of zooplankton. How can so little phytoplankton feed so much zooplankton?",
+  "options": [
+   "Phytoplankton reproduce and are replaced very quickly",
+   "Energy flows from zooplankton to phytoplankton",
+   "Zooplankton make part of their own food by photosynthesis",
+   "The pyramid of energy is also inverted here"
+  ],
+  "answer": 0,
+  "solution": "Biomass is only what is present at one moment. Phytoplankton multiply fast and are eaten fast, so over a year they produce far more than $4\\ \\text{g m}^{-2}$. The pyramid of energy is always upright, because some energy is lost as heat at each step."
+ },
+ {
+  "id": "bio-12-12-q007",
+  "section": "bio-12-12.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In the food chain grass to grasshopper to frog to snake to eagle, what are the trophic level and the consumer rank of the snake?",
+  "options": [
+   "Fourth trophic level; tertiary consumer",
+   "Third trophic level; tertiary consumer",
+   "Fourth trophic level; secondary consumer",
+   "Fifth trophic level; tertiary consumer"
+  ],
+  "answer": 0,
+  "solution": "Producers are the first trophic level, so the levels are grass 1, grasshopper 2, frog 3, snake 4, eagle 5. Consumers are counted from the herbivore, so the snake is the third, or tertiary, consumer."
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "bio-11-09-q001",
+  "section": "bio-11-09.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Palmitic acid has the formula $\\ce{C16H32O2}$ (molar mass 256) and glycerol has molar mass 92. What is the molar mass of a triglyceride made only from these?",
+  "options": [
+   "806",
+   "860",
+   "348",
+   "842"
+  ],
+  "answer": 0,
+  "solution": "Three fatty acids are joined to one glycerol by ester bonds, and each bond releases one water molecule. So the mass is $3\\times256+92-3\\times18=806$. 860 forgets to subtract the water, and 842 subtracts only one water."
+ },
+ {
+  "id": "bio-11-09-q002",
+  "section": "bio-11-09.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An enzyme splits a triglyceride by hydrolysis but removes only the two outer fatty acids. What are the products from one molecule of triglyceride?",
+  "options": [
+   "One monoglyceride and two fatty acids",
+   "One diglyceride and one fatty acid",
+   "One glycerol and three fatty acids",
+   "One phospholipid and two fatty acids"
+  ],
+  "answer": 0,
+  "solution": "A triglyceride carries three fatty acids on glycerol. Removing two leaves glycerol with one fatty acid, a monoglyceride. Free glycerol would need the third bond to be broken as well, and a phospholipid would need phosphate."
+ },
+ {
+  "id": "bio-11-09-q003",
+  "section": "bio-11-09.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A protein that is a single chain of 150 amino acids is partly digested, and exactly 4 of its peptide bonds are broken. Which description of the result is correct?",
+  "options": [
+   "5 shorter peptides with 145 peptide bonds in all, after using 4 water molecules",
+   "4 shorter peptides with 146 peptide bonds in all, after using 4 water molecules",
+   "5 shorter peptides with 146 peptide bonds in all, after releasing 4 water molecules",
+   "150 free amino acids, after using 149 water molecules"
+  ],
+  "answer": 0,
+  "solution": "A chain of 150 amino acids has 149 peptide bonds. Four cuts give 5 pieces and leave $149-4=145$ bonds. Hydrolysis uses one water molecule for each bond broken. Partial digestion of this kind gives mixtures such as proteoses and peptones."
+ },
+ {
+  "id": "bio-11-09-q004",
+  "section": "bio-11-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each molecule (P to S) with its description (i to iv).\nP. Inulin\nQ. Collagen\nR. Morphine\nS. Lecithin\n(i) Alkaloid, a secondary metabolite\n(ii) Lipid that contains phosphorus\n(iii) Polymer of fructose\n(iv) Polymer of different amino acids",
+  "options": [
+   "P-(iii), Q-(iv), R-(i), S-(ii)",
+   "P-(iv), Q-(iii), R-(i), S-(ii)",
+   "P-(iii), Q-(iv), R-(ii), S-(i)",
+   "P-(iv), Q-(iii), R-(ii), S-(i)"
+  ],
+  "answer": 0,
+  "solution": "Inulin is a polysaccharide of fructose; do not confuse it with insulin, which is a protein. Collagen is a protein, so a heteropolymer of amino acids. Morphine is an alkaloid, and lecithin is a phospholipid found in membranes."
+ },
+ {
+  "id": "bio-11-09-q005",
+  "section": "bio-11-09.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At a low substrate concentration, substance X cuts the rate of an enzyme reaction to $30\\%$. When the substrate concentration is raised very high, X has almost no effect. How does X most likely act?",
+  "options": [
+   "It resembles the substrate and binds to the active site",
+   "It binds firmly at a site away from the active site",
+   "It denatures the enzyme",
+   "It removes the metal ion that the enzyme needs"
+  ],
+  "answer": 0,
+  "solution": "Plenty of substrate can overcome the inhibition only if both compete for the same place, so X is a competitive inhibitor that resembles the substrate. In the other three cases extra substrate could not bring the rate back to normal."
+ },
+ {
+  "id": "bio-11-09-q006",
+  "section": "bio-11-09.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The rate of an enzyme reaction was measured at different substrate concentrations.\n[S] (mM): 2, 4, 8, 16, 32\nRate (units): 10, 16.7, 25, 33.3, 40\nWith a very large amount of substrate the rate levels off at 50 units. What is the $K_m$ of the enzyme?",
+  "options": [
+   "8 mM",
+   "25 mM",
+   "16 mM",
+   "32 mM"
+  ],
+  "answer": 0,
+  "solution": "$K_m$ is the substrate concentration at which the rate is half of $V_{max}$. Half of 50 is 25, and that rate is reached at 8 mM. The value 25 is a rate, not a concentration."
+ },
+ {
+  "id": "bio-11-09-q007",
+  "section": "bio-11-09.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a reaction the substrate has 40 units of energy, the transition state 110 units and the product 15 units. An enzyme lowers the energy of the transition state to 70 units. What are the activation energy with the enzyme and the energy released by the reaction?",
+  "options": [
+   "30 units and 25 units",
+   "30 units and 55 units",
+   "70 units and 25 units",
+   "55 units and 40 units"
+  ],
+  "answer": 0,
+  "solution": "Activation energy is the climb from substrate to transition state: $70-40=30$. The energy released is the difference between substrate and product, $40-15=25$. The enzyme changes the climb but not the overall energy difference."
+ },
+ {
+  "id": "bio-11-09-q008",
+  "section": "bio-11-09.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "An enzyme solution is kept in a bag through which only small molecules can pass, in a large volume of water. It loses its activity. Activity returns when the outside water, boiled and concentrated, is added back. What had left the bag?",
+  "options": [
+   "A co-enzyme",
+   "The apoenzyme",
+   "A competitive inhibitor",
+   "The substrate-binding part of the protein"
+  ],
+  "answer": 0,
+  "solution": "The missing substance is small, survives boiling and is needed for activity, which fits a loosely bound co-enzyme. The apoenzyme is a protein: too big to leave, and boiling would denature it. Losing an inhibitor would raise the activity, not lower it."
+ },
+ {
+  "id": "bio-11-09-q009",
+  "section": "bio-11-09.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Iodine solution turns starch blue but does not colour cellulose, although both are made of glucose. Why?",
+  "options": [
+   "Starch forms helices that hold iodine, and cellulose does not",
+   "Cellulose is a heteropolymer",
+   "Starch contains nitrogen, which binds iodine",
+   "Cellulose is a protein"
+  ],
+  "answer": 0,
+  "solution": "The colour comes from iodine molecules held inside the helical part of starch. Cellulose has no complex helices. Both are homopolymers of glucose and neither contains nitrogen."
+ },
+ {
+  "id": "bio-11-09-q010",
+  "section": "bio-11-09.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Haemoglobin from an adult is treated so that its subunits separate but each chain stays folded. Which level of structure is lost, and how many chains are set free from one molecule?",
+  "options": [
+   "Quaternary structure; 4 chains",
+   "Tertiary structure; 4 chains",
+   "Quaternary structure; 2 chains",
+   "Primary structure; 2 chains"
+  ],
+  "answer": 0,
+  "solution": "The arrangement of subunits with respect to one another is the quaternary structure. Adult haemoglobin has two alpha and two beta chains, so 4 are released. Each chain is still folded, so the tertiary structure is intact, and no peptide bond is broken."
+ }
+]

@@ -58,5 +58,50 @@
   ],
   "answer": 0,
   "solution": "$|\\vec a+\\vec b+\\vec c|^2=3+2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)=0$, so the sum is $-\\dfrac32$."
+ },
+ {
+  "id": "math-12-10-q005",
+  "section": "math-12-10.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many unit vectors in the XY-plane are perpendicular to $\\hat i+2\\hat j+3\\hat k$?",
+  "options": [
+   "Exactly 2",
+   "Exactly 1",
+   "Infinitely many",
+   "None"
+  ],
+  "answer": 0,
+  "solution": "A vector in the XY-plane is $a\\hat i+b\\hat j$. Being perpendicular needs $a+2b=0$, which fixes a line of directions. Unit length leaves two opposite vectors, $\\pm\\dfrac1{\\sqrt5}(2\\hat i-\\hat j)$. In space, without the XY-plane condition, there would be infinitely many."
+ },
+ {
+  "id": "math-12-10-q006",
+  "section": "math-12-10.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $\\vec a=\\hat i+\\hat j$ and $\\vec b=2\\hat i-\\hat k$. A vector $\\vec r$ satisfies $\\vec r\\times\\vec a=\\vec b\\times\\vec a$ and $\\vec r\\times\\vec b=\\vec a\\times\\vec b$. What is $|\\vec r|$?",
+  "options": [
+   "$\\sqrt{11}$",
+   "$\\sqrt3$",
+   "$\\sqrt7$",
+   "$\\sqrt2+\\sqrt5$"
+  ],
+  "answer": 0,
+  "solution": "The first condition is $(\\vec r-\\vec b)\\times\\vec a=\\vec0$, so $\\vec r=\\vec b+\\lambda\\vec a$. The second gives $\\vec r=\\vec a+\\mu\\vec b$. As $\\vec a$ and $\\vec b$ are not parallel, $\\lambda=\\mu=1$ and $\\vec r=\\vec a+\\vec b=3\\hat i+\\hat j-\\hat k$. Its length is $\\sqrt{9+1+1}=\\sqrt{11}$."
+ },
+ {
+  "id": "math-12-10-q007",
+  "section": "math-12-10.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Points $A$, $B$ and $C$ have position vectors $\\hat i+2\\hat j+3\\hat k$, $3\\hat i+3\\hat j+5\\hat k$ and $2\\hat i+4\\hat j+\\hat k$. Which statement is TRUE?",
+  "options": [
+   "$\\overrightarrow{AB}$ and $\\overrightarrow{AC}$ are perpendicular and have equal length",
+   "$A$, $B$ and $C$ are collinear",
+   "$ABC$ is an equilateral triangle",
+   "$\\overrightarrow{AB}$ and $\\overrightarrow{BC}$ are perpendicular"
+  ],
+  "answer": 0,
+  "solution": "$\\overrightarrow{AB}=2\\hat i+\\hat j+2\\hat k$ and $\\overrightarrow{AC}=\\hat i+2\\hat j-2\\hat k$. Both have length 3, and $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=2+2-4=0$. So there is a right angle at $A$ and $AB=AC$."
  }
 ]

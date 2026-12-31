@@ -1,0 +1,111 @@
+[
+ {
+  "id": "bio-11-14-q001",
+  "section": "bio-11-14.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The figure shows oxygen dissociation curves of haemoglobin under two conditions, P and Q. Blood that is fully saturated carries 20 mL of oxygen in every 100 mL. At a partial pressure of 40 mm Hg, how much more oxygen has been given up by 100 mL of blood under condition Q than under P, and what could have changed P into Q?",
+  "figure": {
+   "src": "img/bio-oxygen-curves.svg",
+   "alt": "Graph of haemoglobin saturation in per cent against partial pressure of oxygen from 0 to 100 mm Hg. Two S-shaped curves: solid curve P lies to the left of dashed curve Q, with grid lines at every 20 mm Hg and every 25 per cent."
+  },
+  "options": [
+   "5 mL more; a rise in $\\ce{pCO2}$",
+   "5 mL more; a fall in $\\ce{H+}$ concentration",
+   "15 mL more; a rise in $\\ce{pCO2}$",
+   "10 mL more; a fall in temperature"
+  ],
+  "answer": 0,
+  "solution": "At 40 mm Hg the saturation is $75\\%$ on P and $50\\%$ on Q. The difference, $25\\%$ of 20 mL, is 5 mL. High $\\ce{pCO2}$, high $\\ce{H+}$ and high temperature shift the curve to the right and make haemoglobin release oxygen more easily. A fall in $\\ce{H+}$ or temperature shifts it to the left."
+ },
+ {
+  "id": "bio-11-14-q002",
+  "section": "bio-11-14.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Compared with blood in the lungs, what is true of blood in the capillaries of a hard-working leg muscle, and how does it affect oxyhaemoglobin?",
+  "options": [
+   "pH is lower and temperature higher, so more oxygen is released",
+   "pH is higher and temperature higher, so more oxygen is released",
+   "pH is lower and temperature lower, so less oxygen is released",
+   "pH is higher and temperature lower, so more oxygen is released"
+  ],
+  "answer": 0,
+  "solution": "Working muscle gives out $\\ce{CO2}$, acid and heat. More $\\ce{H+}$ means a lower pH. Low $\\ce{pO2}$, high $\\ce{pCO2}$, high $\\ce{H+}$ and a higher temperature all favour the release of oxygen, just where it is needed."
+ },
+ {
+  "id": "bio-11-14-q003",
+  "section": "bio-11-14.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A person's tidal volume is 500 mL, inspiratory reserve volume 2700 mL, expiratory reserve volume 1000 mL and residual volume 1100 mL. What are the vital capacity and the functional residual capacity?",
+  "options": [
+   "4200 mL and 2100 mL",
+   "5300 mL and 2100 mL",
+   "4200 mL and 1600 mL",
+   "3200 mL and 1500 mL"
+  ],
+  "answer": 0,
+  "solution": "Vital capacity is all the air that can be moved: $500+2700+1000=4200$ mL. Functional residual capacity is what stays in the lungs after a normal expiration: $1000+1100=2100$ mL. 5300 mL is the total lung capacity."
+ },
+ {
+  "id": "bio-11-14-q004",
+  "section": "bio-11-14.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A blood sample from a healthy resting person has $\\ce{pO2}=40$ mm Hg and $\\ce{pCO2}=45$ mm Hg. From which vessel was it most likely taken?",
+  "options": [
+   "Pulmonary artery",
+   "Pulmonary vein",
+   "Aorta",
+   "Renal artery"
+  ],
+  "answer": 0,
+  "solution": "These are the values for deoxygenated blood. Only the pulmonary artery in the list carries deoxygenated blood, from the right ventricle to the lungs. Pulmonary vein, aorta and renal artery carry oxygenated blood, with $\\ce{pO2}$ about 95 and $\\ce{pCO2}$ about 40."
+ },
+ {
+  "id": "bio-11-14-q005",
+  "section": "bio-11-14.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A drug blocks carbonic anhydrase in red blood cells. Which form of $\\ce{CO2}$ transport is most affected?",
+  "options": [
+   "Bicarbonate, which normally carries about $70\\%$ of the $\\ce{CO2}$",
+   "Carbamino-haemoglobin, which normally carries about $70\\%$ of the $\\ce{CO2}$",
+   "Dissolved $\\ce{CO2}$, which normally carries about $25\\%$ of the $\\ce{CO2}$",
+   "Bicarbonate, which normally carries about $7\\%$ of the $\\ce{CO2}$"
+  ],
+  "answer": 0,
+  "solution": "Carbonic anhydrase speeds up the change of $\\ce{CO2}$ and water to carbonic acid, which splits into $\\ce{H+}$ and bicarbonate. About $70\\%$ of $\\ce{CO2}$ travels as bicarbonate, 20 to $25\\%$ on haemoglobin and about $7\\%$ dissolved in plasma."
+ },
+ {
+  "id": "bio-11-14-q006",
+  "section": "bio-11-14.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What happens when the diaphragm and the external intercostal muscles contract?",
+  "options": [
+   "Lung volume rises, pressure in the lungs falls and air flows in",
+   "Lung volume rises, pressure in the lungs rises and air flows in",
+   "Lung volume falls, pressure in the lungs rises and air flows out",
+   "Lung volume falls, pressure in the lungs falls and air flows out"
+  ],
+  "answer": 0,
+  "solution": "The diaphragm flattens and the ribs lift, so the thorax and the lungs grow larger. A larger volume lowers the pressure below that of the atmosphere, so air moves in. Air always flows from higher to lower pressure."
+ },
+ {
+  "id": "bio-11-14-q007",
+  "section": "bio-11-14.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a long-term smoker the walls between many alveoli have broken down, leaving fewer and larger air spaces. Why is the person short of breath?",
+  "options": [
+   "The surface area for gas exchange is reduced",
+   "The bronchi are narrowed by an allergy",
+   "Haemoglobin can no longer bind oxygen",
+   "The solubility of oxygen in blood is reduced"
+  ],
+  "answer": 0,
+  "solution": "This is emphysema. Many tiny alveoli give a large surface; when their walls break, the area falls even if the air volume is the same. Narrowed, inflamed bronchi are a feature of asthma."
+ }
+]

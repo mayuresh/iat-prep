@@ -1,0 +1,92 @@
+[
+ {
+  "id": "phy-12-08-q001",
+  "section": "phy-12-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The electric field of an electromagnetic wave in vacuum is $\\vec E=60\\cos(kx+\\omega t)\\,\\hat k\\ \\text{V m}^{-1}$. What is its magnetic field, in tesla? (Take $c=3\\times10^8\\ \\text{m s}^{-1}$.)",
+  "options": [
+   "$2\\times10^{-7}\\cos(kx+\\omega t)\\,\\hat j$",
+   "$-2\\times10^{-7}\\cos(kx+\\omega t)\\,\\hat j$",
+   "$2\\times10^{-7}\\cos(kx+\\omega t)\\,\\hat i$",
+   "$1.8\\times10^{10}\\cos(kx+\\omega t)\\,\\hat j$"
+  ],
+  "answer": 0,
+  "solution": "The phase $kx+\\omega t$ means the wave travels along $-x$. $\\vec E\\times\\vec B$ must point along $-\\hat i$. As $\\hat k\\times\\hat j=-\\hat i$, $\\vec B$ is along $+\\hat j$ when $\\vec E$ is along $+\\hat k$. $B_0=\\dfrac{E_0}c=\\dfrac{60}{3\\times10^8}=2\\times10^{-7}\\ \\text{T}$."
+ },
+ {
+  "id": "phy-12-08-q002",
+  "section": "phy-12-08.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The voltage across a $2\\ \\mu\\text{F}$ parallel plate capacitor is rising at $500\\ \\text{V s}^{-1}$. What is the displacement current between its plates?",
+  "options": [
+   "$1.0\\ \\text{mA}$",
+   "$0.25\\ \\text{mA}$",
+   "$0\\ \\text{mA}$",
+   "$4.0\\ \\text{mA}$"
+  ],
+  "answer": 0,
+  "solution": "$i_d=\\epsilon_0\\dfrac{d\\Phi_E}{dt}=C\\dfrac{dV}{dt}=2\\times10^{-6}\\times500=10^{-3}\\ \\text{A}=1.0\\ \\text{mA}$. It equals the conduction current in the wires, although no charge crosses the gap."
+ },
+ {
+  "id": "phy-12-08-q003",
+  "section": "phy-12-08.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In an electromagnetic wave in vacuum, the electric field varies as $E=E_0\\sin(kx-6\\pi\\times10^{8}\\,t)$ in SI units. What is the wavelength? (Take $c=3\\times10^8\\ \\text{m s}^{-1}$.)",
+  "options": [
+   "$1.0\\ \\text{m}$",
+   "$2.0\\ \\text{m}$",
+   "$0.5\\ \\text{m}$",
+   "$6.3\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "$\\omega=6\\pi\\times10^8\\ \\text{rad s}^{-1}$, so $f=\\dfrac\\omega{2\\pi}=3\\times10^8\\ \\text{Hz}$. $\\lambda=\\dfrac cf=1.0\\ \\text{m}$."
+ },
+ {
+  "id": "phy-12-08-q004",
+  "section": "phy-12-08.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An electric charge oscillates to and fro at a steady frequency. What does it give out?",
+  "options": [
+   "Electromagnetic waves of the same frequency",
+   "Electromagnetic waves of twice the frequency",
+   "Only a steady electric field",
+   "Only a steady magnetic field"
+  ],
+  "answer": 0,
+  "solution": "An oscillating charge is an accelerated charge, and accelerated charges radiate electromagnetic waves. The fields around it vary with the oscillation of the charge, so the waves have the same frequency."
+ },
+ {
+  "id": "phy-12-08-q005",
+  "section": "phy-12-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A transparent medium has relative permittivity $2.25$ and relative permeability $1$. A radio wave of wavelength $30\\ \\text{m}$ in vacuum enters this medium. What is its wavelength in the medium?",
+  "options": [
+   "$20\\ \\text{m}$",
+   "$45\\ \\text{m}$",
+   "$30\\ \\text{m}$",
+   "$13.3\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The speed in the medium is $\\dfrac c{\\sqrt{\\mu_r\\epsilon_r}}=\\dfrac c{1.5}$. The frequency does not change, so the wavelength becomes $\\dfrac{30}{1.5}=20\\ \\text{m}$."
+ },
+ {
+  "id": "phy-12-08-q006",
+  "section": "phy-12-08.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "According to NCERT, why is food that contains water heated well in a microwave oven?",
+  "options": [
+   "The frequency of the microwaves matches the resonant frequency of water molecules",
+   "Microwaves have a higher frequency than visible light",
+   "Microwaves are strongly absorbed by the walls of the oven, which heat the food",
+   "Microwaves break up the nuclei of the hydrogen atoms in water"
+  ],
+  "answer": 0,
+  "solution": "NCERT says the microwave frequency is chosen to match the resonant frequency of water molecules. Energy then passes well from the waves to the molecules, and their kinetic energy rises. Microwaves have a much lower frequency than visible light."
+ }
+]

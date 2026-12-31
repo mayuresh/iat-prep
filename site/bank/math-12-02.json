@@ -58,5 +58,65 @@
   ],
   "answer": 0,
   "solution": "$-1\\le2x-3\\le1$ gives $2\\le2x\\le4$, so $1\\le x\\le2$."
+ },
+ {
+  "id": "math-12-02-q005",
+  "section": "math-12-02.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Let $f(x)=\\sin(\\tan^{-1}x)$ for all real $x$. Which statement is TRUE?",
+  "options": [
+   "$f$ is increasing on $\\mathbb{R}$",
+   "$f$ is increasing for $x>0$ and decreasing for $x<0$",
+   "$f$ is decreasing on $\\mathbb{R}$",
+   "$f(x)=1$ for some real $x$"
+  ],
+  "answer": 0,
+  "solution": "$\\tan^{-1}x$ increases from $-\\dfrac\\pi2$ to $\\dfrac\\pi2$ without reaching either, and $\\sin$ is increasing between these values. So $f$ is increasing on all of $\\mathbb{R}$. In fact $f(x)=\\dfrac x{\\sqrt{1+x^2}}$, which is always less than 1."
+ },
+ {
+  "id": "math-12-02-q006",
+  "section": "math-12-02.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Which real numbers $x$ satisfy $\\tan^{-1}\\dfrac x2+\\tan^{-1}\\dfrac x3=\\dfrac\\pi4$?",
+  "options": [
+   "Only $x=1$",
+   "Only $x=-6$",
+   "$x=1$ and $x=-6$",
+   "Only $x=6$"
+  ],
+  "answer": 0,
+  "solution": "Taking $\\tan$ of both sides, $\\dfrac{\\frac x2+\\frac x3}{1-\\frac{x^2}6}=1$, so $x^2+5x-6=0$ and $x=1$ or $x=-6$. But $x=-6$ makes both angles negative, so their sum cannot be $\\dfrac\\pi4$. Only $x=1$ works."
+ },
+ {
+  "id": "math-12-02-q007",
+  "section": "math-12-02.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is the value of $\\sin^{-1}(\\sin5)$, where 5 is in radians?",
+  "options": [
+   "$5-2\\pi$",
+   "$5$",
+   "$\\pi-5$",
+   "$2\\pi-5$"
+  ],
+  "answer": 0,
+  "solution": "The answer must lie between $-\\dfrac\\pi2$ and $\\dfrac\\pi2$ (about $\\pm1.57$), so it is not 5. Going back one full turn, $\\sin5=\\sin(5-2\\pi)$, and $5-2\\pi\\approx-1.28$ is in the range."
+ },
+ {
+  "id": "math-12-02-q008",
+  "section": "math-12-02.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is the range of $f(x)=\\sin^{-1}x+2\\cos^{-1}x$?",
+  "options": [
+   "$\\left[\\dfrac\\pi2,\\dfrac{3\\pi}2\\right]$",
+   "$\\left[0,\\pi\\right]$",
+   "$\\left[-\\dfrac\\pi2,\\dfrac{5\\pi}2\\right]$",
+   "$\\left[\\dfrac\\pi2,\\pi\\right]$"
+  ],
+  "answer": 0,
+  "solution": "$\\sin^{-1}x+\\cos^{-1}x=\\dfrac\\pi2$, so $f(x)=\\dfrac\\pi2+\\cos^{-1}x$. As $\\cos^{-1}x$ takes all values from 0 to $\\pi$, the range is $\\left[\\dfrac\\pi2,\\dfrac{3\\pi}2\\right]$. Adding the separate ranges is wrong, because both terms depend on the same $x$."
  }
 ]

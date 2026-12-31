@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-11-10-q001",
+  "section": "phy-11-10.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The specific heat capacity of a material is proportional to its absolute temperature. Two blocks of this material with equal masses, at $300\\ \\text{K}$ and $400\\ \\text{K}$, are placed in contact and lose no heat to the surroundings. What is their final temperature, to the nearest kelvin?",
+  "options": [
+   "$354\\ \\text{K}$",
+   "$350\\ \\text{K}$",
+   "$346\\ \\text{K}$",
+   "$357\\ \\text{K}$"
+  ],
+  "answer": 0,
+  "solution": "With $c=aT$, the heat to go from $T_1$ to $T_2$ is $\\dfrac{ma}2(T_2^2-T_1^2)$. Heat gained = heat lost: $T^2-300^2=400^2-T^2$, so $T=\\sqrt{\\dfrac{300^2+400^2}2}\\approx354\\ \\text{K}$. It is above $350\\ \\text{K}$ because the hotter block has the larger heat capacity."
+ },
+ {
+  "id": "phy-11-10-q002",
+  "section": "phy-11-10.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "As a star grows old, the wavelength at which it radiates most strongly falls to half its earlier value, and the total power it radiates becomes 64 times as large. Treat the star as a black-body sphere. By what factor does its volume change?",
+  "options": [
+   "$8$",
+   "$4$",
+   "$2$",
+   "$64$"
+  ],
+  "answer": 0,
+  "solution": "By Wien's law, $\\lambda_mT$ is constant, so $T$ doubles. The power is $\\sigma AT^4$, and $T^4$ alone gives a factor of 16. The area must therefore grow by $\\dfrac{64}{16}=4$, the radius by 2 and the volume by 8."
+ },
+ {
+  "id": "phy-11-10-q003",
+  "section": "phy-11-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A glass vessel of capacity $1000\\ \\text{cm}^3$ is completely filled with a liquid. The coefficient of volume expansion of the liquid is $1.8\\times10^{-4}\\ \\text{K}^{-1}$ and the coefficient of linear expansion of glass is $1.0\\times10^{-5}\\ \\text{K}^{-1}$. How much liquid overflows when both are heated by $50\\ \\text{K}$?",
+  "options": [
+   "$7.5\\ \\text{cm}^3$",
+   "$9.0\\ \\text{cm}^3$",
+   "$8.5\\ \\text{cm}^3$",
+   "$10.5\\ \\text{cm}^3$"
+  ],
+  "answer": 0,
+  "solution": "The liquid expands by $1000\\times1.8\\times10^{-4}\\times50=9.0\\ \\text{cm}^3$. The vessel's volume coefficient is $3\\times10^{-5}\\ \\text{K}^{-1}$, so its capacity grows by $1.5\\ \\text{cm}^3$. The overflow is $7.5\\ \\text{cm}^3$."
+ },
+ {
+  "id": "phy-11-10-q004",
+  "section": "phy-11-10.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$100\\ \\text{g}$ of ice at $0^\\circ\\text{C}$ is put into $200\\ \\text{g}$ of water at $55^\\circ\\text{C}$. No heat is lost to the surroundings. What is the final temperature? (Latent heat of fusion $=80\\ \\text{cal g}^{-1}$, specific heat capacity of water $=1\\ \\text{cal g}^{-1}\\,^\\circ\\text{C}^{-1}$.)",
+  "options": [
+   "$10\\ ^\\circ\\text{C}$",
+   "$0\\ ^\\circ\\text{C}$",
+   "$36.7\\ ^\\circ\\text{C}$",
+   "$15\\ ^\\circ\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "Cooling the water to $0^\\circ\\text{C}$ would release $200\\times55=11000\\ \\text{cal}$. Melting all the ice takes $8000\\ \\text{cal}$, so all of it melts. The remaining $3000\\ \\text{cal}$ warms $300\\ \\text{g}$ of water by $10^\\circ\\text{C}$."
+ },
+ {
+  "id": "phy-11-10-q005",
+  "section": "phy-11-10.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two rods of equal length and equal cross-section are joined end to end. The first rod has 3 times the thermal conductivity of the second. The free end of the first is kept at $100^\\circ\\text{C}$ and the free end of the second at $0^\\circ\\text{C}$. The sides are insulated. What is the steady temperature of the junction?",
+  "options": [
+   "$75\\ ^\\circ\\text{C}$",
+   "$25\\ ^\\circ\\text{C}$",
+   "$50\\ ^\\circ\\text{C}$",
+   "$67\\ ^\\circ\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "In the steady state the same heat current flows in both rods: $3K(100-T)=K(T-0)$, so $T=75^\\circ\\text{C}$. The better conductor has the smaller temperature drop."
+ },
+ {
+  "id": "phy-11-10-q006",
+  "section": "phy-11-10.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A cup of tea in a room at $20^\\circ\\text{C}$ cools from $80^\\circ\\text{C}$ to $50^\\circ\\text{C}$ in $10$ minutes. It follows Newton's law of cooling. What is its temperature after another $10$ minutes?",
+  "options": [
+   "$35\\ ^\\circ\\text{C}$",
+   "$20\\ ^\\circ\\text{C}$",
+   "$31\\ ^\\circ\\text{C}$",
+   "$40\\ ^\\circ\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "The excess over room temperature falls from $60$ to $30$, that is by half, in 10 minutes. In the next 10 minutes it halves again to $15$. The temperature is $20+15=35^\\circ\\text{C}$."
+ },
+ {
+  "id": "phy-11-10-q007",
+  "section": "phy-11-10.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A faulty thermometer reads $5^\\circ$ in melting ice and $95^\\circ$ in steam at normal pressure. Its scale is evenly spaced. What is the true temperature when it reads $59^\\circ$?",
+  "options": [
+   "$60\\ ^\\circ\\text{C}$",
+   "$59\\ ^\\circ\\text{C}$",
+   "$54\\ ^\\circ\\text{C}$",
+   "$64\\ ^\\circ\\text{C}$"
+  ],
+  "answer": 0,
+  "solution": "Its 90 divisions cover $100^\\circ\\text{C}$. The reading is $59-5=54$ divisions above the ice point, so the true temperature is $\\dfrac{54}{90}\\times100=60^\\circ\\text{C}$."
+ }
+]

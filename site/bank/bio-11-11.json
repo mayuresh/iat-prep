@@ -13,5 +13,155 @@
   ],
   "answer": 0,
   "solution": "PEP carboxylase in mesophyll cells joins $\\ce{CO2}$ to phosphoenolpyruvate (PEP), giving the 4-carbon oxaloacetic acid. RuBP accepts $\\ce{CO2}$ later, in the bundle sheath cells."
+ },
+ {
+  "id": "bio-11-11-q002",
+  "section": "bio-11-11.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Thylakoids are separated from the stroma and kept in light with water, ADP, phosphate and $\\ce{NADP+}$, but without $\\ce{CO2}$. Which substances will they form?",
+  "options": [
+   "ATP, NADPH and $\\ce{O2}$",
+   "ATP and sugar only",
+   "Sugar and $\\ce{O2}$ only",
+   "No new substances"
+  ],
+  "answer": 0,
+  "solution": "The light reactions take place in the thylakoid membranes and need no $\\ce{CO2}$. They make ATP and NADPH and release $\\ce{O2}$ from water. Sugar is made in the stroma, where $\\ce{CO2}$ is fixed."
+ },
+ {
+  "id": "bio-11-11-q003",
+  "section": "bio-11-11.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Chloroplasts are given only light of wavelength 710 nm. ATP is formed, but almost no $\\ce{O2}$ is released and no NADPH is made. Why?",
+  "options": [
+   "Only PS I is excited, and its electrons return to it by cyclic flow",
+   "Only PS II is excited, and its electrons go to oxygen",
+   "Both photosystems work, but the stroma uses up the NADPH at once",
+   "Light of this wavelength splits water without forming ATP"
+  ],
+  "answer": 0,
+  "solution": "PS II works at 680 nm, so beyond this wavelength it is hardly excited, water is not split and no oxygen forms. PS I sends its electrons back through the electron transport chain. This cyclic flow gives ATP but no NADPH."
+ },
+ {
+  "id": "bio-11-11-q004",
+  "section": "bio-11-11.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The rate of photosynthesis (arbitrary units) of two crops was measured at different leaf temperatures.\nTemperature ($^\\circ$C): 15, 20, 25, 30, 35, 40\nCrop X: 14, 19, 22, 18, 12, 5\nCrop Y: 4, 11, 21, 31, 38, 36\nWhat could X and Y be?",
+  "options": [
+   "X: wheat, Y: maize",
+   "X: maize, Y: wheat",
+   "X: sorghum, Y: maize",
+   "X: sugarcane, Y: potato"
+  ],
+  "answer": 0,
+  "solution": "X does best near $25\\,^\\circ$C, as a $\\ce{C3}$ plant of cooler places such as wheat does. Y does best near $35\\,^\\circ$C and reaches a higher rate, as a tropical $\\ce{C4}$ plant such as maize does. Sorghum and sugarcane are $\\ce{C4}$, so they do not fit X."
+ },
+ {
+  "id": "bio-11-11-q005",
+  "section": "bio-11-11.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The rate of photosynthesis of a leaf was measured in increasing light at two concentrations of $\\ce{CO2}$.\nLight (units): 1, 2, 3, 4, 5\nRate at $0.03\\%$ $\\ce{CO2}$: 10, 20, 28, 30, 30\nRate at $0.10\\%$ $\\ce{CO2}$: 10, 20, 30, 40, 48\nWhat limits the rate at $0.03\\%$ $\\ce{CO2}$ when the light is (i) 1 unit and (ii) 5 units?",
+  "options": [
+   "(i) light, (ii) $\\ce{CO2}$",
+   "(i) $\\ce{CO2}$, (ii) light",
+   "(i) light, (ii) light",
+   "(i) $\\ce{CO2}$, (ii) $\\ce{CO2}$"
+  ],
+  "answer": 0,
+  "solution": "At 1 unit, extra $\\ce{CO2}$ does not help but extra light does, so light is limiting. At 5 units, extra light at $0.03\\%$ $\\ce{CO2}$ no longer helps, but more $\\ce{CO2}$ raises the rate from 30 to 48, so $\\ce{CO2}$ is limiting."
+ },
+ {
+  "id": "bio-11-11-q006",
+  "section": "bio-11-11.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Seedlings of a mutant plant cannot make carotenoids. They grow in dim light but lose their green colour and die in bright light. What does this show about carotenoids?",
+  "options": [
+   "They protect chlorophyll from being oxidised in light",
+   "They are the reaction centre of PS II",
+   "They absorb red light that chlorophyll cannot use",
+   "They split water when light is strong"
+  ],
+  "answer": 0,
+  "solution": "Carotenoids are accessory pigments. Besides widening the range of light used, they protect chlorophyll a from photo-oxidation. They absorb blue and green light, not red. The reaction centre is always a chlorophyll a molecule."
+ },
+ {
+  "id": "bio-11-11-q007",
+  "section": "bio-11-11.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Thylakoids are soaked in a solution of pH 4 in the dark until their inside is also at pH 4. They are then moved, still in the dark, to a solution of pH 8 with ADP and phosphate. What happens?",
+  "options": [
+   "ATP is formed, because protons flow out through ATP synthase",
+   "ATP is formed, because protons are pumped in by the electron transport chain",
+   "No ATP is formed, because ATP synthase needs light",
+   "No ATP is formed, because the protons are used to make NADPH"
+  ],
+  "answer": 0,
+  "solution": "ATP synthase only needs a proton gradient. Here the lumen has many protons and the outside has few, just as after water splitting and electron transport in light. Protons flow out through ATP synthase and ATP is made without light."
+ },
+ {
+  "id": "bio-11-11-q008",
+  "section": "bio-11-11.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many ATP and NADPH molecules does the Calvin cycle use to make the carbon skeletons of one molecule of sucrose ($\\ce{C12H22O11}$)?",
+  "options": [
+   "36 ATP and 24 NADPH",
+   "18 ATP and 12 NADPH",
+   "24 ATP and 36 NADPH",
+   "36 ATP and 36 NADPH"
+  ],
+  "answer": 0,
+  "solution": "Each $\\ce{CO2}$ fixed needs 3 ATP and 2 NADPH. Sucrose has 12 carbon atoms, so $12\\times3=36$ ATP and $12\\times2=24$ NADPH. The numbers 18 and 12 are for one glucose."
+ },
+ {
+  "id": "bio-11-11-q009",
+  "section": "bio-11-11.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A green alga is given water containing the heavy isotope $\\ce{^{18}O}$ and ordinary $\\ce{CO2}$. In which product of photosynthesis will the heavy oxygen appear first?",
+  "options": [
+   "The oxygen gas released",
+   "The glucose formed",
+   "The starch stored",
+   "The 3-phosphoglyceric acid formed"
+  ],
+  "answer": 0,
+  "solution": "The oxygen released in photosynthesis comes from the splitting of water, not from $\\ce{CO2}$. The oxygen atoms of sugar come from $\\ce{CO2}$, which was not labelled."
+ },
+ {
+  "id": "bio-11-11-q010",
+  "section": "bio-11-11.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "On a hot day the stomata of a $\\ce{C3}$ leaf nearly close. $\\ce{O2}$ builds up inside and $\\ce{CO2}$ falls. What is the direct effect on carbon fixation?",
+  "options": [
+   "RuBisCO binds more oxygen, and one PGA and one phosphoglycolate form from RuBP",
+   "RuBisCO binds more oxygen, and extra ATP is made",
+   "PEP carboxylase takes over the fixation of carbon",
+   "Two molecules of PGA form from every RuBP, as before"
+  ],
+  "answer": 0,
+  "solution": "The active site of RuBisCO can bind both gases, and more $\\ce{O2}$ with less $\\ce{CO2}$ favours oxygenation. This photorespiration makes neither sugar nor ATP; it uses ATP up and releases $\\ce{CO2}$. PEP carboxylase does this work in $\\ce{C4}$ plants, which avoid the loss."
+ },
+ {
+  "id": "bio-11-11-q011",
+  "section": "bio-11-11.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In maize, $\\ce{CO2}$ is released from a $\\ce{C4}$ acid in the bundle sheath cells and then fixed again. What does the plant gain from this?",
+  "options": [
+   "A high $\\ce{CO2}$ concentration around RuBisCO, which limits photorespiration",
+   "Extra ATP, because the $\\ce{C4}$ pathway releases energy",
+   "Fixation of $\\ce{CO2}$ without using RuBisCO at all",
+   "Release of $\\ce{O2}$ close to RuBisCO"
+  ],
+  "answer": 0,
+  "solution": "The $\\ce{C4}$ pathway works as a pump that concentrates $\\ce{CO2}$ where RuBisCO is found, so RuBisCO acts mainly as a carboxylase. This costs extra ATP, not less, and sugar is still made by RuBisCO in the Calvin cycle."
  }
 ]

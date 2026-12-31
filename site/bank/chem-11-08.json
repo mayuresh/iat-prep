@@ -1,0 +1,182 @@
+[
+ {
+  "id": "chem-11-08-q001",
+  "section": "chem-11-08.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "How many stereoisomers does 2,5-dibromohex-3-ene, $\\ce{CH3CHBrCH=CHCHBrCH3}$, have?",
+  "options": [
+   "6",
+   "8",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "There is one C=C bond (cis or trans) and two chiral carbon atoms, which suggests $2^3=8$. But the two halves of the molecule are the same, so (R,S) and (S,R) are one and the same meso form. Each of cis and trans has 3 forms: (R,R), (S,S) and meso. The total is 6."
+ },
+ {
+  "id": "chem-11-08-q002",
+  "section": "chem-11-08.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "On a silica gel TLC plate the solvent front moves 8.0 cm from the base line. Compound P moves 2.0 cm and compound Q moves 6.0 cm. Which statement is correct?",
+  "options": [
+   "Q has $R_f=0.75$ and is adsorbed less strongly by the silica than P",
+   "Q has $R_f=0.75$ and is adsorbed more strongly by the silica than P",
+   "P has $R_f=0.33$ and is less polar than Q",
+   "P has $R_f=0.25$ and is less polar than Q"
+  ],
+  "answer": 0,
+  "solution": "$R_f=\\dfrac{\\text{distance moved by the compound}}{\\text{distance moved by the solvent}}$, so Q has $\\dfrac{6.0}{8.0}=0.75$ and P has 0.25. Silica is polar and holds polar compounds back. P moves less, so it is held more strongly and is the more polar one."
+ },
+ {
+  "id": "chem-11-08-q003",
+  "section": "chem-11-08.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "During chromatography on silica, a compound spends 80% of the time adsorbed on the solid and 20% of the time dissolved in the moving solvent. The compound moves only while it is dissolved, and then as fast as the solvent. What is its retardation factor $R_f$?",
+  "options": [
+   "0.20",
+   "0.80",
+   "0.25",
+   "4.0"
+  ],
+  "answer": 0,
+  "solution": "The compound moves only while it is dissolved, and then it moves with the solvent. So it covers 20% of the distance that the solvent covers: $R_f=0.20$. Stronger adsorption gives a smaller $R_f$, and $R_f$ can never be more than 1."
+ },
+ {
+  "id": "chem-11-08-q004",
+  "section": "chem-11-08.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which structure is 4-methylpent-3-en-2-one?",
+  "options": [
+   "[[smiles:CC(=O)C=C(C)C]]",
+   "[[smiles:CC(=O)CC(C)=C]]",
+   "[[smiles:CC(=O)C(C)=CC]]",
+   "[[smiles:CC(=O)CC(C)C]]"
+  ],
+  "answer": 0,
+  "solution": "Pent: five carbon atoms in the main chain. 2-one: C=O at C2, and the numbering starts from the end nearer to it. 3-en: C=C between C3 and C4. 4-methyl: a methyl group on C4."
+ },
+ {
+  "id": "chem-11-08-q005",
+  "section": "chem-11-08.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many structural isomers with the molecular formula $\\ce{C4H10O}$ are ethers?",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "The four carbon atoms are shared between the two sides of the oxygen: 1 + 3 or 2 + 2. Methyl propyl ether, methyl isopropyl ether and diethyl ether make 3. (The other four of the seven isomers are alcohols.)"
+ },
+ {
+  "id": "chem-11-08-q006",
+  "section": "chem-11-08.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which order of carbocation stability is correct?",
+  "options": [
+   "$\\ce{CH3+} < \\ce{CH3CH2+} < \\ce{(CH3)2CH+} < \\ce{(CH3)3C+}$",
+   "$\\ce{(CH3)3C+} < \\ce{(CH3)2CH+} < \\ce{CH3CH2+} < \\ce{CH3+}$",
+   "$\\ce{CH3CH2+} < \\ce{CH3+} < \\ce{(CH3)2CH+} < \\ce{(CH3)3C+}$",
+   "$\\ce{CH3+} < \\ce{CH3CH2+} < \\ce{(CH3)3C+} < \\ce{(CH3)2CH+}$"
+  ],
+  "answer": 0,
+  "solution": "Alkyl groups release electrons and spread out the positive charge. Hyperconjugation says the same: the number of C–H bonds on the carbon atoms next to $\\ce{C+}$ is 0, 3, 6 and 9."
+ },
+ {
+  "id": "chem-11-08-q007",
+  "section": "chem-11-08.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which of these species is an electrophile?",
+  "options": [
+   "$\\ce{BF3}$",
+   "$\\ce{NH3}$",
+   "$\\ce{CN-}$",
+   "$\\ce{H2O}$"
+  ],
+  "answer": 0,
+  "solution": "An electrophile accepts an electron pair. Boron in $\\ce{BF3}$ has only six electrons in its valence shell, so it has room for one more pair. The other three have a lone pair to give, so they are nucleophiles."
+ },
+ {
+  "id": "chem-11-08-q008",
+  "section": "chem-11-08.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In Kjeldahl's method, the ammonia from 0.50 g of an organic compound is exactly neutralised by 10 mL of 0.50 M $\\ce{H2SO4}$. What is the percentage of nitrogen in the compound? (N = 14)",
+  "options": [
+   "28%",
+   "14%",
+   "7.0%",
+   "56%"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{2NH3 + H2SO4 -> (NH4)2SO4}$. 5.0 mmol of acid neutralises 10 mmol of $\\ce{NH3}$, which contains 10 mmol of N: 0.14 g. $\\dfrac{0.14}{0.50}=28\\%$."
+ },
+ {
+  "id": "chem-11-08-q009",
+  "section": "chem-11-08.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "By the Carius method, 0.197 g of an organic compound gives 0.287 g of $\\ce{AgCl}$. What is the percentage of chlorine in the compound? (Ag = 108, Cl = 35.5)",
+  "options": [
+   "36%",
+   "25%",
+   "72%",
+   "18%"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac{0.287}{143.5}=0.00200$ mol of $\\ce{AgCl}$ contains $0.00200\\times35.5=0.071$ g of Cl. $\\dfrac{0.071}{0.197}=36\\%$."
+ },
+ {
+  "id": "chem-11-08-q010",
+  "section": "chem-11-08.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Aniline (molar mass 93) is steam distilled at a total pressure of 760 mm Hg. The mixture boils when the vapour pressure of water is 717 mm Hg. What is the mass ratio of aniline to water in the distillate?",
+  "options": [
+   "0.31 : 1",
+   "0.060 : 1",
+   "3.2 : 1",
+   "5.2 : 1"
+  ],
+  "answer": 0,
+  "solution": "The liquids do not mix, so the mixture boils when the two vapour pressures add up to 760 mm Hg: aniline has 43 mm Hg. In the vapour the ratio of moles is the ratio of pressures: $\\dfrac{43\\times93}{717\\times18}=0.31$. This happens below 100 °C, far below the boiling point of aniline."
+ },
+ {
+  "id": "chem-11-08-q011",
+  "section": "chem-11-08.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A compound has the molecular formula $\\ce{C8H8O}$. What is the total number of rings and $\\pi$ bonds in its molecule?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "A saturated open-chain compound with 8 C atoms has $2\\times8+2=18$ H atoms (oxygen changes nothing). Each ring or $\\pi$ bond removes 2 H: $\\dfrac{18-8}{2}=5$. Example: acetophenone, with a benzene ring (4) and C=O (1)."
+ },
+ {
+  "id": "chem-11-08-q012",
+  "section": "chem-11-08.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "How many $sp^2$ carbon atoms and how many $sp$ carbon atoms are there in pent-1-en-3-yne, $\\ce{CH2=CH-C#C-CH3}$?",
+  "options": [
+   "Two $sp^2$ and two $sp$",
+   "Three $sp^2$ and two $sp$",
+   "Two $sp^2$ and three $sp$",
+   "One $sp^2$ and three $sp$"
+  ],
+  "answer": 0,
+  "solution": "The two carbon atoms of C=C are $sp^2$, the two of C≡C are $sp$, and the methyl carbon is $sp^3$."
+ }
+]

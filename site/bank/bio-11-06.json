@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bio-11-06-q001",
+  "section": "bio-11-06.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these structures develops from the ground tissue and not from the epidermal tissue system?",
+  "options": [
+   "Endodermis of a maize root",
+   "Root hairs of mustard",
+   "Guard cells of a rice leaf",
+   "Trichomes on a cotton stem"
+  ],
+  "answer": 0,
+  "solution": "The endodermis is the innermost layer of the cortex, which is ground tissue. Root hairs, guard cells and trichomes are all formed by epidermal cells."
+ },
+ {
+  "id": "bio-11-06-q002",
+  "section": "bio-11-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a transverse section, xylem and phloem lie on separate radii, there are nine xylem patches and the pith is large. Which organ is it?",
+  "options": [
+   "Monocot root",
+   "Dicot root",
+   "Monocot stem",
+   "Dicot stem"
+  ],
+  "answer": 0,
+  "solution": "Xylem and phloem on different radii form radial bundles, found in roots. More than six xylem patches (polyarch) with a large pith indicates a monocot root. A dicot root usually has two to four patches and a small pith. Stems have conjoint bundles."
+ },
+ {
+  "id": "bio-11-06-q003",
+  "section": "bio-11-06.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which tissue lets the stem of a mango tree grow thicker every year, and why does a maize stem not do so?",
+  "options": [
+   "Cambium; the vascular bundles of maize have none",
+   "Cambium; the vascular bundles of maize are radial",
+   "Pericycle; maize stems have no epidermis",
+   "Collenchyma; maize stems have no ground tissue"
+  ],
+  "answer": 0,
+  "solution": "Dicot stems have open bundles, with cambium between xylem and phloem. Cambium adds secondary xylem each year, which is how a tree gains wood. Monocot bundles are closed: conjoint but without cambium. Radial bundles are found in roots."
+ },
+ {
+  "id": "bio-11-06-q004",
+  "section": "bio-11-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "On a hot dry day the leaves of a grass roll inwards. Which cells cause this, and how?",
+  "options": [
+   "Bulliform cells, by losing water and becoming flaccid",
+   "Bulliform cells, by absorbing water and becoming turgid",
+   "Guard cells, by losing water and closing the pore",
+   "Bundle sheath cells, by storing starch"
+  ],
+  "answer": 0,
+  "solution": "Bulliform cells are large, empty epidermal cells. When turgid they keep the leaf surface exposed; when water stress makes them flaccid, the leaf curls inwards and loses less water. Guard cells control the stomatal pore, not the rolling."
+ },
+ {
+  "id": "bio-11-06-q005",
+  "section": "bio-11-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a root, water moving through the cell walls of the cortex cannot pass between the cells of the endodermis. What stops it?",
+  "options": [
+   "Bands of waxy suberin in the endodermal walls",
+   "A layer of cuticle over the endodermis",
+   "Thick cellulose at the corners of the cells",
+   "Sclerenchyma of the bundle sheath"
+  ],
+  "answer": 0,
+  "solution": "The Casparian strips are deposits of suberin, which is waxy and does not let water through. Water must then enter the endodermal cells, so the root can control what goes in. Cuticle is absent in roots, and thick corners are a feature of collenchyma."
+ },
+ {
+  "id": "bio-11-06-q006",
+  "section": "bio-11-06.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which feature is found in a maize stem but not in a sunflower stem?",
+  "options": [
+   "Scattered vascular bundles, each with a sclerenchymatous sheath",
+   "Vascular bundles in a ring with cambium",
+   "Collenchyma below the epidermis",
+   "Conjoint vascular bundles"
+  ],
+  "answer": 0,
+  "solution": "Maize is a monocot: its bundles are scattered, each with a sheath of sclerenchyma. Sunflower has a ring of open bundles and a collenchymatous hypodermis. Conjoint bundles occur in both stems."
+ },
+ {
+  "id": "bio-11-06-q007",
+  "section": "bio-11-06.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How does the epidermis of a rice leaf differ from that of a bean leaf?",
+  "options": [
+   "Its guard cells are dumb-bell shaped",
+   "Its guard cells have no chloroplasts",
+   "It has no cuticle",
+   "Its stomata have no pore"
+  ],
+  "answer": 0,
+  "solution": "Grasses such as rice have dumb-bell shaped guard cells, while bean has bean-shaped ones. In both, the guard cells contain chloroplasts and enclose a pore, and the leaf has a cuticle."
+ }
+]

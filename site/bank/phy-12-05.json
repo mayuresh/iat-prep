@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-12-05-q001",
+  "section": "phy-12-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A bar magnet of magnetic moment $m$ lies along a uniform magnetic field $B$, in its position of stable equilibrium. How much work must be done to turn it slowly through $120^\\circ$?",
+  "options": [
+   "$\\dfrac32mB$",
+   "$\\dfrac12mB$",
+   "$\\dfrac{\\sqrt3}2mB$",
+   "$mB$"
+  ],
+  "answer": 0,
+  "solution": "$U=-mB\\cos\\theta$. The work is $U(120^\\circ)-U(0)=\\dfrac12mB+mB=\\dfrac32mB$."
+ },
+ {
+  "id": "phy-12-05-q002",
+  "section": "phy-12-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For a short bar magnet, the magnetic field at a point on its perpendicular bisector (equatorial line), at a distance $r$ from its centre, has magnitude $B$. What is the magnitude of the field on its axis at a distance $2r$ from its centre?",
+  "options": [
+   "$\\dfrac B4$",
+   "$\\dfrac B8$",
+   "$\\dfrac B2$",
+   "$2B$"
+  ],
+  "answer": 0,
+  "solution": "On the equatorial line $B=\\dfrac{\\mu_0m}{4\\pi r^3}$. On the axis at the same distance the field is twice as large. At twice the distance it is $\\dfrac18$ as large. Together: $2\\times\\dfrac18B=\\dfrac B4$."
+ },
+ {
+  "id": "phy-12-05-q003",
+  "section": "phy-12-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A long solenoid has 800 turns per metre and carries a current of $0.5\\ \\text{A}$. It is filled with a material of relative permeability $201$. What is the magnetisation $M$ of the material?",
+  "options": [
+   "$8.0\\times10^{4}\\ \\text{A m}^{-1}$",
+   "$4.0\\times10^{2}\\ \\text{A m}^{-1}$",
+   "$1.6\\times10^{5}\\ \\text{A m}^{-1}$",
+   "$2.0\\times10^{2}\\ \\text{A m}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$H=nI=800\\times0.5=400\\ \\text{A m}^{-1}$. $M=\\chi H=(\\mu_r-1)H=200\\times400=8.0\\times10^4\\ \\text{A m}^{-1}$."
+ },
+ {
+  "id": "phy-12-05-q004",
+  "section": "phy-12-05.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A small bar of bismuth, a diamagnetic material, hangs near one pole of a strong magnet, where the magnetic field is not uniform. What does the bar tend to do?",
+  "options": [
+   "Move towards the region of weaker field",
+   "Move towards the region of stronger field",
+   "Stay where it is, because it feels no force",
+   "Move towards a north pole but away from a south pole"
+  ],
+  "answer": 0,
+  "solution": "In a diamagnetic material the induced magnetic moment is opposite to the applied field, so the bar is pushed from the stronger part of the field to the weaker part. This happens near either pole."
+ },
+ {
+  "id": "phy-12-05-q005",
+  "section": "phy-12-05.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An iron bar is heated to a very high temperature while it stays solid. How does its magnetic behaviour change?",
+  "options": [
+   "It changes from ferromagnetic to paramagnetic",
+   "It changes from ferromagnetic to diamagnetic",
+   "It becomes a permanent magnet",
+   "It stays ferromagnetic, because its domains grow larger"
+  ],
+  "answer": 0,
+  "solution": "At high temperature the random thermal motion breaks up the domains. The atoms keep their own magnetic moments but no longer line up over large regions, so the iron behaves as a paramagnet."
+ },
+ {
+  "id": "phy-12-05-q006",
+  "section": "phy-12-05.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A piece of metal is cooled until it becomes a superconductor and is then placed in a weak magnetic field. What are the susceptibility and relative permeability of the superconductor?",
+  "options": [
+   "$\\chi=-1$ and $\\mu_r=0$",
+   "$\\chi=0$ and $\\mu_r=1$",
+   "$\\chi=-1$ and $\\mu_r=1$",
+   "$\\chi=1$ and $\\mu_r=0$"
+  ],
+  "answer": 0,
+  "solution": "A superconductor is a perfect diamagnet: the field lines are completely expelled, so $B=\\mu_0(1+\\chi)H=0$ inside it. This needs $\\chi=-1$, and then $\\mu_r=1+\\chi=0$."
+ },
+ {
+  "id": "phy-12-05-q007",
+  "section": "phy-12-05.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A closed box is placed near a strong magnet. The net outward magnetic flux through five of its six faces is $+3\\ \\text{mWb}$. What is the outward flux through the sixth face?",
+  "options": [
+   "$-3\\ \\text{mWb}$",
+   "$3\\ \\text{mWb}$",
+   "$0\\ \\text{mWb}$",
+   "$15\\ \\text{mWb}$"
+  ],
+  "answer": 0,
+  "solution": "Magnetic field lines have no beginning or end, so the net magnetic flux through any closed surface is zero. The sixth face must have an outward flux of $-3\\ \\text{mWb}$, which means the lines enter through it."
+ }
+]

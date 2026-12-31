@@ -13,5 +13,110 @@
   ],
   "answer": 0,
   "solution": "Cardiac output = stroke volume × heart rate = $70\\times72=5040$ mL per minute, about 5 L per minute."
+ },
+ {
+  "id": "bio-11-15-q002",
+  "section": "bio-11-15.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A parasite blocks the lymph vessels of a leg, and the leg swells badly. What is the main reason?",
+  "options": [
+   "Tissue fluid that is normally drained back into the veins collects in the leg",
+   "Red blood cells leak out and multiply between the cells",
+   "The heart pumps more blood into the leg to clear the block",
+   "Lymph vessels stop supplying oxygen to the leg"
+  ],
+  "answer": 0,
+  "solution": "Fluid keeps leaving the capillaries, and the lymphatic system collects it and returns it to the major veins. If this drainage is blocked, the fluid stays between the cells. Red cells normally stay in the capillaries, and lymph is not the carrier of oxygen."
+ },
+ {
+  "id": "bio-11-15-q003",
+  "section": "bio-11-15.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A person's red blood cells clump with anti-B serum but not with anti-A serum. Whose blood can this person safely receive, considering only the ABO system?",
+  "options": [
+   "Donors of group B or O",
+   "Donors of group A or O",
+   "Donors of group O only",
+   "Donors of any group"
+  ],
+  "answer": 0,
+  "solution": "Clumping with anti-B means the cells carry antigen B only, so the group is B. The plasma has anti-A, so cells with antigen A must be avoided. Group O cells carry neither antigen and are safe."
+ },
+ {
+  "id": "bio-11-15-q004",
+  "section": "bio-11-15.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An Rh-negative woman had an Rh-positive first child and was given no treatment. She is pregnant again. In which case is the second foetus in danger from her anti-Rh antibodies?",
+  "options": [
+   "If the foetus is Rh-positive",
+   "If the foetus is Rh-negative",
+   "If the foetus has the same ABO group as the mother",
+   "Whatever the Rh type of the foetus"
+  ],
+  "answer": 0,
+  "solution": "At the first delivery some Rh-positive cells may enter her blood, and she makes anti-Rh antibodies. These can cross into the next foetus but harm it only if its red cells carry the Rh antigen. Giving her anti-Rh antibodies just after the first delivery would have prevented this."
+ },
+ {
+  "id": "bio-11-15-q005",
+  "section": "bio-11-15.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "On an ECG strip, five complete heart cycles, measured from one QRS complex to the next, take 4 seconds. What is the heart rate, and what does each QRS complex represent?",
+  "options": [
+   "75 beats per minute; depolarisation of the ventricles",
+   "75 beats per minute; repolarisation of the ventricles",
+   "60 beats per minute; depolarisation of the atria",
+   "80 beats per minute; depolarisation of the ventricles"
+  ],
+  "answer": 0,
+  "solution": "One cycle takes $\\tfrac45=0.8$ s, so there are $\\tfrac{60}{0.8}=75$ beats in a minute. The QRS complex marks the depolarisation of the ventricles, which starts their contraction. The P-wave belongs to the atria and the T-wave to the repolarisation of the ventricles."
+ },
+ {
+  "id": "bio-11-15-q006",
+  "section": "bio-11-15.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A doctor hears a normal first heart sound but an abnormal second one. Which valves should be examined first?",
+  "options": [
+   "The semilunar valves",
+   "The bicuspid and tricuspid valves",
+   "The valves in the veins of the legs",
+   "The tricuspid valve only"
+  ],
+  "answer": 0,
+  "solution": "The first sound (lub) comes from the closing of the tricuspid and bicuspid valves. The second sound (dub) comes from the closing of the semilunar valves at the start of ventricular diastole."
+ },
+ {
+  "id": "bio-11-15-q007",
+  "section": "bio-11-15.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The parasympathetic nerve supply to the heart of an animal is stimulated. What happens to its cardiac output?",
+  "options": [
+   "It falls, because the heart beats more slowly",
+   "It rises, because the heart beats faster",
+   "It stays the same, because the heart makes its own beat",
+   "It falls, because the heart stops responding to the SAN"
+  ],
+  "answer": 0,
+  "solution": "The heart is myogenic, but nerves can change its pace. Parasympathetic signals lower the heart rate and the speed of conduction, so the output falls. Sympathetic signals and adrenal medullary hormones raise it. The SAN remains the pacemaker."
+ },
+ {
+  "id": "bio-11-15-q008",
+  "section": "bio-11-15.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Blood drawn into a tube with a substance that binds calcium ions stays liquid. Which step of clotting is stopped?",
+  "options": [
+   "Formation of thrombin, so fibrinogen is not changed to fibrin",
+   "Formation of fibrinogen in the plasma",
+   "Formation of red blood cells in the marrow",
+   "Trapping of dead cells by ready-made fibrin"
+  ],
+  "answer": 0,
+  "solution": "Calcium ions are needed for the chain of reactions that turns prothrombin into thrombin. Thrombin changes the soluble fibrinogen into threads of fibrin, which form the clot. Fibrinogen is already present in plasma, but it does not turn into fibrin."
  }
 ]

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif" font-size="14" fill="none" stroke="#222" stroke-width="1.6">
+  <path d="M20 200H345M180 200V20M340 196L350 200L340 204M176 26L180 16L184 26"/><g stroke="#1a56b0" stroke-width="2.2"><path d="M120 200C150 195 165 62 235 57H328"/><path d="M120 200C150 198 165 149 235 145H328"/><path d="M60 200C100 195 130 105 200 98H328"/></g>
+  
+  <g fill="#222" stroke="none"><text x="188" y="22" text-anchor="start">photoelectric current</text><text x="262" y="222" text-anchor="middle">collector potential</text><text x="180" y="217" text-anchor="middle">0</text><text x="335" y="60" text-anchor="start">1</text><text x="335" y="150" text-anchor="start">2</text><text x="335" y="103" text-anchor="start">3</text></g>
+</svg>

@@ -1,0 +1,197 @@
+[
+ {
+  "id": "chem-11-06-q001",
+  "section": "chem-11-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For $\\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$, a graph of $\\log(K_p/K_c)$ against $\\log T$ is drawn. What is its shape?",
+  "options": [
+   "A straight line with slope $-2$",
+   "A straight line with slope $+2$",
+   "A horizontal straight line",
+   "A straight line with slope $-1$"
+  ],
+  "answer": 0,
+  "solution": "$K_p=K_c(RT)^{\\Delta n}$ with $\\Delta n=2-4=-2$. So $\\log\\dfrac{K_p}{K_c}=-2\\log R-2\\log T$: a straight line with slope $-2$."
+ },
+ {
+  "id": "chem-11-06-q002",
+  "section": "chem-11-06.11",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In water, $\\ce{H+}$ exists in hydrated forms such as $\\ce{H9O4+}$. How many water molecules are hydrogen-bonded to the central $\\ce{H3O+}$ ion in $\\ce{H9O4+}$?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{H9O4+}$ is $\\ce{H3O+}$ plus $\\ce{H6O3}$, which is three water molecules. Each of the three H atoms of $\\ce{H3O+}$ holds one of them by a hydrogen bond."
+ },
+ {
+  "id": "chem-11-06-q003",
+  "section": "chem-11-06.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In phosphorous acid, $\\ce{H3PO3}$, one hydrogen atom is bonded directly to phosphorus. What volume of 0.10 M NaOH neutralises 50 mL of 0.10 M $\\ce{H3PO3}$ completely?",
+  "options": [
+   "100 mL",
+   "150 mL",
+   "50 mL",
+   "25 mL"
+  ],
+  "answer": 0,
+  "solution": "Only hydrogen atoms attached to oxygen are acidic. The structure $\\ce{HP(=O)(OH)2}$ has two $\\ce{OH}$ groups, so the acid is dibasic: $\\ce{H3PO3 + 2NaOH -> Na2HPO3 + 2H2O}$. Twice the moles need twice the volume."
+ },
+ {
+  "id": "chem-11-06-q004",
+  "section": "chem-11-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "1.0 mol of $\\ce{H2}$ and 1.0 mol of $\\ce{I2}$ are heated in a closed vessel until $\\ce{H2 + I2 <=> 2HI}$ reaches equilibrium, with $K_c=49$. How many moles of $\\ce{HI}$ are present?",
+  "options": [
+   "1.56",
+   "0.78",
+   "1.75",
+   "0.88"
+  ],
+  "answer": 0,
+  "solution": "If $x$ mol of each reacts, $\\dfrac{(2x)^2}{(1-x)^2}=49$, so $\\dfrac{2x}{1-x}=7$ and $x=\\dfrac79$. $\\ce{HI}$: $2x=1.56$ mol. The volume cancels."
+ },
+ {
+  "id": "chem-11-06-q005",
+  "section": "chem-11-06.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\ce{PCl5(g) <=> PCl3(g) + Cl2(g)}$. Starting from pure $\\ce{PCl5}$, half of it has dissociated at equilibrium, when the total pressure is 1.5 bar. What is $K_p$?",
+  "options": [
+   "0.50 bar",
+   "0.75 bar",
+   "0.25 bar",
+   "1.5 bar"
+  ],
+  "answer": 0,
+  "solution": "From 1 mol: 0.5 mol of each gas, 1.5 mol in total. Each partial pressure is $\\dfrac{0.5}{1.5}\\times1.5=0.50$ bar. $K_p=\\dfrac{0.50\\times0.50}{0.50}=0.50$ bar."
+ },
+ {
+  "id": "chem-11-06-q006",
+  "section": "chem-11-06.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\ce{N2O4(g) <=> 2NO2(g)}$ is endothermic. Which change increases the fraction of $\\ce{N2O4}$ that is dissociated?",
+  "options": [
+   "Adding argon at constant pressure and temperature",
+   "Adding argon at constant volume and temperature",
+   "Compressing the gas at constant temperature",
+   "Cooling the gas at constant volume"
+  ],
+  "answer": 0,
+  "solution": "At constant pressure, adding argon makes the volume larger. The equilibrium then moves to the side with more moles of gas. At constant volume argon changes no concentration, so nothing happens. Compressing favours fewer moles, and cooling favours the exothermic reverse reaction."
+ },
+ {
+  "id": "chem-11-06-q007",
+  "section": "chem-11-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For $\\ce{A(g) + B(g) <=> 2C(g)}$, $K_c=4$. At one moment a 1 L vessel contains 0.5 mol of A, 0.5 mol of B and 2.0 mol of C. What happens next?",
+  "options": [
+   "The reaction goes backwards, because $Q_c=16$ is greater than $K_c$",
+   "The reaction goes forwards, because $Q_c=16$ is greater than $K_c$",
+   "The reaction goes backwards, because $Q_c=8$ is greater than $K_c$",
+   "Nothing changes, because $Q_c=4$ is equal to $K_c$"
+  ],
+  "answer": 0,
+  "solution": "$Q_c=\\dfrac{2.0^2}{0.5\\times0.5}=16>4$. There is too much product, so C changes back into A and B until $Q_c$ falls to 4."
+ },
+ {
+  "id": "chem-11-06-q008",
+  "section": "chem-11-06.11",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the pH of 0.10 M acetic acid? ($K_a=1.8\\times10^{-5}$)",
+  "options": [
+   "2.9",
+   "1.0",
+   "4.7",
+   "3.7"
+  ],
+  "answer": 0,
+  "solution": "$[\\ce{H+}]\\approx\\sqrt{K_ac}=\\sqrt{1.8\\times10^{-6}}=1.34\\times10^{-3}$ M, so pH $=2.9$. The value 4.7 is p$K_a$, not the pH."
+ },
+ {
+  "id": "chem-11-06-q009",
+  "section": "chem-11-06.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "0.10 mol of NaOH is added to 1.0 L of a solution that contains 0.30 mol of acetic acid. What is the pH? (p$K_a=4.74$, $\\log2=0.30$)",
+  "options": [
+   "4.44",
+   "4.74",
+   "5.04",
+   "4.26"
+  ],
+  "answer": 0,
+  "solution": "NaOH turns 0.10 mol of the acid into acetate and leaves 0.20 mol of acid. pH $=4.74+\\log\\dfrac{0.10}{0.20}=4.74-0.30=4.44$."
+ },
+ {
+  "id": "chem-11-06-q010",
+  "section": "chem-11-06.13",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The solubility product of $\\ce{Mg(OH)2}$ is $1.8\\times10^{-11}$. What is its solubility in 0.10 M NaOH?",
+  "options": [
+   "$1.8\\times10^{-9}$ M",
+   "$1.8\\times10^{-10}$ M",
+   "$1.7\\times10^{-4}$ M",
+   "$4.2\\times10^{-6}$ M"
+  ],
+  "answer": 0,
+  "solution": "NaOH already supplies $[\\ce{OH-}]=0.10$ M. $[\\ce{Mg^2+}]=\\dfrac{1.8\\times10^{-11}}{(0.10)^2}=1.8\\times10^{-9}$ M. In pure water it is $1.7\\times10^{-4}$ M: the common ion lowers the solubility a lot."
+ },
+ {
+  "id": "chem-11-06-q011",
+  "section": "chem-11-06.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which 0.1 M solution has the highest pH? ($K_a$: $\\ce{HCN}$ $4.9\\times10^{-10}$, $\\ce{CH3COOH}$ $1.8\\times10^{-5}$)",
+  "options": [
+   "$\\ce{NaCN}$",
+   "$\\ce{CH3COONa}$",
+   "$\\ce{KNO3}$",
+   "$\\ce{NH4Cl}$"
+  ],
+  "answer": 0,
+  "solution": "The weaker the acid, the stronger its conjugate base. $\\ce{HCN}$ is the weaker acid, so $\\ce{CN-}$ takes more $\\ce{H+}$ from water than $\\ce{CH3COO-}$ does. $\\ce{KNO3}$ is neutral and $\\ce{NH4Cl}$ is acidic."
+ },
+ {
+  "id": "chem-11-06-q012",
+  "section": "chem-11-06.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the approximate pH of $1.0\\times10^{-8}$ M HCl at 298 K?",
+  "options": [
+   "6.98",
+   "8.00",
+   "7.00",
+   "6.00"
+  ],
+  "answer": 0,
+  "solution": "An acid cannot have a pH above 7. Water itself also supplies $\\ce{H+}$. From $[\\ce{H+}]=10^{-8}+[\\ce{OH-}]$ and $[\\ce{H+}][\\ce{OH-}]=10^{-14}$, $[\\ce{H+}]=1.05\\times10^{-7}$ M and pH $=6.98$."
+ },
+ {
+  "id": "chem-11-06-q013",
+  "section": "chem-11-06.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Solid $\\ce{NH4HS}$ is placed in an empty vessel, and $\\ce{NH4HS(s) <=> NH3(g) + H2S(g)}$ comes to equilibrium at a total pressure of 0.66 bar. What is $K_p$?",
+  "options": [
+   "$0.11\\ \\text{bar}^2$",
+   "$0.44\\ \\text{bar}^2$",
+   "$0.33\\ \\text{bar}^2$",
+   "$0.22\\ \\text{bar}^2$"
+  ],
+  "answer": 0,
+  "solution": "The two gases form in equal amounts, so each has a partial pressure of 0.33 bar. The solid does not appear in $K_p$: $K_p=0.33\\times0.33=0.11\\ \\text{bar}^2$."
+ }
+]

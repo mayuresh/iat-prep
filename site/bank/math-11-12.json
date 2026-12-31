@@ -58,5 +58,50 @@
   ],
   "answer": 0,
   "solution": "Divide top and bottom by $x$: $\\dfrac{e^{3x}-1}{x}\\to3$ and $\\dfrac{\\log_e(1+2x)}{x}\\to2$. The limit is $\\dfrac32$."
+ },
+ {
+  "id": "math-11-12-q005",
+  "section": "math-11-12.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$f$ is a polynomial with $f\\left(\\dfrac1n\\right)=\\dfrac{2n^2-n+5}{n^2}$ for every natural number $n$. What is $f'(1)$?",
+  "options": [
+   "9",
+   "6",
+   "$-3$",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "Dividing by $n^2$: $f\\left(\\frac1n\\right)=2-\\dfrac1n+\\dfrac5{n^2}$. So $f(x)=2-x+5x^2$ at infinitely many points $x=\\frac1n$, and two polynomials that agree at infinitely many points are the same. Then $f'(x)=10x-1$ and $f'(1)=9$."
+ },
+ {
+  "id": "math-11-12-q006",
+  "section": "math-11-12.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is $\\displaystyle\\lim_{x\\to0}(\\cos x+3\\sin x)^{1/x}$?",
+  "options": [
+   "$e^3$",
+   "$1$",
+   "$e$",
+   "$e^4$"
+  ],
+  "answer": 0,
+  "solution": "The base tends to 1 and the power grows without limit, so take the logarithm. Near 0, $\\cos x+3\\sin x=1+u$ with $\\dfrac ux=\\dfrac{\\cos x-1}x+\\dfrac{3\\sin x}x\\to0+3=3$. As $\\dfrac{\\log(1+u)}u\\to1$, the logarithm of the expression tends to 3, and the limit is $e^3$."
+ },
+ {
+  "id": "math-11-12-q007",
+  "section": "math-11-12.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$f$ is a polynomial with $f(x)-f'(x)=x^2$ for all real $x$. What is $f(3)$?",
+  "options": [
+   "17",
+   "9",
+   "15",
+   "5"
+  ],
+  "answer": 0,
+  "solution": "The derivative has lower degree than $f$, so $f$ must have degree 2 with leading coefficient 1. Let $f(x)=x^2+bx+c$. Then $f(x)-f'(x)=x^2+(b-2)x+(c-b)$, which gives $b=2$ and $c=2$. So $f(3)=9+6+2=17$."
  }
 ]

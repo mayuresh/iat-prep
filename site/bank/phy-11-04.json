@@ -1,0 +1,122 @@
+[
+ {
+  "id": "phy-11-04-q001",
+  "section": "phy-11-04.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $4\\ \\text{kg}$ block lies on a fixed rough incline with $\\sin\\theta=0.6$ and $\\cos\\theta=0.8$. A light string from the block runs up the incline, over a frictionless pulley at the top, and holds a hanging mass $m$. The coefficient of static friction is $0.25$. What is the largest $m$ for which the system stays at rest?",
+  "options": [
+   "$3.2\\ \\text{kg}$",
+   "$1.6\\ \\text{kg}$",
+   "$2.4\\ \\text{kg}$",
+   "$4.0\\ \\text{kg}$"
+  ],
+  "answer": 0,
+  "solution": "At the largest $m$ the block is about to slide up, so friction acts down the incline. $mg=Mg\\sin\\theta+\\mu Mg\\cos\\theta$, so $m=4(0.6+0.25\\times0.8)=3.2\\ \\text{kg}$. (Below $1.6\\ \\text{kg}$ the block would slide down.)"
+ },
+ {
+  "id": "phy-11-04-q002",
+  "section": "phy-11-04.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A stone on a light string of length $R$ moves in a vertical circle. The largest tension in the string is 3 times the smallest tension. What is the speed of the stone at the highest point?",
+  "options": [
+   "$2\\sqrt{gR}$",
+   "$\\sqrt{gR}$",
+   "$\\sqrt{3gR}$",
+   "$2\\sqrt{2gR}$"
+  ],
+  "answer": 0,
+  "solution": "At the top, $T_1=\\dfrac{mv^2}R-mg$. At the bottom the speed satisfies $V^2=v^2+4gR$, so $T_2=\\dfrac{mV^2}R+mg=T_1+6mg$. With $T_2=3T_1$, $T_1=3mg$. Then $\\dfrac{mv^2}R=4mg$ and $v=2\\sqrt{gR}$."
+ },
+ {
+  "id": "phy-11-04-q003",
+  "section": "phy-11-04.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A person of mass $60\\ \\text{kg}$ stands on a weighing scale in a lift. The lift is moving up and is slowing down at $2\\ \\text{m s}^{-2}$. What force does the scale show? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$480\\ \\text{N}$",
+   "$720\\ \\text{N}$",
+   "$600\\ \\text{N}$",
+   "$120\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "Slowing down while moving up means the acceleration is $2\\ \\text{m s}^{-2}$ downwards. $mg-N=ma$ gives $N=60(10-2)=480\\ \\text{N}$."
+ },
+ {
+  "id": "phy-11-04-q004",
+  "section": "phy-11-04.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Sand falls vertically at $5\\ \\text{kg s}^{-1}$ onto a conveyor belt moving horizontally at a constant $2\\ \\text{m s}^{-1}$. What extra horizontal force is needed to keep the belt moving at this speed?",
+  "options": [
+   "$10\\ \\text{N}$",
+   "$20\\ \\text{N}$",
+   "$2.5\\ \\text{N}$",
+   "$5\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "Each second, $5\\ \\text{kg}$ of sand gains a horizontal velocity of $2\\ \\text{m s}^{-1}$. The force equals the rate of change of momentum: $5\\times2=10\\ \\text{N}$."
+ },
+ {
+  "id": "phy-11-04-q005",
+  "section": "phy-11-04.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Blocks of $3\\ \\text{kg}$ and $2\\ \\text{kg}$ are side by side, touching, on a rough floor with coefficient of kinetic friction $0.2$ for both. A horizontal force of $20\\ \\text{N}$ pushes the $3\\ \\text{kg}$ block towards the other, and both slide. What force does the $3\\ \\text{kg}$ block exert on the $2\\ \\text{kg}$ block? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$8\\ \\text{N}$",
+   "$4\\ \\text{N}$",
+   "$12\\ \\text{N}$",
+   "$20\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "Together: $20-0.2\\times50=5a$, so $a=2\\ \\text{m s}^{-2}$. For the $2\\ \\text{kg}$ block: $N-0.2\\times20=2\\times2$, so $N=8\\ \\text{N}$."
+ },
+ {
+  "id": "phy-11-04-q006",
+  "section": "phy-11-04.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A small coin lies $5\\ \\text{cm}$ from the centre of a horizontal turntable. The rotation is slowly made faster, and the coin starts to slip at angular speed $\\omega$. If the coin is placed $20\\ \\text{cm}$ from the centre instead, at what angular speed does it start to slip?",
+  "options": [
+   "$\\omega/2$",
+   "$\\omega/4$",
+   "$2\\omega$",
+   "$\\omega$"
+  ],
+  "answer": 0,
+  "solution": "Static friction supplies the centripetal force. At the limit $\\mu mg=m\\omega^2r$, so $\\omega\\propto\\dfrac1{\\sqrt r}$. Four times the radius gives half the angular speed."
+ },
+ {
+  "id": "phy-11-04-q007",
+  "section": "phy-11-04.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A ball of mass $0.2\\ \\text{kg}$ hits a wall at $12\\ \\text{m s}^{-1}$, moving at $60^\\circ$ to the normal to the wall. It bounces off with the same speed at the same angle on the other side of the normal. What is the magnitude of the impulse on the ball?",
+  "options": [
+   "$2.4\\ \\text{N s}$",
+   "$4.8\\ \\text{N s}$",
+   "$1.2\\ \\text{N s}$",
+   "$4.2\\ \\text{N s}$"
+  ],
+  "answer": 0,
+  "solution": "Only the component along the normal changes: from $12\\cos60^\\circ=6\\ \\text{m s}^{-1}$ towards the wall to $6\\ \\text{m s}^{-1}$ away from it. The impulse is $0.2\\times12=2.4\\ \\text{N s}$."
+ },
+ {
+  "id": "phy-11-04-q008",
+  "section": "phy-11-04.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A $5\\ \\text{kg}$ box is at rest on a floor. The coefficients of static and kinetic friction are $0.5$ and $0.4$. A horizontal push of $18\\ \\text{N}$ is applied. What is the friction force on the box? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$18\\ \\text{N}$",
+   "$25\\ \\text{N}$",
+   "$20\\ \\text{N}$",
+   "$0\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "The largest possible static friction is $0.5\\times50=25\\ \\text{N}$, more than the push. The box does not move, so friction only balances the push: $18\\ \\text{N}$."
+ }
+]

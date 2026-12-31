@@ -1,0 +1,167 @@
+[
+ {
+  "id": "chem-12-09-q001",
+  "section": "chem-12-09.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "4-Methylbenzamide is treated with $\\ce{Br2}$ and NaOH to give X. X reacts with $\\ce{NaNO2}$ and HCl at 273–278 K to give Y. Y is treated with CuCN and KCN. What is the product?",
+  "options": [
+   "[[smiles:Cc1ccc(C#N)cc1]]",
+   "[[smiles:Cc1ccc(N)cc1]]",
+   "[[smiles:Cc1ccc(CC#N)cc1]]",
+   "[[smiles:Cc1ccc(Br)cc1]]"
+  ],
+  "answer": 0,
+  "solution": "The Hoffmann bromamide reaction removes the C=O group: X is 4-methylaniline. Y is its diazonium salt. In the Sandmeyer reaction, $\\ce{Cu+}$ helps $\\ce{CN-}$ to replace $\\ce{N2}$: 4-methylbenzonitrile."
+ },
+ {
+  "id": "chem-12-09-q002",
+  "section": "chem-12-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which order of p$K_b$ values in water is correct?",
+  "options": [
+   "N-Ethylethanamine < ammonia < 4-methylaniline < 4-nitroaniline",
+   "4-Nitroaniline < 4-methylaniline < ammonia < N-ethylethanamine",
+   "Ammonia < N-ethylethanamine < 4-methylaniline < 4-nitroaniline",
+   "N-Ethylethanamine < ammonia < 4-nitroaniline < 4-methylaniline"
+  ],
+  "answer": 0,
+  "solution": "A small p$K_b$ means a strong base. Ethyl groups release electrons, so N-ethylethanamine is a stronger base than ammonia. In anilines the lone pair on N is shared with the ring, which makes them weaker. A methyl group on the ring helps a little; a nitro group pulls the lone pair in further and gives the weakest base."
+ },
+ {
+  "id": "chem-12-09-q003",
+  "section": "chem-12-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which amine can be prepared by the Gabriel phthalimide synthesis?",
+  "options": [
+   "[[smiles:NCc1ccccc1]]",
+   "[[smiles:Nc1ccccc1]]",
+   "[[smiles:CNCc1ccccc1]]",
+   "[[smiles:CN(C)Cc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "The phthalimide ion replaces a halogen atom by $\\text{S}_\\text{N}2$, and hydrolysis sets free a primary amine only. Benzylamine is made from benzyl chloride. Aniline cannot be made in this way, because chlorobenzene does not react with the phthalimide ion. The other two are secondary and tertiary amines."
+ },
+ {
+  "id": "chem-12-09-q004",
+  "section": "chem-12-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An amine $\\ce{C3H9N}$ reacts with benzenesulphonyl chloride to give a solid that does not dissolve in aqueous KOH. Which amine is it?",
+  "options": [
+   "[[smiles:CCNC]]",
+   "[[smiles:CCCN]]",
+   "[[smiles:CC(C)N]]",
+   "[[smiles:CN(C)C]]"
+  ],
+  "answer": 0,
+  "solution": "A sulphonamide dissolves in alkali only if it still has an H on nitrogen, because this H is acidic. A secondary amine uses up its only N–H, so its sulphonamide is insoluble. Primary amines give soluble products, and tertiary amines do not form sulphonamides."
+ },
+ {
+  "id": "chem-12-09-q005",
+  "section": "chem-12-09.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which compound gives a foul-smelling product when it is heated with chloroform and ethanolic KOH?",
+  "options": [
+   "[[smiles:Cc1ccc(N)cc1]]",
+   "[[smiles:CNc1ccccc1]]",
+   "[[smiles:CN(C)c1ccccc1]]",
+   "[[smiles:CC(=O)Nc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "This is the carbylamine test, which only primary amines ($\\ce{-NH2}$) give. The bad smell is that of the isocyanide, $\\ce{R-NC}$. 4-Methylaniline is primary. The others are a secondary amine, a tertiary amine and an amide."
+ },
+ {
+  "id": "chem-12-09-q006",
+  "section": "chem-12-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the best way to make 4-nitroaniline from aniline?",
+  "options": [
+   "Acetylate the amino group, nitrate the ring and then remove the acetyl group by hydrolysis",
+   "Treat aniline directly with concentrated nitric and sulphuric acids",
+   "Treat aniline with nitrous acid at 273 K and then warm the solution",
+   "Change aniline into nitrobenzene and then nitrate it again"
+  ],
+  "answer": 0,
+  "solution": "Direct nitration gives tarry oxidation products and much 3-nitroaniline, because the acid turns the amino group into the meta-directing anilinium ion. The acetyl group protects the nitrogen, is still ortho/para-directing, and is easy to remove."
+ },
+ {
+  "id": "chem-12-09-q007",
+  "section": "chem-12-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Why does aniline NOT undergo Friedel–Crafts alkylation with $\\ce{CH3Cl}$ and $\\ce{AlCl3}$?",
+  "options": [
+   "Its nitrogen atom bonds to $\\ce{AlCl3}$ and becomes positively charged, which deactivates the ring",
+   "The amino group withdraws electrons from the ring by resonance",
+   "$\\ce{AlCl3}$ oxidises the amino group to a nitro group",
+   "The amino group blocks the ortho and para positions"
+  ],
+  "answer": 0,
+  "solution": "The lone pair on nitrogen reacts with the Lewis acid $\\ce{AlCl3}$ and forms a salt. The catalyst is used up, and the positive nitrogen withdraws electrons strongly from the ring. In aniline itself the amino group activates the ring."
+ },
+ {
+  "id": "chem-12-09-q008",
+  "section": "chem-12-09.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Benzenediazonium chloride is added to a cold alkaline solution of phenol, and an orange dye is formed. What is its structure?",
+  "options": [
+   "[[smiles:Oc1ccc(N=Nc2ccccc2)cc1]]",
+   "[[smiles:Oc1cccc(N=Nc2ccccc2)c1]]",
+   "[[smiles:Oc1ccc(cc1)-c1ccccc1]]",
+   "[[smiles:O(c1ccccc1)c1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "This is a coupling reaction. The diazonium ion is a weak electrophile and attacks the activated phenol ring, mainly at the para position. Both nitrogen atoms stay in the product: 4-hydroxyazobenzene. The long conjugated system makes it coloured."
+ },
+ {
+  "id": "chem-12-09-q009",
+  "section": "chem-12-09.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which order of boiling points is correct for these isomers of $\\ce{C3H9N}$?",
+  "options": [
+   "N,N-Dimethylmethanamine < N-methylethanamine < propan-1-amine",
+   "Propan-1-amine < N-methylethanamine < N,N-dimethylmethanamine",
+   "N-Methylethanamine < propan-1-amine < N,N-dimethylmethanamine",
+   "N,N-Dimethylmethanamine < propan-1-amine < N-methylethanamine"
+  ],
+  "answer": 0,
+  "solution": "Hydrogen bonds between amine molecules need an H on nitrogen. A primary amine has two such atoms, a secondary amine one and a tertiary amine none. More hydrogen bonding means a higher boiling point."
+ },
+ {
+  "id": "chem-12-09-q010",
+  "section": "chem-12-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many structural isomers of $\\ce{C4H11N}$ are primary amines?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "A primary amine is $\\ce{R-NH2}$, so count the butyl groups: butyl, butan-2-yl (sec-butyl), 2-methylpropyl (isobutyl) and tert-butyl. There are eight amines with this formula altogether; three are secondary and one is tertiary."
+ },
+ {
+  "id": "chem-12-09-q011",
+  "section": "chem-12-09.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Aniline is treated with excess bromine water. The product is treated with $\\ce{NaNO2}$ and HCl at 273–278 K and then with $\\ce{H3PO2}$ and water. What is the final product?",
+  "options": [
+   "[[smiles:Brc1cc(Br)cc(Br)c1]]",
+   "[[smiles:Nc1c(Br)cc(Br)cc1Br]]",
+   "[[smiles:Brc1ccc(Br)c(Br)c1]]",
+   "[[smiles:Brc1ccccc1]]"
+  ],
+  "answer": 0,
+  "solution": "Bromine water gives 2,4,6-tribromoaniline. The amino group is changed into a diazonium group, and $\\ce{H3PO2}$ replaces this by H. The result is 1,3,5-tribromobenzene, which cannot be made directly from benzene, because Br directs to ortho and para."
+ }
+]

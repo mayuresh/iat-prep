@@ -58,5 +58,50 @@
   ],
   "answer": 0,
   "solution": "$x\\in A-(B\\cup C)$ means $x\\in A$, $x\\notin B$ and $x\\notin C$. That is $x\\in A-B$ and $x\\in A-C$ together."
+ },
+ {
+  "id": "math-11-01-q005",
+  "section": "math-11-01.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "At a canteen, 60 students like tea, 50 like coffee and 40 like milk. 30 like tea and coffee, 20 like coffee and milk, 25 like tea and milk, and 10 like all three. How many students like exactly one of the three drinks?",
+  "options": [
+   "30",
+   "85",
+   "45",
+   "75"
+  ],
+  "answer": 0,
+  "solution": "The 10 who like all three are counted inside each pair. So tea only is $60-30-25+10=15$, coffee only is $50-30-20+10=10$, and milk only is $40-20-25+10=5$. The total is 30."
+ },
+ {
+  "id": "math-11-01-q006",
+  "section": "math-11-01.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In how many ways can we choose sets $A$ and $B$ so that $A\\subseteq B\\subseteq\\{1,2,3,4\\}$?",
+  "options": [
+   "81",
+   "256",
+   "64",
+   "16"
+  ],
+  "answer": 0,
+  "solution": "Each of the 4 elements has 3 possibilities: in both sets, in $B$ only, or in neither. It cannot be in $A$ only. So there are $3^4=81$ ways."
+ },
+ {
+  "id": "math-11-01-q007",
+  "section": "math-11-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Let $A=\\{1,\\{2,3\\},4\\}$. Which statement is TRUE?",
+  "options": [
+   "$\\{\\{2,3\\}\\}\\subset A$",
+   "$\\{2,3\\}\\subset A$",
+   "$2\\in A$",
+   "$\\{1,4\\}\\in A$"
+  ],
+  "answer": 0,
+  "solution": "$A$ has three elements: $1$, $\\{2,3\\}$ and $4$. The set $\\{2,3\\}$ is itself an element, so a set containing just that element is a subset of $A$. The numbers 2 and 3 are not elements of $A$. $\\{1,4\\}$ is a subset, not an element."
  }
 ]

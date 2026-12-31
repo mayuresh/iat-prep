@@ -1,0 +1,201 @@
+[
+ {
+  "id": "chem-11-05-q001",
+  "section": "chem-11-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "3.0 mol of an ideal gas is warmed by 20 K, once at constant volume and once at constant pressure. How much more heat is needed at constant pressure? ($R=8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+  "options": [
+   "499 J",
+   "166 J",
+   "748 J",
+   "Depends on the gas"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta U$ is the same both times. At constant pressure the gas also expands and does work $p\\,\\Delta V=nR\\,\\Delta T=3.0\\times8.314\\times20=499$ J. This is what $C_p-C_V=R$ means for one mole, whatever the ideal gas."
+ },
+ {
+  "id": "chem-11-05-q002",
+  "section": "chem-11-05.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For a reaction between ideal gases, $K_p=K_c(RT)^{-2}$ and $\\Delta H=-92.4\\ \\text{kJ mol}^{-1}$ at 500 K. What is $\\Delta U$ at this temperature? ($R=8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+  "options": [
+   "$-84.1\\ \\text{kJ mol}^{-1}$",
+   "$-100.7\\ \\text{kJ mol}^{-1}$",
+   "$-88.2\\ \\text{kJ mol}^{-1}$",
+   "$-96.6\\ \\text{kJ mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The exponent of $RT$ is $\\Delta n_g$, so $\\Delta n_g=-2$. $\\Delta U=\\Delta H-\\Delta n_gRT=-92.4+2\\times8.314\\times10^{-3}\\times500=-92.4+8.3=-84.1\\ \\text{kJ mol}^{-1}$."
+ },
+ {
+  "id": "chem-11-05-q003",
+  "section": "chem-11-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\Delta_rG^\\circ$ for $\\ce{2C(s) + O2(g) -> 2CO(g)}$ is plotted against temperature. $\\Delta_rH^\\circ$ and $\\Delta_rS^\\circ$ hardly change with temperature. What does the plot look like?",
+  "options": [
+   "A straight line that slopes downwards, because the entropy increases",
+   "A straight line that slopes upwards, because the entropy decreases",
+   "A straight line that slopes downwards, because the reaction is exothermic",
+   "A horizontal line, because the number of moles of gas does not change"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta G^\\circ=\\Delta H^\\circ-T\\Delta S^\\circ$ is the equation of a line with slope $-\\Delta S^\\circ$ and intercept $\\Delta H^\\circ$. One mole of gas becomes two, so $\\Delta S^\\circ>0$ and the slope is negative. $\\Delta H^\\circ$ does not affect the slope."
+ },
+ {
+  "id": "chem-11-05-q004",
+  "section": "chem-11-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The mean $\\ce{O-H}$ bond enthalpy in water is $464.5\\ \\text{kJ mol}^{-1}$. Breaking the first $\\ce{O-H}$ bond, $\\ce{H2O(g) -> H(g) + OH(g)}$, needs $502\\ \\text{kJ mol}^{-1}$. How much is needed for $\\ce{OH(g) -> H(g) + O(g)}$?",
+  "options": [
+   "$427\\ \\text{kJ mol}^{-1}$",
+   "$464.5\\ \\text{kJ mol}^{-1}$",
+   "$502\\ \\text{kJ mol}^{-1}$",
+   "$929\\ \\text{kJ mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The mean value is the average over both bonds, so the two steps add up to $2\\times464.5=929\\ \\text{kJ mol}^{-1}$. The second step needs $929-502=427\\ \\text{kJ mol}^{-1}$. The two steps differ because the second bond is in $\\ce{OH}$, not in $\\ce{H2O}$."
+ },
+ {
+  "id": "chem-11-05-q005",
+  "section": "chem-11-05.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The reaction $\\ce{2A(g) + B(g) -> C(s)}$ is exothermic. $\\Delta H$ and $\\Delta S$ do not change with temperature. When is the reaction spontaneous at constant pressure?",
+  "options": [
+   "Only below a certain temperature",
+   "Only above a certain temperature",
+   "At every temperature",
+   "At no temperature"
+  ],
+  "answer": 0,
+  "solution": "Three moles of gas become a solid, so $\\Delta S<0$ and the term $-T\\Delta S$ is positive. $\\Delta G=\\Delta H-T\\Delta S$ is negative only while $T$ is small enough: $T<\\dfrac{\\Delta H}{\\Delta S}$."
+ },
+ {
+  "id": "chem-11-05-q006",
+  "section": "chem-11-05.1",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "One mole of an ideal gas is compressed at constant temperature $T$ from volume $2V$ to $V$ in two steps. Each step reduces the volume by $V/2$, against a constant external pressure equal to the gas pressure at the end of that step. How much work is done on the gas?",
+  "options": [
+   "$\\dfrac56RT$",
+   "$\\dfrac7{12}RT$",
+   "$RT\\ln2$",
+   "$RT$"
+  ],
+  "answer": 0,
+  "solution": "Step 1 ends at $1.5V$, where $p=\\dfrac{RT}{1.5V}$: $w_1=\\dfrac{RT}{1.5V}\\times\\dfrac V2=\\dfrac{RT}3$. Step 2 ends at $V$, where $p=\\dfrac{RT}V$: $w_2=\\dfrac{RT}2$. Total $\\dfrac56RT$. This lies between the reversible work $RT\\ln2$ (the least possible) and $RT$ for a single step."
+ },
+ {
+  "id": "chem-11-05-q007",
+  "section": "chem-11-05.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The same sample of an ideal gas expands reversibly from state A to the same final volume in two ways, X and Y. One is isothermal and the other is adiabatic. Which statement is correct?",
+  "figure": {
+   "src": "img/chem-expansion.svg",
+   "alt": "Pressure against volume. Two curves, X and Y, start at the same point A and fall as the volume grows. Curve Y lies below curve X and both end at the same volume."
+  },
+  "options": [
+   "Y is adiabatic, and the gas ends up cooler in Y than in X",
+   "X is adiabatic, and the gas ends up hotter in X than in Y",
+   "Y is adiabatic, and the gas ends at the same temperature in X and Y",
+   "X is adiabatic, and the gas does less work in X than in Y"
+  ],
+  "answer": 0,
+  "solution": "In an adiabatic expansion no heat enters, so the work is paid for by the internal energy and the gas cools. Its pressure then falls faster than in the isothermal expansion: the lower curve, Y, is adiabatic. At the same final volume the lower pressure means the lower temperature."
+ },
+ {
+  "id": "chem-11-05-q008",
+  "section": "chem-11-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The standard enthalpies of combustion of $\\ce{C2H2(g)}$, $\\ce{C(graphite)}$ and $\\ce{H2(g)}$ are $-1300$, $-394$ and $-286\\ \\text{kJ mol}^{-1}$. What is the standard enthalpy of formation of $\\ce{C2H2(g)}$?",
+  "options": [
+   "$+226\\ \\text{kJ mol}^{-1}$",
+   "$-226\\ \\text{kJ mol}^{-1}$",
+   "$+620\\ \\text{kJ mol}^{-1}$",
+   "$-1074\\ \\text{kJ mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{2C + H2 -> C2H2}$. $\\Delta_fH=2(-394)+(-286)-(-1300)=+226\\ \\text{kJ mol}^{-1}$. For combustion data it is reactants minus products."
+ },
+ {
+  "id": "chem-11-05-q009",
+  "section": "chem-11-05.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The bond enthalpies of $\\ce{H-H}$, $\\ce{Cl-Cl}$ and $\\ce{H-Cl}$ are 436, 242 and $431\\ \\text{kJ mol}^{-1}$. What is $\\Delta H$ for $\\ce{H2(g) + Cl2(g) -> 2HCl(g)}$?",
+  "options": [
+   "$-184\\ \\text{kJ}$",
+   "$+184\\ \\text{kJ}$",
+   "$+247\\ \\text{kJ}$",
+   "$-92\\ \\text{kJ}$"
+  ],
+  "answer": 0,
+  "solution": "Breaking bonds takes in $436+242=678$ kJ. Making two $\\ce{H-Cl}$ bonds gives out $2\\times431=862$ kJ. $\\Delta H=678-862=-184$ kJ."
+ },
+ {
+  "id": "chem-11-05-q010",
+  "section": "chem-11-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "For a reaction $\\Delta_rG^\\circ=-11.4\\ \\text{kJ mol}^{-1}$ at 298 K. What is its equilibrium constant? ($R=8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+  "options": [
+   "100",
+   "0.01",
+   "10",
+   "4.6"
+  ],
+  "answer": 0,
+  "solution": "$\\Delta_rG^\\circ=-RT\\ln K$, so $\\ln K=\\dfrac{11400}{8.314\\times298}=4.60$ and $K=e^{4.60}\\approx100$."
+ },
+ {
+  "id": "chem-11-05-q011",
+  "section": "chem-11-05.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The enthalpy of vaporisation of a liquid is $30.8\\ \\text{kJ mol}^{-1}$ and the entropy of vaporisation is $87.2\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. What is its normal boiling point?",
+  "options": [
+   "353 K",
+   "283 K",
+   "373 K",
+   "298 K"
+  ],
+  "answer": 0,
+  "solution": "At the boiling point the liquid and vapour are in equilibrium: $\\Delta G=0$, so $T=\\dfrac{\\Delta H}{\\Delta S}=\\dfrac{30800}{87.2}=353$ K. (The liquid is benzene.)"
+ },
+ {
+  "id": "chem-11-05-q012",
+  "section": "chem-11-05.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In which set are all the properties intensive (independent of the amount of substance)?",
+  "options": [
+   "Temperature, density, molar heat capacity",
+   "Temperature, density, internal energy",
+   "Pressure, volume, molar heat capacity",
+   "Pressure, enthalpy, entropy"
+  ],
+  "answer": 0,
+  "solution": "Join two identical samples. Temperature, pressure, density and all molar quantities stay the same. Volume, internal energy, enthalpy and entropy double, so they are extensive."
+ },
+ {
+  "id": "chem-11-05-q013",
+  "section": "chem-11-05.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "0.64 g of methane is burned completely in a bomb calorimeter with heat capacity $10.0\\ \\text{kJ K}^{-1}$, and the temperature rises from 298.00 K to 301.54 K. What is the enthalpy of combustion of methane (to form liquid water)? (C = 12, H = 1, $R=8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+  "options": [
+   "$-890\\ \\text{kJ mol}^{-1}$",
+   "$-885\\ \\text{kJ mol}^{-1}$",
+   "$-880\\ \\text{kJ mol}^{-1}$",
+   "$-35.4\\ \\text{kJ mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "0.040 mol gives out $10.0\\times3.54=35.4$ kJ at constant volume, so $\\Delta U=-885\\ \\text{kJ mol}^{-1}$. In $\\ce{CH4 + 2O2 -> CO2 + 2H2O(l)}$, $\\Delta n_g=1-3=-2$, so $\\Delta H=\\Delta U+\\Delta n_gRT=-885-5=-890\\ \\text{kJ mol}^{-1}$."
+ }
+]

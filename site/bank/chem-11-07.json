@@ -1,0 +1,137 @@
+[
+ {
+  "id": "chem-11-07-q001",
+  "section": "chem-11-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which reaction does $\\ce{H2O2}$ act as the reducing agent?",
+  "options": [
+   "$\\ce{2MnO4- + 5H2O2 + 6H+ -> 2Mn^2+ + 5O2 + 8H2O}$",
+   "$\\ce{2Fe^2+ + H2O2 + 2H+ -> 2Fe^3+ + 2H2O}$",
+   "$\\ce{PbS + 4H2O2 -> PbSO4 + 4H2O}$",
+   "$\\ce{2I- + H2O2 + 2H+ -> I2 + 2H2O}$"
+  ],
+  "answer": 0,
+  "solution": "Look at the other substance. In the reaction with $\\ce{MnO4-}$, Mn goes from +7 to +2, so it is reduced and $\\ce{H2O2}$ is the reducing agent: its oxygen goes from −1 to 0 in $\\ce{O2}$. In the others Fe, S and I are oxidised, and the oxygen of $\\ce{H2O2}$ goes from −1 to −2."
+ },
+ {
+  "id": "chem-11-07-q002",
+  "section": "chem-11-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Nitrate is reduced in acid: $\\ce{NO3-}+x\\,\\ce{H+}+y\\,\\ce{e-}\\rightarrow\\ce{NH4+}+3\\,\\ce{H2O}$. What are $x$ and $y$?",
+  "options": [
+   "$x=10,\\ y=8$",
+   "$x=8,\\ y=8$",
+   "$x=10,\\ y=5$",
+   "$x=4,\\ y=3$"
+  ],
+  "answer": 0,
+  "solution": "Hydrogen: 4 in $\\ce{NH4+}$ and 6 in $\\ce{3H2O}$ make $x=10$. Charge: $-1+10-y=+1$, so $y=8$. This agrees with nitrogen going from +5 to −3."
+ },
+ {
+  "id": "chem-11-07-q003",
+  "section": "chem-11-07.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the average oxidation number of sulphur in the tetrathionate ion, $\\ce{S4O6^2-}$?",
+  "options": [
+   "+2.5",
+   "+3",
+   "+2",
+   "+5"
+  ],
+  "answer": 0,
+  "solution": "$4x+6(-2)=-2$, so $x=+2.5$. It is an average: two of the sulphur atoms are at +5 and two at 0."
+ },
+ {
+  "id": "chem-11-07-q004",
+  "section": "chem-11-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these is a disproportionation reaction?",
+  "options": [
+   "$\\ce{Cl2 + 2OH- -> Cl- + ClO- + H2O}$",
+   "$\\ce{2KClO3 -> 2KCl + 3O2}$",
+   "$\\ce{2H2S + SO2 -> 3S + 2H2O}$",
+   "$\\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$"
+  ],
+  "answer": 0,
+  "solution": "In disproportionation the same element in one oxidation state goes both up and down. Chlorine goes from 0 to −1 and +1. In $\\ce{KClO3}$ chlorine is reduced and oxygen is oxidised. $\\ce{H2S}$ with $\\ce{SO2}$ is the opposite: two oxidation states of sulphur become one."
+ },
+ {
+  "id": "chem-11-07-q005",
+  "section": "chem-11-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In which order does the oxidation number of oxygen increase?",
+  "options": [
+   "$\\ce{H2O2} < \\ce{KO2} < \\ce{O2} < \\ce{OF2}$",
+   "$\\ce{KO2} < \\ce{H2O2} < \\ce{O2} < \\ce{OF2}$",
+   "$\\ce{OF2} < \\ce{H2O2} < \\ce{KO2} < \\ce{O2}$",
+   "$\\ce{H2O2} < \\ce{KO2} < \\ce{OF2} < \\ce{O2}$"
+  ],
+  "answer": 0,
+  "solution": "Oxygen is $-1$ in $\\ce{H2O2}$, $-\\frac12$ in $\\ce{KO2}$ (a superoxide), 0 in $\\ce{O2}$ and $+2$ in $\\ce{OF2}$, because fluorine is always $-1$."
+ },
+ {
+  "id": "chem-11-07-q006",
+  "section": "chem-11-07.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "How many moles of $\\ce{KMnO4}$ are needed to oxidise one mole of iron(II) oxalate, $\\ce{FeC2O4}$, completely in acid? (Both ions are oxidised.)",
+  "options": [
+   "$\\dfrac35$",
+   "$\\dfrac25$",
+   "$\\dfrac15$",
+   "$\\dfrac53$"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{Fe^2+ -> Fe^3+}$ gives 1 electron and $\\ce{C2O4^2- -> 2CO2}$ gives 2, so 3 in total. Each $\\ce{MnO4-}$ takes 5 to become $\\ce{Mn^2+}$. The ratio is $\\dfrac35$."
+ },
+ {
+  "id": "chem-11-07-q007",
+  "section": "chem-11-07.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "25.0 mL of 0.020 M $\\ce{K2Cr2O7}$ in acid is titrated with 0.15 M $\\ce{Fe^2+}$ solution. What volume of the $\\ce{Fe^2+}$ solution is needed?",
+  "options": [
+   "20.0 mL",
+   "3.3 mL",
+   "10.0 mL",
+   "16.7 mL"
+  ],
+  "answer": 0,
+  "solution": "Each $\\ce{Cr2O7^2-}$ takes 6 electrons (two Cr from +6 to +3), so it oxidises 6 $\\ce{Fe^2+}$. $25.0\\times0.020\\times6=3.0$ mmol of $\\ce{Fe^2+}$, which is $\\dfrac{3.0}{0.15}=20.0$ mL."
+ },
+ {
+  "id": "chem-11-07-q008",
+  "section": "chem-11-07.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Standard electrode potentials: $\\ce{Ag+/Ag}$ 0.80 V, $\\ce{Fe^3+/Fe^2+}$ 0.77 V, $\\ce{I2/I-}$ 0.54 V, $\\ce{Zn^2+/Zn}$ −0.76 V. Which reaction is spontaneous under standard conditions?",
+  "options": [
+   "$\\ce{2Fe^3+ + 2I- -> 2Fe^2+ + I2}$",
+   "$\\ce{Fe^3+ + Ag -> Fe^2+ + Ag+}$",
+   "$\\ce{I2 + 2Ag -> 2I- + 2Ag+}$",
+   "$\\ce{Zn^2+ + 2Fe^2+ -> Zn + 2Fe^3+}$"
+  ],
+  "answer": 0,
+  "solution": "The species that gains electrons must belong to the couple with the higher potential. $\\ce{Fe^3+}$ (0.77 V) can take electrons from $\\ce{I-}$ (0.54 V): $E^\\circ=+0.23$ V. The other three have negative $E^\\circ$."
+ },
+ {
+  "id": "chem-11-07-q009",
+  "section": "chem-11-07.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What are the oxidation numbers of the two nitrogen atoms in ammonium nitrate, $\\ce{NH4NO3}$?",
+  "options": [
+   "−3 and +5",
+   "+1 and +1",
+   "−3 and +3",
+   "+3 and +5"
+  ],
+  "answer": 0,
+  "solution": "Treat the ions separately. In $\\ce{NH4+}$: $x+4=+1$, $x=-3$. In $\\ce{NO3-}$: $x-6=-1$, $x=+5$. The average of +1 hides this difference."
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-11-09-q001",
+  "section": "phy-11-09.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A beaker of water on a kitchen scale reads $800\\ \\text{g}$. A metal ball of volume $100\\ \\text{cm}^3$ and mass $780\\ \\text{g}$ hangs from a thread held by hand. It is lowered until it is completely under water, without touching the beaker, and no water spills. What does the scale read now?",
+  "options": [
+   "$900\\ \\text{g}$",
+   "$800\\ \\text{g}$",
+   "$1580\\ \\text{g}$",
+   "$1480\\ \\text{g}$"
+  ],
+  "answer": 0,
+  "solution": "Water pushes the ball up with a force equal to the weight of $100\\ \\text{cm}^3$ of water. By Newton's third law the ball pushes the water down with the same force, so the reading rises by $100\\ \\text{g}$ to $900\\ \\text{g}$. The thread carries the rest of the ball's weight."
+ },
+ {
+  "id": "phy-11-09-q002",
+  "section": "phy-11-09.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A raft has volume $0.5\\ \\text{m}^3$ and is made of wood of density $600\\ \\text{kg m}^{-3}$. How many people, each of mass $50\\ \\text{kg}$, can stand on it in fresh water before its top surface goes under water?",
+  "options": [
+   "$4$",
+   "$6$",
+   "$10$",
+   "$5$"
+  ],
+  "answer": 0,
+  "solution": "When the raft is just covered it displaces $500\\ \\text{kg}$ of water. Its own mass is $0.5\\times600=300\\ \\text{kg}$, so it can carry $200\\ \\text{kg}$, which is 4 people."
+ },
+ {
+  "id": "phy-11-09-q003",
+  "section": "phy-11-09.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A U-tube open at both ends contains water. Oil of density $800\\ \\text{kg m}^{-3}$ is poured into one arm until the oil column is $12\\ \\text{cm}$ long. How much higher is the top of the oil than the water surface in the other arm?",
+  "options": [
+   "$2.4\\ \\text{cm}$",
+   "$9.6\\ \\text{cm}$",
+   "$3.0\\ \\text{cm}$",
+   "$12\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "At the level of the oil-water boundary the pressures in both arms are equal: $800\\times12=1000\\times h$, so the water stands $9.6\\ \\text{cm}$ above this level. The difference is $12-9.6=2.4\\ \\text{cm}$."
+ },
+ {
+  "id": "phy-11-09-q004",
+  "section": "phy-11-09.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An open tank standing on the ground is filled with water to a height of $1.0\\ \\text{m}$. A small hole is made in its side $0.2\\ \\text{m}$ below the water surface. How far from the tank does the jet hit the ground?",
+  "options": [
+   "$0.8\\ \\text{m}$",
+   "$0.4\\ \\text{m}$",
+   "$1.0\\ \\text{m}$",
+   "$1.6\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The water leaves at $v=\\sqrt{2gh}$ with $h=0.2\\ \\text{m}$. It falls $0.8\\ \\text{m}$ in time $t=\\sqrt{\\dfrac{2\\times0.8}g}$. The distance is $vt=2\\sqrt{0.2\\times0.8}=0.8\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-09-q005",
+  "section": "phy-11-09.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Eight identical small raindrops, each falling through air at terminal speed $v$, join to form one drop. If viscous drag follows Stokes' law, what is the terminal speed of the large drop?",
+  "options": [
+   "$4v$",
+   "$8v$",
+   "$2v$",
+   "$v$"
+  ],
+  "answer": 0,
+  "solution": "The volume is 8 times as large, so the radius is 2 times as large. Weight $\\propto r^3$ and drag $\\propto rv$, so the terminal speed $\\propto r^2$. It becomes $4v$."
+ },
+ {
+  "id": "phy-11-09-q006",
+  "section": "phy-11-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A soap bubble is blown slowly from radius $R$ to radius $2R$. The surface tension of the soap solution is $S$. How much work is done against surface tension?",
+  "options": [
+   "$24\\pi SR^2$",
+   "$12\\pi SR^2$",
+   "$8\\pi SR^2$",
+   "$32\\pi SR^2$"
+  ],
+  "answer": 0,
+  "solution": "A bubble has two surfaces, inner and outer. The increase in area is $2\\times4\\pi(4R^2-R^2)=24\\pi R^2$, so the work is $24\\pi SR^2$."
+ },
+ {
+  "id": "phy-11-09-q007",
+  "section": "phy-11-09.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Water rises $4\\ \\text{cm}$ in a narrow glass tube. How high does it rise in a tube of the same glass whose cross-sectional area is one quarter as large?",
+  "options": [
+   "$8\\ \\text{cm}$",
+   "$16\\ \\text{cm}$",
+   "$2\\ \\text{cm}$",
+   "$4\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "The rise is $h=\\dfrac{2S\\cos\\theta}{r\\rho g}\\propto\\dfrac1r$. One quarter of the area means half the radius, so the rise doubles to $8\\ \\text{cm}$."
+ }
+]

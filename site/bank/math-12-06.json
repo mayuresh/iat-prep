@@ -59,5 +59,96 @@
   ],
   "answer": 0,
   "solution": "The tangent has slope $2x=2$, so the normal has slope $-\\dfrac12$: $y-1=-\\dfrac12(x-1)$, which is $x+2y=3$."
+ },
+ {
+  "id": "math-12-06-q005",
+  "section": "math-12-06.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "$f:\\mathbb{R}\\to\\mathbb{R}$ is differentiable with $f'(x)<0$ for all $x$. Let $g(x)=f(x^2-6x+5)$. Which statement is TRUE?",
+  "options": [
+   "$g$ has a local maximum at $x=3$",
+   "$g$ has a local minimum at $x=3$",
+   "$g$ is decreasing on $\\mathbb{R}$",
+   "$g$ has no local maximum or minimum"
+  ],
+  "answer": 0,
+  "solution": "$g'(x)=f'(x^2-6x+5)\\cdot(2x-6)$. The first factor is always negative. So $g'>0$ for $x<3$ and $g'<0$ for $x>3$, which makes $x=3$ a local maximum. In words: $x^2-6x+5$ is smallest at 3, and a decreasing function turns the smallest input into the largest output."
+ },
+ {
+  "id": "math-12-06-q006",
+  "section": "math-12-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Let $f(x)=x^2e^{-x}$ for all real $x$. Which statement is TRUE?",
+  "options": [
+   "$f$ is increasing on $(0,2)$",
+   "$f$ is increasing on $(-2,0)$",
+   "$f$ is increasing on $(2,\\infty)$",
+   "$f$ is decreasing on $(0,1)$"
+  ],
+  "answer": 0,
+  "solution": "$f'(x)=2xe^{-x}-x^2e^{-x}=x(2-x)e^{-x}$. As $e^{-x}>0$, the sign is that of $x(2-x)$. It is positive for $0<x<2$ and negative for $x<0$ and $x>2$."
+ },
+ {
+  "id": "math-12-06-q007",
+  "section": "math-12-06.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Let $f(x)=\\cos4x$. Which statement about $f$ on the interval $\\left(\\dfrac\\pi8,\\dfrac{3\\pi}8\\right)$ is TRUE?",
+  "options": [
+   "$f$ is decreasing on $\\left(\\dfrac\\pi8,\\dfrac\\pi4\\right)$ and increasing on $\\left(\\dfrac\\pi4,\\dfrac{3\\pi}8\\right)$",
+   "$f$ is increasing on $\\left(\\dfrac\\pi8,\\dfrac\\pi4\\right)$ and decreasing on $\\left(\\dfrac\\pi4,\\dfrac{3\\pi}8\\right)$",
+   "$f$ is decreasing on the whole interval",
+   "$f$ is increasing on the whole interval"
+  ],
+  "answer": 0,
+  "solution": "As $x$ goes from $\\dfrac\\pi8$ to $\\dfrac{3\\pi}8$, $4x$ goes from $\\dfrac\\pi2$ to $\\dfrac{3\\pi}2$. Cosine falls from 0 to $-1$ at $4x=\\pi$, that is $x=\\dfrac\\pi4$, and then rises back to 0."
+ },
+ {
+  "id": "math-12-06-q008",
+  "section": "math-12-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$f$ is a strictly increasing function from $\\mathbb{R}$ onto $(0,\\pi)$, and $g(x)=\\cos(f(x))$. Which statement is TRUE?",
+  "options": [
+   "$g$ is strictly decreasing on $\\mathbb{R}$",
+   "$g$ is strictly increasing on $\\mathbb{R}$",
+   "$g$ decreases while $f(x)<\\dfrac\\pi2$ and increases while $f(x)>\\dfrac\\pi2$",
+   "$g$ increases while $f(x)<\\dfrac\\pi2$ and decreases while $f(x)>\\dfrac\\pi2$"
+  ],
+  "answer": 0,
+  "solution": "If $x_1<x_2$ then $0<f(x_1)<f(x_2)<\\pi$. Cosine is strictly decreasing on all of $(0,\\pi)$, not just up to $\\dfrac\\pi2$, so $\\cos f(x_1)>\\cos f(x_2)$. So $g$ is strictly decreasing. No derivative is needed."
+ },
+ {
+  "id": "math-12-06-q009",
+  "section": "math-12-06.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A rectangle has two sides along the positive x- and y-axes and the opposite corner on the curve $y=(3-x)^2$, where $0<x<3$. What is its largest possible area?",
+  "options": [
+   "4",
+   "$\\dfrac{27}8$",
+   "9",
+   "$\\dfrac94$"
+  ],
+  "answer": 0,
+  "solution": "The area is $A(x)=x(3-x)^2$. $A'(x)=(3-x)^2-2x(3-x)=(3-x)(3-3x)$, which is positive for $x<1$ and negative for $1<x<3$. So the maximum is at $x=1$, where $A=1\\times4=4$."
+ },
+ {
+  "id": "math-12-06-q010",
+  "section": "math-12-06.1",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The tangent to the curve $3x^2-y^2=3$ at $(2,3)$ meets the y-axis at which point?",
+  "extraTopic": "Tangents and normals",
+  "options": [
+   "$(0,-1)$",
+   "$(0,4)$",
+   "$(0,1)$",
+   "$\\left(0,\\dfrac53\\right)$"
+  ],
+  "answer": 0,
+  "solution": "Differentiating, $6x-2y\\dfrac{dy}{dx}=0$, so the slope is $\\dfrac{3x}y=\\dfrac63=2$ at $(2,3)$. The tangent is $y-3=2(x-2)$, or $y=2x-1$, which meets the y-axis at $(0,-1)$. The point $(0,4)$ is on the normal instead."
  }
 ]

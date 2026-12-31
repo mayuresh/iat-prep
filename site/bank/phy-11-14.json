@@ -1,0 +1,122 @@
+[
+ {
+  "id": "phy-11-14-q001",
+  "section": "phy-11-14.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Waves on the sea travel at $8\\ \\text{m s}^{-1}$ and have wavelength $20\\ \\text{m}$. A boat moves straight into the waves at $4\\ \\text{m s}^{-1}$. It then turns round and moves at $4\\ \\text{m s}^{-1}$ in the direction of the waves. By how much does the rate at which wave crests pass the boat fall?",
+  "options": [
+   "$0.4\\ \\text{s}^{-1}$",
+   "$0.2\\ \\text{s}^{-1}$",
+   "$0.6\\ \\text{s}^{-1}$",
+   "$0.8\\ \\text{s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Going into the waves, the crests approach the boat at $8+4=12\\ \\text{m s}^{-1}$, so $\\dfrac{12}{20}=0.6$ pass per second. Going with the waves, the relative speed is $4\\ \\text{m s}^{-1}$ and $0.2$ pass per second. The rate falls by $0.4\\ \\text{s}^{-1}$."
+ },
+ {
+  "id": "phy-11-14-q002",
+  "section": "phy-11-14.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An anchored buoy bobs up and down 12 times a minute as sea waves pass it. A boat moving at $3\\ \\text{m s}^{-1}$ straight towards the oncoming waves meets 21 crests a minute. What is the speed of the waves?",
+  "options": [
+   "$4\\ \\text{m s}^{-1}$",
+   "$5.25\\ \\text{m s}^{-1}$",
+   "$7\\ \\text{m s}^{-1}$",
+   "$2.25\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The crests are $\\lambda$ apart. For the buoy $\\dfrac v\\lambda=12$ per minute. For the boat the relative speed is $v+3$, so $\\dfrac{v+3}\\lambda=21$ per minute. Dividing, $\\dfrac{v+3}v=\\dfrac{21}{12}=1.75$, which gives $v=4\\ \\text{m s}^{-1}$."
+ },
+ {
+  "id": "phy-11-14-q003",
+  "section": "phy-11-14.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A solid block hangs from one end of a sonometer wire over a pulley and keeps the wire tight. The fundamental frequency of the wire is $300\\ \\text{Hz}$. When the block is completely under water, the frequency falls to $200\\ \\text{Hz}$. What is the relative density of the block?",
+  "options": [
+   "$1.8$",
+   "$3.0$",
+   "$1.5$",
+   "$2.25$"
+  ],
+  "answer": 0,
+  "solution": "$f=\\dfrac1{2L}\\sqrt{\\dfrac T\\mu}$, so $T\\propto f^2$. In water, $\\dfrac{T'}T=\\left(\\dfrac{200}{300}\\right)^2=\\dfrac49$. The upthrust reduces the tension by a fraction $\\dfrac1s$, where $s$ is the relative density. $1-\\dfrac1s=\\dfrac49$ gives $s=\\dfrac95=1.8$."
+ },
+ {
+  "id": "phy-11-14-q004",
+  "section": "phy-11-14.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "An open pipe and a pipe closed at one end have the same length and contain the same gas at $300\\ \\text{K}$. The gas in the open pipe is heated until the frequency of its fundamental equals the frequency of the third harmonic of the closed pipe, whose gas is still at $300\\ \\text{K}$. What is the temperature in the open pipe?",
+  "options": [
+   "$675\\ \\text{K}$",
+   "$450\\ \\text{K}$",
+   "$1200\\ \\text{K}$",
+   "$133\\ \\text{K}$"
+  ],
+  "answer": 0,
+  "solution": "The closed pipe's third harmonic is $\\dfrac{3v}{4L}$ and the open pipe's fundamental is $\\dfrac{v'}{2L}$. Equating them, $v'=\\dfrac32v$. The speed of sound is proportional to $\\sqrt T$, so $T'=\\dfrac94\\times300=675\\ \\text{K}$."
+ },
+ {
+  "id": "phy-11-14-q005",
+  "section": "phy-11-14.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Two waves of the same frequency and the same amplitude $a$ travel together in the same direction. The resultant wave also has amplitude $a$. What is the phase difference between the two waves?",
+  "options": [
+   "$120^\\circ$",
+   "$60^\\circ$",
+   "$90^\\circ$",
+   "$150^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "The resultant amplitude is $2a\\cos\\dfrac\\phi2$. Setting it equal to $a$ gives $\\cos\\dfrac\\phi2=\\dfrac12$, so $\\phi=120^\\circ$."
+ },
+ {
+  "id": "phy-11-14-q006",
+  "section": "phy-11-14.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The wave $y=0.02\\sin(4x-80t)$, in SI units, travels along a string of mass per unit length $0.05\\ \\text{kg m}^{-1}$. What is the tension in the string?",
+  "options": [
+   "$20\\ \\text{N}$",
+   "$1\\ \\text{N}$",
+   "$400\\ \\text{N}$",
+   "$80\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "The wave speed is $v=\\dfrac\\omega k=\\dfrac{80}4=20\\ \\text{m s}^{-1}$. $v=\\sqrt{\\dfrac T\\mu}$, so $T=\\mu v^2=0.05\\times400=20\\ \\text{N}$."
+ },
+ {
+  "id": "phy-11-14-q007",
+  "section": "phy-11-14.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Tuning fork A has a frequency of $256\\ \\text{Hz}$. Sounded with fork B, it gives 4 beats per second. A little wax is put on a prong of B, and there are now 2 beats per second with A. What was the frequency of B before the wax was added?",
+  "options": [
+   "$260\\ \\text{Hz}$",
+   "$252\\ \\text{Hz}$",
+   "$254\\ \\text{Hz}$",
+   "$258\\ \\text{Hz}$"
+  ],
+  "answer": 0,
+  "solution": "B is either $252\\ \\text{Hz}$ or $260\\ \\text{Hz}$. Wax adds mass and lowers its frequency. From $252\\ \\text{Hz}$ this would raise the beat rate, but the beat rate fell. So B was $260\\ \\text{Hz}$."
+ },
+ {
+  "id": "phy-11-14-q008",
+  "section": "phy-11-14.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A string fixed at both ends is $1.5\\ \\text{m}$ long. It vibrates in three loops at $120\\ \\text{Hz}$. What is the speed of waves on the string?",
+  "options": [
+   "$120\\ \\text{m s}^{-1}$",
+   "$60\\ \\text{m s}^{-1}$",
+   "$180\\ \\text{m s}^{-1}$",
+   "$360\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "Each loop is half a wavelength long: $\\dfrac\\lambda2=\\dfrac{1.5}3=0.5\\ \\text{m}$, so $\\lambda=1.0\\ \\text{m}$. $v=f\\lambda=120\\ \\text{m s}^{-1}$."
+ }
+]

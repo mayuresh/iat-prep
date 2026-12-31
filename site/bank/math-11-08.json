@@ -59,5 +59,65 @@
   ],
   "answer": 0,
   "solution": "$\\sum n(n+1)=\\sum n^2+\\sum n=\\dfrac{10\\cdot11\\cdot21}6+\\dfrac{10\\cdot11}2=385+55=440$."
+ },
+ {
+  "id": "math-11-08-q005",
+  "section": "math-11-08.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The number of bacteria in a dish grows by 20% every hour. After how many whole hours is the number first more than double the starting number?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "Each hour multiplies the number by 1.2, so this is a G.P. with ratio 1.2. $1.2^2=1.44$, $1.2^3=1.728$ and $1.2^4=2.0736$. It first passes 2 after 4 hours. Adding 20% of the starting number each time would wrongly give more than 5 hours."
+ },
+ {
+  "id": "math-11-08-q006",
+  "section": "math-11-08.3",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "The sum of the first $n$ terms of a sequence $a_1,a_2,a_3,\\ldots$ is $S_n=n^2+n+1$ for every $n\\ge1$. Which statement is TRUE?",
+  "options": [
+   "$a_2,a_3,a_4,\\ldots$ is an A.P., but $a_1,a_2,a_3,\\ldots$ is not",
+   "$a_1,a_2,a_3,\\ldots$ is an A.P.",
+   "$a_1,a_2,a_3,\\ldots$ is a G.P.",
+   "$a_2,a_3,a_4,\\ldots$ is a G.P., but $a_1,a_2,a_3,\\ldots$ is not"
+  ],
+  "answer": 0,
+  "solution": "For $n\\ge2$, $a_n=S_n-S_{n-1}=2n$, giving $4,6,8,\\ldots$. But $a_1=S_1=3$, not 2. The sequence is $3,4,6,8,\\ldots$, so it is an A.P. only from the second term on."
+ },
+ {
+  "id": "math-11-08-q007",
+  "section": "math-11-08.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A sequence satisfies $a_n+a_{n+1}=6n+5$ for every $n\\ge1$. What is $a_{20}-a_{10}$?",
+  "options": [
+   "30",
+   "60",
+   "6",
+   "65"
+  ],
+  "answer": 0,
+  "solution": "Write the rule for $n+1$ and subtract: $(a_{n+1}+a_{n+2})-(a_n+a_{n+1})=6$, so $a_{n+2}-a_n=6$. Going from $a_{10}$ to $a_{20}$ takes 5 such steps of 2 places, so the difference is $5\\times6=30$. The value of $a_1$ is not needed."
+ },
+ {
+  "id": "math-11-08-q008",
+  "section": "math-11-08.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In an infinite G.P. of positive terms, every term is twice the sum of all the terms that come after it. The first term is 6. What is the sum of the whole series?",
+  "options": [
+   "9",
+   "12",
+   "18",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "The terms after $a$ add up to $\\dfrac{ar}{1-r}$. So $a=\\dfrac{2ar}{1-r}$, which gives $1-r=2r$ and $r=\\dfrac13$. The sum is $\\dfrac6{1-\\frac13}=9$. (Quicker: the rest is half of 6, so $6+3=9$.)"
  }
 ]

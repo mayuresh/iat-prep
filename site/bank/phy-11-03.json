@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-11-03-q001",
+  "section": "phy-11-03.9",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A ball is projected so that its maximum height is equal to its horizontal range. What is the angle of projection above the horizontal?",
+  "options": [
+   "$\\tan^{-1}4$",
+   "$\\tan^{-1}2$",
+   "$45^\\circ$",
+   "$\\tan^{-1}\\dfrac14$"
+  ],
+  "answer": 0,
+  "solution": "$H=\\dfrac{u^2\\sin^2\\theta}{2g}$ and $R=\\dfrac{2u^2\\sin\\theta\\cos\\theta}{g}$, so $\\dfrac HR=\\dfrac{\\tan\\theta}4$. For $H=R$, $\\tan\\theta=4$."
+ },
+ {
+  "id": "phy-11-03-q002",
+  "section": "phy-11-03.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A swimmer moves at $1.5\\ \\text{m s}^{-1}$ relative to the water. She wants to reach the point directly opposite on the far bank of a river $240\\ \\text{m}$ wide that flows at $0.9\\ \\text{m s}^{-1}$. How long does she take?",
+  "options": [
+   "$200\\ \\text{s}$",
+   "$160\\ \\text{s}$",
+   "$400\\ \\text{s}$",
+   "$137\\ \\text{s}$"
+  ],
+  "answer": 0,
+  "solution": "She must aim partly upstream so that her upstream component cancels the river's flow. Her speed straight across is $\\sqrt{1.5^2-0.9^2}=1.2\\ \\text{m s}^{-1}$, so the time is $\\dfrac{240}{1.2}=200\\ \\text{s}$."
+ },
+ {
+  "id": "phy-11-03-q003",
+  "section": "phy-11-03.9",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A stone is thrown horizontally at $40\\ \\text{m s}^{-1}$ from the top of a cliff $45\\ \\text{m}$ high. With what speed does it hit the ground below? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$50\\ \\text{m s}^{-1}$",
+   "$30\\ \\text{m s}^{-1}$",
+   "$70\\ \\text{m s}^{-1}$",
+   "$40\\ \\text{m s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "The horizontal velocity stays $40\\ \\text{m s}^{-1}$. The vertical velocity becomes $\\sqrt{2\\times10\\times45}=30\\ \\text{m s}^{-1}$. They are at right angles, so the speed is $\\sqrt{40^2+30^2}=50\\ \\text{m s}^{-1}$."
+ },
+ {
+  "id": "phy-11-03-q004",
+  "section": "phy-11-03.10",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A particle moves in a circle at constant speed. What is the ratio of the magnitude of its average acceleration over a quarter of a revolution to the magnitude of its instantaneous acceleration?",
+  "options": [
+   "$\\dfrac{2\\sqrt2}{\\pi}$",
+   "$1$",
+   "$\\dfrac{\\sqrt2}{\\pi}$",
+   "$\\dfrac{2}{\\pi}$"
+  ],
+  "answer": 0,
+  "solution": "In a quarter turn the velocity turns through $90^\\circ$, so $|\\Delta\\vec v|=\\sqrt2v$. The time is $\\dfrac{\\pi r}{2v}$. The average acceleration is $\\dfrac{2\\sqrt2}{\\pi}\\cdot\\dfrac{v^2}{r}$, and the instantaneous value is $\\dfrac{v^2}r$."
+ },
+ {
+  "id": "phy-11-03-q005",
+  "section": "phy-11-03.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The position of a particle is $\\vec r=3t\\,\\hat i+2t^2\\,\\hat j$ in SI units. At what rate is its speed increasing at $t=1\\ \\text{s}$?",
+  "options": [
+   "$3.2\\ \\text{m s}^{-2}$",
+   "$4\\ \\text{m s}^{-2}$",
+   "$2.4\\ \\text{m s}^{-2}$",
+   "$0.8\\ \\text{m s}^{-2}$"
+  ],
+  "answer": 0,
+  "solution": "$\\vec v=3\\hat i+4t\\hat j$, so the speed is $\\sqrt{9+16t^2}$. $\\dfrac{d|\\vec v|}{dt}=\\dfrac{16t}{\\sqrt{9+16t^2}}=\\dfrac{16}5=3.2\\ \\text{m s}^{-2}$ at $t=1\\ \\text{s}$. This is smaller than $|\\vec a|=4\\ \\text{m s}^{-2}$, because part of $\\vec a$ only turns the velocity."
+ },
+ {
+  "id": "phy-11-03-q006",
+  "section": "phy-11-03.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two forces of $6\\ \\text{N}$ and $10\\ \\text{N}$ act at a point and their resultant is $14\\ \\text{N}$. What is the angle between the two forces?",
+  "options": [
+   "$60^\\circ$",
+   "$120^\\circ$",
+   "$30^\\circ$",
+   "$90^\\circ$"
+  ],
+  "answer": 0,
+  "solution": "$R^2=A^2+B^2+2AB\\cos\\theta$: $196=36+100+120\\cos\\theta$, so $\\cos\\theta=\\dfrac12$ and $\\theta=60^\\circ$."
+ },
+ {
+  "id": "phy-11-03-q007",
+  "section": "phy-11-03.9",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Two balls are thrown from the same point on level ground with the same speed but at different angles. They land at the same place after $2\\ \\text{s}$ and $4\\ \\text{s}$ of flight. How far from the starting point do they land? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$40\\ \\text{m}$",
+   "$20\\ \\text{m}$",
+   "$80\\ \\text{m}$",
+   "$30\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "Equal ranges at equal speeds mean the angles are $\\theta$ and $90^\\circ-\\theta$. $T_1T_2=\\dfrac{2u\\sin\\theta}g\\cdot\\dfrac{2u\\cos\\theta}g=\\dfrac{2R}g$. So $R=\\dfrac{gT_1T_2}2=\\dfrac{10\\times2\\times4}2=40\\ \\text{m}$."
+ }
+]

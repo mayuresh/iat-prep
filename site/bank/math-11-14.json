@@ -58,5 +58,50 @@
   ],
   "answer": 0,
   "solution": "The last two digits must be 12, 24, 32 or 52. That is 4 of the $5\\times4=20$ equally likely endings, so $\\dfrac15$."
+ },
+ {
+  "id": "math-11-14-q005",
+  "section": "math-11-14.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A box has 6 red and 4 blue pens. Three pens are taken out together at random. What is the probability that they are NOT all of the same colour?",
+  "options": [
+   "$\\dfrac45$",
+   "$\\dfrac15$",
+   "$\\dfrac56$",
+   "$\\dfrac{29}{30}$"
+  ],
+  "answer": 0,
+  "solution": "There are $\\binom{10}3=120$ ways to choose. All red: $\\binom63=20$. All blue: $\\binom43=4$. So all of one colour has probability $\\dfrac{24}{120}=\\dfrac15$, and the answer is $1-\\dfrac15=\\dfrac45$."
+ },
+ {
+  "id": "math-11-14-q006",
+  "section": "math-11-14.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Six fair coins are tossed. What is the probability of getting more heads than tails?",
+  "options": [
+   "$\\dfrac{11}{32}$",
+   "$\\dfrac12$",
+   "$\\dfrac{21}{32}$",
+   "$\\dfrac5{16}$"
+  ],
+  "answer": 0,
+  "solution": "More heads and more tails are equally likely, but an equal split is also possible. It has probability $\\dfrac{\\binom63}{2^6}=\\dfrac{20}{64}=\\dfrac5{16}$. So more heads has probability $\\dfrac12\\left(1-\\dfrac5{16}\\right)=\\dfrac{11}{32}$."
+ },
+ {
+  "id": "math-11-14-q007",
+  "section": "math-11-14.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three different numbers are chosen at random from 1 to 10. What is the probability that their product is even?",
+  "options": [
+   "$\\dfrac{11}{12}$",
+   "$\\dfrac1{12}$",
+   "$\\dfrac78$",
+   "$\\dfrac56$"
+  ],
+  "answer": 0,
+  "solution": "The product is odd only when all three numbers are odd: $\\binom53=10$ of the $\\binom{10}3=120$ choices. So the probability of an even product is $1-\\dfrac{10}{120}=\\dfrac{11}{12}$."
  }
 ]

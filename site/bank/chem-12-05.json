@@ -1,0 +1,197 @@
+[
+ {
+  "id": "chem-12-05-q001",
+  "section": "chem-12-05.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "How many unpaired electrons are there in $\\ce{[CoF6]^3-}$? ($\\ce{F-}$ is a weak field ligand; Co: $Z=27$)",
+  "options": [
+   "4",
+   "0",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "Cobalt is +3, so it is $3d^6$. A weak field does not force the electrons to pair: $t_{2g}^4\\,e_g^2$, with 4 unpaired. With a strong field ligand, as in $\\ce{[Co(NH3)6]^3+}$, there would be none."
+ },
+ {
+  "id": "chem-12-05-q002",
+  "section": "chem-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The complex $\\ce{[Cu(CN)4]^3-}$ is colourless and diamagnetic. What is the main reason?",
+  "options": [
+   "Copper has a completely filled 3d subshell in it",
+   "$\\ce{CN-}$ is a strong field ligand and pairs up the eight 3d electrons",
+   "Copper has nine 3d electrons in it",
+   "Copper has no 3d electrons in it"
+  ],
+  "answer": 0,
+  "solution": "Four $\\ce{CN-}$ and a total charge of −3 mean copper is +1, which is $3d^{10}$. With a full subshell there are no unpaired electrons and no d–d transitions. The ligand field makes no difference here."
+ },
+ {
+  "id": "chem-12-05-q003",
+  "section": "chem-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which complex has a spin-only magnetic moment of about 1.7 BM? (Fe: $Z=26$)",
+  "options": [
+   "$\\ce{[Fe(CN)6]^3-}$",
+   "$\\ce{[FeF6]^3-}$",
+   "$\\ce{[Fe(CN)6]^4-}$",
+   "$\\ce{[Fe(H2O)6]^2+}$"
+  ],
+  "answer": 0,
+  "solution": "$\\sqrt{n(n+2)}=1.73$ for $n=1$. $\\ce{[Fe(CN)6]^3-}$ is low-spin $d^5$: $t_{2g}^5$, 1 unpaired. $\\ce{[FeF6]^3-}$ has 5, $\\ce{[Fe(CN)6]^4-}$ has 0 and $\\ce{[Fe(H2O)6]^2+}$ has 4."
+ },
+ {
+  "id": "chem-12-05-q004",
+  "section": "chem-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which of these chromium(III) complexes absorbs light of the longest wavelength?",
+  "options": [
+   "$\\ce{[CrCl6]^3-}$",
+   "$\\ce{[Cr(H2O)6]^3+}$",
+   "$\\ce{[Cr(NH3)6]^3+}$",
+   "$\\ce{[Cr(CN)6]^3-}$"
+  ],
+  "answer": 0,
+  "solution": "Long wavelength means low energy, so we need the smallest splitting $\\Delta_o$. In the spectrochemical series $\\ce{Cl-} < \\ce{H2O} < \\ce{NH3} < \\ce{CN-}$, so $\\ce{Cl-}$ gives the smallest splitting."
+ },
+ {
+  "id": "chem-12-05-q005",
+  "section": "chem-12-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\ce{PtCl4.3NH3}$ contains six-coordinate platinum. How many moles of $\\ce{AgCl}$ does one mole of it give with excess $\\ce{AgNO3}$ in the cold, and how many geometrical isomers does its complex ion have?",
+  "options": [
+   "1 mol, 2 isomers",
+   "3 mol, 2 isomers",
+   "1 mol, 3 isomers",
+   "4 mol, 1 isomer"
+  ],
+  "answer": 0,
+  "solution": "Three $\\ce{NH3}$ take three of the six places, so three $\\ce{Cl}$ take the others: $\\ce{[Pt(NH3)3Cl3]Cl}$. Only the $\\ce{Cl-}$ outside the bracket reacts: 1 mol. An $\\ce{MA3B3}$ octahedron has two forms, facial and meridional."
+ },
+ {
+  "id": "chem-12-05-q006",
+  "section": "chem-12-05.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a metal carbonyl, how does the $\\pi$ bond between the metal and CO form, and what does it do to the C–O bond?",
+  "options": [
+   "The metal gives electrons to a $\\pi^*$ orbital of CO, and the C–O bond becomes weaker",
+   "The metal gives electrons to a $\\pi^*$ orbital of CO, and the C–O bond becomes stronger",
+   "CO gives electrons from a $\\pi^*$ orbital to the metal, and the C–O bond becomes weaker",
+   "CO gives its lone pair to the metal, and the C–O bond becomes stronger"
+  ],
+  "answer": 0,
+  "solution": "CO first gives its lone pair on carbon to the metal ($\\sigma$ bond). The metal then gives d electrons back into the empty antibonding $\\pi^*$ orbital of CO ($\\pi$ bond). Electrons in an antibonding orbital weaken the C–O bond, while the metal–carbon bond becomes stronger."
+ },
+ {
+  "id": "chem-12-05-q007",
+  "section": "chem-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which complex has the largest spin-only magnetic moment?",
+  "options": [
+   "$\\ce{[MnBr4]^2-}$",
+   "$\\ce{[Ni(H2O)6]^2+}$",
+   "$\\ce{[Cr(NH3)6]^3+}$",
+   "$\\ce{[Co(NH3)6]^3+}$"
+  ],
+  "answer": 0,
+  "solution": "Count unpaired electrons. $\\ce{Mn^2+}$ is $d^5$ in a weak tetrahedral field: 5. $\\ce{Ni^2+}$ ($d^8$): 2. $\\ce{Cr^3+}$ ($d^3$): 3. $\\ce{Co^3+}$ with $\\ce{NH3}$ is low-spin $d^6$: 0."
+ },
+ {
+  "id": "chem-12-05-q008",
+  "section": "chem-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which statement about complexes of $\\ce{Co^2+}$ ($Z=27$) is NOT correct? (Spin-only magnetic moments)",
+  "options": [
+   "An octahedral complex with strong field ligands has a magnetic moment of 3.87 BM",
+   "An octahedral complex with weak field ligands has a magnetic moment of 3.87 BM",
+   "A tetrahedral complex with weak field ligands has a magnetic moment of 3.87 BM",
+   "An octahedral complex with strong field ligands has a magnetic moment of 1.73 BM"
+  ],
+  "answer": 0,
+  "solution": "$\\ce{Co^2+}$ is $d^7$. In a weak field, octahedral ($t_{2g}^5e_g^2$) or tetrahedral ($e^4t_2^3$), it has 3 unpaired electrons: 3.87 BM. In a strong octahedral field ($t_{2g}^6e_g^1$) only 1 is unpaired: 1.73 BM."
+ },
+ {
+  "id": "chem-12-05-q009",
+  "section": "chem-12-05.4",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "How many stereoisomers does the complex ion $\\ce{[Co(en)2Cl2]+}$ have, counting optical isomers separately? (en = ethane-1,2-diamine)",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "The two Cl can be opposite (trans) or adjacent (cis). The trans form has a plane of symmetry and is achiral. The cis form has none and exists as two mirror images. Total: 1 + 2 = 3."
+ },
+ {
+  "id": "chem-12-05-q010",
+  "section": "chem-12-05.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A dilute violet solution contains $\\ce{[Co(NH3)5Br]SO4}$ and a dilute red solution contains $\\ce{[Co(NH3)5(SO4)]Br}$. Which reagent gives a white precipitate only with the first?",
+  "options": [
+   "$\\ce{BaCl2}$ solution",
+   "$\\ce{AgNO3}$ solution",
+   "$\\ce{NaOH}$ solution",
+   "$\\ce{KCl}$ solution"
+  ],
+  "answer": 0,
+  "solution": "These are ionisation isomers: a different ion is outside the bracket. In the first, free $\\ce{SO4^2-}$ gives white $\\ce{BaSO4}$. In the second the sulphate is bonded to cobalt and does not react. $\\ce{AgNO3}$ would give a precipitate ($\\ce{AgBr}$) with the second."
+ },
+ {
+  "id": "chem-12-05-q011",
+  "section": "chem-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the crystal field stabilisation energy of a high-spin octahedral $d^6$ ion, in terms of $\\Delta_o$? (Leave out the pairing energy.)",
+  "options": [
+   "$-0.4\\,\\Delta_o$",
+   "$-2.4\\,\\Delta_o$",
+   "$-0.6\\,\\Delta_o$",
+   "$0$"
+  ],
+  "answer": 0,
+  "solution": "High spin $d^6$ is $t_{2g}^4\\,e_g^2$. Each $t_{2g}$ electron counts $-0.4\\,\\Delta_o$ and each $e_g$ electron $+0.6\\,\\Delta_o$: $4(-0.4)+2(0.6)=-0.4$. The low-spin ion, $t_{2g}^6$, would have $-2.4\\,\\Delta_o$."
+ },
+ {
+  "id": "chem-12-05-q012",
+  "section": "chem-12-05.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What are the oxidation state and the coordination number of chromium in $\\ce{[Cr(en)2(C2O4)]+}$? (en = ethane-1,2-diamine)",
+  "options": [
+   "+3 and 6",
+   "+3 and 3",
+   "+1 and 6",
+   "+2 and 5"
+  ],
+  "answer": 0,
+  "solution": "en is neutral and oxalate is 2−, so $x-2=+1$ and $x=+3$. Both ligands are didentate: they hold the metal with two atoms each, so three ligands make a coordination number of 6."
+ },
+ {
+  "id": "chem-12-05-q013",
+  "section": "chem-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "$\\ce{[NiCl4]^2-}$ is tetrahedral and $\\ce{[Ni(CN)4]^2-}$ is square planar. How many unpaired electrons do they have, in that order? (Ni: $Z=28$)",
+  "options": [
+   "2 and 0",
+   "0 and 2",
+   "2 and 2",
+   "0 and 0"
+  ],
+  "answer": 0,
+  "solution": "Both contain $\\ce{Ni^2+}$, $3d^8$. The weak ligand $\\ce{Cl-}$ leaves two electrons unpaired ($sp^3$). The strong ligand $\\ce{CN-}$ makes them pair up, which frees one 3d orbital for $dsp^2$ hybridisation."
+ }
+]

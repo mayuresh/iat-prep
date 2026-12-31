@@ -13,5 +13,200 @@
   ],
   "answer": 0,
   "solution": "By Chargaff's rule A = T, so A + T is $40\\%$. The remaining $60\\%$ is shared equally by G and C, giving $30\\%$ cytosine."
+ },
+ {
+  "id": "bio-12-05-q002",
+  "section": "bio-12-05.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An extract of heat-killed S cells of Streptococcus pneumoniae is divided into three tubes. Tube 1 gets protease, tube 2 RNase and tube 3 DNase. Live R cells are then added to each, and the mixtures are injected into three groups of mice. From which mice can live S cells be recovered?",
+  "options": [
+   "Groups 1 and 2 only",
+   "Group 3 only",
+   "Groups 1, 2 and 3",
+   "Group 2 only"
+  ],
+  "answer": 0,
+  "solution": "The transforming substance is DNA. Protease and RNase leave it intact, so some R cells become S cells and kill the mice in groups 1 and 2. DNase digests the DNA, the R cells stay harmless and group 3 survives."
+ },
+ {
+  "id": "bio-12-05-q003",
+  "section": "bio-12-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "E. coli with both DNA strands labelled with $\\ce{^{15}N}$ is moved to a medium with $\\ce{^{14}N}$, where it divides every 20 minutes. What fraction of the DNA molecules is hybrid after 80 minutes?",
+  "options": [
+   "$\\dfrac18$",
+   "$\\dfrac1{16}$",
+   "$\\dfrac14$",
+   "$\\dfrac12$"
+  ],
+  "answer": 0,
+  "solution": "80 minutes is 4 generations, so one DNA molecule becomes $2^4=16$. The two old heavy strands are still there, each in a different molecule, so 2 of the 16 are hybrid: $\\tfrac18$. The other 14 are light."
+ },
+ {
+  "id": "bio-12-05-q004",
+  "section": "bio-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The template strand of a piece of DNA is $5'$-GATTCGCCATAAGC-$3'$. What is the RNA transcribed from it?",
+  "options": [
+   "$5'$-GCUUAUGGCGAAUC-$3'$",
+   "$5'$-CUAAGCGGUAUUCG-$3'$",
+   "$5'$-GAUUCGCCAUAAGC-$3'$",
+   "$5'$-CGAAUACCGCUUAG-$3'$"
+  ],
+  "answer": 0,
+  "solution": "RNA is made in the $5'$ to $3'$ direction while the template is read from its $3'$ end. Start from the right end of the strand, CGAATACC..., and write the partner of each base: GCUUAUGG... The second choice pairs the bases correctly but gives the wrong direction."
+ },
+ {
+  "id": "bio-12-05-q005",
+  "section": "bio-12-05.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Part of a gene is shown below. The promoter lies to the right of this part and the terminator to its left.\n$5'$-ATGGCATTCGAC-$3'$\n$3'$-TACCGTAAGCTG-$5'$\nWhich RNA is made from this part?",
+  "options": [
+   "$5'$-GUCGAAUGCCAU-$3'$",
+   "$5'$-AUGGCAUUCGAC-$3'$",
+   "$5'$-UACCGUAAGCUG-$3'$",
+   "$5'$-CAGCUUACGGUA-$3'$"
+  ],
+  "answer": 0,
+  "solution": "Transcription runs from right to left here. The template must be read from $3'$ to $5'$, and going from right to left this is the upper strand. So the lower strand is the coding strand, and the RNA is a copy of it with U for T, read from its $5'$ end: GUCGAAUGCCAU."
+ },
+ {
+  "id": "bio-12-05-q006",
+  "section": "bio-12-05.6",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A tRNA has the anticodon $5'$-GCA-$3'$. Some codons are: UGC cysteine, GCA alanine, CGU arginine, ACG threonine. Which amino acid does this tRNA carry?",
+  "options": [
+   "Cysteine",
+   "Arginine",
+   "Alanine",
+   "Threonine"
+  ],
+  "answer": 0,
+  "solution": "Codon and anticodon pair in opposite directions. The partner of $5'$-GCA-$3'$ is $3'$-CGU-$5'$, which is read from its $5'$ end as UGC: cysteine. Arginine is the trap you reach by forgetting to turn the codon round."
+ },
+ {
+  "id": "bio-12-05-q007",
+  "section": "bio-12-05.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a bacterial mutant the release factor stops working when the culture is warmed. What will happen in the warmed cells?",
+  "options": [
+   "Ribosomes reach the stop codon but the finished polypeptide is not set free",
+   "Ribosomes cannot find the start codon",
+   "RNA polymerase cannot stop at the terminator",
+   "A tRNA adds an amino acid at every stop codon"
+  ],
+  "answer": 0,
+  "solution": "The release factor binds to the stop codon, ends translation and frees the polypeptide from the ribosome. There are no tRNAs for stop codons. Ending transcription is the job of the terminator and the rho factor."
+ },
+ {
+  "id": "bio-12-05-q008",
+  "section": "bio-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A hnRNA molecule has 2400 nucleotides, including introns of 500, 350 and 250 nucleotides. In processing, a cap of 1 nucleotide and a tail of 200 adenylate residues are added. How long is the mature mRNA?",
+  "options": [
+   "1501 nucleotides",
+   "1300 nucleotides",
+   "2601 nucleotides",
+   "1301 nucleotides"
+  ],
+  "answer": 0,
+  "solution": "Splicing removes the introns: $2400-1100=1300$. Capping adds 1 nucleotide at the $5'$ end and tailing adds 200 at the $3'$ end: 1501. The value 2601 forgets splicing. Adding an amino acid to tRNA is not part of this processing."
+ },
+ {
+  "id": "bio-12-05-q009",
+  "section": "bio-12-05.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A gene is taken directly from the genome of Plasmodium, the malarial parasite, and put into E. coli. E. coli transcribes it, but the protein made is wrong. A gene taken the same way from another bacterium works well. What is the likely reason?",
+  "options": [
+   "The parasite's gene has introns, which E. coli cannot splice out",
+   "The parasite uses RNA as its genetic material",
+   "The parasite's gene is made of different bases",
+   "E. coli has no ribosomes that can read mRNA from other species"
+  ],
+  "answer": 0,
+  "solution": "Plasmodium is a eukaryote, and its genes can be split by introns. E. coli has no machinery for splicing, so the introns are translated or bring in stop codons. The DNA bases and the genetic code are nearly the same in all organisms."
+ },
+ {
+  "id": "bio-12-05-q010",
+  "section": "bio-12-05.8",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Three strains of E. coli are grown without lactose and without glucose.\nStrain 1: normal\nStrain 2: the i gene gives a repressor that cannot bind DNA\nStrain 3: the operator is missing\nWhich strains make beta-galactosidase?",
+  "options": [
+   "Strains 2 and 3",
+   "Strain 1 only",
+   "Strain 3 only",
+   "None of the strains"
+  ],
+  "answer": 0,
+  "solution": "Without lactose the normal repressor sits on the operator and RNA polymerase cannot transcribe z, y and a. If the repressor cannot bind (strain 2), or has no operator to bind to (strain 3), the operon stays switched on all the time."
+ },
+ {
+  "id": "bio-12-05-q011",
+  "section": "bio-12-05.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A diploid human cell has about $6.6\\times10^9$ base pairs of DNA, and one nucleosome holds about 200 base pairs. If all the DNA is in nucleosomes, about how many histone molecules do the octamers of the cell need?",
+  "options": [
+   "$2.6\\times10^8$",
+   "$3.3\\times10^7$",
+   "$1.3\\times10^8$",
+   "$1.3\\times10^{12}$"
+  ],
+  "answer": 0,
+  "solution": "There are $\\dfrac{6.6\\times10^9}{200}=3.3\\times10^7$ nucleosomes. Each core is an octamer of 8 histones, so $8\\times3.3\\times10^7\\approx2.6\\times10^8$ histone molecules are needed. $3.3\\times10^7$ is only the number of nucleosomes."
+ },
+ {
+  "id": "bio-12-05-q012",
+  "section": "bio-12-05.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "An mRNA reads $5'$-AUG GCU UAC GAU UGG UAA-$3'$. Which change would alter nearly all the amino acids after the first one?",
+  "options": [
+   "Deletion of the first G of GCU",
+   "Deletion of all three bases of GCU",
+   "Change of GCU to GCC, both alanine",
+   "Change of GAU to GAC, both aspartic acid"
+  ],
+  "answer": 0,
+  "solution": "Removing one base shifts the reading frame, so every later codon is read differently: AUG CUU ACG AUU GGU... Removing three bases takes away one amino acid and leaves the frame intact. The last two changes give the same amino acid, because the code is degenerate."
+ },
+ {
+  "id": "bio-12-05-q013",
+  "section": "bio-12-05.10",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "DNA fingerprints were made with a VNTR probe. The numbers are the positions of the bands.\nMother: 2, 5, 8, 11\nChild: 2, 4, 8, 9\nMan P: 3, 4, 7, 9\nMan Q: 4, 6, 8, 10\nMan R: 2, 3, 9, 12\nMan S: 1, 5, 6, 11\nWho can be the father?",
+  "options": [
+   "Man P",
+   "Man Q",
+   "Man R",
+   "Man S"
+  ],
+  "answer": 0,
+  "solution": "Every band of a child comes from one of the parents. Bands 2 and 8 can come from the mother, so 4 and 9 must both come from the father. Only P has both. Q lacks 9, R lacks 4 and S lacks both."
+ },
+ {
+  "id": "bio-12-05-q014",
+  "section": "bio-12-05.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A bacterial mutant cannot make DNA ligase. According to the usual model of the replication fork, what will be found when its DNA is copied?",
+  "options": [
+   "Many short unjoined pieces on one of the new strands",
+   "Many short unjoined pieces and no long new strand at all",
+   "No new DNA, because the strands do not separate",
+   "New strands made in the 3' to 5' direction"
+  ],
+  "answer": 0,
+  "solution": "DNA polymerase adds nucleotides only in the $5'$ to $3'$ direction. One new strand therefore grows continuously, but the other is made in pieces, which ligase normally joins. Without ligase the pieces stay separate. Separating the strands is not the job of ligase."
  }
 ]

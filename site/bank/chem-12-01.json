@@ -1,0 +1,152 @@
+[
+ {
+  "id": "chem-12-01-q001",
+  "section": "chem-12-01.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "2.44 g of benzoic acid (molar mass $122\\ \\text{g mol}^{-1}$) is dissolved in 50.0 g of benzene. The freezing point falls by 1.23 K. What percentage of the benzoic acid molecules have joined into dimers? ($K_f=5.12\\ \\text{K kg mol}^{-1}$)",
+  "options": [
+   "80%",
+   "40%",
+   "60%",
+   "20%"
+  ],
+  "answer": 0,
+  "solution": "Molality $=\\dfrac{2.44/122}{0.0500}=0.400$ m. Without association $\\Delta T_f=5.12\\times0.400=2.05$ K, so $i=\\dfrac{1.23}{2.05}=0.60$. If a fraction $\\alpha$ dimerises, $i=1-\\alpha+\\dfrac\\alpha2=1-\\dfrac\\alpha2$, so $\\alpha=0.80$."
+ },
+ {
+  "id": "chem-12-01-q002",
+  "section": "chem-12-01.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Phenol and aniline are mixed. What kind of deviation from Raoult's law does the solution show, and why?",
+  "options": [
+   "Negative, because hydrogen bonds between phenol and aniline are stronger than those in the pure liquids",
+   "Positive, because hydrogen bonds between phenol and aniline are stronger than those in the pure liquids",
+   "Negative, because the forces between phenol and aniline are weaker than those in the pure liquids",
+   "None, because both compounds contain a benzene ring"
+  ],
+  "answer": 0,
+  "solution": "The acidic H of phenol forms a strong hydrogen bond with the lone pair on the N of aniline. The molecules are held in the liquid more firmly, so fewer escape and the vapour pressure is lower than Raoult's law predicts."
+ },
+ {
+  "id": "chem-12-01-q003",
+  "section": "chem-12-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "0.010 mol of glucose is dissolved in water at 300 K. The osmotic pressure $\\Pi$ is measured at different volumes $V$ (in litres) of the solution, and $\\Pi$ is plotted against $1/V$. What is the graph? ($R=0.083\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+  "options": [
+   "A straight line through the origin with slope 0.25 L bar",
+   "A straight line through the origin with slope 4.0 L bar",
+   "A horizontal line at 0.25 bar",
+   "A curve that falls as $1/V$ increases"
+  ],
+  "answer": 0,
+  "solution": "$\\Pi=\\dfrac{n}{V}RT=(nRT)\\times\\dfrac1V$. The slope is $nRT=0.010\\times0.083\\times300=0.25$ L bar. Against $V$ itself, the graph would be a falling curve (a hyperbola)."
+ },
+ {
+  "id": "chem-12-01-q004",
+  "section": "chem-12-01.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a mixture of two liquids A and B, the A–B attractions are much stronger than the A–A and B–B attractions. What kind of azeotrope can the mixture form?",
+  "options": [
+   "One that boils at a higher temperature than both pure liquids",
+   "One that boils at a lower temperature than both pure liquids",
+   "One that boils at the average of the two boiling points",
+   "None, because azeotropes form only in ideal solutions"
+  ],
+  "answer": 0,
+  "solution": "Strong A–B attractions lower the vapour pressure below the value from Raoult's law (negative deviation). A liquid with a lower vapour pressure has to be heated more before it boils, so at one composition the boiling point has a maximum. Nitric acid and water behave like this."
+ },
+ {
+  "id": "chem-12-01-q005",
+  "section": "chem-12-01.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Liquids A and B form an ideal solution. At a certain temperature the vapour pressures of pure A and pure B are 100 mm Hg and 40 mm Hg. What is the mole fraction of A in the vapour above an equimolar mixture?",
+  "options": [
+   "0.71",
+   "0.50",
+   "0.29",
+   "0.60"
+  ],
+  "answer": 0,
+  "solution": "$p_A=0.5\\times100=50$ and $p_B=0.5\\times40=20$ mm Hg. $y_A=\\dfrac{50}{70}=0.71$. The vapour is richer in the more volatile liquid."
+ },
+ {
+  "id": "chem-12-01-q006",
+  "section": "chem-12-01.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The Henry's law constant for oxygen in water at 293 K is 34.9 kbar. Water is in contact with air in which the partial pressure of oxygen is 0.20 bar. How many millimoles of $\\ce{O2}$ dissolve in 1.0 L (55.5 mol) of water?",
+  "options": [
+   "0.32",
+   "3.2",
+   "1.6",
+   "0.0057"
+  ],
+  "answer": 0,
+  "solution": "$x=\\dfrac{p}{K_H}=\\dfrac{0.20}{34900}=5.7\\times10^{-6}$. As $x$ is tiny, $n=5.7\\times10^{-6}\\times55.5=3.2\\times10^{-4}$ mol $=0.32$ mmol."
+ },
+ {
+  "id": "chem-12-01-q007",
+  "section": "chem-12-01.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which aqueous solution has the highest boiling point? Assume that salts are completely dissociated.",
+  "options": [
+   "0.10 m $\\ce{K2SO4}$",
+   "0.12 m $\\ce{NaCl}$",
+   "0.25 m glucose",
+   "0.10 m $\\ce{MgSO4}$"
+  ],
+  "answer": 0,
+  "solution": "The rise in boiling point depends on the total concentration of particles: $0.10\\times3=0.30$, $0.12\\times2=0.24$, 0.25 and $0.10\\times2=0.20$ m. $\\ce{K2SO4}$ gives the most."
+ },
+ {
+  "id": "chem-12-01-q008",
+  "section": "chem-12-01.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "1.0 g of a protein is dissolved in water to make 250 mL of solution. The osmotic pressure is $1.66\\times10^{-3}$ bar at 300 K. What is the molar mass of the protein? ($R=0.083\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+  "options": [
+   "$6.0\\times10^4\\ \\text{g mol}^{-1}$",
+   "$1.5\\times10^4\\ \\text{g mol}^{-1}$",
+   "$2.4\\times10^5\\ \\text{g mol}^{-1}$",
+   "$6.0\\times10^3\\ \\text{g mol}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "$c=\\dfrac{\\Pi}{RT}=\\dfrac{1.66\\times10^{-3}}{0.083\\times300}=6.67\\times10^{-5}$ M. 250 mL contains $1.67\\times10^{-5}$ mol, so $M=\\dfrac{1.0}{1.67\\times10^{-5}}=6.0\\times10^4\\ \\text{g mol}^{-1}$."
+ },
+ {
+  "id": "chem-12-01-q009",
+  "section": "chem-12-01.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A 0.100 m aqueous solution of a weak acid HA freezes at −0.205 °C. What percentage of the acid is ionised? ($K_f$ of water $=1.86\\ \\text{K kg mol}^{-1}$)",
+  "options": [
+   "10%",
+   "90%",
+   "20%",
+   "1.1%"
+  ],
+  "answer": 0,
+  "solution": "$i=\\dfrac{0.205}{1.86\\times0.100}=1.10$. For $\\ce{HA <=> H+ + A-}$, $i=1+\\alpha$, so $\\alpha=0.10$."
+ },
+ {
+  "id": "chem-12-01-q010",
+  "section": "chem-12-01.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "How does reverse osmosis make drinking water from sea water?",
+  "options": [
+   "A pressure larger than the osmotic pressure on the sea water side pushes water out through the membrane",
+   "A pressure larger than the osmotic pressure on the pure water side pushes salt out through the membrane",
+   "Water flows from the sea water into the pure water without any extra pressure",
+   "The membrane lets the ions pass but holds back the water"
+  ],
+  "answer": 0,
+  "solution": "By normal osmosis water would flow into the sea water. A pressure above the osmotic pressure of the solution turns the flow round. The membrane lets water through but not the ions."
+ }
+]

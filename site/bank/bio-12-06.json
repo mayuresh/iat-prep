@@ -1,0 +1,137 @@
+[
+ {
+  "id": "bio-12-06-q001",
+  "section": "bio-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a butterfly population in Hardy-Weinberg equilibrium, $36\\%$ of the insects are yellow, a recessive trait. The rest are black. What percentage of the black butterflies are heterozygous?",
+  "options": [
+   "$75\\%$",
+   "$48\\%$",
+   "$64\\%$",
+   "$50\\%$"
+  ],
+  "answer": 0,
+  "solution": "$q^2=0.36$, so $q=0.6$ and $p=0.4$. Heterozygotes are $2pq=0.48$ of the whole population. Black ones are $1-0.36=0.64$ of it. The share asked for is $\\dfrac{0.48}{0.64}=75\\%$. The value $48\\%$ is their share among all butterflies, not among the black ones."
+ },
+ {
+  "id": "bio-12-06-q002",
+  "section": "bio-12-06.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a population in Hardy-Weinberg equilibrium, $84\\%$ of the people have a dominant trait controlled by one gene with two alleles. What is the frequency of the dominant allele?",
+  "options": [
+   "0.6",
+   "0.84",
+   "0.4",
+   "0.92"
+  ],
+  "answer": 0,
+  "solution": "The square root must be taken of the recessive class: $q^2=1-0.84=0.16$, so $q=0.4$ and $p=0.6$. The dominant class is $p^2+2pq$, so its square root (about 0.92) is not $p$."
+ },
+ {
+  "id": "bio-12-06-q003",
+  "section": "bio-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Phenylketonuria, a recessive disorder, is found in 1 of every 10,000 newborns in a large population in Hardy-Weinberg equilibrium. About how many carriers are expected among 10,000 people?",
+  "options": [
+   "198",
+   "100",
+   "1",
+   "9801"
+  ],
+  "answer": 0,
+  "solution": "$q^2=\\tfrac1{10000}$, so $q=0.01$ and $p=0.99$. Carriers: $2pq\\times10000=2\\times0.99\\times0.01\\times10000=198$. So carriers of a rare allele are far more common than affected people."
+ },
+ {
+  "id": "bio-12-06-q004",
+  "section": "bio-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A storm carries five birds to an empty island, and a population grows from them. Many generations later an allele that is rare on the mainland is very common on the island, though it gives no advantage. What is the best explanation?",
+  "options": [
+   "Chance: the few founders happened to carry the allele more often",
+   "Natural selection for the allele on the island",
+   "Repeated gene flow from the mainland",
+   "The allele arose by mutation because the island needed it"
+  ],
+  "answer": 0,
+  "solution": "Five birds are a tiny sample, so by chance their allele frequencies can be very different from the mainland's. This is the founder effect, a form of genetic drift. Selection needs an advantage. Gene flow would make the island more like the mainland. Mutations do not arise because they are needed."
+ },
+ {
+  "id": "bio-12-06-q005",
+  "section": "bio-12-06.7",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "In a sample of 1000 plants, 300 are AA, 300 are Aa and 400 are aa. What is the frequency of allele A, and how does the number of heterozygotes compare with the Hardy-Weinberg expectation?",
+  "options": [
+   "0.45; fewer heterozygotes than expected",
+   "0.45; exactly as many as expected",
+   "0.30; more heterozygotes than expected",
+   "0.55; fewer heterozygotes than expected"
+  ],
+  "answer": 0,
+  "solution": "Each AA plant has two A alleles and each Aa plant one: $p=\\dfrac{600+300}{2000}=0.45$. The expected number of heterozygotes is $2\\times0.45\\times0.55\\times1000=495$, but only 300 are seen. So the population is not in equilibrium; frequent self-pollination could be a reason."
+ },
+ {
+  "id": "bio-12-06-q006",
+  "section": "bio-12-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which pair of structures shows convergent evolution?",
+  "options": [
+   "Eye of octopus and eye of mammals",
+   "Forelimb of whale and forelimb of bat",
+   "Thorn of Bougainvillea and tendril of Cucurbita",
+   "Heart of a fish and heart of a bird"
+  ],
+  "answer": 0,
+  "solution": "The eyes of octopus and mammals evolved separately and do the same job: they are analogous. The other three pairs are homologous, with a common origin and plan but different forms or uses, which shows divergent evolution."
+ },
+ {
+  "id": "bio-12-06-q007",
+  "section": "bio-12-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Records of a hospital show that babies of average mass at birth survive best, while very light and very heavy babies die more often. Which kind of natural selection is this?",
+  "options": [
+   "Stabilising selection",
+   "Directional selection",
+   "Disruptive selection",
+   "Artificial selection"
+  ],
+  "answer": 0,
+  "solution": "Selection against both extremes favours the middle value and makes the curve narrower: stabilisation. In directional change the average shifts to one side. In disruption both extremes are favoured over the middle."
+ },
+ {
+  "id": "bio-12-06-q008",
+  "section": "bio-12-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A field is sprayed with the same insecticide every year. At first nearly all the insects die, but after some years most survive. What has happened?",
+  "options": [
+   "A few insects already had resistance, and they left more offspring",
+   "The insecticide made each insect slowly become resistant during its life",
+   "Insects developed the genes they needed after being sprayed",
+   "The insects learnt to avoid the insecticide"
+  ],
+  "answer": 0,
+  "solution": "Resistance arises by chance mutation, not in answer to a need. Spraying kills the sensitive insects, so the resistant ones breed and their alleles spread. This is natural selection caused by human action. Changes gained by a body during life are not passed on."
+ },
+ {
+  "id": "bio-12-06-q009",
+  "section": "bio-12-06.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which set of substances did S.L. Miller seal in a flask at $800\\,^\\circ$C to copy conditions on the early earth?",
+  "options": [
+   "$\\ce{CH4}$, $\\ce{H2}$, $\\ce{NH3}$ and water vapour",
+   "$\\ce{CH4}$, $\\ce{O2}$, $\\ce{NH3}$ and water vapour",
+   "$\\ce{CO2}$, $\\ce{O2}$, $\\ce{N2}$ and water vapour",
+   "$\\ce{CO2}$, $\\ce{O2}$ and amino acids"
+  ],
+  "answer": 0,
+  "solution": "The early atmosphere is thought to have been reducing, so there was no free $\\ce{O2}$. Miller passed electric discharges through methane, hydrogen, ammonia and water vapour and found that amino acids had formed."
+ }
+]

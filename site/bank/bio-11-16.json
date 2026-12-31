@@ -1,0 +1,137 @@
+[
+ {
+  "id": "bio-11-16-q001",
+  "section": "bio-11-16.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A poison stops ATP production in the cells of the kidney tubules. Which substance in the filtrate can still be reabsorbed to some extent by the process normally used for it?",
+  "options": [
+   "Urea",
+   "Glucose",
+   "Amino acids",
+   "$\\ce{Na+}$"
+  ],
+  "answer": 0,
+  "solution": "Nitrogenous wastes such as urea are absorbed passively, down a concentration gradient, which needs no ATP. Glucose, amino acids and $\\ce{Na+}$ are reabsorbed actively, so they would be lost in the urine."
+ },
+ {
+  "id": "bio-11-16-q002",
+  "section": "bio-11-16.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The lining of the proximal convoluted tubule of the kidney and the lining of the small intestine both carry a dense brush of microvilli. Which shared job explains this?",
+  "options": [
+   "Rapid absorption of substances such as glucose into the blood",
+   "Filtration of blood under pressure",
+   "Secretion of digestive enzymes into the blood",
+   "Movement of fluid by beating"
+  ],
+  "answer": 0,
+  "solution": "A brush border greatly increases the surface area. The intestine absorbs digested food, and the proximal tubule takes back nearly all essential nutrients and most of the water and electrolytes. Filtration happens in the glomerulus. Microvilli do not beat; cilia do."
+ },
+ {
+  "id": "bio-11-16-q003",
+  "section": "bio-11-16.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Match each place (P to R) with the lining epithelium that suits its job (i to iii).\nP. Alveolus of the lung\nQ. Proximal convoluted tubule\nR. Fallopian tube\n(i) Cuboidal cells with a brush border\n(ii) Cells with beating cilia\n(iii) A single layer of thin, flat cells",
+  "options": [
+   "P-(iii), Q-(i), R-(ii)",
+   "P-(iii), Q-(ii), R-(i)",
+   "P-(i), Q-(iii), R-(ii)",
+   "P-(ii), Q-(i), R-(iii)"
+  ],
+  "answer": 0,
+  "solution": "Gases diffuse fastest through thin, flat squamous cells. Reabsorption needs a large surface, given by the brush border of cuboidal cells. Cilia in the fallopian tube help to move the ovum along."
+ },
+ {
+  "id": "bio-11-16-q004",
+  "section": "bio-11-16.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A person quickly drinks 1.5 litres of water. What change follows in the next hour?",
+  "options": [
+   "Less ADH is released and a large volume of dilute urine forms",
+   "More ADH is released and a small volume of concentrated urine forms",
+   "Less ADH is released and a small volume of concentrated urine forms",
+   "More aldosterone is released and a large volume of dilute urine forms"
+  ],
+  "answer": 0,
+  "solution": "Extra body fluid switches off the osmoreceptors, so the hypothalamus releases less ADH. Without ADH, the latter parts of the tubule take back less water, and the urine is plentiful and dilute. Losing water has the opposite effect."
+ },
+ {
+  "id": "bio-11-16-q005",
+  "section": "bio-11-16.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The artery to a kidney is partly narrowed, so the blood pressure in the glomeruli falls. What does the kidney do, and how does it affect the pressure of the blood in the body?",
+  "options": [
+   "It releases renin, and the blood pressure rises",
+   "It releases renin, and the blood pressure falls",
+   "It stops releasing renin, and the blood pressure rises",
+   "It releases atrial natriuretic factor, and the blood pressure falls"
+  ],
+  "answer": 0,
+  "solution": "The juxtaglomerular cells sense the fall and release renin. This leads to angiotensin II, which narrows blood vessels and makes the adrenal cortex release aldosterone, so $\\ce{Na+}$ and water are kept back. Both effects raise the blood pressure. ANF comes from the heart and works against this system."
+ },
+ {
+  "id": "bio-11-16-q006",
+  "section": "bio-11-16.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A person's glomerular filtration rate is 125 mL per minute and the urine passed in 24 hours is 1.8 litres. What percentage of the filtrate was reabsorbed?",
+  "options": [
+   "$99\\%$",
+   "$90\\%$",
+   "$98.2\\%$",
+   "$1\\%$"
+  ],
+  "answer": 0,
+  "solution": "Filtrate in a day: $125\\times60\\times24=180000$ mL $=180$ L. Only 1.8 L leaves as urine, which is $1\\%$. So $99\\%$ was taken back by the tubules."
+ },
+ {
+  "id": "bio-11-16-q007",
+  "section": "bio-11-16.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A desert mammal makes very concentrated urine. Compared with a mammal that lives near water, its kidneys are expected to have which feature?",
+  "options": [
+   "Longer loops of Henle reaching deep into the medulla",
+   "Shorter loops of Henle lying in the cortex",
+   "Larger glomeruli and no loops of Henle",
+   "Vasa recta that are absent"
+  ],
+  "answer": 0,
+  "solution": "The counter current in the loop of Henle and vasa recta builds up a high concentration in the inner medulla. Water then leaves the collecting duct and the urine becomes concentrated. Longer loops can build a steeper gradient."
+ },
+ {
+  "id": "bio-11-16-q008",
+  "section": "bio-11-16.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Birds get rid of nitrogen mainly as uric acid. What advantage does this give them over animals that excrete ammonia?",
+  "options": [
+   "Very little water is lost, because uric acid is the least toxic",
+   "Uric acid is highly soluble and leaves by diffusion",
+   "Uric acid needs no energy to make",
+   "Uric acid holds no nitrogen, so nitrogen is saved"
+  ],
+  "answer": 0,
+  "solution": "Ammonia is very toxic and must be removed with a large amount of water. Uric acid is the least toxic and can be passed out as a paste with little water. It does contain nitrogen, and it takes more energy to make than ammonia."
+ },
+ {
+  "id": "bio-11-16-q009",
+  "section": "bio-11-16.6",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Both glucose and ketone bodies are found in a person's urine. Which condition does this suggest?",
+  "options": [
+   "Diabetes mellitus",
+   "Diabetes insipidus",
+   "Renal calculi",
+   "Gout"
+  ],
+  "answer": 0,
+  "solution": "Without enough insulin action, blood glucose rises too high for the tubules to take it all back, and fats are broken down to ketone bodies. In diabetes insipidus the urine is plentiful and dilute but has no glucose."
+ }
+]

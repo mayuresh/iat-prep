@@ -1,0 +1,122 @@
+[
+ {
+  "id": "phy-11-06-q001",
+  "section": "phy-11-06.8",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A uniform ladder of length $5\\ \\text{m}$ and mass $10\\ \\text{kg}$ leans against a smooth vertical wall. Its foot is on a rough floor, $3\\ \\text{m}$ from the wall. The coefficient of static friction at the floor is $0.5$. How far along the ladder can a $50\\ \\text{kg}$ person climb before it slips? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$3.5\\ \\text{m}$",
+   "$2.5\\ \\text{m}$",
+   "$4.2\\ \\text{m}$",
+   "$5.0\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "The floor's normal force is $600\\ \\text{N}$, so friction is at most $300\\ \\text{N}$, and this equals the wall's push. The wall's push acts $4\\ \\text{m}$ above the floor. Torques about the foot, with the person at a distance $s$ along the ladder: $300\\times4=100\\times1.5+500\\times\\dfrac{3s}{5}$. This gives $s=3.5\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-06-q002",
+  "section": "phy-11-06.12",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A uniform rod of mass $M$ and length $L$ lies on a smooth horizontal table and can turn freely about a fixed pin at one end. A lump of clay of mass $\\dfrac43M$, sliding at speed $v$ at right angles to the rod, hits it at distance $x$ from the pin and sticks. For which $x$ is the angular speed just after the impact greatest?",
+  "options": [
+   "$\\dfrac L2$",
+   "$L$",
+   "$\\dfrac{2L}3$",
+   "$\\dfrac L4$"
+  ],
+  "answer": 0,
+  "solution": "Angular momentum about the pin is conserved: $mvx=\\left(\\dfrac{ML^2}3+mx^2\\right)\\omega$. So $\\omega=\\dfrac{mv}{\\dfrac{ML^2}{3x}+mx}$. The denominator is least when its two terms are equal: $x^2=\\dfrac{ML^2}{3m}=\\dfrac{L^2}4$. The clay is not light, so hitting the far end is not the best choice."
+ },
+ {
+  "id": "phy-11-06-q003",
+  "section": "phy-11-06.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A light cord is wound round the rim of a uniform solid disc of mass $4\\ \\text{kg}$ that turns freely about a fixed horizontal axle through its centre. A $2\\ \\text{kg}$ block hangs from the cord and is released. What is the tension in the cord while the block falls? (Take $g=10\\ \\text{m s}^{-2}$.)",
+  "options": [
+   "$10\\ \\text{N}$",
+   "$20\\ \\text{N}$",
+   "$13.3\\ \\text{N}$",
+   "$5\\ \\text{N}$"
+  ],
+  "answer": 0,
+  "solution": "Block: $20-T=2a$. Disc: $TR=\\dfrac12MR^2\\cdot\\dfrac aR$, so $T=\\dfrac12(4)a=2a$. Then $20=4a$, $a=5\\ \\text{m s}^{-2}$ and $T=10\\ \\text{N}$."
+ },
+ {
+  "id": "phy-11-06-q004",
+  "section": "phy-11-06.11",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A uniform disc of mass $4\\ \\text{kg}$ and radius $0.5\\ \\text{m}$ spins about its central axis at $20\\ \\text{rad s}^{-1}$. A constant braking torque brings it to rest after it has turned through $50\\ \\text{rad}$. What is the torque?",
+  "options": [
+   "$2\\ \\text{N m}$",
+   "$4\\ \\text{N m}$",
+   "$1\\ \\text{N m}$",
+   "$8\\ \\text{N m}$"
+  ],
+  "answer": 0,
+  "solution": "$\\omega^2=2\\alpha\\theta$ gives $\\alpha=\\dfrac{400}{100}=4\\ \\text{rad s}^{-2}$. $I=\\dfrac12(4)(0.5)^2=0.5\\ \\text{kg m}^2$, so $\\tau=I\\alpha=2\\ \\text{N m}$."
+ },
+ {
+  "id": "phy-11-06-q005",
+  "section": "phy-11-06.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The position of a $2\\ \\text{kg}$ particle is $\\vec r=t\\,\\hat i+t^2\\,\\hat j+\\hat k$ in SI units. At $t=2\\ \\text{s}$, what is the component of its angular momentum about the origin along the direction of $3\\hat i+4\\hat k$?",
+  "options": [
+   "$1.6\\ \\text{kg m}^2\\,\\text{s}^{-1}$",
+   "$8\\ \\text{kg m}^2\\,\\text{s}^{-1}$",
+   "$11.2\\ \\text{kg m}^2\\,\\text{s}^{-1}$",
+   "$0.8\\ \\text{kg m}^2\\,\\text{s}^{-1}$"
+  ],
+  "answer": 0,
+  "solution": "At $t=2$, $\\vec r=(2,4,1)$ and $\\vec p=2(1,2t,0)=(2,8,0)$. $\\vec L=\\vec r\\times\\vec p=(-8,\\,2,\\,8)$. The unit vector is $\\dfrac{(3,0,4)}5$, so the component is $\\dfrac{-24+32}5=1.6$."
+ },
+ {
+  "id": "phy-11-06-q006",
+  "section": "phy-11-06.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A uniform thin disc has radius $6\\ \\text{cm}$. A circular hole of radius $2\\ \\text{cm}$ is cut in it, with the centre of the hole $3\\ \\text{cm}$ from the centre of the disc. How far is the centre of mass of the remaining piece from the centre of the original disc?",
+  "options": [
+   "$0.375\\ \\text{cm}$",
+   "$0.333\\ \\text{cm}$",
+   "$1.5\\ \\text{cm}$",
+   "$0.75\\ \\text{cm}$"
+  ],
+  "answer": 0,
+  "solution": "Mass is proportional to area: the whole disc is 36 units and the hole removes 4, leaving 32. The remaining piece and the cut piece balance about the original centre: $32x=4\\times3$, so $x=0.375\\ \\text{cm}$, on the side away from the hole."
+ },
+ {
+  "id": "phy-11-06-q007",
+  "section": "phy-11-06.3",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A $40\\ \\text{kg}$ child stands at one end of a $160\\ \\text{kg}$ boat that is at rest in still water. The child walks $3\\ \\text{m}$ along the boat towards the other end. If the water offers no resistance, how far does the boat move?",
+  "options": [
+   "$0.6\\ \\text{m}$",
+   "$0.75\\ \\text{m}$",
+   "$2.4\\ \\text{m}$",
+   "$3\\ \\text{m}$"
+  ],
+  "answer": 0,
+  "solution": "No outside horizontal force acts, so the centre of mass stays fixed. If the boat moves back $x$, the child moves forward $3-x$ relative to the water. $40(3-x)=160x$, so $x=0.6\\ \\text{m}$."
+ },
+ {
+  "id": "phy-11-06-q008",
+  "section": "phy-11-06.12",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A dancer spinning freely on ice pulls in her arms and reduces her moment of inertia to one third of its earlier value. What happens to her rotational kinetic energy?",
+  "options": [
+   "It becomes 3 times as large",
+   "It stays the same",
+   "It becomes 9 times as large",
+   "It becomes one third as large"
+  ],
+  "answer": 0,
+  "solution": "There is no external torque, so $L=I\\omega$ is conserved. The kinetic energy is $\\dfrac{L^2}{2I}$, so it becomes 3 times as large. The extra energy comes from the work she does pulling her arms in."
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "id": "chem-12-10-q001",
+  "section": "chem-12-10.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How are the two monosaccharide units joined in lactose (milk sugar)?",
+  "options": [
+   "C1 of β-D-galactose is linked to C4 of β-D-glucose",
+   "C1 of α-D-glucose is linked to C2 of β-D-fructose",
+   "C1 of α-D-glucose is linked to C4 of α-D-glucose",
+   "C1 of β-D-galactose is linked to C1 of β-D-glucose"
+  ],
+  "answer": 0,
+  "solution": "Lactose is made of galactose and glucose with a β-1,4 link. C1 of the glucose unit stays free, so lactose is a reducing sugar. In sucrose, C1 of glucose is linked to C2 of fructose. In maltose, C1 of one glucose unit is linked to C4 of another."
+ },
+ {
+  "id": "chem-12-10-q002",
+  "section": "chem-12-10.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which statement about the two components of starch is correct?",
+  "options": [
+   "Amylose is a linear chain, and amylopectin is branched through C1–C6 links",
+   "Amylose is branched through C1–C6 links, and amylopectin is a linear chain",
+   "Both are linear chains, but only amylose is made of glucose",
+   "Amylopectin is a linear chain made of β-D-glucose"
+  ],
+  "answer": 0,
+  "solution": "Both are polymers of α-D-glucose. In amylose every unit is linked to two neighbours through C1 and C4, which gives an unbranched chain. In amylopectin some units have a third link, through C6, and a branch starts there."
+ },
+ {
+  "id": "chem-12-10-q003",
+  "section": "chem-12-10.5",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "DNA and RNA are hydrolysed completely. Which two compounds are obtained from DNA but not from RNA?",
+  "options": [
+   "Thymine and 2-deoxyribose",
+   "Uracil and ribose",
+   "Cytosine and 2-deoxyribose",
+   "Thymine and phosphoric acid"
+  ],
+  "answer": 0,
+  "solution": "DNA contains 2-deoxyribose and the bases A, G, C and T. RNA contains ribose and the bases A, G, C and U. Cytosine and phosphoric acid are obtained from both."
+ },
+ {
+  "id": "chem-12-10-q004",
+  "section": "chem-12-10.1",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "What is the difference between α-D-(+)-glucopyranose and β-D-(+)-glucopyranose?",
+  "options": [
+   "The position of the OH group at C1",
+   "The position of the OH group at C5",
+   "The number of atoms in the ring",
+   "They are mirror images of each other"
+  ],
+  "answer": 0,
+  "solution": "When the chain closes into a ring, the C=O carbon (C1) becomes a new chiral centre, and its OH group can point either way. All the other centres are the same, so the two forms are anomers and not mirror images. In the usual Haworth formula the OH at C1 is below the ring in the α form and above it in the β form."
+ },
+ {
+  "id": "chem-12-10-q005",
+  "section": "chem-12-10.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Fructose is a ketohexose with its C=O group at C2. Which OH group adds to the C=O group when fructose forms a five-membered (furanose) ring?",
+  "options": [
+   "The OH at C5",
+   "The OH at C6",
+   "The OH at C4",
+   "The OH at C1"
+  ],
+  "answer": 0,
+  "solution": "A furanose ring has four carbon atoms and one oxygen. Starting from C2, the carbon atoms are C2, C3, C4 and C5, so the ring is closed by the oxygen on C5. The OH at C6 would give a six-membered ring."
+ },
+ {
+  "id": "chem-12-10-q006",
+  "section": "chem-12-10.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Which fact shows that glucose does not have a free CHO group in its cyclic form?",
+  "options": [
+   "Its pentaacetate does not react with hydroxylamine",
+   "It is oxidised to gluconic acid by bromine water",
+   "It gives n-hexane when heated with HI for a long time",
+   "It forms a pentaacetate with acetic anhydride"
+  ],
+  "answer": 0,
+  "solution": "Hydroxylamine reacts with a free C=O group to form an oxime. In glucose pentaacetate the ring cannot open, and there is no reaction. Bromine water shows that a CHO group is available in the open-chain form, HI shows the straight chain of six carbon atoms, and the pentaacetate shows five OH groups."
+ },
+ {
+  "id": "chem-12-10-q007",
+  "section": "chem-12-10.1",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The specific rotations of D-(+)-glucose and D-(−)-fructose are +52.5° and −92.4°. What is the specific rotation of the mixture obtained by complete hydrolysis of sucrose?",
+  "options": [
+   "−20.0°",
+   "−39.9°",
+   "+20.0°",
+   "+66.5°"
+  ],
+  "answer": 0,
+  "solution": "Hydrolysis gives equal masses of the two sugars, so the rotation is the average: $\\dfrac{52.5-92.4}{2}=-20.0^\\circ$. Sucrose itself is dextrorotatory (+66.5°). As the sign changes, the mixture is called invert sugar."
+ },
+ {
+  "id": "chem-12-10-q008",
+  "section": "chem-12-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "How many different tripeptides can be made from one molecule each of glycine, alanine and valine?",
+  "options": [
+   "6",
+   "3",
+   "9",
+   "27"
+  ],
+  "answer": 0,
+  "solution": "A peptide chain has two different ends ($\\ce{NH2}$ and COOH), so the order matters: Gly-Ala-Val is not the same as Val-Ala-Gly. The number of orders is $3\\times2\\times1=6$."
+ },
+ {
+  "id": "chem-12-10-q009",
+  "section": "chem-12-10.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the main form of glycine in a strongly acidic solution (pH 1)?",
+  "options": [
+   "$\\ce{H3N+-CH2-COOH}$",
+   "$\\ce{H3N+-CH2-COO-}$",
+   "$\\ce{H2N-CH2-COO-}$",
+   "$\\ce{H2N-CH2-COOH}$"
+  ],
+  "answer": 0,
+  "solution": "In neutral solution glycine is a zwitter ion, $\\ce{H3N+-CH2-COO-}$. In strong acid the $\\ce{COO-}$ group takes up a proton, and the ion that is left has a positive charge. In strong alkali the $\\ce{NH3+}$ group loses a proton instead."
+ },
+ {
+  "id": "chem-12-10-q010",
+  "section": "chem-12-10.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which amino acid is optically inactive?",
+  "options": [
+   "[[smiles:NCC(=O)O]]",
+   "[[smiles:CC(N)C(=O)O]]",
+   "[[smiles:OCC(N)C(=O)O]]",
+   "[[smiles:CC(C)C(N)C(=O)O]]"
+  ],
+  "answer": 0,
+  "solution": "In an α-amino acid the α-carbon carries $\\ce{NH2}$, COOH, H and a side group. In glycine the side group is also H, so there are no four different groups. Alanine, serine and valine each have a chiral α-carbon."
+ },
+ {
+  "id": "chem-12-10-q011",
+  "section": "chem-12-10.2",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "An egg is boiled and its white becomes solid. Which level of structure of the protein is NOT destroyed?",
+  "options": [
+   "Primary structure",
+   "Secondary structure",
+   "Tertiary structure",
+   "The folded, globular shape"
+  ],
+  "answer": 0,
+  "solution": "Heat breaks the weak forces, such as hydrogen bonds, that hold the helices and folds together. This is denaturation. The strong covalent peptide bonds stay, so the order of the amino acids (primary structure) does not change."
+ },
+ {
+  "id": "chem-12-10-q012",
+  "section": "chem-12-10.4",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Which vitamin must be supplied regularly in the diet because the body cannot store it?",
+  "options": [
+   "Vitamin C",
+   "Vitamin A",
+   "Vitamin D",
+   "Vitamin K"
+  ],
+  "answer": 0,
+  "solution": "Vitamin C dissolves in water and is soon lost in the urine. Vitamins A, D, E and K dissolve in fat and are stored in the liver and in fatty tissue."
+ },
+ {
+  "id": "chem-12-10-q013",
+  "section": "chem-12-10.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "In a sample of double-stranded DNA, 22% of the bases are adenine. What percentage are cytosine?",
+  "options": [
+   "28%",
+   "22%",
+   "56%",
+   "39%"
+  ],
+  "answer": 0,
+  "solution": "Adenine always pairs with thymine, so 22% are thymine too. The other 56% are guanine and cytosine in equal amounts: 28% each."
+ }
+]

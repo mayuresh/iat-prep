@@ -73,5 +73,80 @@
   ],
   "answer": 0,
   "solution": "$P(\\text{nobody solves it})=\\dfrac12\\cdot\\dfrac23\\cdot\\dfrac34=\\dfrac14$, so the answer is $\\dfrac34$."
+ },
+ {
+  "id": "math-12-13-q006",
+  "section": "math-12-13.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "Asha and Bina each throw a fair die. Asha's score is a prime number. What is the probability that Bina's score is higher than Asha's?",
+  "options": [
+   "$\\dfrac49$",
+   "$\\dfrac5{12}$",
+   "$\\dfrac12$",
+   "$\\dfrac29$"
+  ],
+  "answer": 0,
+  "solution": "Asha's score is 2, 3 or 5, equally likely, which gives $3\\times6=18$ possible outcomes. Bina's score is higher in 4, 3 and 1 of them. The probability is $\\dfrac{4+3+1}{18}=\\dfrac49$."
+ },
+ {
+  "id": "math-12-13-q007",
+  "section": "math-12-13.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "One card is drawn from a well-shuffled pack of 52 cards. It is known to be a heart or a king. What is the probability that it is a red card?",
+  "options": [
+   "$\\dfrac78$",
+   "$\\dfrac{13}{16}$",
+   "$\\dfrac{14}{17}$",
+   "$\\dfrac12$"
+  ],
+  "answer": 0,
+  "solution": "There are 13 hearts and 3 other kings, so 16 possible cards (the king of hearts is counted once). The red ones are the 13 hearts and the king of diamonds: 14. The probability is $\\dfrac{14}{16}=\\dfrac78$."
+ },
+ {
+  "id": "math-12-13-q008",
+  "section": "math-12-13.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "A biased coin shows heads with probability $\\dfrac23$. It is tossed three times. Given that at least one toss shows tails, what is the probability that exactly two tosses show heads?",
+  "options": [
+   "$\\dfrac{12}{19}$",
+   "$\\dfrac49$",
+   "$\\dfrac37$",
+   "$\\dfrac4{19}$"
+  ],
+  "answer": 0,
+  "solution": "$P(\\text{exactly two heads})=3\\cdot\\left(\\dfrac23\\right)^2\\cdot\\dfrac13=\\dfrac{12}{27}$. $P(\\text{at least one tail})=1-\\dfrac8{27}=\\dfrac{19}{27}$. Exactly two heads already means one tail, so the answer is $\\dfrac{12/27}{19/27}=\\dfrac{12}{19}$."
+ },
+ {
+  "id": "math-12-13-q009",
+  "section": "math-12-13.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A burglar alarm has a battery and two sensors, which work independently. It rings only if the battery works and at least one sensor works. The battery works with probability 0.9, and the sensors work with probabilities 0.8 and 0.7. What is the probability that the alarm rings?",
+  "options": [
+   "0.846",
+   "0.504",
+   "0.94",
+   "0.756"
+  ],
+  "answer": 0,
+  "solution": "$P(\\text{both sensors fail})=0.2\\times0.3=0.06$, so at least one works with probability $0.94$. The battery must work too: $0.9\\times0.94=0.846$."
+ },
+ {
+  "id": "math-12-13-q010",
+  "section": "math-12-13.5",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "Box I has 2 white and 3 black balls. Box II has 4 white and 1 black ball. A ball is taken at random from Box I and put into Box II without looking at it. A ball is then drawn at random from Box II and is white. What is the probability that the ball moved from Box I was white?",
+  "options": [
+   "$\\dfrac5{11}$",
+   "$\\dfrac25$",
+   "$\\dfrac13$",
+   "$\\dfrac{11}{15}$"
+  ],
+  "answer": 0,
+  "solution": "If a white ball is moved (probability $\\frac25$), Box II has 5 white out of 6. If a black ball is moved (probability $\\frac35$), it has 4 white out of 6. By Bayes' theorem, $\\dfrac{\\frac25\\cdot\\frac56}{\\frac25\\cdot\\frac56+\\frac35\\cdot\\frac46}=\\dfrac{10}{10+12}=\\dfrac5{11}$."
  }
 ]

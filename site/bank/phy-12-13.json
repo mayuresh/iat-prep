@@ -1,0 +1,107 @@
+[
+ {
+  "id": "phy-12-13-q001",
+  "section": "phy-12-13.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a radioactive sample, the number of nuclei that have not decayed halves in equal intervals of time. After $30$ days, $\\dfrac18$ of the original nuclei are left. How long after the start will $\\dfrac1{32}$ of them be left?",
+  "options": [
+   "$50\\ \\text{days}$",
+   "$120\\ \\text{days}$",
+   "$40\\ \\text{days}$",
+   "$60\\ \\text{days}$"
+  ],
+  "answer": 0,
+  "solution": "$\\dfrac18=\\left(\\dfrac12\\right)^3$, so three halvings take 30 days and each takes 10 days. $\\dfrac1{32}=\\left(\\dfrac12\\right)^5$ needs five halvings: $50$ days."
+ },
+ {
+  "id": "phy-12-13-q002",
+  "section": "phy-12-13.7",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "A nuclear reactor produces heat at a rate of $32\\ \\text{MW}$. Each fission of $\\ce{^{235}U}$ releases $200\\ \\text{MeV}$. About how much $\\ce{^{235}U}$ undergoes fission in one day? (Take $1\\ \\text{eV}=1.6\\times10^{-19}\\ \\text{J}$ and $N_A=6.0\\times10^{23}\\ \\text{mol}^{-1}$.)",
+  "options": [
+   "$34\\ \\text{g}$",
+   "$1.4\\ \\text{g}$",
+   "$0.14\\ \\text{g}$",
+   "$340\\ \\text{g}$"
+  ],
+  "answer": 0,
+  "solution": "One fission gives $200\\times10^6\\times1.6\\times10^{-19}=3.2\\times10^{-11}\\ \\text{J}$, so there are $\\dfrac{3.2\\times10^7}{3.2\\times10^{-11}}=10^{18}$ fissions per second. In a day ($86400\\ \\text{s}$) this is $8.6\\times10^{22}$ nuclei. The mass is $\\dfrac{8.6\\times10^{22}}{6.0\\times10^{23}}\\times235\\approx34\\ \\text{g}$."
+ },
+ {
+  "id": "phy-12-13-q003",
+  "section": "phy-12-13.4",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "The binding energy per nucleon is $1.1\\ \\text{MeV}$ for deuterium $\\ce{^2_1H}$ and $7.1\\ \\text{MeV}$ for helium $\\ce{^4_2He}$. How much energy is released when two deuterium nuclei join to form one helium nucleus?",
+  "options": [
+   "$24.0\\ \\text{MeV}$",
+   "$6.0\\ \\text{MeV}$",
+   "$26.2\\ \\text{MeV}$",
+   "$28.4\\ \\text{MeV}$"
+  ],
+  "answer": 0,
+  "solution": "The total binding energy of the helium nucleus is $4\\times7.1=28.4\\ \\text{MeV}$. The two deuterium nuclei have $2\\times(2\\times1.1)=4.4\\ \\text{MeV}$ in all. The increase, $24.0\\ \\text{MeV}$, is released."
+ },
+ {
+  "id": "phy-12-13-q004",
+  "section": "phy-12-13.3",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "The radius of the $\\ce{^{27}_{13}Al}$ nucleus is $3.6\\ \\text{fm}$. What is the mass number of a nucleus whose radius is $6.0\\ \\text{fm}$?",
+  "options": [
+   "$125$",
+   "$45$",
+   "$75$",
+   "$216$"
+  ],
+  "answer": 0,
+  "solution": "$R=R_0A^{1/3}$, so $\\left(\\dfrac{A}{27}\\right)^{1/3}=\\dfrac{6.0}{3.6}=\\dfrac53$. Then $A=27\\times\\dfrac{125}{27}=125$."
+ },
+ {
+  "id": "phy-12-13-q005",
+  "section": "phy-12-13.7",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "A nucleus with mass number $240$ and binding energy $7.6\\ \\text{MeV}$ per nucleon splits into two equal fragments, each with binding energy $8.5\\ \\text{MeV}$ per nucleon. How much energy is released?",
+  "options": [
+   "$216\\ \\text{MeV}$",
+   "$108\\ \\text{MeV}$",
+   "$0.9\\ \\text{MeV}$",
+   "$1824\\ \\text{MeV}$"
+  ],
+  "answer": 0,
+  "solution": "All $240$ nucleons become more tightly bound, each by $8.5-7.6=0.9\\ \\text{MeV}$. The energy released is $240\\times0.9=216\\ \\text{MeV}$."
+ },
+ {
+  "id": "phy-12-13-q006",
+  "section": "phy-12-13.5",
+  "difficulty": 1,
+  "source": "authored",
+  "stem": "Two nucleons are the same small distance apart inside a nucleus. How do the nuclear forces compare for a neutron-neutron pair, a proton-neutron pair and a proton-proton pair?",
+  "options": [
+   "They are nearly equal for all three pairs",
+   "It is strongest for the proton-neutron pair, because of the charge",
+   "It is zero for the neutron-neutron pair",
+   "It is repulsive for the proton-proton pair and attractive for the others"
+  ],
+  "answer": 0,
+  "solution": "The nuclear force does not depend on electric charge, so it is approximately the same for all three pairs. Two protons also repel each other by the Coulomb force, but that is a separate and much weaker force."
+ },
+ {
+  "id": "phy-12-13-q007",
+  "section": "phy-12-13.6",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "In a series of decays, $\\ce{^{238}_{92}U}$ changes into $\\ce{^{206}_{82}Pb}$, giving out only alpha particles, electrons and gamma rays (and neutrinos). How many alpha particles and electrons are given out for each uranium nucleus?",
+  "options": [
+   "8 alpha particles and 6 electrons",
+   "8 alpha particles and 10 electrons",
+   "6 alpha particles and 8 electrons",
+   "8 alpha particles and 16 electrons"
+  ],
+  "answer": 0,
+  "solution": "Only alpha decay changes the mass number: $\\dfrac{238-206}4=8$ alpha particles. These alone would lower the atomic number by 16, to 76. Each electron given out raises it by 1, and $82-76=6$, so there are 6 electrons."
+ }
+]

@@ -60,5 +60,50 @@
   ],
   "answer": 0,
   "solution": "There are 9 terms, so the middle one is the 5th: $\\binom84x^4\\left(\\dfrac1{2x}\\right)^4=\\dfrac{70}{16}=\\dfrac{35}8$."
+ },
+ {
+  "id": "math-11-07-q005",
+  "section": "math-11-07.2",
+  "difficulty": 2,
+  "source": "authored",
+  "stem": "What is the value of $\\binom{11}0+\\binom{11}1+\\binom{11}2+\\binom{11}3+\\binom{11}4+\\binom{11}5$?",
+  "options": [
+   "1024",
+   "2048",
+   "1023",
+   "512"
+  ],
+  "answer": 0,
+  "solution": "All twelve coefficients $\\binom{11}0,\\ldots,\\binom{11}{11}$ add to $2^{11}$. Since $\\binom{11}r=\\binom{11}{11-r}$, the first six have the same sum as the last six. So the sum is $\\dfrac{2^{11}}2=1024$."
+ },
+ {
+  "id": "math-11-07-q006",
+  "section": "math-11-07.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "If $\\displaystyle\\sum_{r=1}^{n}\\binom nr2^r=2186$, what is $n$?",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "11"
+  ],
+  "answer": 0,
+  "solution": "With the $r=0$ term included, the sum is the expansion of $(1+2)^n=3^n$. Here the sum starts at $r=1$, so the term $\\binom n0=1$ is missing: $3^n-1=2186$. Then $3^n=2187$ and $n=7$."
+ },
+ {
+  "id": "math-11-07-q007",
+  "section": "math-11-07.2",
+  "difficulty": 3,
+  "source": "authored",
+  "stem": "What is the remainder when $11^{2023}+99^{2023}$ is divided by 100?",
+  "options": [
+   "30",
+   "32",
+   "10",
+   "0"
+  ],
+  "answer": 0,
+  "solution": "Expand $(1+10)^{2023}$: every term from $10^2$ on is a multiple of 100, so it leaves the same remainder as $1+2023\\times10=20231$, which is 31. Also $99^{2023}=(100-1)^{2023}$ leaves the same remainder as $(-1)^{2023}=-1$. The total is $31-1=30$."
  }
 ]
