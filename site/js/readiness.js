@@ -48,6 +48,10 @@ export function readiness(map, attempts, marks = {}) {
   return { score, outOf: chapters.size, chapters };
 }
 
+/** Colour of a chapter: 0 not started, 1 started with nothing complete, 2 up to half, 3 over half, 4 complete. */
+export const levelOf = ({ state, score }) =>
+  (state === 'complete' ? 4 : state === 'new' ? 0 : score === 0 ? 1 : score <= 0.5 ? 2 : 3);
+
 /** Two decimals at most, rounded down so that the full score appears only when everything is complete. */
 export const formatScore = (score) => String(Math.floor(score * 100 + 1e-6) / 100);
 
