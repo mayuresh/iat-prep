@@ -8,7 +8,7 @@ import { paperYears, countByChapter } from './past-papers.js';
 const PAPER = 60;
 const sum = (numbers) => numbers.reduce((a, b) => a + b, 0);
 
-export function showBuilder(show, { progress, openReadiness, openMistakes, user, synced, signOut, map, counts, attempts, past, owner, storePast, begin, review }) {
+export function showBuilder(show, { progress, openReadiness, openMistakes, synced, map, counts, attempts, past, owner, storePast, begin, review }) {
   const message = h('p', { class: 'error', role: 'alert' });
 
   /** Runs an action from a button, showing any failure at the top of the page. */
@@ -26,9 +26,7 @@ export function showBuilder(show, { progress, openReadiness, openMistakes, user,
   }
 
   show(h('div', { class: 'page' },
-    h('header', { class: 'row top' }, h('h1', {}, 'IAT Prep'),
-      h('span', { class: 'muted' }, user.name || user.email),
-      h('button', { onclick: signOut }, 'Sign out')),
+    h('h1', {}, 'Practice tests'),
     h('p', { class: 'muted' }, '+4 for a correct answer, −1 for a wrong one, 0 if left blank.'),
     !synced && h('p', { class: 'error' }, 'Your account cannot be reached, so tests taken on other devices may be missing. New results are kept on this device until it can.'),
     message,

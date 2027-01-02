@@ -6,6 +6,8 @@ import { createSession, submit } from './exam-session.js';
 import * as storage from './storage.js';
 import * as cloud from './cloud.js';
 import { h } from './dom.js';
+import { createNavigation } from './navigation.js';
+import { showNav } from './view-nav.js';
 import { showSignIn } from './view-sign-in.js';
 import { showBuilder } from './view-builder.js';
 import { showExam } from './view-exam.js';
@@ -17,7 +19,10 @@ import { showResult } from './view-result.js';
 
 const root = document.getElementById('app');
 const SYNC_WAIT_MS = 8000;
+const navigation = createNavigation();
 let user = null;
+let pages = null; // { readiness(), mistakes() }, once the data they need has loaded
+let highlight = () => {}; // marks the open page in the navigation bar
 
 const withTimeLimit = (work) => Promise.race([work, new Promise((_, reject) =>
   setTimeout(reject, SYNC_WAIT_MS, new Error('The account took too long to answer')))]);
@@ -39,9 +44,23 @@ async function sync() {
 }
 
 function show(node) {
+  highlight(null);
   root.replaceChildren(node);
   window.scrollTo(0, 0);
 }
+
+/** show() for a page that has its own button in the navigation bar. */
+const showAs = (page) => (node) => { show(node); highlight(page); };
+
+/** Every link to another page goes through here, so a test in progress can ask first. */
+function openPage(page) {
+  navigation.go(() => {
+    if (page !== 'home' && pages) return pages[page]();
+    show(h('p', { class: 'page' }, 'Loading…'));
+    load(page);
+  });
+}
+const goHome = () => openPage('home');
 
 /**
  * Saves a finished test and later changes to its notes, one upload after another so that an
@@ -68,12 +87,14 @@ function attemptSaver(attempt) {
 
 function runExam(session, questions, map) {
   const byId = new Map(questions.map((q) => [q.id, q]));
-  showExam(show, {
+  const exam = showExam(show, {
     session,
     byId,
     map,
     save: () => storage.saveSession(session),
     finish: () => {
+      // Clearing here too stops a submitted test reopening when the result could not be saved.
+      navigation.hold((leave) => { storage.clearSession(); leave(); });
       const attempt = submit(session, byId, Date.now());
       const saved = storage.saveAttempt(attempt);
       if (saved) storage.clearSession();
@@ -85,14 +106,17 @@ function runExam(session, questions, map) {
         byId,
         saved,
         uploaded: saver.upload(),
-        // Clearing here too stops a submitted test reopening when the result could not be saved.
-        home: () => {
-          storage.clearSession();
-          home().catch(showFailure);
-        },
+        home: goHome,
       });
     },
   });
+  // If time had already run out, the test is over and its result is on the screen.
+  if (!exam.ended()) {
+    navigation.hold((leave) => exam.confirmLeave(() => {
+      storage.clearSession();
+      leave();
+    }));
+  }
 }
 
 const chaptersIn = (items, counts) =>
@@ -113,39 +137,32 @@ async function syncMarks() {
   }
 }
 
-async function home() {
+/** Loads everything, then opens the unfinished test if there is one, otherwise the page. */
+async function home(page = 'home') {
+  const wanted = navigation.claim();
   const visitor = user;
   const [topicData, counts, past, synced, owner] = await Promise.all([
     loadTopicMap(), loadBankIndex(), loadPastPapers({ version: cloud.pastVersion, papers: cloud.fetchPastPapers }),
     sync(), cloud.isOwner(user.id), withTimeLimit(syncMarks()).catch(console.error),
   ]);
-  if (user !== visitor) return; // signed out while loading
+  if (user !== visitor || !wanted()) return; // signed out, or opened something else, while loading
   const map = createTopicMap(topicData);
-  const session = storage.loadSession();
-
-  // An unfinished test reopens where it was; if time ran out meanwhile, it is submitted.
-  if (session) {
-    const chapters = chaptersIn(session.items, counts);
-    const questions = [...await loadQuestions(chapters), ...past];
-    const known = new Set(questions.map((q) => q.id));
-    if (session.items.every((i) => known.has(i.questionId))) return runExam(session, questions, map);
-    storage.clearSession(); // its questions have since been removed from the bank
-  }
-
   // build receives the questions of these chapters plus every past question.
   const begin = async (chapterIds, build) => {
+    const stillWanted = navigation.claim();
     const questions = [...await loadQuestions(chapterIds), ...past];
+    if (!stillWanted()) return;
     const next = createSession(build(questions, storage.seenCounts()), Date.now());
     storage.saveSession(next);
     runExam(next, questions, map);
   };
 
-  const openReadiness = (chapterId = null) => showReadiness(show, {
+  const openReadiness = (chapterId = null) => navigation.claim() && showReadiness(showAs('readiness'), {
     map,
     chapterId,
     progress: readiness(map, storage.loadAttempts(), storage.loadMarks()),
     open: openReadiness,
-    home: () => home().catch(showFailure),
+    home: goHome,
     test: (id, sectionIds, title) => begin([id], (questions) =>
       buildTopicTest(questions, sectionIds, { attempts: storage.loadAttempts(), marks: storage.loadMarks(), title })),
     markIncomplete: (sectionIds) => {
@@ -158,20 +175,34 @@ async function home() {
   });
 
   const review = async (attempt, questionId = null) => {
+    const stillWanted = navigation.claim();
     const questions = [...await loadQuestions(chaptersIn(attempt.answers, counts)), ...past];
+    if (!stillWanted()) return;
     const byId = new Map(questions.map((q) => [q.id, q]));
-    showResult(show, { attempt, note: attemptSaver(attempt).note, questionId, map, byId, home: () => home().catch(showFailure) });
+    showResult(show, { attempt, note: attemptSaver(attempt).note, questionId, map, byId, home: goHome });
   };
 
-  showBuilder(show, {
-    openMistakes: () => showMistakes(show, {
-      map, attempts: storage.loadAttempts(), review, openChapter: openReadiness, home: () => home().catch(showFailure),
-    }),
+  const openMistakes = () => navigation.claim() && showMistakes(showAs('mistakes'), {
+    map, attempts: storage.loadAttempts(), review, openChapter: openReadiness, home: goHome,
+  });
+  pages = { readiness: () => openReadiness(), mistakes: openMistakes };
+
+  // An unfinished test reopens where it was; if time ran out meanwhile, it is submitted.
+  const session = storage.loadSession();
+  if (session) {
+    const questions = [...await loadQuestions(chaptersIn(session.items, counts)), ...past];
+    if (!wanted()) return;
+    const known = new Set(questions.map((q) => q.id));
+    if (session.items.every((i) => known.has(i.questionId))) return runExam(session, questions, map);
+    storage.clearSession(); // its questions have since been removed from the bank
+  }
+  if (page !== 'home') return pages[page]();
+
+  showBuilder(showAs('home'), {
+    openMistakes,
     progress: readiness(map, storage.loadAttempts(), storage.loadMarks()),
     openReadiness: () => openReadiness(),
-    user,
     synced,
-    signOut: cloud.leave,
     map,
     counts,
     attempts: storage.loadAttempts(),
@@ -184,6 +215,13 @@ async function home() {
     },
     begin,
   });
+}
+
+/** home(), showing a failure unless something else was opened meanwhile. */
+function load(page) {
+  const opening = home(page);
+  const current = navigation.latest();
+  opening.catch((error) => (current() ? showFailure(error) : console.error(error)));
 }
 
 function showFailure(error) {
@@ -200,6 +238,10 @@ cloud.watchUser((next) => {
   if (user) return location.reload(); // signed out or switched: stop everything of the last person
   user = next;
   storage.useAccount(user?.id ?? null);
-  if (user) home().catch(showFailure);
-  else showSignIn(show, { signIn: cloud.signIn });
+  if (user) {
+    highlight = showNav(document.getElementById('nav'), {
+      user, open: openPage, signOut: () => navigation.go(() => cloud.leave().catch(showFailure)),
+    });
+    load('home');
+  } else showSignIn(show, { signIn: cloud.signIn });
 });

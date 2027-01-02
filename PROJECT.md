@@ -105,6 +105,11 @@ untested and studied.
 - Flags go nowhere by themselves: the student copies the list and sends it. Fix a faulty question in
   `tools/`, keeping its id.
 
+## Navigation (site/js/navigation.js, view-nav.js)
+- Every move to another page goes through `openPage()` in `app.js`. During a test it asks first.
+- Leaving a test discards it: no result is saved (owner asked for a warning with OK or Continue).
+  Reloading or closing the tab does not discard it; the test reopens with its clock still running.
+
 ## Past papers in the app
 - The student picks a year from a dropdown. The questions are in Firestore (`pastPapers/{year}` and
   `pastPapers/index`), readable by anyone signed in (owner's decision 2026-12-31, for 1-2 users;
