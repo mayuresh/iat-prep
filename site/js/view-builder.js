@@ -8,7 +8,7 @@ import { paperYears, countByChapter } from './past-papers.js';
 const PAPER = 60;
 const sum = (numbers) => numbers.reduce((a, b) => a + b, 0);
 
-export function showBuilder(show, { progress, openReadiness, user, synced, signOut, map, counts, attempts, past, owner, storePast, begin, review }) {
+export function showBuilder(show, { progress, openReadiness, openMistakes, user, synced, signOut, map, counts, attempts, past, owner, storePast, begin, review }) {
   const message = h('p', { class: 'error', role: 'alert' });
 
   /** Runs an action from a button, showing any failure at the top of the page. */
@@ -35,7 +35,8 @@ export function showBuilder(show, { progress, openReadiness, user, synced, signO
     h('section', { class: 'panel row' },
       h('div', { class: 'grow' }, h('h2', {}, 'Readiness'),
         h('p', { class: 'score-line' }, h('strong', {}, formatScore(progress.score)), ` of ${progress.outOf} chapters`)),
-      h('a', { href: '#readiness', onclick: (e) => { e.preventDefault(); openReadiness(); } }, 'Readiness overview')),
+      h('a', { href: '#readiness', onclick: (e) => { e.preventDefault(); openReadiness(); } }, 'Readiness overview'),
+      attempts.length > 0 && h('a', { href: '#mistakes', onclick: (e) => { e.preventDefault(); openMistakes(); } }, 'Learn from mistakes')),
     pastPapers(),
     mock(),
     ownPaper(),

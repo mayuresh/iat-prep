@@ -15,7 +15,7 @@ export function createSession({ title, questions, durationSeconds }, now, random
     items: questions.map((q, i) => ({
       questionId: q.id,
       section: q.section,
-      ...(q.extraTopic && { extra: true }), // about a topic outside its NCERT section
+      ...(q.extraTopic && { extra: q.extraTopic }), // about a topic that NCERT does not teach
       subject: subjectOf(q),
       // Display position -> index in the question's own option list.
       order: q.fixedOrder ? [0, 1, 2, 3] : shuffled([0, 1, 2, 3], random),
@@ -73,7 +73,7 @@ export function submit(session, questionsById, now) {
     return {
       questionId: item.questionId,
       section: item.section,
-      ...(item.extra && { extra: true }),
+      ...(item.extra && { extra: item.extra }),
       subject: item.subject,
       chosen: item.chosen,
       order: item.order, // so the review shows the same A-D letters as the exam

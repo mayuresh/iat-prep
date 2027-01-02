@@ -1,5 +1,7 @@
 // Browser storage for the test in progress and finished attempts, kept apart for each signed-in
 // person. The lasting record is in Firestore (cloud.js); this copy covers lost connections.
+import { mergeNotes, hasNewerNotes } from './notes.js';
+
 const SESSION = 'session';
 const ATTEMPTS = 'attempts';
 const MARKS = 'marks';
@@ -65,10 +67,12 @@ export async function syncAttempts(cloud) {
   const owner = account;
   const remote = await cloud.fetch();
   if (account !== owner) return; // someone else signed in meanwhile
-  const known = new Set(remote.map((a) => a.id));
-  const missing = loadAttempts().filter((a) => !known.has(a.id));
-  write(ATTEMPTS, [...remote, ...missing]);
-  for (const attempt of missing) await cloud.upload(attempt);
+  const local = new Map(loadAttempts().map((a) => [a.id, a]));
+  const known = new Map(remote.map((a) => [a.id, a]));
+  const missing = [...local.values()].filter((a) => !known.has(a.id));
+  const merged = remote.map((a) => (local.has(a.id) ? mergeNotes(a, local.get(a.id)) : a));
+  write(ATTEMPTS, [...merged, ...missing]);
+  for (const attempt of [...missing, ...merged.filter((a) => hasNewerNotes(a, known.get(a.id)))]) await cloud.upload(attempt);
 }
 
 /** { questionId: times seen }, so new tests prefer unseen questions. */
