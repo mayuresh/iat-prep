@@ -1,5 +1,5 @@
 import { h } from './dom.js';
-import { formatScore, RIGHT_NEEDED } from './readiness.js';
+import { formatScore, levelOf, RIGHT_NEEDED } from './readiness.js';
 import { SECONDS_PER_QUESTION } from './test-builder.js';
 
 const SUBJECTS = ['phy', 'chem', 'math', 'bio'];
@@ -12,9 +12,7 @@ export function showReadiness(show, props) {
   else showOverview(show, props);
 }
 
-// 0 = not started, 1 = started, 2 = up to half, 3 = over half, 4 = complete
-const levelOf = ({ state, score }) => (state === 'complete' ? 4 : state === 'new' ? 0 : score === 0 ? 1 : score <= 0.5 ? 2 : 3);
-const LEVELS = ['Not started', 'Started, no topic complete', 'Up to half the topics', 'More than half', 'Complete'];
+const LEVELS = ['Not started', 'Started, no topic complete', 'Up to half the topics complete', 'More than half complete', 'All complete'];
 
 function showOverview(show, { map, progress, open, home }) {
   const columns = SUBJECTS.flatMap((id) => CLASSES.map((n) => ({
@@ -28,7 +26,7 @@ function showOverview(show, { map, progress, open, home }) {
     const p = progress.chapters.get(chapter.id);
     return h('td', {}, h('button', { class: `chapter-cell level-${levelOf(p)}`, onclick: () => open(chapter.id) },
       h('span', {}, chapter.title),
-      h('span', { class: 'topics' }, p.state === 'complete' ? `✓ ${plural(p.total, 'topic')}` : `${p.done} of ${plural(p.total, 'topic')}`)));
+      h('span', { class: 'topics' }, p.state === 'complete' ? `✓ ${plural(p.total, 'topic')}` : `${levelOf(p) === 1 ? 'Started, ' : ''}${p.done} of ${plural(p.total, 'topic')}`)));
   }
 
   show(h('div', { class: 'page wide' },

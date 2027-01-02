@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createTopicMap } from '../site/js/topic-map.js';
-import { readiness, mergeMarks, buildTopicTest, formatScore } from '../site/js/readiness.js';
+import { readiness, mergeMarks, buildTopicTest, formatScore, levelOf } from '../site/js/readiness.js';
 
 const map = createTopicMap(JSON.parse(readFileSync(new URL('../site/data/topic-map.json', import.meta.url), 'utf8')));
 const CHAPTER = 'math-11-04'; // Introduction, then 4 topics: .2 to .5
@@ -81,4 +81,18 @@ test('a topic test has 3 questions a topic, those not yet right first, and no pa
 
 test('the score never rounds up to complete', () => {
   assert.deepEqual([0, 0.25, 12.745, 105.999, 106].map(formatScore), ['0', '0.25', '12.74', '105.99', '106']);
+});
+
+test('a chapter is green only when at least one topic is complete', () => {
+  const level = (...attempts) => levelOf(readiness(map, attempts).chapters.get(CHAPTER));
+  const done = (n) => attempt(1, `${CHAPTER}.${n}`, 'a+ b+ c+');
+  assert.deepEqual([level(), level(attempt(1, T, 'a+ b-')), level(done(2)), level(done(2), done(3), done(4)),
+    level(done(2), done(3), done(4), done(5))], [0, 1, 2, 3, 4]);
+  const css = readFileSync(new URL('../site/css/app.css', import.meta.url), 'utf8');
+  const isGreen = [0, 1, 2, 3, 4].map((n) => {
+    const hex = css.match(new RegExp(`\\.level-${n} \\{ background: #(\\w+)`))[1];
+    const [r, g, b] = (hex.length === 3 ? [...hex].map((c) => c + c) : hex.match(/../g)).map((c) => parseInt(c, 16));
+    return g > r && g > b;
+  });
+  assert.deepEqual(isGreen, [false, false, true, true, true]);
 });
