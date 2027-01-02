@@ -11,6 +11,8 @@ import { showBuilder } from './view-builder.js';
 import { showExam } from './view-exam.js';
 import { showReadiness } from './view-readiness.js';
 import { readiness, mergeMarks, buildTopicTest } from './readiness.js';
+import { showMistakes } from './view-mistakes.js';
+import { withNote } from './notes.js';
 import { showResult } from './view-result.js';
 
 const root = document.getElementById('app');
@@ -41,6 +43,29 @@ function show(node) {
   window.scrollTo(0, 0);
 }
 
+/**
+ * Saves a finished test and later changes to its notes, one upload after another so that an
+ * older copy never lands last. What fails to upload is sent by sync() on the next visit.
+ */
+function attemptSaver(attempt) {
+  const { id } = user;
+  let current = attempt;
+  let queue = Promise.resolve();
+  const upload = () => {
+    const version = current;
+    queue = queue.then(() => cloud.uploadAttempt(id, version)).then(() => true, (error) => { console.error(error); return false; });
+    return queue;
+  };
+  return {
+    upload,
+    /** Returns { attempt, saved (on this device), uploaded (promise of true or false) }. */
+    note(questionId, change) {
+      current = withNote(current, questionId, change, Date.now());
+      return { attempt: current, saved: storage.saveAttempt(current), uploaded: upload() };
+    },
+  };
+}
+
 function runExam(session, questions, map) {
   const byId = new Map(questions.map((q) => [q.id, q]));
   showExam(show, {
@@ -52,12 +77,14 @@ function runExam(session, questions, map) {
       const attempt = submit(session, byId, Date.now());
       const saved = storage.saveAttempt(attempt);
       if (saved) storage.clearSession();
+      const saver = attemptSaver(attempt);
       showResult(show, {
         attempt,
+        note: saver.note,
         map,
         byId,
         saved,
-        uploaded: cloud.uploadAttempt(user.id, attempt).then(() => true, (error) => { console.error(error); return false; }),
+        uploaded: saver.upload(),
         // Clearing here too stops a submitted test reopening when the result could not be saved.
         home: () => {
           storage.clearSession();
@@ -130,7 +157,16 @@ async function home() {
     },
   });
 
+  const review = async (attempt, questionId = null) => {
+    const questions = [...await loadQuestions(chaptersIn(attempt.answers, counts)), ...past];
+    const byId = new Map(questions.map((q) => [q.id, q]));
+    showResult(show, { attempt, note: attemptSaver(attempt).note, questionId, map, byId, home: () => home().catch(showFailure) });
+  };
+
   showBuilder(show, {
+    openMistakes: () => showMistakes(show, {
+      map, attempts: storage.loadAttempts(), review, openChapter: openReadiness, home: () => home().catch(showFailure),
+    }),
     progress: readiness(map, storage.loadAttempts(), storage.loadMarks()),
     openReadiness: () => openReadiness(),
     user,
@@ -139,11 +175,7 @@ async function home() {
     map,
     counts,
     attempts: storage.loadAttempts(),
-    review: async (attempt) => {
-      const questions = [...await loadQuestions(chaptersIn(attempt.answers, counts)), ...past];
-      const byId = new Map(questions.map((q) => [q.id, q]));
-      showResult(show, { attempt, map, byId, home: () => home().catch(showFailure) });
-    },
+    review,
     past,
     owner,
     storePast: async (file) => {

@@ -97,6 +97,14 @@ untested and studied.
 - Every counted topic needs at least 3 questions (`npm test` checks). Later questions live in
   `tools/more_<subject>_<class>.py`.
 
+## Mistake reasons and flags (site/js/notes.js, view-mistakes.js)
+- Saved inside the attempt: `notes: { questionId: { reason, flag, at } }`. When two devices differ,
+  the later note on each question wins. The Firestore rules for attempts already allow this.
+- Study list: questions tagged "Did not know the concept". A gap closes when the same question, or 3 on
+  that topic, are later right. Exam habits count wrong answers only, not blank ones.
+- Flags go nowhere by themselves: the student copies the list and sends it. Fix a faulty question in
+  `tools/`, keeping its id.
+
 ## Past papers in the app
 - The student picks a year from a dropdown. The questions are in Firestore (`pastPapers/{year}` and
   `pastPapers/index`), readable by anyone signed in (owner's decision 2026-12-31, for 1-2 users;

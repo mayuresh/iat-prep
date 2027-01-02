@@ -7,6 +7,7 @@ globalThis.localStorage = {
   getItem: (k) => data.get(k) ?? null, setItem: (k, v) => data.set(k, v), removeItem: (k) => data.delete(k),
 };
 const attempt = (id) => ({ id, answers: [{ questionId: `q-${id}` }] });
+const withNotes = (id, notes) => ({ ...attempt(id), notes });
 const ids = () => storage.loadAttempts().map((a) => a.id).sort();
 const fakeCloud = (...attempts) => ({
   attempts, fetch: async () => [...attempts], upload: async (a) => { attempts.push(a); },
@@ -53,4 +54,15 @@ test('a sync that finishes after someone else signs in does not touch their resu
   storage.useAccount('ana');
   await storage.syncAttempts({ fetch: async () => { storage.useAccount('ben'); return [attempt('t1')]; } });
   assert.deepEqual(ids(), []);
+});
+
+test('sync carries notes both ways, and uploads only what changed', async () => {
+  storage.useAccount('ana');
+  storage.saveAttempt(withNotes('t1', { q: { reason: 'slip', flag: null, at: 5 } }));
+  storage.saveAttempt(attempt('t2'));
+  const uploads = [];
+  const remote = [attempt('t1'), withNotes('t2', { q: { reason: 'guess', flag: null, at: 7 } })];
+  await storage.syncAttempts({ fetch: async () => remote, upload: async (a) => { uploads.push([a.id, a.notes.q.reason]); } });
+  assert.deepEqual(uploads, [['t1', 'slip']]);
+  assert.deepEqual(storage.loadAttempts().map((a) => a.notes.q.reason), ['slip', 'guess']);
 });
