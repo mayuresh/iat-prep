@@ -26,19 +26,38 @@ export function showExam(show, { session, byId, map, save, finish }) {
     h('div', { class: 'row' },
       h('button', { class: 'primary', onclick: end }, 'Submit test'),
       h('button', { onclick: () => dialog.close() }, 'Keep working')));
+  const leaveDialog = h('dialog', {},
+    h('h2', {}, 'Leave this test?'),
+    h('p', {}, 'Are you sure? If you leave, the test ends and your answers are not saved or marked.'),
+    h('p', { class: 'muted' }, 'The clock is still running.'),
+    h('div', { class: 'row' },
+      h('button', { class: 'primary', onclick: () => leaveDialog.close() }, 'Continue the test'),
+      h('button', { onclick: leave }, 'OK, leave')));
+  let onLeave = null;
   let ended = false;
 
   function persist() {
     warning.textContent = save() ? '' : 'This browser is not saving your progress. Do not reload or close this page.';
   }
 
-  function end() {
-    if (ended) return;
+  function stop() {
     ended = true;
     clearInterval(ticker);
     document.removeEventListener('keydown', onKey);
     document.removeEventListener('visibilitychange', tick);
+  }
+
+  function end() {
+    if (ended) return;
+    stop();
     finish();
+  }
+
+  /** Ends the test without a result. */
+  function leave() {
+    if (ended) return;
+    stop();
+    onLeave();
   }
 
   function tick() {
@@ -125,7 +144,7 @@ export function showExam(show, { session, byId, map, save, finish }) {
 
   // Shortcuts: A-D choose an option, left/right arrows move.
   function onKey(event) {
-    if (dialog.open || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (dialog.open || leaveDialog.open || event.target.closest?.('#nav') || event.ctrlKey || event.metaKey || event.altKey) return;
     const option = 'abcd'.indexOf(event.key.toLowerCase());
     if (event.key.length === 1 && option >= 0) {
       question.querySelectorAll('input')[option].click();
@@ -149,7 +168,15 @@ export function showExam(show, { session, byId, map, save, finish }) {
       h('button', { onclick: clear }, 'Clear response'),
       h('button', { class: 'primary', onclick: next }, 'Save & next'),
       h('button', { class: 'end', onclick: confirmSubmit }, 'Submit test')),
-    dialog));
+    dialog, leaveDialog));
   persist();
   tick();
+  return {
+    ended: () => ended,
+    /** Asks whether to leave, and calls `then` only if the answer is yes. */
+    confirmLeave(then) {
+      onLeave = then;
+      leaveDialog.showModal();
+    },
+  };
 }
